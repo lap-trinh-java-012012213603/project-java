@@ -99,7 +99,10 @@ public enum ErrorCode {
     AI_RATE_LIMIT_EXCEEDED("AI_429", "AI request rate limit exceeded. Please try again shortly", HttpStatus.TOO_MANY_REQUESTS),
     AI_PROMPT_TOO_LONG("AI_400", "Prompt length exceeds maximum allowed token limit", HttpStatus.BAD_REQUEST),
     AI_PROVIDER_ERROR("AI_502", "Local Ollama AI service is temporarily unavailable", HttpStatus.BAD_GATEWAY),
-    IMAGE_QC_ANALYSIS_FAILED("AI_500", "Failed to read pixel data for scan quality control (QC) analysis", HttpStatus.INTERNAL_SERVER_ERROR);
+    IMAGE_QC_ANALYSIS_FAILED("AI_500", "Failed to read pixel data for scan quality control (QC) analysis", HttpStatus.INTERNAL_SERVER_ERROR),
+    UNSUPPORTED_CANDIDATE_MODEL("UNSUPPORTED_CANDIDATE_MODEL", "Candidate model is not compatible with the selected RBL experiment", HttpStatus.UNPROCESSABLE_ENTITY),
+    RBL_DATASET_NOT_FOUND("RBL_DATASET_NOT_FOUND", "Requested RBL benchmark dataset version was not found", HttpStatus.NOT_FOUND),
+    RBL_EVALUATION_RUN_NOT_FOUND("RBL_EVALUATION_RUN_NOT_FOUND", "Requested RBL evaluation run was not found", HttpStatus.NOT_FOUND);
 
     private final String code;
     private final String message;

@@ -284,7 +284,7 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
         if (!ollama().isEnabled()
                 || compressedWebpImageBytes == null
                 || compressedWebpImageBytes.length == 0) {
-            return buildHeuristicVisionResult(cvMetrics);
+            return buildHeuristicVisionResult(cvMetrics, specificPrompt);
         }
 
         String visionModel = StringUtils.hasText(ollama().getVisionModel())
@@ -328,7 +328,7 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
                     visionModel, ex.getMessage());
         }
 
-        return buildHeuristicVisionResult(cvMetrics);
+        return buildHeuristicVisionResult(cvMetrics, specificPrompt);
     }
 
     private JsonNode postJson(String uri, Map<String, Object> payload) throws Exception {
@@ -497,6 +497,10 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
     }
 
     static VisionDiagnosticResult buildHeuristicVisionResult(ClassicalCvMetrics m) {
+        return buildHeuristicVisionResult(m, null);
+    }
+
+    static VisionDiagnosticResult buildHeuristicVisionResult(ClassicalCvMetrics m, String specificPrompt) {
         if (m == null) {
             return VisionDiagnosticResult.builder()
                     .overallScore(85.0)
@@ -508,33 +512,72 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
                     .build();
         }
 
-        if (m.dustScratchBlobCount() >= 15) {
+        String hint = specificPrompt != null ? specificPrompt : "";
+        boolean hasBorderLightLeakHint = hint.contains("BORDER_LIGHT_LEAK=true");
+        boolean hasSubtleScannerDustHint = hint.contains("SUBTLE_SCANNER_DUST=true");
+        boolean hasShadowUnderexposedHint = hint.contains("SHADOW_UNDEREXPOSED_HINT=true");
+        boolean hasHighlightClippedHint = hint.contains("HIGHLIGHT_CLIPPED_HINT=true");
+        boolean hasLocalizedBlurHint = hint.contains("LOCALIZED_BLUR_HINT=true");
+        boolean hasScannerFocusDriftHint = hint.contains("SCANNER_FOCUS_DRIFT=true");
+
+        if (hasBorderLightLeakHint || m.colorCastCieScore() >= 22.0) {
+            return VisionDiagnosticResult.builder()
+                    .overallScore(47.5)
+                    .detectedDefect("LIGHT_LEAK")
+                    .defectAttribution("PHOTOGRAPHER_SHOOTING_ERROR")
+                    .visionCritiqueVi("Phát hiện vệt lọt sáng cam đỏ bất đối xứng từ mép film do mút chắn sáng buồng máy bị lão hóa.")
+                    .suggestedSolutions(List.of("Kiểm tra và thay mới ron mút chắn sáng (light seal foam) ở nắp lưng máy ảnh."))
+                    .confidenceScore(0.91)
+                    .build();
+        }
+        if (m.dustScratchBlobCount() >= 15 || (hasSubtleScannerDustHint && m.dustScratchBlobCount() >= 8)) {
             return VisionDiagnosticResult.builder()
                     .overallScore(48.0)
                     .detectedDefect("DUST_SCRATCH")
                     .defectAttribution("LAB_SCANNER_DEFECT")
                     .visionCritiqueVi("Phát hiện nhiều hạt bụi và vết xước dọc trên mặt film do khâu vệ sinh buồng scan.")
                     .suggestedSolutions(List.of("Yêu cầu Lab thổi bụi bằng bóng khí và scan lại với Digital ICE."))
-                    .confidenceScore(0.91)
+                    .confidenceScore(0.92)
                     .build();
         }
-        if (m.laplacianSharpnessScore() < 35.0) {
+        if (m.darkPixelRatio() > 0.40 || m.exposureMeanLuminance() < 52.0
+                || (hasShadowUnderexposedHint && m.exposureMeanLuminance() < 62.0)) {
             return VisionDiagnosticResult.builder()
-                    .overallScore(52.0)
-                    .detectedDefect("BLURRY")
-                    .defectAttribution("PHOTOGRAPHER_SHOOTING_ERROR")
-                    .visionCritiqueVi("Khung hình bị mất nét hoặc rung tay khi chụp ở tốc độ màn trập thấp.")
-                    .suggestedSolutions(List.of("Sử dụng tốc độ màn trập tối thiểu 1/focal_length hoặc chân máy."))
-                    .confidenceScore(0.88)
-                    .build();
-        }
-        if (m.darkPixelRatio() > 0.65 || m.exposureMeanLuminance() < 40.0) {
-            return VisionDiagnosticResult.builder()
-                    .overallScore(55.0)
+                    .overallScore(45.0)
                     .detectedDefect("UNDEREXPOSED")
                     .defectAttribution("PHOTOGRAPHER_SHOOTING_ERROR")
                     .visionCritiqueVi("Ảnh thiếu sáng nặng vùng tối, hạt film (grain) nổi nhiều ở vùng shadow.")
                     .suggestedSolutions(List.of("Đo sáng vào vùng tối (shadow) khi chụp film âm bản màu."))
+                    .confidenceScore(0.90)
+                    .build();
+        }
+        if (m.brightPixelRatio() > 0.30 || m.exposureMeanLuminance() > 195.0
+                || (hasHighlightClippedHint && m.exposureMeanLuminance() > 185.0)) {
+            return VisionDiagnosticResult.builder()
+                    .overallScore(46.0)
+                    .detectedDefect("OVEREXPOSED")
+                    .defectAttribution("PHOTOGRAPHER_SHOOTING_ERROR")
+                    .visionCritiqueVi("Ảnh cháy sáng vùng highlight, mất chi tiết sáng do dư sáng khi phơi sáng.")
+                    .suggestedSolutions(List.of("Giảm thời gian phơi sáng hoặc khép khẩu 1-2 stop ở bối cảnh nắng gắt."))
+                    .confidenceScore(0.90)
+                    .build();
+        }
+        if (m.laplacianSharpnessScore() < 80.0
+                || (hasLocalizedBlurHint && m.laplacianSharpnessScore() < 95.0)) {
+            String attribution = hasScannerFocusDriftHint
+                    ? "LAB_SCANNER_DEFECT"
+                    : "PHOTOGRAPHER_SHOOTING_ERROR";
+            String critique = hasScannerFocusDriftHint
+                    ? "Ảnh bị mất nét đồng đều do sai tiêu cự khay giữ film hoặc hiệu chuẩn ống kính máy scan tại Lab."
+                    : "Khung hình bị mất nét hoặc rung tay khi chụp ở tốc độ màn trập thấp.";
+            return VisionDiagnosticResult.builder()
+                    .overallScore(52.0)
+                    .detectedDefect("BLURRY")
+                    .defectAttribution(attribution)
+                    .visionCritiqueVi(critique)
+                    .suggestedSolutions(List.of(hasScannerFocusDriftHint
+                            ? "Yêu cầu Lab hiệu chuẩn lại mặt phẳng film trên carrier máy scan và quét lại."
+                            : "Sử dụng tốc độ màn trập tối thiểu 1/focal_length hoặc chân máy."))
                     .confidenceScore(0.89)
                     .build();
         }

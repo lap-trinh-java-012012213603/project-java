@@ -1351,7 +1351,7 @@ public class RblRetrievalAndRagEvaluator {
         String normalized = rawModel.trim().toUpperCase(Locale.ROOT);
         if (!allowedModels.contains(normalized)) {
             throw new BusinessException(
-                    ErrorCode.VALIDATION_ERROR,
+                    ErrorCode.UNSUPPORTED_CANDIDATE_MODEL,
                     String.format("Mô hình '%s' không hỗ trợ cho bài toán %s. Các lựa chọn hợp lệ: %s",
                             rawModel, experimentType, String.join(", ", allowedModels))
             );
@@ -1361,7 +1361,7 @@ public class RblRetrievalAndRagEvaluator {
 
     private static void validateDatasetVersion(String datasetVersion, String expectedType, String classpathPath) {
         if (!new ClassPathResource(classpathPath).exists()) {
-            throw new ResourceNotFoundException("RBL_DATASET_NOT_FOUND", classpathPath);
+            throw new ResourceNotFoundException(ErrorCode.RBL_DATASET_NOT_FOUND, classpathPath);
         }
         if (StringUtils.hasText(datasetVersion)) {
             String trimmed = datasetVersion.trim();
@@ -1371,7 +1371,7 @@ public class RblRetrievalAndRagEvaluator {
                 default -> true;
             };
             if (!recognized) {
-                throw new ResourceNotFoundException("RBL_DATASET_NOT_FOUND", datasetVersion);
+                throw new ResourceNotFoundException(ErrorCode.RBL_DATASET_NOT_FOUND, datasetVersion);
             }
         }
     }
