@@ -2,7 +2,7 @@ import React from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
-import { beforeEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { iamApi, resolveAvatarUrl } from "@/features/iam/api/iamApi";
 import { AddressBookSection } from "@/features/iam/components/AddressBookSection";
 import { GoogleAuthButton } from "@/features/iam/components/GoogleAuthButton";
@@ -34,6 +34,10 @@ describe("Part 2 IAM Consumer UX, Google OIDC Redirect & Privacy", () => {
     window.history.replaceState(null, "", "/");
     useAuthStore.getState().logout();
     vi.restoreAllMocks();
+  });
+
+  afterEach(() => {
+    vi.unstubAllEnvs();
   });
 
   it("renders PersonalInfoCard cleanly without exposing userId, accountStatus, authProvider, or raw roles", () => {
@@ -145,13 +149,16 @@ describe("Part 2 IAM Consumer UX, Google OIDC Redirect & Privacy", () => {
     expect(svg?.parentElement?.className).toContain("inline-flex");
     expect(labelSpan.className).toContain("inline-flex");
 
+    vi.stubEnv("VITE_GOOGLE_CLIENT_ID", "1234567890-test.apps.googleusercontent.com");
+    vi.stubEnv("VITE_GOOGLE_REDIRECT_URI", "http://localhost:3000/auth/google/callback");
+
     const redirectUrl = buildGoogleOAuthRedirectUrl("/profile");
     const parsed = new URL(redirectUrl);
 
     expect(parsed.origin + parsed.pathname).toBe("https://accounts.google.com/o/oauth2/v2/auth");
     expect(parsed.searchParams.get("response_type")).toBe("id_token");
     expect(parsed.searchParams.get("scope")).toBe("openid email profile");
-    expect(parsed.searchParams.get("client_id")).toBeTruthy();
+    expect(parsed.searchParams.get("client_id")).toBe("1234567890-test.apps.googleusercontent.com");
     expect(parsed.searchParams.get("redirect_uri")).toContain("/auth/google/callback");
 
     const savedStateRaw = window.sessionStorage.getItem("analoghub_google_oauth_state");
