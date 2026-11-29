@@ -2,13 +2,12 @@ package com.analoghub.platform.labworkflow.scheduler;
 
 import com.analoghub.platform.common.websocket.StompNotificationPublisher;
 import com.analoghub.platform.labworkflow.domain.FilmRoll;
+import com.analoghub.platform.labworkflow.event.RollSlaBreachedEvent;
 import com.analoghub.platform.labworkflow.repository.FilmRollRepository;
-import com.analoghub.platform.notification.dto.SendNotificationRequest;
-import com.analoghub.platform.notification.facade.NotificationFacade;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import net.javacrumbs.shedlock.spring.annotation.SchedulerLock;
-import org.springframework.beans.factory.ObjectProvider;
+import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
@@ -24,7 +23,7 @@ public class RollSlaMonitorScheduler {
 
     private final FilmRollRepository filmRollRepository;
     private final StompNotificationPublisher stompPublisher;
-    private final ObjectProvider<NotificationFacade> notificationFacadeProvider;
+    private final ApplicationEventPublisher eventPublisher;
 
     @Scheduled(fixedDelayString = "300000")
     @SchedulerLock(name = "RollSlaMonitorScheduler_checkSlaBreaches", lockAtLeastFor = "PT30S", lockAtMostFor = "PT4M")
@@ -32,7 +31,6 @@ public class RollSlaMonitorScheduler {
     public void monitorRollSlaBreaches() {
         OffsetDateTime now = OffsetDateTime.now();
         List<FilmRoll> breachedRolls = filmRollRepository.findBreachedSlaRolls(now);
-        NotificationFacade notificationFacade = notificationFacadeProvider.getIfAvailable();
 
         for (FilmRoll roll : breachedRolls) {
             roll.setSlaBreachNotified(true);
@@ -46,18 +44,19 @@ public class RollSlaMonitorScheduler {
                     "slaDeadlineAt", roll.getSlaDeadlineAt() != null ? roll.getSlaDeadlineAt().toString() : ""
             ));
 
-            if (notificationFacade != null && roll.getCustomerId() != null) {
+            if (roll.getCustomerId() != null) {
                 try {
-                    notificationFacade.sendNotification(new SendNotificationRequest(
+                    eventPublisher.publishEvent(new RollSlaBreachedEvent(
+                            roll.getId(),
+                            roll.getOrderId(),
+                            roll.getLabId(),
                             roll.getCustomerId(),
-                            "ROLL_SLA_DELAYED",
-                            "Thông báo trễ tiến độ xử lý cuộn film",
-                            "Cuộn film " + roll.getRollCode() + " đang cần thêm thời gian xử lý tại Lab.",
-                            Map.of("orderId", roll.getOrderId().toString(), "rollId", roll.getId().toString()),
-                            roll.getId()
+                            roll.getRollCode(),
+                            roll.getStatus(),
+                            roll.getSlaDeadlineAt()
                     ));
                 } catch (Exception e) {
-                    log.warn("Không thể gửi thông báo SLA cho cuộn {}: {}", roll.getRollCode(), e.getMessage());
+                    log.warn("Không thể phát sự kiện thông báo SLA cho cuộn {}: {}", roll.getRollCode(), e.getMessage());
                 }
             }
 

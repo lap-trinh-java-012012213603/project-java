@@ -15,6 +15,7 @@ import com.analoghub.platform.iam.event.RoleApplicationApprovedEvent;
 import com.analoghub.platform.iam.event.RoleApplicationSubmittedEvent;
 import com.analoghub.platform.iam.event.UserRegisteredEvent;
 import com.analoghub.platform.labworkflow.event.LabWorkflowEvent;
+import com.analoghub.platform.labworkflow.event.RollSlaBreachedEvent;
 import com.analoghub.platform.marketplace.event.ListingArchivedEvent;
 import com.analoghub.platform.marketplace.event.ListingPublishedEvent;
 import com.analoghub.platform.marketplace.event.ListingUpdatedEvent;
@@ -405,6 +406,24 @@ public class SystemEventNotificationListener {
                         "status", event.status() != null ? event.status() : ""
                 ),
                 event.workflowId()
+        ));
+    }
+
+    @ApplicationModuleListener
+    public void onRollSlaBreached(RollSlaBreachedEvent event) {
+        if (event == null || event.customerId() == null || event.rollId() == null) {
+            return;
+        }
+        dispatchIdempotent(new SendNotificationRequest(
+                event.customerId(),
+                "ROLL_SLA_DELAYED",
+                "Thông báo trễ tiến độ xử lý cuộn film",
+                "Cuộn film " + event.rollCode() + " đang cần thêm thời gian xử lý tại Lab.",
+                Map.of(
+                        "orderId", event.orderId() != null ? event.orderId().toString() : "",
+                        "rollId", event.rollId().toString()
+                ),
+                event.rollId()
         ));
     }
 
