@@ -8,6 +8,17 @@ Hệ thống gồm **Backend Modular Monolith** (Spring Boot 4 / Spring Modulith
 
 ---
 
+## 👥 Nhóm thực hiện & Phân công Module
+
+| Họ và tên | MSSV | Vai trò | Module / Phân hệ phụ trách |
+|---|---|---|---|
+| **Phan Gia Huy** | `051206009318` | **Nhóm trưởng** | **Backend:** `common` (Outbox, Idempotency, RateLimit, ShedLock), `security`, `platformconfig`, `iam`, `payment`, `admin`, `aiassistant` (Thực nghiệm RBL Benchmark & kiểm thử tích hợp AI/kiến trúc)<br>**Frontend:** Toàn bộ phân hệ `frontend/` |
+| **Nguyễn Quốc Huy** | `089205020847` | Thành viên | **Backend:** `common.storage` (Imaging), `filmlab`, `booking`, `labworkflow`, `digitalarchive` |
+| **Tô Nguyễn Khải** | `080206006982` | Thành viên | **Backend:** `delivery`, `marketplace`, `messaging`, `community`, `notification` |
+| **Phan Quang Huy** | `051206013587` | Thành viên | **Backend:** `search` (Elasticsearch), `aiassistant` (Model Router, RAG Pipeline & Guardrails, Hybrid Search RRF, RecSys, Scan QC 2 tầng), Flyway `V4`/`V5` & `ModuleBoundaryTests` |
+
+---
+
 ## ✨ Tính năng chính
 
 | Phân hệ | Tính năng tiêu biểu |
