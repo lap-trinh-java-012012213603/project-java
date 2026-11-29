@@ -1,8 +1,8 @@
 # 01 — Đóng gói Build & Containers
 
-## 1. Build Backend (Spring Boot Executable JAR)
+## 1. Build Backend (Spring Boot Executable JAR & `backend/Dockerfile`)
 
-Repository chưa có `Dockerfile` cho `backend/`. Build artefact trực tiếp bằng Maven Wrapper:
+Có thể build JAR trực tiếp bằng Maven Wrapper hoặc đóng gói Docker image qua `backend/Dockerfile`:
 
 ```bash
 cd backend
@@ -12,7 +12,19 @@ cd backend
 - Tạo ra file **`backend/target/filmlab-0.0.1-SNAPSHOT.jar`** (cấu hình trong `backend/pom.xml`, loại trừ `lombok` khỏi fat JAR).
 - Yêu cầu runtime tối thiểu: **JRE/JDK 21+** (`<java.version>21</java.version>`).
 
-Chạy JAR với profile `prod`:
+`backend/Dockerfile` sử dụng multi-stage build:
+1. `build` (`maven:3.9.11-eclipse-temurin-21-alpine`): copy `pom.xml`, chạy `mvn -B dependency:go-offline`, sau đó compile và đóng gói `/app/app.jar`.
+2. `runtime` (`eclipse-temurin:21-jre-alpine`): chạy dưới user non-root `appuser`, mở port `8080`, cấu hình `HEALTHCHECK` vào `/actuator/health`.
+
+Build và chạy thử container Backend (cần truyền biến môi trường hoặc `.env`):
+
+```bash
+cd backend
+docker build -t analoghub-backend:latest .
+docker run -d -p 8080:8080 --env-file ../.env -e SPRING_PROFILES_ACTIVE=prod --name analoghub-be analoghub-backend:latest
+```
+
+Hoặc chạy JAR trực tiếp với profile `prod`:
 
 ```bash
 java -jar backend/target/filmlab-0.0.1-SNAPSHOT.jar --spring.profiles.active=prod
@@ -25,12 +37,12 @@ java -jar backend/target/filmlab-0.0.1-SNAPSHOT.jar --spring.profiles.active=pro
 ## 2. Build & Container Frontend (`frontend/Dockerfile`)
 
 `frontend/Dockerfile` dùng multi-stage build trên **`node:24-alpine`**:
-1. `development-dependencies-env`: `npm ci` toàn bộ deps.
-2. `production-dependencies-env`: `npm ci --omit=dev`.
-3. `build-env`: `npm run build` (chạy `react-router build` tạo `build/client` và `build/server/index.js`).
-4. Final image: copy `build/` và `node_modules` prod, chạy `npm run start` (`react-router-serve ./build/server/index.js`).
+1. `deps-dev`: `npm ci` toàn bộ deps.
+2. `deps-prod`: `npm ci --omit=dev`.
+3. `build`: `npm run build` (chạy `react-router build` tạo `build/client` và `build/server/index.js`).
+4. `runtime`: copy `build/`, `package.json` và `node_modules` prod, chạy dưới user non-root `node`, kèm `HEALTHCHECK` và lệnh `npm run start` (`react-router-serve ./build/server/index.js`).
 
-> **Quan trọng về biến `VITE_*`:** Vite nhúng các biến `import.meta.env.VITE_*` (`VITE_API_BASE_URL`, `VITE_WS_BASE_URL`, `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_REDIRECT_URI`, `VITE_MAPTILER_API_KEY`) vào bundle **tại thời điểm `npm run build`**, không phải lúc container khởi động. Nếu build Docker cho môi trường staging/production, cần truyền các biến này qua `ARG`/`ENV` trước bước `RUN npm run build` hoặc mount `.env` khi build.
+> **Quan trọng về biến `VITE_*`:** Vite nhúng các biến `import.meta.env.VITE_*` (`VITE_API_BASE_URL`, `VITE_WS_BASE_URL`, `VITE_GOOGLE_CLIENT_ID`, `VITE_GOOGLE_REDIRECT_URI`, `VITE_MAPTILER_API_KEY`, `VITE_STORAGE_PUBLIC_BASE_URL`) vào bundle **tại thời điểm `npm run build`**, không phải lúc container khởi động. Nếu build Docker cho môi trường staging/production, truyền các biến này qua `--build-arg`.
 
 Build và chạy thử container Frontend:
 

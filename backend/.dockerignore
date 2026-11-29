@@ -1,0 +1,15 @@
+.git
+.gitignore
+.idea
+.vscode
+*.iml
+.env
+.env.*
+target
+.mvn/wrapper/maven-wrapper.jar
+logs
+*.log
+tmp
+temp
+src/test
+HELP.md

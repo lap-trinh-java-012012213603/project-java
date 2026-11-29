@@ -1,4 +1,11 @@
+.git
+.gitignore
 .env
+.env.*
 .react-router
 build
 node_modules
+coverage
+*.log
+test-results
+playwright-report

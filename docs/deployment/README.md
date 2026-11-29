@@ -29,9 +29,11 @@ flowchart LR
 
 | Thành phần | Trạng thái trong repo |
 |---|---|
-| Frontend Docker (`frontend/Dockerfile`) | **Đã có** (multi-stage `node:24-alpine` chạy `react-router-serve`) |
+| Backend Docker (`backend/Dockerfile`) | **Đã có** (multi-stage `maven:3.9.11-eclipse-temurin-21-alpine` → `eclipse-temurin:21-jre-alpine`, user non-root `appuser`, healthcheck `/actuator/health`) |
+| Frontend Docker (`frontend/Dockerfile`) | **Đã có** (multi-stage `node:24-alpine`, tách `deps-dev` / `deps-prod`, user non-root `node`, chạy `react-router-serve`, healthcheck `/`) |
 | Infrastructure Compose (`docker-compose.yml`) | **Đã có** cho 5 dịch vụ nền (`postgres`, `redis`, `elasticsearch`, `minio`, `ollama`) + 2 init containers |
 | Backend fat JAR (`backend/pom.xml`) | **Đã có** qua `spring-boot-maven-plugin` |
-| Backend `Dockerfile` / Compose app services / K8s / CI CD | **Chưa có** trong repo — cần tự bổ sung khi triển khai container hóa toàn stack |
+| GitHub Actions CI (`.github/workflows/ci.yml`) | **Đã có** (chạy `ModuleBoundaryTests`, backend unit tests & JAR build, `frontend` typecheck/Vitest/build, và build thử 2 Docker image) |
+| Compose app services / K8s / CD deploy | **Chưa có** trong repo — cần tự bổ sung khi triển khai container hóa toàn stack |
 | Actuator Prometheus metrics | `SecurityConfig` đã mở `/actuator/prometheus`, nhưng **chưa có** `micrometer-registry-prometheus` trong `pom.xml` và chưa bật `management.endpoints.web.exposure.include` |
 | Profile `prod` tắt Mock Logistics | **Đã có** `@Profile("!prod")` trên `MockLogisticsProvider` & `MockLogisticsWebhookController` |

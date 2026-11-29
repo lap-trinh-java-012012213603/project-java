@@ -584,32 +584,86 @@ public class RblRetrievalAndRagEvaluator {
         return scores;
     }
 
+    private List<RankedScore> rankByBm25Combined(String query, List<CorpusDocument> corpus) {
+        List<RankedScore> surface = rankByBm25Surface(query, corpus);
+        List<RankedScore> folded = rankByBm25Folded(query, corpus);
+
+        Map<String, Double> surfaceScores = new HashMap<>();
+        double maxSurface = 0.0;
+        for (RankedScore r : surface) {
+            surfaceScores.put(r.articleSlug(), r.score());
+            if (r.score() > maxSurface) {
+                maxSurface = r.score();
+            }
+        }
+
+        Map<String, Double> foldedScores = new HashMap<>();
+        double maxFolded = 0.0;
+        for (RankedScore r : folded) {
+            foldedScores.put(r.articleSlug(), r.score());
+            if (r.score() > maxFolded) {
+                maxFolded = r.score();
+            }
+        }
+
+        List<RankedScore> combined = new ArrayList<>(corpus.size());
+        for (CorpusDocument doc : corpus) {
+            String slug = doc.articleSlug();
+            double normSurface = maxSurface > 1e-9 ? surfaceScores.getOrDefault(slug, 0.0) / maxSurface : 0.0;
+            double normFolded = maxFolded > 1e-9 ? foldedScores.getOrDefault(slug, 0.0) / maxFolded : 0.0;
+            double score = maxSurface > 1e-9
+                    ? (0.55 * normSurface + 0.45 * normFolded)
+                    : normFolded;
+            if (score > 0.0) {
+                combined.add(new RankedScore(slug, score, 0.0));
+            }
+        }
+        combined.sort(Comparator.comparingDouble(RankedScore::score).reversed()
+                .thenComparing(RankedScore::articleSlug));
+        return combined;
+    }
+
     private List<RankedScore> rankByHybridRrf(String query, List<CorpusDocument> corpus, int rrfK) {
-        List<RankedScore> bm25Folded = rankByBm25Folded(query, corpus);
+        List<RankedScore> bm25Combined = rankByBm25Combined(query, corpus);
         List<RankedScore> denseOllama = rankByDenseOllama(query, corpus);
 
         Map<String, Integer> bm25Rank = new HashMap<>();
-        for (int i = 0; i < bm25Folded.size(); i++) {
-            bm25Rank.put(bm25Folded.get(i).articleSlug(), i + 1);
+        Map<String, Double> bm25NormScores = new HashMap<>();
+        double maxBm25 = bm25Combined.stream().mapToDouble(RankedScore::score).max().orElse(0.0);
+        for (int i = 0; i < bm25Combined.size(); i++) {
+            RankedScore item = bm25Combined.get(i);
+            bm25Rank.put(item.articleSlug(), i + 1);
+            bm25NormScores.put(item.articleSlug(), maxBm25 > 1e-9 ? item.score() / maxBm25 : 0.0);
         }
 
         Map<String, Integer> denseRank = new HashMap<>();
+        Map<String, Double> denseNormScores = new HashMap<>();
+        double maxDense = denseOllama.stream().mapToDouble(RankedScore::score).max().orElse(0.0);
         for (int i = 0; i < denseOllama.size(); i++) {
-            denseRank.put(denseOllama.get(i).articleSlug(), i + 1);
+            RankedScore item = denseOllama.get(i);
+            denseRank.put(item.articleSlug(), i + 1);
+            denseNormScores.put(item.articleSlug(), maxDense > 1e-9 ? item.score() / maxDense : 0.0);
         }
 
+        record HybridCandidate(String articleSlug, double rrfScore, double tieScore) {}
+
         int k = Math.max(1, rrfK);
-        List<RankedScore> fused = new ArrayList<>(corpus.size());
+        List<HybridCandidate> fused = new ArrayList<>(corpus.size());
         for (CorpusDocument doc : corpus) {
             String slug = doc.articleSlug();
             int rBm25 = bm25Rank.getOrDefault(slug, corpus.size() + 1);
             int rDense = denseRank.getOrDefault(slug, corpus.size() + 1);
             double rrfScore = (1.0 / (k + rBm25)) + (1.0 / (k + rDense));
-            fused.add(new RankedScore(slug, rrfScore, 0.0));
+            double tieScore = 0.5 * bm25NormScores.getOrDefault(slug, 0.0)
+                    + 0.5 * denseNormScores.getOrDefault(slug, 0.0);
+            fused.add(new HybridCandidate(slug, rrfScore, tieScore));
         }
-        fused.sort(Comparator.comparingDouble(RankedScore::score).reversed()
-                .thenComparing(RankedScore::articleSlug));
-        return fused;
+        fused.sort(Comparator.comparingDouble(HybridCandidate::rrfScore).reversed()
+                .thenComparing(Comparator.comparingDouble(HybridCandidate::tieScore).reversed())
+                .thenComparing(HybridCandidate::articleSlug));
+        return fused.stream()
+                .map(c -> new RankedScore(c.articleSlug(), c.rrfScore(), 0.0))
+                .toList();
     }
 
     private PerSampleQaResult runSingleQaSample(
@@ -1212,11 +1266,10 @@ public class RblRetrievalAndRagEvaluator {
     private static List<String> expandSemanticTokens(String query) {
         String folded = foldVietnamese(query);
         Set<String> tokens = new LinkedHashSet<>(tokenizeFolded(folded));
-        for (Map.Entry<String, List<String>> entry : SEMANTIC_CONCEPT_EXPANSIONS.entrySet()) {
-            if (folded.contains(entry.getKey())) {
-                tokens.addAll(entry.getValue());
-            }
-        }
+        SEMANTIC_CONCEPT_EXPANSIONS.entrySet().stream()
+                .sorted(Map.Entry.comparingByKey())
+                .filter(entry -> folded.contains(entry.getKey()))
+                .forEach(entry -> tokens.addAll(entry.getValue()));
         return new ArrayList<>(tokens);
     }
 
@@ -1230,18 +1283,20 @@ public class RblRetrievalAndRagEvaluator {
         int matched = 0;
         String foldedDoc = foldVietnamese(doc.combinedText());
         for (String token : expandedQueryTokens) {
-            if (doc.foldedTermFreq().containsKey(token) || foldedDoc.contains(token)) {
+            if (doc.foldedTermFreq().containsKey(token)
+                    || (token.length() >= 3 && foldedDoc.contains(token))) {
                 matched++;
             }
         }
         double tokenCoverage = (double) matched / expandedQueryTokens.size();
-        double trigramOverlap = charTrigramDice(String.join(" ", expandedQueryTokens), foldedDoc);
+        double trigramOverlap = charTrigramDice(
+                buildTokenCharTrigrams(expandedQueryTokens),
+                buildTokenCharTrigrams(doc.foldedTermFreq().keySet())
+        );
         return Math.min(1.0, 0.72 * tokenCoverage + 0.28 * trigramOverlap);
     }
 
-    private static double charTrigramDice(String a, String b) {
-        Set<String> gramsA = buildCharTrigrams(a);
-        Set<String> gramsB = buildCharTrigrams(b);
+    private static double charTrigramDice(Set<String> gramsA, Set<String> gramsB) {
         if (gramsA.isEmpty() || gramsB.isEmpty()) {
             return 0.0;
         }
@@ -1249,14 +1304,19 @@ public class RblRetrievalAndRagEvaluator {
         return (2.0 * overlap) / (gramsA.size() + gramsB.size());
     }
 
-    private static Set<String> buildCharTrigrams(String text) {
-        String clean = foldVietnamese(text).replaceAll("[^a-z0-9]", "");
-        if (clean.length() < 3) {
+    private static Set<String> buildTokenCharTrigrams(Collection<String> tokens) {
+        if (tokens == null || tokens.isEmpty()) {
             return Set.of();
         }
-        Set<String> grams = new HashSet<>(clean.length());
-        for (int i = 0; i <= clean.length() - 3; i++) {
-            grams.add(clean.substring(i, i + 3));
+        Set<String> grams = new HashSet<>();
+        for (String token : tokens) {
+            String clean = foldVietnamese(token).replaceAll("[^a-z0-9]", "");
+            if (clean.length() < 3) {
+                continue;
+            }
+            for (int i = 0; i <= clean.length() - 3; i++) {
+                grams.add(clean.substring(i, i + 3));
+            }
         }
         return grams;
     }

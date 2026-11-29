@@ -8,6 +8,17 @@ Hệ thống gồm **Backend Modular Monolith** (Spring Boot 4 / Spring Modulith
 
 ---
 
+## 👥 Nhóm thực hiện & Phân công Module
+
+| Họ và tên | MSSV | Vai trò | Module / Phân hệ phụ trách |
+|---|---|---|---|
+| **Phan Gia Huy** | `051206009318` | **Nhóm trưởng** | **Backend:** `common` (Outbox, Idempotency, RateLimit, ShedLock), `security`, `platformconfig`, `iam`, `payment`, `admin`, `aiassistant` (Thực nghiệm RBL Benchmark & kiểm thử tích hợp AI/kiến trúc)<br>**Frontend:** Toàn bộ phân hệ `frontend/` |
+| **Nguyễn Quốc Huy** | `089205020847` | Thành viên | **Backend:** `common.storage` (Imaging), `filmlab`, `booking`, `labworkflow`, `digitalarchive` |
+| **Tô Nguyễn Khải** | `080206006982` | Thành viên | **Backend:** `delivery`, `marketplace`, `messaging`, `community`, `notification` |
+| **Phan Quang Huy** | `051206013587` | Thành viên | **Backend:** `search` (Elasticsearch), `aiassistant` (Model Router, RAG Pipeline & Guardrails, Hybrid Search RRF, RecSys, Scan QC 2 tầng), Flyway `V4`/`V5` & `ModuleBoundaryTests` |
+
+---
+
 ## ✨ Tính năng chính
 
 | Phân hệ | Tính năng tiêu biểu |
@@ -174,7 +185,7 @@ npm test              # Vitest
 ### Build Production
 
 ```bash
-# Backend -> backend/target/filmlab-0.0.1-SNAPSHOT.jar
+# Backend -> backend/target/filmlab-0.0.1-SNAPSHOT.jar (hoặc dùng backend/Dockerfile)
 cd backend && ./mvnw clean package -DskipTests
 
 # Frontend (hoặc dùng frontend/Dockerfile)
@@ -201,7 +212,7 @@ Toàn bộ bộ tài liệu kỹ thuật được biên soạn trực tiếp t�
 
 1. Tạo nhánh tính năng từ `dev`: `git checkout -b feat/ten-tinh-nang`
 2. Tuân thủ Conventional Commits (`feat(<scope>): ...`, `fix(<scope>): ...`, `test(<scope>): ...`)
-3. Đảm bảo `ModuleBoundaryTests`, unit tests và `npm run typecheck` / `npm test` chạy ổn trước khi mở PR (repo chưa cấu hình GitHub Actions CI tự động)
+3. Đảm bảo `ModuleBoundaryTests`, unit tests và `npm run typecheck` / `npx vitest run --testTimeout=15000` chạy ổn trước khi mở PR (workflow [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) tự động chạy kiểm tra trên nhánh `main` và `dev`)
 
 ## 📄 Giấy phép
 
