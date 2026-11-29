@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: analoghub-testcontainers
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  data:
+    redis:
+      timeout: 5s
+
+app:
+  jwt:
+    secret: AnalogHubTestcontainersJwtSecretKey2026SuperSecureLongEnoughForHS256!
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000

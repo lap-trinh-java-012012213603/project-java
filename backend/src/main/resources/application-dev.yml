@@ -1,0 +1,169 @@
+server:
+  port: ${SERVER_PORT:8080}
+  error:
+    include-message: ${SERVER_ERROR_INCLUDE_MESSAGE:never}
+
+spring:
+  application:
+    name: ${APP_NAME:analoghub-backend}
+
+  threads:
+    virtual:
+      enabled: ${VIRTUAL_THREADS_ENABLED:true}
+
+  modulith:
+    detection-strategy: ${MODULITH_DETECTION_STRATEGY:direct-sub-packages}
+    events:
+      republish-outstanding-events-on-restart: ${MODULITH_REPUBLISH_ON_RESTART:true}
+      completion-mode: ${MODULITH_COMPLETION_MODE:update}
+      staleness:
+        check-interval: ${MODULITH_STALENESS_CHECK_INTERVAL:1m}
+        published: ${MODULITH_STALENESS_PUBLISHED:30s}
+
+  datasource:
+    url: jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:analoghub}
+    username: ${POSTGRES_USER:analoghub}
+    password: ${POSTGRES_PASSWORD:analoghub_dev_pass}
+    hikari:
+      maximum-pool-size: ${DB_POOL_MAX_SIZE:10}
+      minimum-idle: ${DB_POOL_MIN_IDLE:2}
+      connection-timeout: ${DB_CONNECTION_TIMEOUT_MS:30000}
+
+  jpa:
+    show-sql: ${JPA_SHOW_SQL:false}
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    properties:
+      hibernate:
+        format_sql: ${JPA_FORMAT_SQL:false}
+        jdbc:
+          time_zone: ${JPA_TIMEZONE:Asia/Ho_Chi_Minh}
+
+  flyway:
+    enabled: ${FLYWAY_ENABLED:true}
+    baseline-on-migrate: ${FLYWAY_BASELINE_ON_MIGRATE:true}
+    locations: ${FLYWAY_LOCATIONS:classpath:db/migration}
+
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: "${REDIS_PASSWORD:}"
+      timeout: ${REDIS_TIMEOUT:5000ms}
+
+  elasticsearch:
+    uris: ${ES_URIS:http://localhost:9200}
+    connection-timeout: ${ES_CONNECTION_TIMEOUT:5s}
+    socket-timeout: ${ES_SOCKET_TIMEOUT:10s}
+
+  servlet:
+    multipart:
+      max-file-size: ${MULTIPART_MAX_FILE_SIZE:25MB}
+      max-request-size: ${MULTIPART_MAX_REQUEST_SIZE:100MB}
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: ${GOOGLE_CLIENT_ID:dev-google-client-id}
+            client-secret: ${GOOGLE_CLIENT_SECRET:dev-google-client-secret}
+
+springdoc:
+  api-docs:
+    enabled: ${SPRINGDOC_API_DOCS_ENABLED:true}
+    path: ${SWAGGER_API_DOCS_PATH:/v3/api-docs}
+  swagger-ui:
+    enabled: ${SPRINGDOC_SWAGGER_UI_ENABLED:true}
+    path: ${SWAGGER_UI_PATH:/swagger-ui.html}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: ${ACTUATOR_ENDPOINTS_INCLUDE:health,info}
+  endpoint:
+    health:
+      show-details: ${ACTUATOR_HEALTH_SHOW_DETAILS:always}
+      show-components: ${ACTUATOR_HEALTH_SHOW_COMPONENTS:always}
+  health:
+    minio:
+      enabled: ${ACTUATOR_HEALTH_MINIO_ENABLED:true}
+    mail:
+      enabled: ${ACTUATOR_HEALTH_MAIL_ENABLED:false}
+
+app:
+  outbox:
+    stale-threshold-seconds: ${OUTBOX_STALE_THRESHOLD_SECONDS:30}
+    max-retry-attempts: ${OUTBOX_MAX_RETRY_ATTEMPTS:5}
+
+  websocket:
+    endpoint: ${WS_ENDPOINT:/ws}
+    allowed-origins: "${WS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}"
+    app-destination-prefix: ${WS_APP_DESTINATION_PREFIX:/app}
+    broker-topic-prefix: ${WS_BROKER_TOPIC_PREFIX:/topic}
+    broker-queue-prefix: ${WS_BROKER_QUEUE_PREFIX:/queue}
+    user-destination-prefix: ${WS_USER_DESTINATION_PREFIX:/user}
+
+  openapi:
+    title: ${OPENAPI_TITLE:AnalogHub API (Dev)}
+    version: ${OPENAPI_VERSION:2.0.0}
+    description: ${OPENAPI_DESCRIPTION:AnalogHub Film Photography Platform API}
+    contact-name: ${OPENAPI_CONTACT_NAME:AnalogHub Team}
+    contact-email: ${OPENAPI_CONTACT_EMAIL:dev@analoghub.vn}
+
+  cors:
+    allowed-origins: "${CORS_ALLOWED_ORIGINS:http://localhost:3000,http://localhost:5173}"
+    allowed-methods: "${CORS_ALLOWED_METHODS:GET,POST,PUT,PATCH,DELETE,OPTIONS}"
+    allowed-headers: "${CORS_ALLOWED_HEADERS:*}"
+    exposed-headers: "${CORS_EXPOSED_HEADERS:Authorization,X-Request-Id}"
+    allow-credentials: ${CORS_ALLOW_CREDENTIALS:true}
+    max-age: ${CORS_MAX_AGE:3600}
+
+  redis:
+    trusted-package: ${REDIS_TRUSTED_PACKAGE:com.analoghub.platform.}
+    cache-ttl-minutes: ${REDIS_CACHE_TTL_MINUTES:30}
+
+  jwt:
+    secret: "${JWT_SECRET:AnalogHubDevOnlyJwtSecretKeyChangeMeBeforeProduction2026!@#}"
+    access-expiration-ms: ${JWT_ACCESS_EXPIRATION_MS:900000}
+    refresh-expiration-ms: ${JWT_REFRESH_EXPIRATION_MS:604800000}
+
+  storage:
+    endpoint: ${STORAGE_ENDPOINT:http://localhost:9000}
+    region: ${STORAGE_REGION:ap-southeast-1}
+    access-key: ${STORAGE_ACCESS_KEY:minioadmin}
+    secret-key: ${STORAGE_SECRET_KEY:minioadmin123}
+    bucket-name: ${STORAGE_BUCKET_NAME:analoghub-media}
+    public-base-url: ${STORAGE_PUBLIC_BASE_URL:http://localhost:9000/analoghub-media}
+    presign-put-expiration-minutes: ${STORAGE_PRESIGN_PUT_EXP_MINUTES:15}
+    presign-get-expiration-minutes: ${STORAGE_PRESIGN_GET_EXP_MINUTES:60}
+    max-avatar-bytes: ${STORAGE_MAX_AVATAR_BYTES:5242880}
+    max-public-media-bytes: ${STORAGE_MAX_PUBLIC_MEDIA_BYTES:10485760}
+    max-scan-thumb-bytes: ${STORAGE_MAX_SCAN_THUMB_BYTES:2097152}
+    max-scan-preview-bytes: ${STORAGE_MAX_SCAN_PREVIEW_BYTES:10485760}
+    max-scan-original-bytes: ${STORAGE_MAX_SCAN_ORIGINAL_BYTES:26214400}
+
+  ai:
+    ollama:
+      enabled: ${OLLAMA_ENABLED:true}
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat-model: ${OLLAMA_CHAT_MODEL:gemma3:4b}
+      pro-model: ${OLLAMA_PRO_MODEL:gemma3:4b}
+      vision-model: ${OLLAMA_VISION_MODEL:gemma3:4b}
+      embedding-model: ${OLLAMA_EMBEDDING_MODEL:nomic-embed-text}
+      embedding-dimensions: ${OLLAMA_EMBEDDING_DIMENSIONS:768}
+      temperature: ${OLLAMA_TEMPERATURE:0.2}
+      max-output-tokens: ${OLLAMA_MAX_OUTPUT_TOKENS:2048}
+      keep-alive: ${OLLAMA_KEEP_ALIVE:30m}
+      connect-timeout-seconds: ${OLLAMA_CONNECT_TIMEOUT_SECONDS:5}
+      read-timeout-seconds: ${OLLAMA_READ_TIMEOUT_SECONDS:120}
+    rate-limit:
+      requests-per-minute: ${AI_RATE_LIMIT_PER_MINUTE:20}
+      requests-per-day: ${AI_RATE_LIMIT_PER_DAY:200}
+
+  vnpay:
+    tmn-code: ${VNPAY_TMN_CODE:DEV_TMN_CODE}
+    hash-secret: ${VNPAY_HASH_SECRET:DEV_VNPAY_HASH_SECRET_PLACEHOLDER}
+    pay-url: ${VNPAY_PAY_URL:https://sandbox.vnpayment.vn/paymentv2/vpcpay.html}
+    return-url: ${VNPAY_RETURN_URL:http://localhost:3000/orders/payment-callback}
