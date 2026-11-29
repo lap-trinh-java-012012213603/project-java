@@ -105,10 +105,10 @@ describe("FE-C04 StompManager Singleton & useStompTopic", () => {
           const idMatch = raw.match(/id:([^\n\r]+)/);
           const destMatch = raw.match(/destination:([^\n\r]+)/);
           const subId = idMatch ? idMatch[1] : "sub-0";
-          const dest = destMatch ? destMatch[1] : "/topic/labs/lab-1/kanban";
+          const dest = destMatch ? destMatch[1] : "/user/queue/messages";
 
           // Bắn thử 1 bản tin realtime xuống client ngay khi đăng ký thành công
-          const payload = JSON.stringify({ rollId: "roll-36", newStatus: "SCANNING" });
+          const payload = JSON.stringify({ conversationId: "conv-01", content: "Chào bạn, máy còn không ạ?" });
           ws.send(
             `MESSAGE\nsubscription:${subId}\ndestination:${dest}\nmessage-id:msg-1\ncontent-type:application/json\n\n${payload}\0`
           );
@@ -126,8 +126,8 @@ describe("FE-C04 StompManager Singleton & useStompTopic", () => {
 
       const onMessage = vi.fn();
       const { unmount } = render(
-        <TestTopicSubscriber<{ rollId: string; newStatus: string }>
-          destination="/topic/labs/lab-1/kanban"
+        <TestTopicSubscriber<{ conversationId: string; content: string }>
+          destination="/user/queue/messages"
           onMessage={onMessage}
         />
       );
@@ -136,8 +136,8 @@ describe("FE-C04 StompManager Singleton & useStompTopic", () => {
       await waitFor(
         () => {
           expect(onMessage).toHaveBeenCalledWith({
-            rollId: "roll-36",
-            newStatus: "SCANNING",
+            conversationId: "conv-01",
+            content: "Chào bạn, máy còn không ạ?",
           });
         },
         { timeout: 4000 }

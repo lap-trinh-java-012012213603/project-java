@@ -11,7 +11,7 @@ function QueryProbe() {
   return <div data-testid="query-probe">stale:{String(staleTime)}</div>;
 }
 
-describe("FE-C01 RootLayout & QueryClient setup", () => {
+describe("RootLayout & Consumer QueryClient setup", () => {
   it("wraps children with QueryClientProvider using @/* path alias", () => {
     const testClient = createQueryClient();
 
@@ -46,12 +46,14 @@ describe("FE-C01 RootLayout & QueryClient setup", () => {
     expect(queryClient.getDefaultOptions().mutations?.retry).toBe(0);
   });
 
-  it("provides hierarchical queryKeys for core AnalogHub domains", () => {
+  it("provides hierarchical queryKeys for consumer AnalogHub domains", () => {
     expect(queryKeys.labs.detail("lab-01")).toEqual(["labs", "detail", "lab-01"]);
-    expect(queryKeys.kanban.board("lab-01")).toEqual(["kanban", "board", "lab-01"]);
+    expect(queryKeys.bookings.order("ord-01")).toEqual(["bookings", "order", "ord-01"]);
     expect(queryKeys.archive.roll("roll-01")).toEqual(["archive", "rolls", "roll-01"]);
     expect(queryKeys.marketplace.listing("item-01")).toEqual(["marketplace", "listing", "item-01"]);
     expect(queryKeys.messaging.messages("conv-01")).toEqual(["messaging", "messages", "conv-01"]);
-    expect(queryKeys.admin.dispute("disp-01")).toEqual(["admin", "dispute", "disp-01"]);
+    expect(queryKeys.iam.me()).toEqual(["iam", "me"]);
+    expect(queryKeys.community.article("guide-01")).toEqual(["community", "article", "guide-01"]);
+    expect(queryKeys.wallet.summary()).toEqual(["wallet", "summary"]);
   });
 });

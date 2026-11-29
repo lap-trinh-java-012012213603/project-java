@@ -49,17 +49,17 @@ export const Drawer: React.FC<DrawerProps> = ({
   if (!isOpen) return null;
 
   const sideClasses = {
-    right: "inset-y-0 right-0 w-full sm:w-[480px] border-l border-darkroom-800",
-    left: "inset-y-0 left-0 w-full sm:w-[480px] border-r border-darkroom-800",
+    right: "inset-y-0 right-0 w-full sm:w-[480px] border-l border-border",
+    left: "inset-y-0 left-0 w-full sm:w-[480px] border-r border-border",
     bottom:
-      "inset-x-0 bottom-0 h-[80vh] rounded-t-[var(--radius-modal)] border-t border-darkroom-800",
+      "inset-x-0 bottom-0 h-[82vh] rounded-t-[var(--radius-modal)] border-t border-border",
   };
 
   return (
     <div className="fixed inset-0 z-50">
       <div
         data-testid="drawer-backdrop"
-        className="fixed inset-0 bg-black/75 backdrop-blur-sm transition-opacity"
+        className="fixed inset-0 bg-ink/35 backdrop-blur-[2px] transition-opacity"
         onClick={onClose}
       />
       <div
@@ -67,27 +67,27 @@ export const Drawer: React.FC<DrawerProps> = ({
         aria-modal="true"
         aria-labelledby={title ? titleId : undefined}
         className={cn(
-          "fixed bg-darkroom-900 shadow-[var(--shadow-darkroom-lg)] flex flex-col z-10",
+          "fixed bg-canvas shadow-[var(--shadow-editorial-float)] flex flex-col z-10",
           sideClasses[side],
           className
         )}
       >
-        <div className="flex items-center justify-between px-6 py-4 border-b border-darkroom-800">
-          <h3 id={titleId} className="text-base font-semibold text-gray-100">
+        <div className="flex items-center justify-between px-6 py-4 border-b border-border">
+          <h3 id={titleId} className="text-lg font-semibold font-serif text-ink">
             {title}
           </h3>
           <button
             type="button"
             aria-label="Đóng ngăn trượt"
             onClick={onClose}
-            className="text-gray-400 hover:text-white p-1 rounded-md hover:bg-darkroom-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kodak-amber"
+            className="text-ink-muted hover:text-ink p-1.5 rounded-lg hover:bg-pill transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta cursor-pointer"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4" />
           </button>
         </div>
         <div className="p-6 overflow-y-auto flex-1">{children}</div>
         {footer && (
-          <div className="flex items-center justify-end gap-3 px-6 py-3.5 bg-darkroom-950 border-t border-darkroom-800">
+          <div className="flex items-center justify-end gap-3 px-6 py-3.5 bg-surface border-t border-border">
             {footer}
           </div>
         )}

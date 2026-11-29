@@ -120,7 +120,6 @@ public class ContentModerationService {
      * open target entity into a single hotspot {@link ModerationTicket}.
      */
     @ApplicationModuleListener
-    @Transactional
     public void onContentReported(@Nullable ContentReportedEvent event) {
         if (event == null || event.targetId() == null) {
             return;

@@ -579,4 +579,67 @@ class VnpayGatewayAndWebhookTest {
         assertThatThrownBy(() -> paymentController.getTransactionStatus("PAY202611050000000000"))
                 .isInstanceOf(ResourceNotFoundException.class);
     }
+
+    @Test
+    @DisplayName("buildCheckoutUrl should normalize IPv6 loopback and IPv4-mapped addresses for vnp_IpAddr")
+    void shouldNormalizeClientIpForVnpayCheckoutUrl() {
+        Instant now = Instant.parse("2026-11-28T10:00:00Z");
+        Instant expiresAt = now.plusSeconds(900);
+
+        String urlFromLongLoopback = vnpayGatewayService.buildCheckoutUrl(
+                "PAY202611281700001111",
+                PaymentPurpose.LAB_ORDER,
+                "ORD-1001",
+                new BigDecimal("100000.00"),
+                null,
+                null,
+                "vn",
+                "0:0:0:0:0:0:0:1",
+                now,
+                expiresAt
+        );
+        assertThat(urlFromLongLoopback).contains("vnp_IpAddr=127.0.0.1");
+
+        String urlFromShortLoopback = vnpayGatewayService.buildCheckoutUrl(
+                "PAY202611281700001112",
+                PaymentPurpose.LAB_ORDER,
+                "ORD-1002",
+                new BigDecimal("100000.00"),
+                null,
+                null,
+                "vn",
+                "::1",
+                now,
+                expiresAt
+        );
+        assertThat(urlFromShortLoopback).contains("vnp_IpAddr=127.0.0.1");
+
+        String urlFromMappedIpv4 = vnpayGatewayService.buildCheckoutUrl(
+                "PAY202611281700001113",
+                PaymentPurpose.LAB_ORDER,
+                "ORD-1003",
+                new BigDecimal("100000.00"),
+                null,
+                null,
+                "vn",
+                "::ffff:113.161.72.15",
+                now,
+                expiresAt
+        );
+        assertThat(urlFromMappedIpv4).contains("vnp_IpAddr=113.161.72.15");
+
+        String urlFromIpv4 = vnpayGatewayService.buildCheckoutUrl(
+                "PAY202611281700001114",
+                PaymentPurpose.LAB_ORDER,
+                "ORD-1004",
+                new BigDecimal("100000.00"),
+                null,
+                null,
+                "vn",
+                "14.161.22.10",
+                now,
+                expiresAt
+        );
+        assertThat(urlFromIpv4).contains("vnp_IpAddr=14.161.22.10");
+    }
 }

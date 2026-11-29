@@ -29,7 +29,6 @@ export default defineConfig(({ isSsrBuild }) => ({
             manualChunks(id) {
               if (!id.includes("node_modules")) return undefined;
               if (id.includes("@tanstack/react-query")) return "vendor-query";
-              if (id.includes("@dnd-kit/")) return "vendor-dnd";
               if (id.includes("yet-another-react-lightbox")) return "vendor-lightbox";
               if (
                 id.includes("axios") ||

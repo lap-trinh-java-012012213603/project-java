@@ -31,14 +31,14 @@ public interface ExpertArticleRepository extends JpaRepository<ExpertArticle, UU
               AND a.deletedAt IS NULL
               AND (:category IS NULL OR a.category = :category)
               AND (:authorExpertId IS NULL OR a.authorExpertId = :authorExpertId)
-              AND (:keyword IS NULL OR LOWER(a.title) LIKE LOWER(CONCAT('%', :keyword, '%')))
+              AND (:keywordPattern = '' OR LOWER(a.title) LIKE :keywordPattern)
             ORDER BY a.createdAt DESC
             """)
     Page<ExpertArticle> searchPublishedArticles(
             @Param("status") ArticleStatus status,
             @Param("category") ArticleCategory category,
             @Param("authorExpertId") UUID authorExpertId,
-            @Param("keyword") String keyword,
+            @Param("keywordPattern") String keywordPattern,
             Pageable pageable
     );
 }

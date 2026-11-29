@@ -5,6 +5,7 @@ import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
 import software.amazon.awssdk.core.ResponseBytes;
+import software.amazon.awssdk.core.sync.RequestBody;
 import software.amazon.awssdk.services.s3.S3Client;
 import software.amazon.awssdk.services.s3.model.*;
 import software.amazon.awssdk.services.s3.presigner.S3Presigner;
@@ -50,6 +51,40 @@ public class StorageService {
 
         String putUrl = createPresignedPutUrl(objectKey, contentType);
         return new PresignedUploadResult(objectKey, putUrl, props.getPresignPutExpirationMinutes() * 60);
+    }
+
+    public String uploadPublicBytes(
+            StorageCategory category,
+            UUID ownerOrEntityId,
+            String originalFileName,
+            String contentType,
+            byte[] bytes
+    ) {
+        long sizeBytes = bytes != null ? bytes.length : 0L;
+        validateFile(category, originalFileName, contentType, sizeBytes);
+
+        String ext = extractExtension(originalFileName, contentType);
+        String objectKey = String.format("%s/%s/%s%s",
+                category.getBasePrefix(),
+                ownerOrEntityId,
+                UUID.randomUUID(),
+                ext
+        );
+
+        try {
+            s3Client.putObject(
+                    PutObjectRequest.builder()
+                            .bucket(props.getBucketName())
+                            .key(objectKey)
+                            .contentType(contentType)
+                            .build(),
+                    RequestBody.fromBytes(bytes)
+            );
+            return objectKey;
+        } catch (Exception e) {
+            log.error("Failed to upload public object for key={}", objectKey, e);
+            throw ArchiveStorageException.presignFailed(e);
+        }
     }
 
     public PresignedUploadResult generateRollFrameUploadUrl(

@@ -187,13 +187,15 @@ public class ExpertArticleService {
             categoryFilter = parseCategory(categoryStr);
         }
 
-        String normalizedKeyword = (keyword != null && !keyword.isBlank()) ? keyword.trim() : null;
+        String keywordPattern = (keyword != null && !keyword.isBlank())
+                ? "%" + keyword.trim().toLowerCase(java.util.Locale.ROOT) + "%"
+                : "";
 
         Page<ExpertArticle> articlePage = articleRepository.searchPublishedArticles(
                 ArticleStatus.PUBLISHED,
                 categoryFilter,
                 authorExpertId,
-                normalizedKeyword,
+                keywordPattern,
                 PageRequest.of(page, size)
         );
 
