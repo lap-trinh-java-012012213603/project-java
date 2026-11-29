@@ -1,5 +1,11 @@
 server:
   port: ${SERVER_PORT}
+  shutdown: graceful
+  error:
+    include-message: ${SERVER_ERROR_INCLUDE_MESSAGE:never}
+    include-stacktrace: never
+    include-binding-errors: never
+    include-exception: false
 
 spring:
   application:
@@ -13,6 +19,9 @@ spring:
   threads:
     virtual:
       enabled: ${VIRTUAL_THREADS_ENABLED}
+
+  lifecycle:
+    timeout-per-shutdown-phase: 30s
 
   modulith:
     detection-strategy: ${MODULITH_DETECTION_STRATEGY:direct-sub-packages}
@@ -79,11 +88,52 @@ spring:
 
 springdoc:
   api-docs:
+    enabled: ${SPRINGDOC_API_DOCS_ENABLED:true}
     path: ${SWAGGER_API_DOCS_PATH}
   swagger-ui:
+    enabled: ${SPRINGDOC_SWAGGER_UI_ENABLED:true}
     path: ${SWAGGER_UI_PATH}
     operations-sorter: method
     tags-sorter: alpha
+    display-request-duration: true
+    persist-authorization: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: ${ACTUATOR_ENDPOINTS_INCLUDE:health,info}
+  endpoint:
+    health:
+      show-details: ${ACTUATOR_HEALTH_SHOW_DETAILS:when-authorized}
+      show-components: ${ACTUATOR_HEALTH_SHOW_COMPONENTS:when-authorized}
+      roles:
+        - ADMIN
+      probes:
+        enabled: true
+      group:
+        readiness:
+          include: readinessState,db,redis,elasticsearch,minio
+        liveness:
+          include: livenessState
+  health:
+    db:
+      enabled: true
+    redis:
+      enabled: true
+    elasticsearch:
+      enabled: true
+    minio:
+      enabled: ${ACTUATOR_HEALTH_MINIO_ENABLED:true}
+    mail:
+      enabled: ${ACTUATOR_HEALTH_MAIL_ENABLED:false}
+    diskspace:
+      enabled: true
+  info:
+    env:
+      enabled: true
+    java:
+      enabled: true
 
 app:
   outbox:
