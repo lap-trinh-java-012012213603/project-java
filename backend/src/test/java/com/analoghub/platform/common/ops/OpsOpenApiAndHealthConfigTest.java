@@ -19,13 +19,17 @@ import software.amazon.awssdk.services.s3.model.HeadBucketResponse;
 import software.amazon.awssdk.services.s3.model.ListBucketsResponse;
 import software.amazon.awssdk.services.s3.model.NoSuchBucketException;
 
+import java.io.IOException;
 import java.lang.reflect.Method;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Properties;
 import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.mockito.ArgumentMatchers.any;
@@ -212,5 +216,73 @@ class OpsOpenApiAndHealthConfigTest {
         assertThat(props.getProperty("management.health.redis.enabled")).isEqualTo("true");
         assertThat(props.getProperty("management.health.elasticsearch.enabled")).isEqualTo("true");
         assertThat(props.getProperty("management.health.diskspace.enabled")).isEqualTo("true");
+    }
+
+    @Test
+    void applicationYmlSetsDevAsDefaultProfileWithoutEnvironmentPlaceholders() throws IOException {
+        Properties props = loadYamlProperties("application.yml");
+        assertThat(props.getProperty("spring.profiles.default")).isEqualTo("dev");
+
+        String rawYaml = readClasspathResource("application.yml");
+        Matcher matcher = Pattern.compile("\\$\\{([^}]+)}").matcher(rawYaml);
+        assertThat(matcher.find()).isFalse();
+    }
+
+    @Test
+    void applicationDevYmlProvidesDefaultsForAllPlaceholdersMatchingCompose() throws IOException {
+        Properties props = loadYamlProperties("application-dev.yml");
+        assertThat(props.getProperty("server.port")).isEqualTo("${SERVER_PORT:8080}");
+        assertThat(props.getProperty("spring.datasource.url"))
+                .isEqualTo("jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:analoghub}");
+        assertThat(props.getProperty("spring.jpa.hibernate.ddl-auto")).isEqualTo("${JPA_DDL_AUTO:validate}");
+        assertThat(props.getProperty("app.storage.access-key")).isEqualTo("${STORAGE_ACCESS_KEY:minioadmin}");
+        assertThat(props.getProperty("app.storage.bucket-name")).isEqualTo("${STORAGE_BUCKET_NAME:analoghub-media}");
+
+        String rawYaml = readClasspathResource("application-dev.yml");
+        Matcher matcher = Pattern.compile("\\$\\{([^}]+)}").matcher(rawYaml);
+        int placeholderCount = 0;
+        while (matcher.find()) {
+            placeholderCount++;
+            String expression = matcher.group(1);
+            assertThat(expression)
+                    .as("Dev placeholder ${%s} must declare a default with ':'", expression)
+                    .contains(":");
+        }
+        assertThat(placeholderCount).isGreaterThan(0);
+    }
+
+    @Test
+    void applicationProdYmlRequiresEnvVariablesWithoutDefaultsAndHardensJpa() throws IOException {
+        Properties props = loadYamlProperties("application-prod.yml");
+        assertThat(props.getProperty("server.error.include-message")).isEqualTo("never");
+        assertThat(props.getProperty("spring.jpa.show-sql")).isEqualTo("false");
+        assertThat(props.getProperty("spring.jpa.hibernate.ddl-auto")).isEqualTo("validate");
+        assertThat(props.getProperty("spring.jpa.properties.hibernate.format_sql")).isEqualTo("false");
+
+        String rawYaml = readClasspathResource("application-prod.yml");
+        Matcher matcher = Pattern.compile("\\$\\{([^}]+)}").matcher(rawYaml);
+        int placeholderCount = 0;
+        while (matcher.find()) {
+            placeholderCount++;
+            String expression = matcher.group(1);
+            assertThat(expression)
+                    .as("Prod placeholder ${%s} must NOT define a default value", expression)
+                    .matches("^[A-Z0-9_]+$");
+        }
+        assertThat(placeholderCount).isGreaterThan(0);
+    }
+
+    private Properties loadYamlProperties(String classpathLocation) {
+        YamlPropertiesFactoryBean yaml = new YamlPropertiesFactoryBean();
+        yaml.setResources(new ClassPathResource(classpathLocation));
+        Properties props = yaml.getObject();
+        assertThat(props).isNotNull();
+        return props;
+    }
+
+    private String readClasspathResource(String classpathLocation) throws IOException {
+        try (var stream = new ClassPathResource(classpathLocation).getInputStream()) {
+            return new String(stream.readAllBytes(), StandardCharsets.UTF_8);
+        }
     }
 }
