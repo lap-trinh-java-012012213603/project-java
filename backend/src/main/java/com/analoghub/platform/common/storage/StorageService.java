@@ -3,6 +3,8 @@ package com.analoghub.platform.common.storage;
 import com.analoghub.platform.common.exception.ArchiveStorageException;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.springframework.boot.context.event.ApplicationReadyEvent;
+import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Service;
 import software.amazon.awssdk.core.ResponseBytes;
 import software.amazon.awssdk.core.sync.RequestBody;
@@ -25,6 +27,39 @@ public class StorageService {
     private final S3Client s3Client;
     private final S3Presigner s3Presigner;
     private final StorageProperties props;
+
+    @EventListener(ApplicationReadyEvent.class)
+    public void ensurePublicPrefixReadPolicy() {
+        if (s3Client == null || props == null || props.getBucketName() == null || props.getBucketName().isBlank()) {
+            return;
+        }
+        String bucket = props.getBucketName().trim();
+        try {
+            try {
+                s3Client.headBucket(HeadBucketRequest.builder().bucket(bucket).build());
+            } catch (NoSuchBucketException ignored) {
+                s3Client.createBucket(CreateBucketRequest.builder().bucket(bucket).build());
+            }
+            String policy = """
+                    {
+                      "Version": "2012-10-17",
+                      "Statement": [
+                        {
+                          "Sid": "AllowPublicReadForPublicPrefix",
+                          "Effect": "Allow",
+                          "Principal": {"AWS": ["*"]},
+                          "Action": ["s3:GetObject"],
+                          "Resource": ["arn:aws:s3:::%s/public/*"]
+                        }
+                      ]
+                    }
+                    """.formatted(bucket);
+            s3Client.putBucketPolicy(PutBucketPolicyRequest.builder().bucket(bucket).policy(policy).build());
+            log.info("[StorageService] Ensured public/* read policy on bucket={}", bucket);
+        } catch (Exception e) {
+            log.warn("[StorageService] Could not ensure public/* read policy on bucket={}: {}", bucket, e.getMessage());
+        }
+    }
 
     public record PresignedUploadResult(
             String objectKey,

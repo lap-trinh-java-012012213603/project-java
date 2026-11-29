@@ -62,6 +62,9 @@ httpClient.interceptors.request.use(
     }
 
     const method = config.method?.toLowerCase() || "get";
+    if (typeof FormData !== "undefined" && config.data instanceof FormData) {
+      headers.delete("Content-Type");
+    }
     if (MUTATING_HTTP_METHODS.has(method)) {
       if (!headers.get("Idempotency-Key") && !headers.get("X-Idempotency-Key")) {
         headers.set("Idempotency-Key", generateUuidV7());
