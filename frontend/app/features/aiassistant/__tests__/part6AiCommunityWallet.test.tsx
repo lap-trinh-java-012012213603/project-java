@@ -1,6 +1,6 @@
 import React from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { communityApi } from "@/features/community/api/communityApi";
@@ -10,14 +10,19 @@ import {
 } from "@/features/payment/api/ordersWalletApi";
 import AiAssistantPage from "@/routes/customer/ai-assistant";
 import { httpClient } from "@/shared/api/httpClient";
+import { useAuthStore } from "@/shared/stores/useAuthStore";
+import { ssrSafeLocalStorage } from "@/shared/utils/storage";
 import {
   mapToConsumerFilmAdvice,
   mapToConsumerHybridResult,
+  mapToConsumerRagAnswer,
 } from "../api/aiAssistantApi";
 
 afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
+  useAuthStore.getState().logout();
+  ssrSafeLocalStorage.removeItem("analoghub_ai_assistant_threads_v1");
 });
 
 describe("Part 6 — Claude-Style AI Assistant, Community & Orders/Wallet", () => {
@@ -28,8 +33,8 @@ describe("Part 6 — Claude-Style AI Assistant, Community & Orders/Wallet", () =
 
     const filmAdvice = mapToConsumerFilmAdvice({
       advisorSummary: "Chụp trời râm ở Đà Lạt rất hợp với tông màu dịu ấm.",
-      providerUsed: "GEMINI",
-      modelUsed: "gemini-2.5-flash",
+      providerUsed: "OLLAMA",
+      modelUsed: "gemma3:4b",
       latencyMs: 612,
       recommendedFilmStocks: [
         {
@@ -55,7 +60,8 @@ describe("Part 6 — Claude-Style AI Assistant, Community & Orders/Wallet", () =
     expect(filmAdvice.films[0].processLabel).toBe("Phim màu C-41");
     expect(filmAdvice.films[0].scannerPairingLabel).toBe("Fuji Frontier SP-3000");
     expect(filmText).not.toContain(FILM_UUID);
-    expect(filmText).not.toContain("gemini");
+    expect(filmText.toLowerCase()).not.toContain("gemma3");
+    expect(filmText.toLowerCase()).not.toContain("ollama");
     expect(filmText).not.toContain("612");
     expect(filmText).not.toContain("0.96");
     expect(filmText).not.toContain("FMT_135");
@@ -65,7 +71,7 @@ describe("Part 6 — Claude-Style AI Assistant, Community & Orders/Wallet", () =
         query: "đo sáng ngược nắng",
         scope: "ALL",
         rrfK: 60,
-        embeddingModel: "text-embedding-004",
+        embeddingModel: "nomic-embed-text",
         latencyMs: 245,
         knowledgeResults: [
           {
@@ -103,9 +109,159 @@ describe("Part 6 — Claude-Style AI Assistant, Community & Orders/Wallet", () =
     expect(hybrid.citations.labItems[0].name).toBe("Nắng Film Lab");
     expect(hybridText).not.toContain(CHUNK_UUID);
     expect(hybridText).not.toContain(LAB_UUID);
-    expect(hybridText).not.toContain("text-embedding-004");
+    expect(hybridText).not.toContain("nomic-embed-text");
     expect(hybridText).not.toContain("0.032");
     expect(hybridText).not.toContain("0.89");
+  });
+
+  it("sanitizes Ollama RAG chat response and reuses sessionId across multi-turn questions when authenticated", async () => {
+    const CHUNK_UUID = "0194f222-4444-7555-8666-dddddddddddd";
+    const SESSION_UUID = "0195f3a0-7c10-7b21-8e14-9a0b1c2d3e4f";
+
+    const mappedRag = mapToConsumerRagAnswer(
+      {
+        sessionId: SESSION_UUID,
+        providerUsed: "OLLAMA",
+        modelUsed: "gemma3:4b",
+        answer: "Pha thuốc tráng đen trắng D-76 tỷ lệ 1:1 giúp hạt phim mịn hơn và giữ chi tiết vùng sáng.",
+        abstained: false,
+        safetyWarningAttached: true,
+        safetyNoticeVi: "Đeo găng tay Nitrile và kính bảo hộ khi pha hóa chất D-76.",
+        confidenceScore: 0.94,
+        citations: [
+          {
+            chunkId: CHUNK_UUID,
+            sourceType: "EXPERT_ARTICLE",
+            articleSlug: "huong-dan-trang-den-trang-d76",
+            chunkTitle: "Kỹ thuật pha thuốc hiện hình Kodak D-76",
+            quote: "Dung dịch D-76 1:1 dùng một lần ở 20 độ C cho độ sắc nét cao.",
+            similarityScore: 0.91,
+            rerankScore: 0.96,
+          },
+        ],
+      },
+      null,
+      "Cách pha thuốc D-76"
+    );
+
+    const mappedSerialized = JSON.stringify(mappedRag);
+    expect(mappedRag.answerSummaryVi).toContain("D-76 tỷ lệ 1:1");
+    expect(mappedRag.ragMeta?.safetyWarningAttached).toBe(true);
+    expect(mappedSerialized).not.toContain(CHUNK_UUID);
+    expect(mappedSerialized.toLowerCase()).not.toContain("gemma3");
+    expect(mappedSerialized.toLowerCase()).not.toContain("ollama");
+    expect(mappedSerialized).not.toContain("0.91");
+    expect(mappedSerialized).not.toContain("0.94");
+
+    useAuthStore.getState().setAuth("test-jwt-token", {
+      id: "user-uuid-1",
+      email: "analog@example.com",
+      fullName: "Nguyễn Minh",
+      roles: ["CUSTOMER"],
+    });
+
+    const postSpy = vi.spyOn(httpClient, "post").mockImplementation(async (url) => {
+      if (url === "/api/v1/ai/chat/sessions") {
+        return {
+          data: {
+            success: true,
+            data: {
+              sessionId: SESSION_UUID,
+              title: "Cách pha thuốc tráng D-76",
+              activeModelProvider: "OLLAMA",
+              activeModelName: "gemma3:4b",
+            },
+          },
+        } as never;
+      }
+      if (url === `/api/v1/ai/chat/sessions/${SESSION_UUID}/messages`) {
+        return {
+          data: {
+            success: true,
+            data: {
+              sessionId: SESSION_UUID,
+              providerUsed: "OLLAMA",
+              modelUsed: "gemma3:4b",
+              answer: "Giữ nhiệt độ dung dịch D-76 ở mức 20°C trong suốt quá trình tráng.",
+              abstained: false,
+              safetyWarningAttached: true,
+              safetyNoticeVi: "Đeo găng tay Nitrile và kính bảo hộ khi pha hóa chất buồng tối.",
+              citations: [
+                {
+                  chunkId: CHUNK_UUID,
+                  articleSlug: "huong-dan-trang-den-trang-d76",
+                  chunkTitle: "Kỹ thuật pha thuốc hiện hình Kodak D-76",
+                  quote: "D-76 cho độ chuyển sắc mượt mà ở 20 độ C.",
+                },
+              ],
+            },
+          },
+        } as never;
+      }
+      throw new Error(`Unexpected POST ${url}`);
+    });
+
+    const getSpy = vi.spyOn(httpClient, "get").mockResolvedValue({
+      data: {
+        success: true,
+        data: {
+          query: "D-76",
+          scope: "ALL",
+          knowledgeResults: [],
+          labResults: [],
+          listingResults: [],
+        },
+      },
+    } as never);
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter>
+          <AiAssistantPage />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    fireEvent.click(screen.getByRole("button", { name: /Hỏi đáp & Tìm kiếm thông minh/i }));
+
+    const textarea = screen.getByPlaceholderText(
+      /Hỏi về kỹ thuật chụp, quy trình tráng/i
+    );
+    fireEvent.change(textarea, {
+      target: { value: "Cách pha thuốc tráng đen trắng D-76 tỷ lệ 1:1?" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: /Gửi cho Trợ lý AI/i }));
+
+    await waitFor(() => {
+      expect(screen.getByText(/Lưu ý an toàn hóa chất buồng tối/i)).toBeTruthy();
+      expect(screen.getByText(/Kỹ thuật pha thuốc hiện hình Kodak D-76/i)).toBeTruthy();
+    });
+
+    // Second turn in same thread must reuse SESSION_UUID without creating another session
+    fireEvent.change(textarea, {
+      target: { value: "Vậy thời gian tráng Ilford HP5 với D-76 1:1 là bao lâu?" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: /Gửi cho Trợ lý AI/i }));
+
+    await waitFor(() => {
+      const msgCalls = postSpy.mock.calls.filter(
+        ([u]) => u === `/api/v1/ai/chat/sessions/${SESSION_UUID}/messages`
+      );
+      expect(msgCalls).toHaveLength(2);
+    });
+
+    const createSessionCalls = postSpy.mock.calls.filter(
+      ([u]) => u === "/api/v1/ai/chat/sessions"
+    );
+    expect(createSessionCalls).toHaveLength(1);
+    expect(getSpy).toHaveBeenCalledWith(
+      "/api/v1/ai/search/hybrid",
+      expect.objectContaining({ params: expect.objectContaining({ scope: "ALL" }) })
+    );
   });
 
   it("renders Claude-style /ai-assistant layout with 3 modes, Source Serif greeting, and #C6613F send button", () => {

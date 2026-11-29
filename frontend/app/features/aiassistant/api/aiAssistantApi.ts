@@ -1,3 +1,4 @@
+import { isAxiosError } from "axios";
 import { unwrapApiData, type ApiResponse } from "@/shared/api/apiEnvelope";
 import { httpClient } from "@/shared/api/httpClient";
 import {
@@ -100,6 +101,72 @@ export interface RawHybridSearchResponse {
   }> | null;
 }
 
+export interface RawRagCitationDto {
+  chunkId?: string;
+  sourceType?: string;
+  sourceRefId?: string;
+  articleSlug?: string;
+  chunkTitle: string;
+  quote: string;
+  similarityScore?: number;
+  rerankScore?: number;
+}
+
+export interface RawAiChatSessionResponse {
+  sessionId: string;
+  userId?: string;
+  title?: string | null;
+  activeModelProvider?: string;
+  activeModelName?: string;
+  messageCount?: number;
+  createdAt?: string;
+  updatedAt?: string;
+}
+
+export interface RawAiChatSessionListResponse {
+  items: RawAiChatSessionResponse[];
+  pagination?: {
+    page: number;
+    size: number;
+    totalElements: number;
+    totalPages: number;
+    hasNext: boolean;
+  };
+}
+
+export interface RawAiChatHistoryResponse {
+  sessionId: string;
+  title?: string | null;
+  messages: Array<{
+    messageId: string;
+    senderRole: "USER" | "ASSISTANT";
+    content: string;
+    abstained?: boolean;
+    safetyWarningAttached?: boolean;
+    citations?: RawRagCitationDto[] | null;
+    createdAt?: string;
+  }>;
+  hasMore?: boolean;
+}
+
+export interface RawSendAiChatMessageResponse {
+  sessionId?: string;
+  userMessageId?: string;
+  assistantMessageId?: string;
+  providerUsed?: string;
+  modelUsed?: string;
+  answer: string;
+  abstained?: boolean;
+  abstentionReason?: string | null;
+  safetyWarningAttached?: boolean;
+  safetyNoticeVi?: string | null;
+  confidenceScore?: number;
+  citations?: RawRagCitationDto[] | null;
+  retrievalTelemetry?: Record<string, unknown>;
+  usage?: Record<string, unknown>;
+  createdAt?: string;
+}
+
 export function mapToConsumerRecommendedLabs(
   raw?: RawLabRecommendationResponse | null
 ): ConsumerRecommendedLab[] {
@@ -183,6 +250,61 @@ export function mapToConsumerHybridResult(
       knowledgeItems,
       labItems,
       listingItems,
+    },
+  };
+}
+
+export function mapToConsumerRagAnswer(
+  rawRag: RawSendAiChatMessageResponse,
+  rawHybrid?: RawHybridSearchResponse | null,
+  query = ""
+): ConsumerHybridSearchResult & { sessionId?: string } {
+  const hybridMapped = rawHybrid
+    ? mapToConsumerHybridResult(rawHybrid, query)
+    : null;
+
+  const ragKnowledge = (rawRag.citations || []).map((c) => ({
+    articleSlug: c.articleSlug || "bi-quyet-do-sang-cho-nguoi-moi-chup-phim",
+    title: c.chunkTitle,
+    snippet: c.quote,
+  }));
+
+  const mergedKnowledge: Array<{
+    articleSlug: string;
+    title: string;
+    snippet: string;
+  }> = [];
+  const seenKnowledgeKeys = new Set<string>();
+
+  for (const item of [
+    ...ragKnowledge,
+    ...(hybridMapped?.citations.knowledgeItems || []),
+  ]) {
+    const dedupKey = `${item.articleSlug}::${item.title}`;
+    if (seenKnowledgeKeys.has(dedupKey)) {
+      continue;
+    }
+    seenKnowledgeKeys.add(dedupKey);
+    mergedKnowledge.push(item);
+  }
+
+  const answerText =
+    rawRag.answer?.trim() ||
+    hybridMapped?.answerSummaryVi ||
+    `Hiện chưa có phản hồi phù hợp cho "${query}". Bạn thử diễn đạt cụ thể hơn nhé.`;
+
+  return {
+    sessionId: rawRag.sessionId,
+    answerSummaryVi: answerText,
+    citations: {
+      knowledgeItems: mergedKnowledge,
+      labItems: hybridMapped?.citations.labItems || [],
+      listingItems: hybridMapped?.citations.listingItems || [],
+    },
+    ragMeta: {
+      abstained: Boolean(rawRag.abstained),
+      safetyWarningAttached: Boolean(rawRag.safetyWarningAttached),
+      safetyNoticeVi: rawRag.safetyNoticeVi?.trim() || undefined,
     },
   };
 }
@@ -377,5 +499,131 @@ export const aiAssistantApi = {
     } catch {
       return buildCuratedHybridFallback(params.q);
     }
+  },
+
+  async createChatSession(input?: {
+    title?: string;
+    contextFilmStockCode?: string;
+  }): Promise<{ sessionId: string; title: string }> {
+    const { data } = await httpClient.post<ApiResponse<RawAiChatSessionResponse>>(
+      "/api/v1/ai/chat/sessions",
+      {
+        title: input?.title,
+        contextFilmStockCode: input?.contextFilmStockCode,
+      }
+    );
+    const session = unwrapApiData(data);
+    return {
+      sessionId: session.sessionId,
+      title: session.title || input?.title || "Cuộc trò chuyện mới",
+    };
+  },
+
+  async listChatSessions(params?: {
+    page?: number;
+    size?: number;
+    keyword?: string;
+  }): Promise<RawAiChatSessionListResponse> {
+    const { data } = await httpClient.get<ApiResponse<RawAiChatSessionListResponse>>(
+      "/api/v1/ai/chat/sessions",
+      {
+        params: {
+          page: params?.page ?? 0,
+          size: params?.size ?? 20,
+          keyword: params?.keyword || undefined,
+        },
+      }
+    );
+    return unwrapApiData(data);
+  },
+
+  async getSessionMessages(
+    sessionId: string,
+    params?: { cursor?: string; limit?: number }
+  ): Promise<RawAiChatHistoryResponse> {
+    const { data } = await httpClient.get<ApiResponse<RawAiChatHistoryResponse>>(
+      `/api/v1/ai/chat/sessions/${encodeURIComponent(sessionId)}/messages`,
+      {
+        params: {
+          cursor: params?.cursor || undefined,
+          limit: params?.limit ?? 30,
+        },
+      }
+    );
+    return unwrapApiData(data);
+  },
+
+  async sendChatMessage(
+    sessionId: string,
+    input: { question: string; filterCategory?: string; topK?: number }
+  ): Promise<RawSendAiChatMessageResponse> {
+    const { data } = await httpClient.post<ApiResponse<RawSendAiChatMessageResponse>>(
+      `/api/v1/ai/chat/sessions/${encodeURIComponent(sessionId)}/messages`,
+      {
+        question: input.question,
+        filterCategory: input.filterCategory || undefined,
+        topK: input.topK ?? 5,
+      }
+    );
+    return unwrapApiData(data);
+  },
+
+  async askHybridRagQuestion(params: {
+    q: string;
+    scope?: "ALL" | "LABS" | "LISTINGS" | "KNOWLEDGE";
+    sessionId?: string;
+    isAuthenticated?: boolean;
+  }): Promise<ConsumerHybridSearchResult & { sessionId?: string }> {
+    const scope = params.scope || "ALL";
+    if (params.isAuthenticated && (scope === "ALL" || scope === "KNOWLEDGE")) {
+      const hybridPromise = httpClient
+        .get<ApiResponse<RawHybridSearchResponse>>("/api/v1/ai/search/hybrid", {
+          params: {
+            q: params.q,
+            scope,
+            limit: 8,
+          },
+        })
+        .then((res) => unwrapApiData(res.data))
+        .catch(() => null);
+
+      try {
+        let activeSessionId = params.sessionId?.trim();
+        if (!activeSessionId) {
+          const created = await aiAssistantApi.createChatSession({
+            title: params.q.slice(0, 80),
+          });
+          activeSessionId = created.sessionId;
+        }
+        const ragRes = await aiAssistantApi.sendChatMessage(activeSessionId, {
+          question: params.q,
+          topK: 5,
+        });
+        const hybridRaw = await hybridPromise;
+        const mapped = mapToConsumerRagAnswer(ragRes, hybridRaw, params.q);
+        return {
+          ...mapped,
+          sessionId: mapped.sessionId || activeSessionId,
+        };
+      } catch (err) {
+        if (
+          isAxiosError(err) &&
+          (err.response?.status === 400 || err.response?.status === 422)
+        ) {
+          throw err;
+        }
+        const hybridRaw = await hybridPromise;
+        if (hybridRaw) {
+          return mapToConsumerHybridResult(hybridRaw, params.q);
+        }
+        return buildCuratedHybridFallback(params.q);
+      }
+    }
+
+    return aiAssistantApi.hybridSearch({
+      q: params.q,
+      scope,
+      limit: 8,
+    });
   },
 };

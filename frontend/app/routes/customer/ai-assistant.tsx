@@ -11,6 +11,7 @@ import {
   Menu,
   MessageSquarePlus,
   Search,
+  ShieldAlert,
   Sparkles,
   Trash2,
   X,
@@ -170,6 +171,8 @@ export default function AiAssistantPage() {
   const didLoadFromStorage = useRef(false);
   const didConsumeUrlQuery = useRef(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const threadsRef = useRef<AiSessionThread[]>(threads);
+  threadsRef.current = threads;
 
   useEffect(() => {
     const hour = new Date().getHours();
@@ -262,13 +265,15 @@ export default function AiAssistantPage() {
   const appendTurnToThread = (
     threadId: string,
     turn: AiChatTurn,
-    nextTitle?: string
+    nextTitle?: string,
+    backendSessionId?: string
   ) => {
     setThreads((prev) =>
       prev.map((item) => {
         if (item.id !== threadId) return item;
         return {
           ...item,
+          backendSessionId: backendSessionId || item.backendSessionId,
           mode: turn.mode,
           title:
             nextTitle && item.turns.length === 0
@@ -356,14 +361,17 @@ export default function AiAssistantPage() {
         };
       }
 
-      const hybrid = await aiAssistantApi.hybridSearch({
+      const targetThread = threadsRef.current.find((t) => t.id === targetThreadId);
+      const hybrid = await aiAssistantApi.askHybridRagQuestion({
         q: promptText,
         scope: hybridScope,
-        limit: 8,
+        sessionId: targetThread?.backendSessionId,
+        isAuthenticated,
       });
 
       return {
         targetThreadId,
+        resolvedSessionId: hybrid.sessionId,
         assistantTurn: {
           id: `turn-a-${Date.now()}`,
           role: "assistant" as const,
@@ -371,11 +379,12 @@ export default function AiAssistantPage() {
           text: hybrid.answerSummaryVi,
           createdAt: new Date().toISOString(),
           hybridCitations: hybrid.citations,
+          ragMeta: hybrid.ragMeta,
         },
       };
     },
-    onSuccess: ({ targetThreadId, assistantTurn }) => {
-      appendTurnToThread(targetThreadId, assistantTurn);
+    onSuccess: ({ targetThreadId, assistantTurn, resolvedSessionId }) => {
+      appendTurnToThread(targetThreadId, assistantTurn, undefined, resolvedSessionId);
     },
     onError: (err) => {
       notifyError("Trợ lý AI chưa thể phản hồi lúc này", parseApiError(err));
@@ -609,9 +618,36 @@ export default function AiAssistantPage() {
                       </div>
 
                       <div className="flex-1 min-w-0 space-y-4">
-                        <p className="font-serif text-base sm:text-lg text-ink leading-relaxed">
+                        <p className="font-serif text-base sm:text-lg text-ink leading-relaxed whitespace-pre-line">
                           {turn.text}
                         </p>
+
+                        {turn.ragMeta?.safetyWarningAttached && (
+                          <div className="rounded-xl bg-terracotta-subtle/60 border border-terracotta/30 p-3.5 text-xs space-y-1">
+                            <p className="font-semibold text-terracotta-cta inline-flex items-center gap-1.5">
+                              <ShieldAlert className="w-4 h-4 shrink-0" />
+                              Lưu ý an toàn hóa chất buồng tối
+                            </p>
+                            <p className="text-ink leading-relaxed">
+                              {turn.ragMeta.safetyNoticeVi ||
+                                "Luôn đeo găng tay Nitrile, kính bảo hộ và thao tác ở nơi thông gió tốt khi pha chế hóa chất tráng phim."}
+                            </p>
+                          </div>
+                        )}
+
+                        {turn.ragMeta?.abstained && (
+                          <div className="rounded-xl bg-surface border border-border p-3.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                            <span className="text-ink-secondary">
+                              Chưa có tài liệu xác thực cho câu hỏi này — bạn có thể hỏi thêm cộng đồng nhiếp ảnh phim AnalogHub.
+                            </span>
+                            <Link
+                              to="/community"
+                              className="inline-flex items-center gap-1 font-semibold text-terracotta-cta hover:underline shrink-0"
+                            >
+                              Đặt câu hỏi tại Cộng đồng AnalogHub
+                            </Link>
+                          </div>
+                        )}
 
                         {/* Mode 1 Output Cards: Recommended Film Stocks & Labs */}
                         {turn.filmAdvice && (

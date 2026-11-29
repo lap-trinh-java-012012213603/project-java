@@ -111,7 +111,7 @@ describe("Part 4 — Digital Film Archive & Frame Inspector", () => {
       },
       stage2VisionDiagnostic: {
         executed: true,
-        visionModelUsed: "gemini-2.5-flash",
+        visionModelUsed: "gemma3:4b",
         detectedDefect: "UNDEREXPOSED_SHADOWS",
         defectAttribution: "CAMERA_EXPOSURE",
         attributionConfidence: 0.91,
@@ -139,7 +139,7 @@ describe("Part 4 — Digital Film Archive & Frame Inspector", () => {
     expect(serialized).not.toContain("81.4");
     expect(serialized).not.toContain("0.91");
     expect(serialized).not.toContain("laplacian");
-    expect(serialized).not.toContain("gemini");
+    expect(serialized).not.toContain("gemma3");
     expect(serialized).not.toContain("CAMERA_EXPOSURE");
     expect(serialized).not.toContain("NEEDS_ATTENTION");
     expect(serialized).not.toContain(SAMPLE_FRAME_UUID);
@@ -161,8 +161,8 @@ describe("Part 4 — Digital Film Archive & Frame Inspector", () => {
       },
       stage2VisionDiagnostic: {
         executed: true,
-        visionModelUsed: "gemini-2.5-pro",
-        defectAttribution: "LAB_SCANNER",
+        visionModelUsed: "gemma3:4b",
+        defectAttribution: "LAB_SCANNER_DEFECT",
         visionCritiqueVi:
           "Ánh sáng buổi sáng lên chi tiết rất đều, màu xanh lá giữ được độ dịu tự nhiên.",
         recommendedActionVi: "Bạn có thể tải bản gốc để rửa ảnh khổ lớn.",
@@ -196,9 +196,9 @@ describe("Part 4 — Digital Film Archive & Frame Inspector", () => {
     // Ensure no raw CV metrics or model/enum names appear in drawer DOM
     expect(text).not.toContain("91.2");
     expect(text).not.toContain("145");
-    expect(text).not.toContain("gemini");
+    expect(text).not.toContain("gemma3");
     expect(text).not.toContain("EXCELLENT");
-    expect(text).not.toContain("LAB_SCANNER");
+    expect(text).not.toContain("LAB_SCANNER_DEFECT");
     expect(text).not.toContain(SAMPLE_FRAME_UUID);
 
     fireEvent.click(screen.getByRole("button", { name: /Yêu thích/i }));
@@ -237,7 +237,7 @@ describe("Part 4 — Digital Film Archive & Frame Inspector", () => {
           },
           stage2VisionDiagnostic: {
             executed: true,
-            visionModelUsed: "gemini-2.5-flash",
+            visionModelUsed: "gemma3:4b",
             visionCritiqueVi: "Ảnh sắc nét và có chiều sâu tốt.",
             recommendedActionVi: "Sẵn sàng để lưu trữ dài hạn.",
           },

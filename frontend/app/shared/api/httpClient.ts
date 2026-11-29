@@ -8,6 +8,7 @@ import { generateUuidV7 } from "../utils/uuid";
 import type { ApiErrorResponse, ApiResponse } from "./apiEnvelope";
 
 const BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8080";
+const AI_REQUEST_TIMEOUT_MS = 120_000;
 
 const MUTATING_HTTP_METHODS = new Set(["post", "put", "patch", "delete"]);
 
@@ -65,6 +66,10 @@ httpClient.interceptors.request.use(
       if (!headers.get("Idempotency-Key") && !headers.get("X-Idempotency-Key")) {
         headers.set("Idempotency-Key", generateUuidV7());
       }
+    }
+
+    if (config.url?.includes("/api/v1/ai/") && (!config.timeout || config.timeout <= 20000)) {
+      config.timeout = AI_REQUEST_TIMEOUT_MS;
     }
 
     config.headers = headers;

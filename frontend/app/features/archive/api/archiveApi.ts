@@ -122,8 +122,10 @@ function translateSurfaceQualitative(dustCount?: number | null): string {
 const ORIGIN_HINT_VI: Record<string, string> = {
   CAMERA_EXPOSURE: "Nguyên nhân nhiều khả năng đến từ cách đo sáng hoặc tốc độ màn trập trên máy ảnh.",
   CAMERA_MECHANICAL: "Nguyên nhân có thể liên quan tới cơ tốc màn trập hoặc độ kín sáng của thân máy.",
+  PHOTOGRAPHER_SHOOTING_ERROR: "Nguyên nhân nhiều khả năng đến từ khâu đo sáng, lấy nét hoặc độ kín sáng trên thân máy khi chụp.",
   LAB_CHEMISTRY: "Gợi ý kiểm tra lại bước tráng hóa chất cùng phòng lab nếu tình trạng lặp lại trên nhiều khung.",
   LAB_SCANNER: "Nếu thấy vệt màu lạ trên nhiều tấm liền nhau, bạn có thể nhắn tiệm kiểm tra lại bước quét ảnh.",
+  LAB_SCANNER_DEFECT: "Dấu hiệu bụi hoặc vệt sọc xuất hiện ở khâu quét phim; bạn có thể nhắn tiệm kiểm tra và quét lại khung hình này.",
   FILM_AGING: "Đặc trưng thường gặp khi dùng phim quá hạn hoặc bảo quản ở môi trường nóng ẩm.",
   USER_HANDLING: "Lưu ý bảo quản cuộn phim khô ráo và tránh chạm tay vào bề mặt phim.",
 };
