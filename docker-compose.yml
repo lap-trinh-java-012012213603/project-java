@@ -1,16 +1,16 @@
-name: ${COMPOSE_PROJECT_NAME}
+name: ${COMPOSE_PROJECT_NAME:-analoghub}
 
 services:
   postgres:
-    image: ${POSTGRES_IMAGE}
-    container_name: ${POSTGRES_CONTAINER_NAME}
+    image: ${POSTGRES_IMAGE:-pgvector/pgvector:pg16}
+    container_name: ${POSTGRES_CONTAINER_NAME:-analoghub-postgres}
     restart: unless-stopped
     environment:
-      POSTGRES_DB: ${POSTGRES_DB}
-      POSTGRES_USER: ${POSTGRES_USER}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-analoghub}
+      POSTGRES_USER: ${POSTGRES_USER:-analoghub}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-analoghub_dev_pass}
     ports:
-      - "${BIND_IP}:${POSTGRES_PORT}:5432"
+      - "${BIND_IP:-127.0.0.1}:${POSTGRES_PORT:-5432}:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
@@ -20,12 +20,12 @@ services:
       retries: 5
 
   redis:
-    image: ${REDIS_IMAGE}
-    container_name: ${REDIS_CONTAINER_NAME}
+    image: ${REDIS_IMAGE:-redis:7-alpine}
+    container_name: ${REDIS_CONTAINER_NAME:-analoghub-redis}
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes"]
     ports:
-      - "${BIND_IP}:${REDIS_PORT}:6379"
+      - "${BIND_IP:-127.0.0.1}:${REDIS_PORT:-6379}:6379"
     volumes:
       - redis_data:/data
     healthcheck:
@@ -35,14 +35,14 @@ services:
       retries: 5
 
   elasticsearch:
-    image: ${ES_IMAGE}
-    container_name: ${ES_CONTAINER_NAME}
+    image: ${ES_IMAGE:-docker.elastic.co/elasticsearch/elasticsearch:9.2.8}
+    container_name: ${ES_CONTAINER_NAME:-analoghub-elasticsearch}
     restart: unless-stopped
     environment:
-      - discovery.type=${ES_DISCOVERY_TYPE}
-      - xpack.security.enabled=${ES_SECURITY_ENABLED}
-      - xpack.security.http.ssl.enabled=${ES_SSL_ENABLED}
-      - ES_JAVA_OPTS=${ES_JAVA_OPTS}
+      - discovery.type=${ES_DISCOVERY_TYPE:-single-node}
+      - xpack.security.enabled=${ES_SECURITY_ENABLED:-false}
+      - xpack.security.http.ssl.enabled=${ES_SSL_ENABLED:-false}
+      - ES_JAVA_OPTS=${ES_JAVA_OPTS:--Xms512m -Xmx512m}
     command: >
       bash -c "
         if [ ! -d plugins/analysis-icu ]; then
@@ -51,7 +51,7 @@ services:
         /usr/local/bin/docker-entrypoint.sh elasticsearch
       "
     ports:
-      - "${BIND_IP}:${ES_PORT}:9200"
+      - "${BIND_IP:-127.0.0.1}:${ES_PORT:-9200}:9200"
     volumes:
       - es_data:/usr/share/elasticsearch/data
     healthcheck:
@@ -61,31 +61,31 @@ services:
       retries: 5
 
   minio:
-    image: ${MINIO_IMAGE}
-    container_name: ${MINIO_CONTAINER_NAME}
+    image: ${MINIO_IMAGE:-cgr.dev/chainguard/minio:latest}
+    container_name: ${MINIO_CONTAINER_NAME:-analoghub-minio}
     restart: unless-stopped
-    command: ["server", "/data", "--console-address", ":${MINIO_CONSOLE_PORT}"]
+    command: ["server", "/data", "--console-address", ":${MINIO_CONSOLE_PORT:-9001}"]
     environment:
-      MINIO_ROOT_USER: ${STORAGE_ACCESS_KEY}
-      MINIO_ROOT_PASSWORD: ${STORAGE_SECRET_KEY}
-      MINIO_API_CORS_ALLOW_ORIGIN: ${MINIO_CORS_ALLOW_ORIGIN}
+      MINIO_ROOT_USER: ${STORAGE_ACCESS_KEY:-minioadmin}
+      MINIO_ROOT_PASSWORD: ${STORAGE_SECRET_KEY:-minioadmin123}
+      MINIO_API_CORS_ALLOW_ORIGIN: ${MINIO_CORS_ALLOW_ORIGIN:-http://localhost:3000,http://localhost:5173}
     ports:
-      - "${BIND_IP}:${MINIO_API_PORT}:9000"
-      - "${BIND_IP}:${MINIO_CONSOLE_PORT}:${MINIO_CONSOLE_PORT}"
+      - "${BIND_IP:-127.0.0.1}:${MINIO_API_PORT:-9000}:9000"
+      - "${BIND_IP:-127.0.0.1}:${MINIO_CONSOLE_PORT:-9001}:${MINIO_CONSOLE_PORT:-9001}"
     volumes:
       - minio_data:/data
 
   minio-init:
-    image: ${AWS_CLI_IMAGE}
-    container_name: ${MINIO_INIT_CONTAINER_NAME}
+    image: ${AWS_CLI_IMAGE:-amazon/aws-cli:latest}
+    container_name: ${MINIO_INIT_CONTAINER_NAME:-analoghub-minio-init}
     restart: "no"
     depends_on:
       - minio
     environment:
-      AWS_ACCESS_KEY_ID: ${STORAGE_ACCESS_KEY}
-      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY}
-      AWS_DEFAULT_REGION: ${STORAGE_REGION}
-      MINIO_BUCKET: ${STORAGE_BUCKET_NAME}
+      AWS_ACCESS_KEY_ID: ${STORAGE_ACCESS_KEY:-minioadmin}
+      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY:-minioadmin123}
+      AWS_DEFAULT_REGION: ${STORAGE_REGION:-ap-southeast-1}
+      MINIO_BUCKET: ${STORAGE_BUCKET_NAME:-analoghub-media}
     entrypoint: >
       /bin/sh -c "
       until aws --endpoint-url http://minio:9000 s3api list-buckets > /dev/null 2>&1; do sleep 1; done;
@@ -95,13 +95,13 @@ services:
       "
 
   ollama:
-    image: ${OLLAMA_IMAGE}
-    container_name: ${OLLAMA_CONTAINER_NAME}
+    image: ${OLLAMA_IMAGE:-ollama/ollama:latest}
+    container_name: ${OLLAMA_CONTAINER_NAME:-analoghub-ollama}
     restart: unless-stopped
     environment:
-      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE}
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:-30m}
     ports:
-      - "${BIND_IP}:${OLLAMA_PORT}:11434"
+      - "${BIND_IP:-127.0.0.1}:${OLLAMA_PORT:-11434}:11434"
     volumes:
       - ollama_data:/root/.ollama
     healthcheck:
@@ -112,16 +112,16 @@ services:
       start_period: 10s
 
   ollama-init:
-    image: ${OLLAMA_IMAGE}
-    container_name: ${OLLAMA_INIT_CONTAINER_NAME}
+    image: ${OLLAMA_IMAGE:-ollama/ollama:latest}
+    container_name: ${OLLAMA_INIT_CONTAINER_NAME:-analoghub-ollama-init}
     restart: "no"
     depends_on:
       ollama:
         condition: service_healthy
     environment:
       OLLAMA_HOST: http://ollama:11434
-      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL}
-      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-gemma3:4b}
+      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL:-nomic-embed-text}
     entrypoint: >
       /bin/sh -c "
       until ollama list > /dev/null 2>&1; do sleep 2; done;

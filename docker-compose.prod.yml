@@ -1,0 +1,204 @@
+name: ${COMPOSE_PROJECT_NAME:?COMPOSE_PROJECT_NAME is required in .env}
+
+services:
+  postgres:
+    image: ${POSTGRES_IMAGE:?POSTGRES_IMAGE is required in .env}
+    container_name: ${POSTGRES_CONTAINER_NAME:?POSTGRES_CONTAINER_NAME is required in .env}
+    restart: always
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?POSTGRES_DB is required in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?POSTGRES_USER is required in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - analoghub_prod_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: ${REDIS_IMAGE:?REDIS_IMAGE is required in .env}
+    container_name: ${REDIS_CONTAINER_NAME:?REDIS_CONTAINER_NAME is required in .env}
+    restart: always
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD:?REDIS_PASSWORD is required in .env}"]
+    environment:
+      REDISCLI_AUTH: "${REDIS_PASSWORD:?REDIS_PASSWORD is required in .env}"
+    volumes:
+      - redis_data:/data
+    networks:
+      - analoghub_prod_net
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  elasticsearch:
+    image: ${ES_IMAGE:?ES_IMAGE is required in .env}
+    container_name: ${ES_CONTAINER_NAME:?ES_CONTAINER_NAME is required in .env}
+    restart: always
+    environment:
+      - discovery.type=${ES_DISCOVERY_TYPE:?ES_DISCOVERY_TYPE is required in .env}
+      - xpack.security.enabled=${ES_SECURITY_ENABLED:?ES_SECURITY_ENABLED is required in .env}
+      - xpack.security.http.ssl.enabled=${ES_SSL_ENABLED:?ES_SSL_ENABLED is required in .env}
+      - ES_JAVA_OPTS=${ES_JAVA_OPTS:?ES_JAVA_OPTS is required in .env}
+    command: >
+      bash -c "
+        if [ ! -d plugins/analysis-icu ]; then
+          bin/elasticsearch-plugin install --batch analysis-icu
+        fi &&
+        /usr/local/bin/docker-entrypoint.sh elasticsearch
+      "
+    volumes:
+      - es_data:/usr/share/elasticsearch/data
+    networks:
+      - analoghub_prod_net
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fs http://localhost:9200/_cluster/health || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+
+  minio:
+    image: ${MINIO_IMAGE:?MINIO_IMAGE is required in .env}
+    container_name: ${MINIO_CONTAINER_NAME:?MINIO_CONTAINER_NAME is required in .env}
+    restart: always
+    command: ["server", "/data", "--console-address", ":${MINIO_CONSOLE_PORT:?MINIO_CONSOLE_PORT is required in .env}"]
+    environment:
+      MINIO_ROOT_USER: ${STORAGE_ACCESS_KEY:?STORAGE_ACCESS_KEY is required in .env}
+      MINIO_ROOT_PASSWORD: ${STORAGE_SECRET_KEY:?STORAGE_SECRET_KEY is required in .env}
+      MINIO_API_CORS_ALLOW_ORIGIN: ${MINIO_CORS_ALLOW_ORIGIN:?MINIO_CORS_ALLOW_ORIGIN is required in .env}
+    ports:
+      - "${BIND_IP:?BIND_IP is required in .env}:${MINIO_API_PORT:?MINIO_API_PORT is required in .env}:9000"
+    volumes:
+      - minio_data:/data
+    networks:
+      - analoghub_prod_net
+
+  minio-init:
+    image: ${AWS_CLI_IMAGE:?AWS_CLI_IMAGE is required in .env}
+    container_name: ${MINIO_INIT_CONTAINER_NAME:?MINIO_INIT_CONTAINER_NAME is required in .env}
+    restart: "no"
+    depends_on:
+      - minio
+    environment:
+      AWS_ACCESS_KEY_ID: ${STORAGE_ACCESS_KEY:?STORAGE_ACCESS_KEY is required in .env}
+      AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY:?STORAGE_SECRET_KEY is required in .env}
+      AWS_DEFAULT_REGION: ${STORAGE_REGION:?STORAGE_REGION is required in .env}
+      MINIO_BUCKET: ${STORAGE_BUCKET_NAME:?STORAGE_BUCKET_NAME is required in .env}
+    networks:
+      - analoghub_prod_net
+    entrypoint: >
+      /bin/sh -c "
+      until aws --endpoint-url http://minio:9000 s3api list-buckets > /dev/null 2>&1; do sleep 1; done;
+      aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BUCKET} 2>/dev/null
+      || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-policy --bucket $${MINIO_BUCKET} --policy '{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AllowPublicReadForPublicPrefix\",\"Effect\":\"Allow\",\"Principal\":{\"AWS\":[\"*\"]},\"Action\":[\"s3:GetObject\"],\"Resource\":[\"arn:aws:s3:::'\"$${MINIO_BUCKET}\"'/public/*\"]}]}';
+      "
+
+  ollama:
+    image: ${OLLAMA_IMAGE:?OLLAMA_IMAGE is required in .env}
+    container_name: ${OLLAMA_CONTAINER_NAME:?OLLAMA_CONTAINER_NAME is required in .env}
+    restart: always
+    environment:
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:?OLLAMA_KEEP_ALIVE is required in .env}
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - analoghub_prod_net
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  ollama-init:
+    image: ${OLLAMA_IMAGE:?OLLAMA_IMAGE is required in .env}
+    container_name: ${OLLAMA_INIT_CONTAINER_NAME:?OLLAMA_INIT_CONTAINER_NAME is required in .env}
+    restart: "no"
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:?OLLAMA_CHAT_MODEL is required in .env}
+      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL:?OLLAMA_EMBEDDING_MODEL is required in .env}
+    networks:
+      - analoghub_prod_net
+    entrypoint: >
+      /bin/sh -c "
+      until ollama list > /dev/null 2>&1; do sleep 2; done;
+      ollama pull $${OLLAMA_EMBEDDING_MODEL} &&
+      ollama pull $${OLLAMA_CHAT_MODEL};
+      "
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ${BACKEND_CONTAINER_NAME:?BACKEND_CONTAINER_NAME is required in .env}
+    restart: always
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      SERVER_PORT: ${SERVER_PORT:?SERVER_PORT is required in .env}
+      JAVA_OPTS: ${BACKEND_JAVA_OPTS:?BACKEND_JAVA_OPTS is required in .env}
+    ports:
+      - "${BIND_IP:?BIND_IP is required in .env}:${SERVER_PORT:?SERVER_PORT is required in .env}:${SERVER_PORT:?SERVER_PORT is required in .env}"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      elasticsearch:
+        condition: service_healthy
+      minio-init:
+        condition: service_completed_successfully
+      ollama:
+        condition: service_started
+    networks:
+      - analoghub_prod_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_BASE_URL: ${VITE_API_BASE_URL:?VITE_API_BASE_URL is required in .env}
+        VITE_WS_BASE_URL: ${VITE_WS_BASE_URL:?VITE_WS_BASE_URL is required in .env}
+        VITE_GOOGLE_CLIENT_ID: ${VITE_GOOGLE_CLIENT_ID:?VITE_GOOGLE_CLIENT_ID is required in .env}
+        VITE_GOOGLE_REDIRECT_URI: ${VITE_GOOGLE_REDIRECT_URI:?VITE_GOOGLE_REDIRECT_URI is required in .env}
+        VITE_MAPTILER_API_KEY: ${VITE_MAPTILER_API_KEY?VITE_MAPTILER_API_KEY must be declared in .env}
+        VITE_STORAGE_PUBLIC_BASE_URL: ${VITE_STORAGE_PUBLIC_BASE_URL:?VITE_STORAGE_PUBLIC_BASE_URL is required in .env}
+    container_name: ${FRONTEND_CONTAINER_NAME:?FRONTEND_CONTAINER_NAME is required in .env}
+    restart: always
+    env_file:
+      - path: .env
+        required: true
+    environment:
+      NODE_ENV: production
+      PORT: ${FRONTEND_PORT:?FRONTEND_PORT is required in .env}
+    ports:
+      - "${BIND_IP:?BIND_IP is required in .env}:${FRONTEND_PORT:?FRONTEND_PORT is required in .env}:${FRONTEND_PORT:?FRONTEND_PORT is required in .env}"
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - analoghub_prod_net
+
+networks:
+  analoghub_prod_net:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  redis_data:
+  es_data:
+  minio_data:
+  ollama_data:
