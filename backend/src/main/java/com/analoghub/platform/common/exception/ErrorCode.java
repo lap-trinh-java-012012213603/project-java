@@ -94,11 +94,11 @@ public enum ErrorCode {
     ALREADY_JOINED_EVENT("COM_410", "You have already registered for this event", HttpStatus.CONFLICT),
 
     // =========================================================================
-    // 8. AI SERVICES: GEMINI RECSYS, RAG, HYBRID SEARCH & SCAN QC (AI)
+    // 8. AI SERVICES: OLLAMA LOCAL LLM, RAG, HYBRID RECSYS, HYBRID SEARCH & SCAN QC (AI)
     // =========================================================================
     AI_RATE_LIMIT_EXCEEDED("AI_429", "AI request rate limit exceeded. Please try again shortly", HttpStatus.TOO_MANY_REQUESTS),
     AI_PROMPT_TOO_LONG("AI_400", "Prompt length exceeds maximum allowed token limit", HttpStatus.BAD_REQUEST),
-    AI_PROVIDER_ERROR("AI_502", "Google Gemini AI service is temporarily unavailable. Fallback mode activated", HttpStatus.BAD_GATEWAY),
+    AI_PROVIDER_ERROR("AI_502", "Local Ollama AI service is temporarily unavailable", HttpStatus.BAD_GATEWAY),
     IMAGE_QC_ANALYSIS_FAILED("AI_500", "Failed to read pixel data for scan quality control (QC) analysis", HttpStatus.INTERNAL_SERVER_ERROR);
 
     private final String code;

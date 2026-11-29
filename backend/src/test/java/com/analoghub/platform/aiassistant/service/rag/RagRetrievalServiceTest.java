@@ -1,9 +1,7 @@
 package com.analoghub.platform.aiassistant.service.rag;
 
 import com.analoghub.platform.aiassistant.client.AiModelRouter;
-import com.analoghub.platform.aiassistant.client.GeminiModelAdapter;
-import com.analoghub.platform.aiassistant.client.ModelProvider;
-import com.analoghub.platform.aiassistant.client.OpenAiModelAdapter;
+import com.analoghub.platform.aiassistant.client.OllamaModelAdapter;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.KnowledgeChunk;
 import com.analoghub.platform.aiassistant.domain.entity.AiUsageLog;
@@ -42,23 +40,19 @@ class RagRetrievalServiceTest {
         AiUsageLogRepository usageLogRepository = createNoOpUsageLogRepository();
 
         AiProperties aiProperties = new AiProperties();
-        aiProperties.setDefaultProvider(ModelProvider.GEMINI);
-        aiProperties.setEmbeddingProvider(ModelProvider.GEMINI);
-        aiProperties.getGemini().setApiKey("test");
-        aiProperties.getOpenai().setApiKey("test");
+        aiProperties.getOllama().setEnabled(false);
 
         ObjectMapper objectMapper = new ObjectMapper();
         AiUsageLogger usageLogger = new AiUsageLogger(usageLogRepository, new AiCostEstimator());
 
-        GeminiModelAdapter geminiAdapter = new GeminiModelAdapter(null, aiProperties, objectMapper);
-        OpenAiModelAdapter openAiAdapter = new OpenAiModelAdapter(aiProperties, objectMapper);
+        OllamaModelAdapter ollamaAdapter = new OllamaModelAdapter(aiProperties, objectMapper);
 
         AiModelRouter router = new AiModelRouter(
                 aiProperties,
                 usageLogger,
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter)
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter)
         );
 
         ingestionService = new RagIngestionService(chunker, chunkRepository, router, aiProperties);
