@@ -26,7 +26,6 @@
 		<jjwt.version>0.13.0</jjwt.version>
 		<springdoc.version>3.0.3</springdoc.version>
 		<awssdk.version>2.42.23</awssdk.version>
-		<google-genai.version>1.58.0</google-genai.version>
 		<bucket4j.version>8.20.0</bucket4j.version>
 		<thumbnailator.version>0.4.20</thumbnailator.version>
 		<spring-modulith.version>2.1.1</spring-modulith.version>
@@ -198,13 +197,6 @@
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-mail</artifactId>
-		</dependency>
-
-		<!-- ================= AI: Gemini ================= -->
-		<dependency>
-			<groupId>com.google.genai</groupId>
-			<artifactId>google-genai</artifactId>
-			<version>${google-genai.version}</version>
 		</dependency>
 
 		<!-- ================= Dev tooling ================= -->

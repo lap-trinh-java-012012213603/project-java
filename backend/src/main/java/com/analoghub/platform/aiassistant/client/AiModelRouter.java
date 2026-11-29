@@ -4,6 +4,7 @@ import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.service.governance.AiUsageLogger;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
+import org.springframework.util.StringUtils;
 
 import java.util.EnumMap;
 import java.util.List;
@@ -19,6 +20,8 @@ public class AiModelRouter {
     public static final String FEATURE_FILM_ADVISOR = "FILM_ADVISOR";
     public static final String FEATURE_SCAN_QC_VISION = "SCAN_QC_VISION";
     public static final String FEATURE_EMBEDDING = "EMBEDDING";
+
+    private static final String DEFAULT_CHAT_MODEL = "gemma3:4b";
 
     private final AiProperties aiProperties;
     private final AiUsageLogger aiUsageLogger;
@@ -54,43 +57,19 @@ public class AiModelRouter {
     }
 
     public LlmResponse generate(UUID userId, String featureType, LlmPromptRequest request) {
-        ModelProvider primaryProvider = aiProperties.resolvePrimaryProvider();
-        LlmClient primaryClient = getLlmClient(primaryProvider);
+        ModelProvider provider = aiProperties.resolvePrimaryProvider();
+        LlmClient client = getLlmClient(provider);
 
-        try {
-            LlmResponse response = primaryClient.generate(request);
-            aiUsageLogger.logUsage(
-                    userId,
-                    featureType,
-                    response.providerUsed(),
-                    response.modelNameUsed(),
-                    response.tokenUsage(),
-                    response.latencyMs()
-            );
-            return response;
-        } catch (Exception primaryEx) {
-            if (!aiProperties.isFallbackEnabled()) {
-                throw primaryEx;
-            }
-            ModelProvider fallbackProvider = getFallbackProvider(primaryProvider);
-            LlmClient fallbackClient = llmClients.get(fallbackProvider);
-            if (fallbackClient == null) {
-                throw primaryEx;
-            }
-            log.warn("Primary LLM provider {} failed for feature={}, falling back to {}: {}",
-                    primaryProvider, featureType, fallbackProvider, primaryEx.getMessage());
-
-            LlmResponse fallbackResponse = fallbackClient.generate(request);
-            aiUsageLogger.logUsage(
-                    userId,
-                    featureType,
-                    fallbackResponse.providerUsed(),
-                    fallbackResponse.modelNameUsed(),
-                    fallbackResponse.tokenUsage(),
-                    fallbackResponse.latencyMs()
-            );
-            return fallbackResponse;
-        }
+        LlmResponse response = client.generate(request);
+        aiUsageLogger.logUsage(
+                userId,
+                featureType,
+                response.providerUsed(),
+                response.modelNameUsed(),
+                response.tokenUsage(),
+                response.latencyMs()
+        );
+        return response;
     }
 
     public <T> StructuredLlmResponse<T> generateStructured(
@@ -99,47 +78,40 @@ public class AiModelRouter {
             LlmPromptRequest request,
             Class<T> responseClass
     ) {
-        ModelProvider primaryProvider = aiProperties.resolvePrimaryProvider();
-        LlmClient primaryClient = getLlmClient(primaryProvider);
+        return generateStructured(userId, featureType, ModelProvider.OLLAMA, request, responseClass);
+    }
 
-        try {
-            StructuredLlmResponse<T> response = primaryClient.generateStructured(request, responseClass);
-            aiUsageLogger.logUsage(
-                    userId,
-                    featureType,
-                    response.providerUsed(),
-                    response.modelNameUsed(),
-                    response.tokenUsage(),
-                    response.latencyMs()
-            );
-            return response;
-        } catch (Exception primaryEx) {
-            if (!aiProperties.isFallbackEnabled()) {
-                throw primaryEx;
-            }
-            ModelProvider fallbackProvider = getFallbackProvider(primaryProvider);
-            LlmClient fallbackClient = llmClients.get(fallbackProvider);
-            if (fallbackClient == null) {
-                throw primaryEx;
-            }
-            log.warn("Primary structured LLM provider {} failed for feature={}, falling back to {}: {}",
-                    primaryProvider, featureType, fallbackProvider, primaryEx.getMessage());
+    public <T> StructuredLlmResponse<T> generateStructured(
+            UUID userId,
+            String featureType,
+            ModelProvider preferredProvider,
+            LlmPromptRequest request,
+            Class<T> responseClass
+    ) {
+        ModelProvider provider = preferredProvider != null
+                ? preferredProvider
+                : aiProperties.resolvePrimaryProvider();
+        LlmClient client = getLlmClient(provider);
 
-            StructuredLlmResponse<T> fallbackResponse = fallbackClient.generateStructured(request, responseClass);
-            aiUsageLogger.logUsage(
-                    userId,
-                    featureType,
-                    fallbackResponse.providerUsed(),
-                    fallbackResponse.modelNameUsed(),
-                    fallbackResponse.tokenUsage(),
-                    fallbackResponse.latencyMs()
-            );
-            return fallbackResponse;
-        }
+        StructuredLlmResponse<T> response = client.generateStructured(request, responseClass);
+        aiUsageLogger.logUsage(
+                userId,
+                featureType,
+                response.providerUsed(),
+                response.modelNameUsed(),
+                response.tokenUsage(),
+                response.latencyMs()
+        );
+        return response;
+    }
+
+    public String resolveChatModelName(ModelProvider provider) {
+        String model = aiProperties.getOllama().getChatModel();
+        return StringUtils.hasText(model) ? model.trim() : DEFAULT_CHAT_MODEL;
     }
 
     /**
-     * Enforces Vector Space Invariance (Section 5.2): never cross-provider fallback for embeddings.
+     * Enforces Vector Space Invariance (768-dim L2-normalized vectors via local Ollama nomic-embed-text).
      */
     public float[] embed(UUID userId, String text, EmbeddingTaskType taskType) {
         long startNanos = System.nanoTime();
@@ -198,53 +170,24 @@ public class AiModelRouter {
             String specificPrompt
     ) {
         long startNanos = System.nanoTime();
-        ModelProvider primaryProvider = aiProperties.resolvePrimaryProvider();
-        VisionLlmClient primaryClient = getVisionClient(primaryProvider);
+        ModelProvider provider = aiProperties.resolvePrimaryProvider();
+        VisionLlmClient client = getVisionClient(provider);
 
-        try {
-            VisionDiagnosticResult result = primaryClient.analyzeScanFrame(
-                    compressedWebpImageBytes, mimeType, cvMetrics, specificPrompt);
-            long latencyMs = Math.max(1L, (System.nanoTime() - startNanos) / 1_000_000L);
-            String visionModel = primaryProvider == ModelProvider.GEMINI
-                    ? aiProperties.getGemini().getVisionModel()
-                    : aiProperties.getOpenai().getVisionModel();
-            aiUsageLogger.logUsage(
-                    userId,
-                    FEATURE_SCAN_QC_VISION,
-                    primaryProvider,
-                    visionModel,
-                    TokenUsage.of(320, 120),
-                    latencyMs
-            );
-            return result;
-        } catch (Exception primaryEx) {
-            if (!aiProperties.isFallbackEnabled()) {
-                throw primaryEx;
-            }
-            ModelProvider fallbackProvider = getFallbackProvider(primaryProvider);
-            VisionLlmClient fallbackClient = visionClients.get(fallbackProvider);
-            if (fallbackClient == null) {
-                throw primaryEx;
-            }
-            log.warn("Primary Vision provider {} failed, falling back to {}: {}",
-                    primaryProvider, fallbackProvider, primaryEx.getMessage());
+        VisionDiagnosticResult result = client.analyzeScanFrame(
+                compressedWebpImageBytes, mimeType, cvMetrics, specificPrompt);
+        long latencyMs = Math.max(1L, (System.nanoTime() - startNanos) / 1_000_000L);
+        String configuredVision = aiProperties.getOllama().getVisionModel();
+        String visionModel = StringUtils.hasText(configuredVision) ? configuredVision.trim() : DEFAULT_CHAT_MODEL;
 
-            VisionDiagnosticResult fallbackResult = fallbackClient.analyzeScanFrame(
-                    compressedWebpImageBytes, mimeType, cvMetrics, specificPrompt);
-            long latencyMs = Math.max(1L, (System.nanoTime() - startNanos) / 1_000_000L);
-            String visionModel = fallbackProvider == ModelProvider.GEMINI
-                    ? aiProperties.getGemini().getVisionModel()
-                    : aiProperties.getOpenai().getVisionModel();
-            aiUsageLogger.logUsage(
-                    userId,
-                    FEATURE_SCAN_QC_VISION,
-                    fallbackProvider,
-                    visionModel,
-                    TokenUsage.of(320, 120),
-                    latencyMs
-            );
-            return fallbackResult;
-        }
+        aiUsageLogger.logUsage(
+                userId,
+                FEATURE_SCAN_QC_VISION,
+                provider,
+                visionModel,
+                TokenUsage.of(320, 120),
+                latencyMs
+        );
+        return result;
     }
 
     public LlmClient getLlmClient(ModelProvider provider) {
@@ -270,9 +213,4 @@ public class AiModelRouter {
         }
         return client;
     }
-
-    private static ModelProvider getFallbackProvider(ModelProvider primary) {
-        return primary == ModelProvider.GEMINI ? ModelProvider.OPENAI : ModelProvider.GEMINI;
-    }
 }
-

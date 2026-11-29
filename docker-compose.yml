@@ -91,6 +91,42 @@ services:
       until aws --endpoint-url http://minio:9000 s3api list-buckets > /dev/null 2>&1; do sleep 1; done;
       aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BUCKET} 2>/dev/null
       || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-policy --bucket $${MINIO_BUCKET} --policy '{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AllowPublicReadForPublicPrefix\",\"Effect\":\"Allow\",\"Principal\":{\"AWS\":[\"*\"]},\"Action\":[\"s3:GetObject\"],\"Resource\":[\"arn:aws:s3:::'\"$${MINIO_BUCKET}\"'/public/*\"]}]}';
+      "
+
+  ollama:
+    image: ${OLLAMA_IMAGE}
+    container_name: ${OLLAMA_CONTAINER_NAME}
+    restart: unless-stopped
+    environment:
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE}
+    ports:
+      - "${BIND_IP}:${OLLAMA_PORT}:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  ollama-init:
+    image: ${OLLAMA_IMAGE}
+    container_name: ${OLLAMA_INIT_CONTAINER_NAME}
+    restart: "no"
+    depends_on:
+      ollama:
+        condition: service_healthy
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL}
+      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL}
+    entrypoint: >
+      /bin/sh -c "
+      until ollama list > /dev/null 2>&1; do sleep 2; done;
+      ollama pull $${OLLAMA_EMBEDDING_MODEL} &&
+      ollama pull $${OLLAMA_CHAT_MODEL};
       "
 
 volumes:
@@ -98,3 +134,4 @@ volumes:
   redis_data:
   es_data:
   minio_data:
+  ollama_data:

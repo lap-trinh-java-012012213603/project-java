@@ -3,7 +3,6 @@ package com.analoghub.platform.aiassistant.service.rag;
 import com.analoghub.platform.aiassistant.client.AiModelRouter;
 import com.analoghub.platform.aiassistant.client.EmbeddingClient;
 import com.analoghub.platform.aiassistant.client.EmbeddingTaskType;
-import com.analoghub.platform.aiassistant.client.ModelProvider;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.KnowledgeChunk;
 import com.analoghub.platform.aiassistant.repository.KnowledgeChunkRepository;
@@ -667,11 +666,8 @@ public class RagRetrievalService {
     }
 
     private String resolveEmbeddingModelName() {
-        ModelProvider provider = aiProperties.resolveEmbeddingProvider();
-        if (provider == ModelProvider.OPENAI) {
-            return aiProperties.getOpenai().getEmbeddingModel();
-        }
-        return aiProperties.getGemini().getEmbeddingModel();
+        String model = aiProperties.getOllama().getEmbeddingModel();
+        return StringUtils.hasText(model) ? model : "nomic-embed-text";
     }
 
     private static String normalizeFilter(String value) {

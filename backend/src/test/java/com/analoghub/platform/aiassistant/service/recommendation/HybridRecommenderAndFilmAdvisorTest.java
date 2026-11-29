@@ -1,9 +1,7 @@
 package com.analoghub.platform.aiassistant.service.recommendation;
 
 import com.analoghub.platform.aiassistant.client.AiModelRouter;
-import com.analoghub.platform.aiassistant.client.GeminiModelAdapter;
-import com.analoghub.platform.aiassistant.client.ModelProvider;
-import com.analoghub.platform.aiassistant.client.OpenAiModelAdapter;
+import com.analoghub.platform.aiassistant.client.OllamaModelAdapter;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.LabEmbedding;
 import com.analoghub.platform.aiassistant.domain.ListingEmbedding;
@@ -29,10 +27,8 @@ import com.analoghub.platform.booking.event.LabOrderCreatedEvent;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.filmlab.event.LabViewedEvent;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.google.genai.Client;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.springframework.beans.factory.ObjectProvider;
 
 import java.lang.reflect.Proxy;
 import java.math.BigDecimal;
@@ -62,36 +58,11 @@ class HybridRecommenderAndFilmAdvisorTest {
         interactionStore.clear();
 
         AiProperties aiProperties = new AiProperties();
-        aiProperties.setActiveProvider(ModelProvider.GEMINI);
-        aiProperties.setEmbeddingProvider(ModelProvider.GEMINI);
-        aiProperties.getGemini().setApiKey("test");
-        aiProperties.getOpenai().setApiKey("test");
+        aiProperties.getOllama().setEnabled(false);
 
         ObjectMapper objectMapper = new ObjectMapper();
-        ObjectProvider<Client> nullGeminiClientProvider = new ObjectProvider<>() {
-            @Override
-            public Client getObject(Object... args) {
-                return null;
-            }
 
-            @Override
-            public Client getIfAvailable() {
-                return null;
-            }
-
-            @Override
-            public Client getIfUnique() {
-                return null;
-            }
-
-            @Override
-            public Client getObject() {
-                return null;
-            }
-        };
-
-        GeminiModelAdapter geminiAdapter = new GeminiModelAdapter(nullGeminiClientProvider, aiProperties, objectMapper);
-        OpenAiModelAdapter openAiAdapter = new OpenAiModelAdapter(aiProperties, objectMapper);
+        OllamaModelAdapter ollamaAdapter = new OllamaModelAdapter(aiProperties, objectMapper);
 
         AiUsageLogRepository usageLogRepository = createUsageLogRepositoryStub();
         AiCostEstimator costEstimator = new AiCostEstimator();
@@ -100,9 +71,9 @@ class HybridRecommenderAndFilmAdvisorTest {
         AiModelRouter aiModelRouter = new AiModelRouter(
                 aiProperties,
                 usageLogger,
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter)
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter)
         );
 
         UserLabInteractionRepository interactionRepository = createInteractionRepositoryStub();

@@ -78,6 +78,8 @@ export const queryKeys = {
     hybridSearch: (q: string, scope: string) => [...queryKeys.ai.all, "hybrid", scope, q] as const,
     recommendedLabs: (params?: Record<string, unknown>) =>
       [...queryKeys.ai.all, "labs", params] as const,
+    chatSessions: () => [...queryKeys.ai.all, "chat-sessions"] as const,
+    chatMessages: (sessionId: string) => [...queryKeys.ai.all, "chat-messages", sessionId] as const,
   },
 
   // 7. Phân hệ Ví & Thông báo

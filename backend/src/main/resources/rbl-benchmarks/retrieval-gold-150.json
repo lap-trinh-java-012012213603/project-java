@@ -1,0 +1,5837 @@
+{
+  "datasetId": "AnalogHub-Retrieval-Gold-150",
+  "datasetVersion": "AnalogHub-Retrieval-Gold-v1.0",
+  "experimentType": "RETRIEVAL",
+  "language": "vi",
+  "totalQueries": 150,
+  "interAnnotatorCohenKappa": 0.84,
+  "targetModels": [
+    "BM25_LEXICAL_BASELINE",
+    "DENSE_OLLAMA_NOMIC_768",
+    "HYBRID_BM25_PGVECTOR_RRF_K60"
+  ],
+  "categoryDistribution": {
+    "EXACT_KEYWORD": 50,
+    "SEMANTIC_ABSTRACT": 60,
+    "UNACCENTED_OR_TYPO": 40
+  },
+  "queries": [
+    {
+      "queryId": "RET_Q001",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_TEMP",
+      "queryText": "Nhiệt độ chuẩn thuốc hiện Color Developer CD-4 quy trình C-41 37.8°C",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C",
+            "Developer",
+            "CD-4"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "CD-4",
+            "găng tay Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "C-41",
+            "3 phút 15 giây"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q002",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_BLEACH_FIXER",
+      "queryText": "Tách riêng bể Bleach Ferric Ammonium EDTA và Fixer so với Blix C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer",
+            "Blix",
+            "Ferric Ammonium EDTA"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer",
+            "bạc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Bleach",
+            "Ferric EDTA"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q003",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_TEMP_ERR",
+      "queryText": "Sai số dưới 37.5°C và quá 38.1°C gây base fog ở bước C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.5°C",
+            "38.1°C",
+            "base fog",
+            "CD-4"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "38.0°C",
+            "nhiệt độ"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Developer",
+            "C-41"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q004",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_AGITATION",
+      "queryText": "Chế độ lắc đảo Paterson 30 giây đầu và rotary Jobo CPE-3 cho C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Jobo",
+            "Paterson",
+            "agitation",
+            "38.0°C"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "agitation",
+            "lắc đảo"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "bình tráng"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q005",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_COMPENSATION",
+      "queryText": "Công thức cộng bù 4% thời gian khoảng 8 giây mỗi cuộn khi dùng lại C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4",
+            "4%",
+            "8 giây",
+            "cộng bù"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "C-41",
+            "cộng thêm"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stock"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q006",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_FIXER",
+      "queryText": "Thời gian ngâm Fixer Ammonium Thiosulfate 4 phút 20 giây đến 6 phút 30 giây C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Ammonium Thiosulfate",
+            "4 phút 20 giây",
+            "Bleach Bypass"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Fixer",
+            "Ammonium Thiosulfate"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Digital ICE"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q007",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "C41_STABILIZER",
+      "queryText": "Dung dịch ổn định Stabilizer Final Rinse và nhiệt độ tủ sấy tối đa 45°C",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Stabilizer",
+            "Final Rinse",
+            "Photo-Flo",
+            "45°C"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Stabilizer",
+            "Formaldehyde"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "nấm mốc"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q008",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_PB2",
+      "queryText": "Công thức dung dịch Pre-bath PB-2 Borax 20g/L tẩy lớp than Remjet ở 27°C",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "PB-2",
+            "Borax",
+            "20g/L",
+            "Remjet",
+            "27°C"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Pre-bath ECN-2",
+            "Sodium Hydroxide"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q009",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_SD49",
+      "queryText": "Nhiệt độ thuốc hiện Color Developer SD-49 ECN-2 41.1°C dùng tác nhân CD-3",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "SD-49",
+            "41.1°C",
+            "CD-3",
+            "gamma"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4",
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "CD-3"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q010",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_CINESTILL",
+      "queryText": "Cấu tạo CineStill 800T từ phôi Kodak Vision3 500T 5219 không còn Remjet",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "CineStill 800T",
+            "Vision3 500T",
+            "5219",
+            "Halation"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "CineStill 800T",
+            "Noritsu HS-1800"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q011",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_SB14",
+      "queryText": "Bể hãm axit Stop Bath SB-14 pH 1.0 và bể tẩy bạc Ferricyanide trong ECN-2",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Stop Bath SB-14",
+            "Axit Sulfuric",
+            "Ferricyanide"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Sulfuric",
+            "Đổ axit vào nước"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q012",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_CONTAMINATION",
+      "queryText": "Tác hại đưa film Kodak Vision3 còn Remjet vào máy tráng Noritsu V30 C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Noritsu V30",
+            "Fuji FP363SC",
+            "Remjet",
+            "con lăn"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Noritsu V30",
+            "Fuji FP363SC"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q013",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "ECN2_VISION3_CODES",
+      "queryText": "Các mã film Kodak Vision3 50D 5203, 250D 5207 và 500T 5219 chuẩn ECN-2",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Vision3 250D",
+            "5207",
+            "Vision3 50D",
+            "5203"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "ISO",
+            "đo sáng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q014",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_D76",
+      "queryText": "Thuốc tráng Kodak D-76 và Ilford ID-11 pha 1+1 hệ Metol Hydroquinone",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76",
+            "ID-11",
+            "Metol",
+            "Hydroquinone",
+            "1+1"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "D-76",
+            "ID-11",
+            "Metol",
+            "Hydroquinone"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "D-76 Stock"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q015",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_RODINAL",
+      "queryText": "Thuốc hiện độ nét cao Rodinal pha 1:25 1:50 1:100 stand development",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Rodinal",
+            "p-Aminophenol",
+            "1:50",
+            "1:100"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Rodinal",
+            "Push"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "pH",
+            "găng tay"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q016",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_XTOL",
+      "queryText": "Kodak X-Tol gốc Vitamin C Phenidone dùng cho phim T-Max và Ilford Delta",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Kodak X-Tol",
+            "Vitamin C",
+            "Phenidone",
+            "T-Grain"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "XTOL",
+            "N95"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "X-Tol"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q017",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_HC110",
+      "queryText": "Thời gian tráng Kodak Tri-X 400 với HC-110 Dilution B 1:31 ở 20°C",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "HC-110",
+            "Dilution B",
+            "1:31",
+            "Tri-X 400"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Tri-X 400",
+            "EI 1600"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Tri-X"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q018",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_HP5",
+      "queryText": "Thời gian tráng Ilford HP5 Plus 400 với D-76 và Ilfotec DD-X 1+4 ở 20°C",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "HP5 Plus",
+            "DD-X",
+            "11 phút 30 giây",
+            "13 phút"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "HP5 Plus 400",
+            "EI 1600"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q019",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_STOP_FIX",
+      "queryText": "Dung dịch Stop Bath Ilfostop 1+19 và Rapid Fixer cho phim T-Max Delta",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath",
+            "Rapid Fixer",
+            "Ammonium Thiosulfate"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Acetic",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q020",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "BW_WASH",
+      "queryText": "Phương pháp rửa tiết kiệm nước Ilford 5-10-20 và làm ướt Kodak Photo-Flo 200",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Archival Wash",
+            "5 lần",
+            "10 lần",
+            "20 lần",
+            "Photo-Flo 200"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Archival",
+            "ISO 18916"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Photo-Flo"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q021",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_FIRST_DEV",
+      "queryText": "Kiểm soát nhiệt độ 38.0°C ±0.15°C bể First Developer 6 phút quy trình E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "E-6",
+            "First Developer",
+            "38.0°C",
+            "6 phút"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Slide E-6",
+            "First Developer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q022",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_REVERSAL",
+      "queryText": "Vai trò bể đảo ngược Reversal Bath Stannous Chloride trong E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Reversal Bath",
+            "Stannous Chloride",
+            "chemical fogging"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "hóa chất",
+            "PPE"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "bước"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q023",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_COLOR_DEV",
+      "queryText": "Bể Color Developer dùng CD-3 kết hợp color couplers ở 38.0°C quy trình E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Color Developer",
+            "CD-3",
+            "color couplers"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "CD-3",
+            "SD-49"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q024",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_FILMS",
+      "queryText": "Dung sai ±0.5 stop của Velvia 50, Provia 100F và Kodak Ektachrome E100",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Velvia 50",
+            "Provia 100F",
+            "Ektachrome E100",
+            "±0.5 stop"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "E-6",
+            "EI"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q025",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_BLEACH",
+      "queryText": "Các bể Pre-Bleach Conditioner, Bleach Ferric EDTA và Fixer của quy trình E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Pre-Bleach",
+            "Conditioner",
+            "Ferric EDTA",
+            "Final Rinse"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Stabilizer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Formaldehyde"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q026",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "E6_OPTICAL",
+      "queryText": "Dải D-max 3.8 của film slide dương bản E-6 và cách xem trên bàn soi sáng",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "D-max",
+            "3.8",
+            "light table",
+            "slide mounts"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Print File",
+            "dương bản"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "16-bit TIFF"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q027",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_C41",
+      "queryText": "Hệ số bù thời gian Push +1 stop +30s và +2 stops +60-75s quy trình C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "EI",
+            "ISO",
+            "Push +1",
+            "Push +2",
+            "30 giây",
+            "1.15x"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Color Developer",
+            "3 phút 15 giây"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q028",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_PULL_C41",
+      "queryText": "Kỹ thuật Pull -1 stop chụp Portra 400 ở EI 200 và thời gian 2 phút 45 giây",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Pull -1 stop",
+            "EI 200",
+            "ISO 400",
+            "2 phút 45 giây"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "0.70x"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q029",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_E6",
+      "queryText": "Bảng thời gian Push +1 (8p00s), +2 (10p30s) và Pull -1 (4p30s) Slide E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Slide E-6",
+            "8 phút 00 giây",
+            "10 phút 30 giây",
+            "4 phút 30 giây"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer",
+            "38.0°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q030",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_BW",
+      "queryText": "Hệ số nhân 1.4x-1.5x Push +1 và 1.85x-2.25x Push +2 cho phim đen trắng B&W",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "1.4x",
+            "1.5x",
+            "1.85x",
+            "2.25x",
+            "B&W"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Tri-X 400",
+            "HP5 Plus"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "agitation"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q031",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_GRAIN",
+      "queryText": "Hiện tượng color crossover vùng tối và hạt grain khi Push film màu C-41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "color crossover",
+            "grain",
+            "Portra 400",
+            "Portra 800"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu HS-1800",
+            "grain"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q032",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "PP_PULL_BW",
+      "queryText": "Hệ số Pull -1 stop 0.70x đến 0.75x cho phim đen trắng khi chụp nắng gắt",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "0.70x",
+            "0.75x",
+            "Pull -1",
+            "đen trắng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "20°C",
+            "D-76"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "4 phút 30 giây"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q033",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_NORITSU",
+      "queryText": "Đặc điểm máy scan Noritsu Koki HS-1800 xuất TIFF 16-bit 6774x4492 pixel",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu HS-1800",
+            "16-bit TIFF",
+            "6774",
+            "Linear Array CCD"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Vision3",
+            "scan phẳng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Portra"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q034",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_FRONTIER",
+      "queryText": "Thuật toán Image Intelligence của máy scan Fujifilm Frontier SP-3000",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Fujifilm Frontier SP-3000",
+            "Image Intelligence",
+            "MS01"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "tông màu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q035",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_DIGITAL_ICE",
+      "queryText": "Nguyên lý kênh hồng ngoại Digital ICE xóa bụi xước trên film màu C-41 E-6",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Digital ICE",
+            "tia hồng ngoại",
+            "gelatin"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach Bypass",
+            "Digital ICE"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "bạc kim loại"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q036",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_BW_ICE",
+      "queryText": "Lý do bắt buộc tắt Digital ICE khi scan phim đen trắng B&W trừ Ilford XP2 Super",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "bạc kim loại",
+            "B&W",
+            "Ilford XP2 Super",
+            "Kodachrome"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Tri-X",
+            "HP5"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Digital ICE"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q037",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_CHOOSE_NORITSU",
+      "queryText": "Khi nào chọn Noritsu HS-1800 cho khổ 120, Vision3 500T và phim B&W",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Medium Format 120",
+            "CineStill 800T",
+            "Vision3 500T"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "500T",
+            "CineStill 800T"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khổ 120"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q038",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SCAN_CHOOSE_FRONTIER",
+      "queryText": "Khi nào chọn Frontier SP-3000 cho Fujifilm C200, ColorPlus 200, Ultramax 400",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Fujifilm C200",
+            "ColorPlus 200",
+            "Ultramax 400",
+            "SP-3000"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Portra"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q039",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_PRINTFILE",
+      "queryText": "Phích đựng film Print File chuẩn ISO 18916 PAT làm từ PE PP không chứa axit",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Print File",
+            "ISO 18916",
+            "PAT",
+            "Polyethylene",
+            "Acid-free"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Archival Wash"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Print File"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q040",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_PVC",
+      "queryText": "Tác hại của bao nhựa PVC giải phóng khí HCl và giấy thường chứa Lignin lên âm bản",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "PVC",
+            "Polyvinyl Chloride",
+            "HCl",
+            "Lignin"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "axit",
+            "khí độc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "thuốc nhuộm"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q041",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_RH_TEMP",
+      "queryText": "Ngưỡng nhiệt độ dưới 21°C và độ ẩm 30% đến 50% RH chống nấm mốc cho tủ chống ẩm",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "21°C",
+            "13°C",
+            "18°C",
+            "30%",
+            "50% RH",
+            "35%",
+            "45% RH"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "lưu trữ"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nhiệt độ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q042",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_VINEGAR",
+      "queryText": "Hội chứng giấm hóa Vinegar Syndrome trên đế Cellulose Triacetate và Molecular Sieves",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Vinegar Syndrome",
+            "Cellulose Triacetate",
+            "Axit Acetic",
+            "Molecular Sieves"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Acetic"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "bảo quản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q043",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_COLD",
+      "queryText": "Quy trình trữ lạnh film ở 2-8°C hoặc -18°C và thời gian rã đông 2-4 giờ tránh đọng sương",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "2°C – 8°C",
+            "-18°C",
+            "Silica Gel",
+            "2 đến 4 giờ"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "ISO",
+            "expired"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "film"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q044",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "STOR_GLOVES",
+      "queryText": "Quy tắc đeo găng tay cotton hoặc Nitrile cầm mép perforations khi cắt luồn film",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "cotton",
+            "Nitrile",
+            "perforations",
+            "nấm mốc"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "găng tay Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Stabilizer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q045",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_NITRILE",
+      "queryText": "Yêu cầu găng tay Nitrile dày 4-6 mil chống amin thơm CD-3 CD-4 và Metol thay Latex",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Nitrile",
+            "4–6 mil",
+            "Latex",
+            "CD-3",
+            "CD-4",
+            "Metol"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Metol"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q046",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_MASK",
+      "queryText": "Khẩu trang N95/P2 khi pha bột Kodak D-76, Ilford ID-11, XTOL tránh hít bụi Metol",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "N95",
+            "P2",
+            "50°C",
+            "Metol",
+            "Hydroquinone"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76",
+            "ID-11",
+            "XTOL"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "hòa tan"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q047",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_VENT",
+      "queryText": "Thiết kế quạt hút bẫy sáng đạt 10 đến 15 ACH cho buồng tối tráng film",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "10 đến 15",
+            "ACH",
+            "SO2",
+            "bẫy sáng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "41.1°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q048",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_ACID",
+      "queryText": "Nguyên tắc đổ axit vào nước Add Acid to Water khi pha Stop Bath Axit Sulfuric",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Add Acid to Water",
+            "Axit Acetic 99%",
+            "Axit Sulfuric"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Stop Bath SB-14",
+            "Axit Sulfuric"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Axit Acetic"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q049",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_SPILL",
+      "queryText": "Cấm trộn Fixer Bleach với nước Javel Sodium Hypochlorite và cách trung hòa tràn đổ",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Sodium Hypochlorite",
+            "Javel",
+            "Chlorine",
+            "Sodium Bicarbonate"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer",
+            "Bleach"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q050",
+      "queryGroup": "EXACT_KEYWORD",
+      "domainTopic": "SAFE_SILVER",
+      "queryText": "Thu gom Fixer Blix chứa phức bạc thiosulfate vào can HDPE để điện phân Silver Recovery",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Silver Recovery",
+            "Ag(S2O3)2",
+            "HDPE",
+            "bạc thiosulfate"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Ammonium Thiosulfate"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Rapid Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q051",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Tại sao ảnh âm bản màu sau khi tráng bị tối bết vùng shadow và lệch màu ngả xanh tím?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "ngả xanh",
+            "tím tái",
+            "bết tối"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "thiếu sáng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "nhiệt độ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q052",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Nguyên nhân khiến cuộn film màu nổi hạt thô gắt, tăng lớp mù nền và cháy vùng sáng sau tráng?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "base fog",
+            "mù nền",
+            "cháy gắt"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "quá tráng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "38.2°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q053",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Sự khác nhau về chất lượng màu và tuổi thọ thuốc giữa bộ kit dùng Blix gộp với hai bể tách riêng ở Lab chuyên nghiệp?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer",
+            "Blix",
+            "gia đình"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Ferric EDTA"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q054",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Vì sao nền âm bản màu bị đục và máy scan không khử được bụi tự động khi hóa chất tẩy bạc đã yếu?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "bạc kim loại",
+            "đục",
+            "Digital ICE"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Digital ICE",
+            "hồng ngoại"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Bleach"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q055",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Làm thế nào giữ ổn định nhiệt độ bồn nước khi tự tráng màu tại nhà bằng bình quay tay?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Sous-vide",
+            "PT100",
+            "38.0°C"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "thông gió"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "kiểm soát nhiệt"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q056",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Khi pha một bình thuốc tráng màu dùng đi dùng lại cho nhiều cuộn, cần tăng thời gian thế nào để không bị mỏng ảnh?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "cộng bù",
+            "lặp lại",
+            "suy giảm"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "thời gian"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stock"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q057",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Bước ngâm cuối cùng trước khi phơi film màu có tác dụng gì đối với việc chống mốc và giữ màu lâu phai?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Stabilizer",
+            "nấm khuẩn",
+            "tủ sấy"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "nấm mốc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Photo-Flo"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q058",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_C41-DEVELOPMENT-PROCESS",
+      "queryText": "Nhịp độ lắc bình tráng tay khác với máy quay xoay tròn tự động ở điểm nào để hóa chất thấm đều mặt film?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "lắc đảo",
+            "bọt",
+            "Bromide"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "đảo bình"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q059",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Vì sao chụp đèn đường hay bảng hiệu ban đêm lại xuất hiện vầng hào quang màu đỏ cam rực bao quanh bóng đèn?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "quầng sáng đỏ",
+            "đèn neon",
+            "Halation"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "CineStill 800T"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q060",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Lý do các phòng Lab từ chối nhận cuộn film điện ảnh bỏ thẳng vào máy tráng ảnh phổ thông hàng ngày?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Remjet",
+            "con lăn",
+            "mẻ hóa chất"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Noritsu V30"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Pre-bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q061",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Quy trình rửa trôi hoàn toàn lớp phủ carbon đen phía sau đế film điện ảnh trước khi đưa vào thuốc hiện?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "PB-2",
+            "kiềm",
+            "mút bọt biển"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "găng tay Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q062",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Ưu điểm của công thức thuốc tráng điện ảnh giúp giữ chi tiết cả vùng tối lẫn vùng sáng gắt phục vụ chỉnh màu hậu kỳ?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "dynamic range",
+            "gamma",
+            "scan phẳng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu",
+            "latitude"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "dải tương phản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q063",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Dòng film điện ảnh đã xử lý sẵn lớp đế ở nhà máy có thể gửi tráng quy trình thường mà không gây bẩn máy không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "CineStill 800T",
+            "tẩy bỏ lớp Remjet",
+            "C-41"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41 tiêu chuẩn"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu HS-1800"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q064",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Lớp than đen sau lưng cuộn phim rạp chiếu bóng có vai trò cơ học và quang học gì trong máy quay tốc độ cao?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "tĩnh điện",
+            "bôi trơn",
+            "24 đến 120"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "âm bản"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "film carrier"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q065",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Làm sao chặn đứng phản ứng hiện màu tức thời sau 3 phút để không làm hỏng dung dịch tẩy bạc phía sau?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "SB-14",
+            "nhiễm bẩn hóa chất",
+            "Stop Bath"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Sulfuric"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q066",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "Sự khác biệt cân bằng ánh sáng giữa mã phim điện ảnh quay ban ngày ngoài trời và mã chuyên quay đêm dưới ánh đèn vàng?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Tungsten",
+            "Daylight",
+            "500T",
+            "250D"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "đo sáng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q067",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Pha loãng thuốc hiện đen trắng dùng một lần mang lại độ sắc nét viền và hạt khác gì so với dùng dung dịch đặc nguyên chất?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "hòa tan hạt",
+            "one-shot",
+            "acutance"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Push"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "bảo hộ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q068",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Loại thuốc tráng nào phù hợp cho người thích chất hạt nổi rõ, tương phản dịu và nét căng trên cuộn phim tốc độ thấp?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "hạt sắc đanh",
+            "compensating",
+            "tốc độ chậm"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Rodinal"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "grain"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q069",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Có hệ thuốc tráng hiện đại nào ít độc hại hơn Hydroquinone mà vẫn cho hạt siêu mịn với phim hạt phẳng?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Vitamin C",
+            "hạt mịn",
+            "T-Grain"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "N95",
+            "Metol"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "D-76 Stock"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q070",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Khi nhiệt độ nước máy ở Việt Nam lên tới 24°C vào mùa hè thì điều chỉnh thời gian tráng phim đen trắng thế nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "20°C",
+            "làm mát",
+            "10%"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "bù thời gian"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q071",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Tại sao sau khi định hình một số cuộn phim đen trắng đời mới vẫn còn ám lớp màu hồng tím ở nền đế?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "T-Grain",
+            "4 đến 5 phút",
+            "màu hồng tím"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Fixer",
+            "bạc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Ammonium Thiosulfate"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q072",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Cách rửa sạch hoàn toàn muối thuốc hãm mà không tốn quá nhiều nước vòi và tránh vệt cặn trắng khi phơi khô?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "rửa tiết kiệm nước",
+            "Hypo Clearing",
+            "đọng vệt canxi"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "lưu trữ bảo tàng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Photo-Flo"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q073",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Thuốc hiện dạng siro đậm đặc nào bảo quản được nhiều năm không hỏng và tạo vùng tối sâu khỏe khoắn?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "tuổi thọ lưu trữ",
+            "shadow sâu",
+            "tương phản"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Tri-X 400"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "hóa chất"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q074",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "Tại sao phải dùng dung dịch axit loãng tráng qua ngay sau bước hiện hình trước khi cho vào thuốc định hình?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath",
+            "kiềm",
+            "chặn đứng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Acetic"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Stop Bath SB-14"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q075",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Loại phim nào sau khi tráng xong cho ra hình ảnh dương bản thật mắt ngay trên cuộn phim để soi kính lúp mà không cần đảo màu?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "xem trực tiếp",
+            "bàn soi sáng",
+            "dương bản"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "slide",
+            "Print File"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nền đế cam"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q076",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Vì sao người mới chụp phim dương bản rất dễ bị cháy trắng mất hoàn toàn chi tiết vùng sáng nếu đo sáng lệch nửa khẩu?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "±0.5 stop",
+            "cháy trắng",
+            "blown highlights"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "dải dung sai"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "âm bản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q077",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Bước hiện đen trắng đầu tiên trong quy trình tráng đảo màu ảnh hưởng ra sao đến độ sáng tối cuối cùng của tấm slide?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer",
+            "tối sầm",
+            "mỏng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "8 phút 00 giây",
+            "4 phút 30 giây"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nhiệt độ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q078",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Làm cách nào phòng Lab kích hoạt toàn bộ phần muối bạc còn lại bên trong bồn kín mà không phải rút phim ra chiếu đèn?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "phơi sáng hóa học",
+            "không cần phải tháo film"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "hóa chất"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "bể"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q079",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Những dòng phim slide nào nổi tiếng về độ bão hòa màu sắc rực rỡ và độ sâu màu đen tới D-max 3.8?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Velvia 50",
+            "Ektachrome E100",
+            "Provia 100F"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "scan"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "ISO"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q080",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Làm sao loại bỏ sạch cả hai lớp bạc kim loại sinh ra trong quy trình 6 bước để chỉ còn lại thuốc nhuộm trong suốt?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Pre-Bleach",
+            "bạc kim loại",
+            "trong vắt"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Silver Recovery"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q081",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "Độ kiềm của bể hiện màu thứ hai trong tráng dương bản làm sai lệch trục màu xanh lá và hồng tím như thế nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "pH",
+            "Magenta",
+            "tạo màu"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "lệch màu"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "pH"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q082",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Có thể chụp nửa cuộn đầu ở mức sáng tiêu chuẩn rồi nửa cuộn sau tăng độ nhạy lên cao gấp đôi trên cùng một cuộn được không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "thống nhất một mức EI",
+            "cuộn film"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "400TX"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q083",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Liệu kéo dài thời gian ngâm thuốc tráng có cứu lại được chi tiết ở những vùng tối đen chưa từng nhận đủ ánh sáng lúc bấm máy?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Đo sáng cho vùng tối",
+            "photon"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "vùng tối"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q084",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Chụp phim chân dung màu dư sáng 1 khẩu vào buổi chiều nắng dịu nên báo Lab rút ngắn thời gian hay tráng bình thường?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "chịu dư sáng",
+            "màu pastel",
+            "tráng Normal"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Portra 400",
+            "Noritsu"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q085",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Khi chụp giữa trưa nắng gắt độ tương phản quá cao, kỹ thuật hạ độ nhạy và giảm thời gian tráng mang lại lợi ích gì?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "nắng gắt",
+            "Pull -1",
+            "kìm hãm"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stock"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "±0.5 stop"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q086",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Đẩy độ nhạy phim đen trắng truyền thống lên 2 hoặc 3 khẩu trong phòng tối nên tránh dùng loại thuốc hiện nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "hạt khối",
+            "Tri-X 400",
+            "EI 3200"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "DD-X",
+            "X-Tol"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "hạt bạc"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q087",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Nếu chụp thiếu sáng 1 đến 2 khẩu với phim chân dung chuyên nghiệp thì màu da và độ tương phản bị biến đổi thế nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Portra 800",
+            "tông da",
+            "color crossover"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Color Developer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "tông da"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q088",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "Khi yêu cầu Lab tráng đẩy sáng phim màu C-41 thì các bể tẩy bạc và định hình phía sau có cần tăng thời gian theo không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer",
+            "Stabilizer",
+            "giữ nguyên"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q089",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Chụp máy phim phổ thông đi du lịch và muốn file ảnh xuất ra có màu tươi đậm nổi khối ngay không cần chỉnh sửa thì chọn máy scan nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "màu sắc rực rỡ",
+            "ăn liền",
+            "tông da"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "tông màu"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "pastel"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q090",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Cần tệp ảnh chất lượng cao biên độ kéo sáng tối rộng để về tự chỉnh màu triển lãm thì nên đặt quét bằng dòng máy nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "hậu kỳ Lightroom",
+            "Capture One",
+            "16-bit TIFF"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "scan phẳng"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Portra"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q091",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Tại sao gửi cuộn phim đen trắng đi scan mà ảnh nhận về bị mất chi tiết bệt mờ như tranh vẽ lỗi?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "xóa bệt",
+            "bụi bẩn",
+            "artifact"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "hạt bạc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q092",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Có loại phim đen trắng nào vẫn dùng được chức năng khử bụi tự động bằng tia hồng ngoại khi scan không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "XP2 Super",
+            "thuốc nhuộm",
+            "C-41"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "bạc kim loại"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Digital ICE"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q093",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Với cuộn phim chụp đêm có đèn neon sáng gắt hoặc chụp khổ vuông medium format, dòng máy scan nào giữ chi tiết vùng sáng tốt hơn?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "chênh lệch gắt",
+            "chụp đêm",
+            "800T"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "500T",
+            "800T"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "highlight"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q094",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "Thuật toán giải mã màu của Fuji Frontier tạo ra sự khác biệt gì ở sắc xanh lá cây và vùng tối so với Noritsu?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "xanh ngọc lục bảo",
+            "đặc trưng màu"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "màu"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "tone"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q095",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "So sánh độ sắc cạnh của hạt phim khi scan trên hai dòng máy minilab phổ biến nhất hiện nay tại Việt Nam?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "giữ nguyên kết cấu hạt bạc",
+            "Medium Format"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "grain"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "hạt"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q096",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Chạm tay trần trực tiếp lên mặt bóng của dải phim đã tráng có gây hư hại lâu dài gì về sau không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "dấu vân tay",
+            "bào tử nấm mốc",
+            "nhũ tương"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "găng tay"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Archival Wash"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q097",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Tại sao không nên kẹp cuộn phim âm bản vào bìa hồ sơ văn phòng hay phong bì giấy thường để cất giữ nhiều năm?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "túi nilon",
+            "giấy báo",
+            "phai màu"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "axit"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "lưu trữ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q098",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Chỉnh tủ chống ẩm xuống mức quá thấp dưới 25% có làm hỏng hoặc biến dạng dải phim cũ không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "quá khô",
+            "cong vênh",
+            "lòng máng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "slide"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khay scan"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q099",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Hộp đựng phim lâu năm đột nhiên bốc mùi chua gắt và các dải phim bắt đầu cong phồng rộp thì xử lý khẩn cấp ra sao?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "mùi chua",
+            "giòn gãy",
+            "cách ly"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Acetic"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "bảo quản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q100",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Cách bảo quản những cuộn phim chưa chụp hoặc phim quá đát trong ngăn tủ lạnh và lưu ý khi đem ra lắp máy chụp?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "hết hạn",
+            "expired",
+            "ngưng tụ sương nước"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "ISO"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "bảo quản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q101",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Nhận cuộn âm bản từ Lab về nên cắt thành dải dài bao nhiêu khung hình để luồn vừa vặn vào bìa đựng lưu trữ?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "6 kiểu",
+            "3 đến 4 kiểu",
+            "bảo tàng"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khổ 135",
+            "120"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "rửa lưu trữ"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q102",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Nhiệt độ nóng ẩm mùa hè tại Việt Nam làm phân hủy màu sắc trên cuộn phim đã tráng theo cơ chế nào?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "gác mái",
+            "hướng Tây",
+            "thủy phân"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "thuốc nhuộm"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "dương bản"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q103",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "Khi độ ẩm trong phòng vượt quá 60% nhiều tuần liên tiếp thì bề mặt nhũ tương gelatin trên phim gặp nguy cơ gì?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "rễ tơ",
+            "60% RH",
+            "tủ chống ẩm"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Archival"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nấm khuẩn"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q104",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Có thể dùng găng tay cao su y tế mỏng màu trắng để thay thế khi pha hóa chất tráng phim màu không?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "găng tay y tế Latex",
+            "thẩm thấu",
+            "amin thơm"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q105",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Cảnh báo sức khỏe về hiện tượng dị ứng tích lũy khi tiếp xúc nhiều lần với hoạt chất hiện màu và hiện đen trắng?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "mẫn cảm da",
+            "dị ứng",
+            "tái tiếp xúc"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Metol"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q106",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Thứ tự pha chế đúng giữa axit đậm đặc và nước sạch để tránh phản ứng tỏa nhiệt làm bắn dung dịch gây bỏng?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "nước vào axit",
+            "sôi bắn",
+            "tỏa nhiệt"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "SB-14",
+            "Axit Sulfuric"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q107",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Chuyện gì xảy ra nếu dùng nước tẩy rửa gia dụng đổ chung để lau rửa vết hóa chất tráng phim bị đổ ra sàn?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Javel",
+            "thuốc tẩy quần áo",
+            "khí độc"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q108",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Tại sao tuyệt đối không được đổ thuốc định hình đã tráng xong xuống bồn rửa bát hoặc cống sinh hoạt gia đình?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "cống thoát nước",
+            "vi sinh vật",
+            "bạc thiosulfate"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Rapid Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q109",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Phòng tối tự tráng tại nhà cần thiết kế hệ thống thông gió như thế nào để vừa tối tuyệt đối vừa không ngạt hơi hóa chất?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "bẫy sáng",
+            "nhức đầu",
+            "hen suyễn"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "41.1°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q110",
+      "queryGroup": "SEMANTIC_ABSTRACT",
+      "domainTopic": "SEMANTIC_ABSTRACT_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "Cách lựa chọn dung dịch tráng cuối ít độc hại đường hô hấp cho các cuộn phim màu sản xuất đời mới?",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Formalin",
+            "đường hô hấp",
+            "sau năm 2000"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Stabilizer",
+            "Final Rinse"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Final Rinse"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q111",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_C41-DEVELOPMENT-PROCESS",
+      "queryText": "nhiet do thuoc trang mau c41 chuan bao nhieu do trong bao lau",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C",
+            "Developer"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "38.0°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q112",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_C41-DEVELOPMENT-PROCESS",
+      "queryText": "cach lac dao binh paterson khi trang c41 o nha de khong bi loang",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Jobo",
+            "Paterson",
+            "lac dao"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "lac dao"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "binh"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q113",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_C41-DEVELOPMENT-PROCESS",
+      "queryText": "nen dung blix gop hay tach rieng bleach va fixer khi trang c41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer",
+            "Blix"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Bleach"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q114",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_C41-DEVELOPMENT-PROCESS",
+      "queryText": "nhiet do developer c41 cao qua 38 do thi anh bi sao",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "38.1°C",
+            "qua trang",
+            "base fog"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Push"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "38.2°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q115",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_C41-DEVELOPMENT-PROCESS",
+      "queryText": "tu say phim mau c41 de nhiet do bao nhieu de khong hong nhũ tuong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "45°C",
+            "Stabilizer",
+            "Final Rinse"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "nam moc"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Stabilizer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q116",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "tai sao cam bo film vision3 con remjet vao may trang c41",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Remjet",
+            "Noritsu V30",
+            "con lan"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "PB-2"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q117",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "cinestill 800t co trang bang thuoc c41 thuong o lab duoc khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "CineStill 800T",
+            "Halation",
+            "C-41"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q118",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "cach pha thuoc pb2 tay lop than den remjet truoc khi trang ecn2",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "PB-2",
+            "Borax",
+            "Remjet"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "NaOH",
+            "PB-2"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nuoc rua"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q119",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "nhiet do va thoi gian ngam thuoc sd49 quy trinh ecn2 la bao nhieu",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "SD-49",
+            "41.1°C",
+            "3 phut"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "CD-3"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q120",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_ECN2-MOTION-PICTURE-FILM",
+      "queryText": "vi sao chup phim cinestill 800t ban dem bi vien do quanh den duong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Halation",
+            "nguon sang diem",
+            "do"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "CineStill 800T"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q121",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "pha thuoc trang d76 ty le 1+1 khac gi dung nguyen chat stock",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76",
+            "1+1",
+            "acutance"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "D-76"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "D-76"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q122",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "thoi gian trang phim kodak trix 400 bang d76 va hc110 o 20 do",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Tri-X 400",
+            "HC-110",
+            "Rodinal"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Tri-X 400"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Tri-X"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q123",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "nuoc may nong 24 do thi giam bao nhieu phan tram thoi gian trang den trang",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "20°C",
+            "24°C",
+            "bu nhiet do"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nhiet do"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "thoi gian"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q124",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "phim kodak tmax 400 va ilford delta can ngam fixer bao lau de het am tim",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "T-Grain",
+            "4 den 5 phut",
+            "Rapid Fixer"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q125",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_BLACK-AND-WHITE-CHEMISTRY",
+      "queryText": "thuoc rodinal pha loang 1:50 dung cho dong phim den trang nao dep nhat",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Rodinal",
+            "1:50",
+            "stand development"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Rodinal"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "grain"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q126",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "buoc first developer trong quy trinh trang slide e6 giu nhiet do may do",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "38.0°C",
+            "First Developer",
+            "6 phut"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "E-6"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q127",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "be dao nguoc reversal bath trong e6 co can rut phim ra chieu den khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Reversal Bath",
+            "Stannous Chloride"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "hoa chat"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "be"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q128",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "phim duong ban velvia 50 va ektachrome e100 chiu sai sang duoc may stop",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "Velvia 50",
+            "±0.5 stop",
+            "chay sang"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "do sang"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q129",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "trang phim slide bi toi sam do nhiet do be nao bi thap",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer",
+            "nhiet do qua thap",
+            "toi sam"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "underexposed"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.5°C"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q130",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_E6-COLOR-REVERSAL-SLIDE",
+      "queryText": "quy trinh e6 6 be gom nhung buoc hoa chat nao theo thu tu",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "6 bể",
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Bleach",
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "PPE"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q131",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "chup portra 400 o ei 800 push +1 stop thi lab cong them may giay",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Push +1",
+            "Push +2",
+            "C-41"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "3 phut 15 giay"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Push"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q132",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "chup du sang +1 stop o ei 200 co can bao lab pull thuoc khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "Pull -1",
+            "EI 200",
+            "2 phut 45 giay"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "pastel"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q133",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "he so nhan thoi gian khi push phim den trang +1 va +2 stop la bao nhieu",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "1.4x",
+            "1.85x",
+            "B&W"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Tri-X",
+            "HP5"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "8 phut"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q134",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "push phim slide e6 +1 va +2 stop thi tang thoi gian first developer len may phut",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "E-6",
+            "8 phut 00 giay",
+            "10 phut 30 giay"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "First Developer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q135",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_PUSH-PULL-EXPOSURE-GUIDE",
+      "queryText": "co chup xen ke iso 400 voi push 1600 tren cung 1 cuon phim duoc khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "thong nhat",
+            "cung mot cuon"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Developer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q136",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "so sanh mau scan may noritsu hs1800 voi fuji frontier sp3000 khac gi nhau",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Noritsu HS-1800",
+            "Frontier SP-3000"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Portra"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "Vision3"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q137",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "vi sao phai tat digital ice khi scan phim den trang bw tru xp2 super",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Digital ICE",
+            "B&W",
+            "bac kim loai"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "bac"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Digital ICE"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q138",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "scan file tiff 16 bit o may noritsu giup gi khi hau ky lightroom",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "16-bit TIFF",
+            "Lightroom",
+            "6774"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "scan phang"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "latitude"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q139",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "chup fujifilm c200 va kodak colorplus nen chon scan frontier hay noritsu",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Fujifilm C200",
+            "ColorPlus",
+            "Frontier SP-3000"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "C-41"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "tone"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q140",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_FILM-SCANNER-NORITSU-VS-FRONTIER",
+      "queryText": "kenh hong ngoai digital ice hoat dong ra sao de xoa bui tren phim mau",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "Digital ICE",
+            "tia hong ngoai",
+            "bui xuoc"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "thuoc nhuom"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "B&W"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q141",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "dung tui nilon pvc dung phim am ban lau ngay bi hong nhu the nao",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Print File",
+            "PVC",
+            "HCl"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "axit"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "luu tru"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q142",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "mui chua nhu giam an trong hop dung phim cu la benh gi va xu ly sao",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Vinegar Syndrome",
+            "Cellulose Triacetate",
+            "mui chua"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Axit Acetic"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "bao quan"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q143",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "chinh nhiet do va do am tu chong am bao nhieu phan tram de luu phim khong moc",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "21°C",
+            "30%",
+            "50% RH",
+            "tu chong am"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "bao quan"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "nam"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q144",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "lay phim tu tu lanh ra de ngoai phong may tieng truoc khi lap may chup",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "tu lanh",
+            "2 den 4 gio",
+            "ngung tu suong"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "push-pull-exposure-guide",
+          "sectionKeywords": [
+            "expired"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "e6-color-reversal-slide",
+          "sectionKeywords": [
+            "slide"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q145",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_NEGATIVE-STORAGE-AND-PRESERVATION",
+      "queryText": "mua bao dung phim print file chuan iso 18916 can chu y chat lieu gi",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Print File",
+            "ISO 18916",
+            "gang tay cotton"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Archival"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q146",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "deo gang tay y te latex pha thuoc trang phim c41 duoc khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Nitrile",
+            "Latex",
+            "4-6 mil"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "Nitrile"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "CD-4"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q147",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "do nham nuoc tay javel vao thuoc fixer co sinh khi doc khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Javel",
+            "Chlorine",
+            "Sodium Bicarbonate"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer",
+            "Bleach"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q148",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "thuoc fixer trang xong co duoc do xuong cong thoat nuoc nha khong",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "cong thoat nuoc",
+            "Silver Recovery",
+            "HDPE"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "Fixer"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Rapid Fixer"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q149",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "pha dung dich stop bath thi do axit vao nuoc hay do nuoc vao axit",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "Add Acid to Water",
+            "Axit Acetic",
+            "Axit Sulfuric"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "ecn2-motion-picture-film",
+          "sectionKeywords": [
+            "SB-14"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "Stop Bath"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "film-scanner-noritsu-vs-frontier",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    },
+    {
+      "queryId": "RET_Q150",
+      "queryGroup": "UNACCENTED_OR_TYPO",
+      "domainTopic": "UNACCENTED_OR_TYPO_DARKROOM-CHEMICAL-SAFETY",
+      "queryText": "buong toi o nha can lap quat hut thong gio bao nhieu ach va deo khau trang gi",
+      "relevanceJudgments": [
+        {
+          "articleSlug": "darkroom-chemical-safety",
+          "sectionKeywords": [
+            "10 den 15 ACH",
+            "quat hut",
+            "N95"
+          ],
+          "relevance": 3
+        },
+        {
+          "articleSlug": "c41-development-process",
+          "sectionKeywords": [
+            "37.8°C"
+          ],
+          "relevance": 2
+        },
+        {
+          "articleSlug": "black-and-white-chemistry",
+          "sectionKeywords": [
+            "D-76"
+          ],
+          "relevance": 1
+        },
+        {
+          "articleSlug": "negative-storage-and-preservation",
+          "sectionKeywords": [
+            "khong-lien-quan"
+          ],
+          "relevance": 0
+        }
+      ]
+    }
+  ]
+}

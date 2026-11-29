@@ -610,12 +610,8 @@ public class FilmStockAdvisor {
     }
 
     private String resolveChatModelName(ModelProvider provider) {
-        if (provider == ModelProvider.OPENAI) {
-            String m = aiProperties.getOpenai().getChatModel();
-            return StringUtils.hasText(m) ? m : "gpt-4o-mini";
-        }
-        String m = aiProperties.getGemini().getChatModel();
-        return StringUtils.hasText(m) ? m : "gemini-2.5-flash";
+        String m = aiProperties.getOllama().getChatModel();
+        return StringUtils.hasText(m) ? m : "gemma3:4b";
     }
 
     private static double round2(double val) {
