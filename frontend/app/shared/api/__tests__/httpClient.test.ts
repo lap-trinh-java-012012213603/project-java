@@ -11,11 +11,9 @@ const UUID_V7_REGEX =
 
 const mockUser: AuthUser = {
   id: "0192e8f0-3b4a-7c11-8a22-3f4e5a6b7c8e",
-  email: "ktv@analoghub.vn",
-  fullName: "Trần Kỹ Thuật",
-  roles: ["LAB_STAFF"],
-  labIds: ["lab-01"],
-  activeLabId: "lab-01",
+  email: "minh.anh@analoghub.vn",
+  fullName: "Minh Anh",
+  roles: ["CUSTOMER"],
 };
 
 function createAxios401Error(
@@ -84,7 +82,7 @@ describe("FE-C02 httpClient, UUIDv7 Idempotency-Key & Single-Flight Refresh Mute
       };
     };
 
-    await httpClient.get("/api/v1/labs");
+    await httpClient.get("/api/v1/archive/rolls");
     await httpClient.post("/api/v1/bookings/orders", { labId: "lab-01" });
     await httpClient.post(
       "/api/v1/payments/checkout-url",
@@ -94,14 +92,16 @@ describe("FE-C02 httpClient, UUIDv7 Idempotency-Key & Single-Flight Refresh Mute
 
     expect(capturedConfigs).toHaveLength(3);
 
-    // 1. GET: có Bearer token, không sinh Idempotency-Key
+    // 1. GET /archive/*: có Bearer token & X-User-Id, không sinh Idempotency-Key
     const getHeaders = AxiosHeaders.from(capturedConfigs[0].headers);
     expect(getHeaders.get("Authorization")).toBe("Bearer valid-jwt-token");
+    expect(getHeaders.get("X-User-Id")).toBe(mockUser.id);
     expect(getHeaders.get("Idempotency-Key")).toBeUndefined();
 
-    // 2. POST: tự động gắn Bearer token + Idempotency-Key chuẩn UUIDv7
+    // 2. POST ngoài /archive: tự động gắn Bearer token + Idempotency-Key chuẩn UUIDv7, không đính X-User-Id tránh lỗi CORS
     const postHeaders = AxiosHeaders.from(capturedConfigs[1].headers);
     expect(postHeaders.get("Authorization")).toBe("Bearer valid-jwt-token");
+    expect(postHeaders.get("X-User-Id")).toBeUndefined();
     const generatedKey = String(postHeaders.get("Idempotency-Key"));
     expect(generatedKey).toMatch(UUID_V7_REGEX);
 
@@ -172,11 +172,11 @@ describe("FE-C02 httpClient, UUIDv7 Idempotency-Key & Single-Flight Refresh Mute
     });
 
     const endpoints = [
-      () => httpClient.get<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/my-labs/lab-01/kanban"),
+      () => httpClient.get<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/users/me"),
       () => httpClient.get<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/archive/rolls"),
       () => httpClient.post<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/bookings/orders", { items: [] }),
-      () => httpClient.get<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/messaging/conversations"),
-      () => httpClient.patch<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/marketplace/orders/ord-9", {}),
+      () => httpClient.get<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/conversations"),
+      () => httpClient.patch<ApiResponse<{ url: string; authUsed: string }>>("/api/v1/marketplace/offers/off-9", {}),
     ];
 
     const responses = await Promise.all(endpoints.map((fn) => fn()));
@@ -221,8 +221,8 @@ describe("FE-C02 httpClient, UUIDv7 Idempotency-Key & Single-Flight Refresh Mute
 
     const results = await Promise.allSettled([
       httpClient.get("/api/v1/archive/rolls"),
-      httpClient.get("/api/v1/my-labs/lab-01/kanban"),
-      httpClient.get("/api/v1/messaging/conversations"),
+      httpClient.get("/api/v1/users/me"),
+      httpClient.get("/api/v1/conversations"),
     ]);
 
     expect(refreshSpy).toHaveBeenCalledTimes(1);

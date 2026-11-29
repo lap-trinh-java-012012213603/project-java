@@ -4,6 +4,7 @@ import com.analoghub.platform.common.exception.AuthException;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.exception.GlobalExceptionHandler;
+import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.controller.AuthController;
 import com.analoghub.platform.iam.domain.RefreshToken;
 import com.analoghub.platform.iam.domain.Role;
@@ -103,6 +104,9 @@ class AuthAndRefreshTokenFamilyIntegrationTest {
     @Mock
     private GoogleIdTokenVerifier googleIdTokenVerifier;
 
+    @Mock
+    private StorageService storageService;
+
     private final Map<UUID, User> userStore = new ConcurrentHashMap<>();
     private final Map<RoleCode, Role> roleStore = new ConcurrentHashMap<>();
     private final List<UserRole> userRoleStore = new ArrayList<>();
@@ -159,7 +163,8 @@ class AuthAndRefreshTokenFamilyIntegrationTest {
                 passwordEncoder,
                 stringRedisTemplate,
                 googleIdTokenVerifier,
-                eventPublisher
+                eventPublisher,
+                storageService
         );
         authController = new AuthController(authService);
         mockMvc = MockMvcBuilders.standaloneSetup(authController)

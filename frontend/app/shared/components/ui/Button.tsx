@@ -3,7 +3,7 @@ import { Loader2 } from "lucide-react";
 import { cn } from "../../utils/cn";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  variant?: "primary" | "secondary" | "safelight" | "outline" | "ghost" | "link";
+  variant?: "primary" | "secondary" | "danger" | "outline" | "ghost" | "link";
   size?: "sm" | "md" | "lg" | "icon";
   isLoading?: boolean;
   leftIcon?: React.ReactNode;
@@ -26,19 +26,19 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     ref
   ) => {
     const baseStyles =
-      "inline-flex items-center justify-center font-medium transition-all duration-150 rounded-[var(--radius-film)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-kodak-amber focus-visible:ring-offset-2 focus-visible:ring-offset-darkroom-950 disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none active:scale-[0.98] select-none";
+      "inline-flex items-center justify-center font-medium transition-all duration-150 rounded-[var(--radius-control)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta focus-visible:ring-offset-2 focus-visible:ring-offset-canvas disabled:opacity-50 disabled:cursor-not-allowed disabled:pointer-events-none active:scale-[0.98] select-none cursor-pointer";
 
     const variants = {
       primary:
-        "bg-kodak-amber text-darkroom-950 font-semibold hover:bg-kodak-gold shadow-[var(--shadow-amber-glow)]",
+        "bg-terracotta-cta text-white hover:bg-terracotta-hover shadow-[var(--shadow-editorial-sm)]",
       secondary:
-        "bg-darkroom-800 text-gray-100 hover:bg-darkroom-700 border border-darkroom-600",
-      safelight:
-        "bg-safelight-red text-white hover:bg-safelight-deep shadow-[var(--shadow-red-glow)]",
+        "bg-pill text-ink hover:bg-border border border-border",
+      danger:
+        "bg-brick-text text-white hover:opacity-95 shadow-[var(--shadow-editorial-sm)]",
       outline:
-        "border border-darkroom-600 text-gray-200 hover:border-kodak-amber hover:text-kodak-amber bg-transparent",
-      ghost: "text-gray-300 hover:bg-darkroom-800 hover:text-white",
-      link: "text-kodak-amber underline-offset-4 hover:underline p-0 h-auto",
+        "border border-border-strong bg-canvas text-ink hover:border-terracotta hover:text-terracotta-cta",
+      ghost: "text-ink-secondary hover:bg-pill hover:text-ink",
+      link: "text-terracotta-cta underline-offset-4 hover:underline p-0 h-auto",
     };
 
     const sizes = {
@@ -59,11 +59,19 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         {isLoading ? (
           <Loader2 className="w-4 h-4 animate-spin text-current shrink-0" />
         ) : (
-          leftIcon && <span className="inline-flex shrink-0">{leftIcon}</span>
+          leftIcon && (
+            <span className="inline-flex items-center justify-center shrink-0">
+              {leftIcon}
+            </span>
+          )
         )}
-        {children !== undefined && children !== null && <span>{children}</span>}
+        {children !== undefined && children !== null && (
+          <span className="inline-flex items-center gap-2 leading-none">{children}</span>
+        )}
         {!isLoading && rightIcon && (
-          <span className="inline-flex shrink-0">{rightIcon}</span>
+          <span className="inline-flex items-center justify-center shrink-0">
+            {rightIcon}
+          </span>
         )}
       </button>
     );

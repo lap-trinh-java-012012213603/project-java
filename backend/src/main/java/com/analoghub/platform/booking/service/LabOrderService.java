@@ -177,6 +177,14 @@ public class LabOrderService {
     }
 
     @Transactional(readOnly = true)
+    public List<LabOrderResponse> getOrdersByCustomer(UUID customerId) {
+        List<LabOrder> orders = labOrderRepository.findByCustomerIdOrderByCreatedAtDesc(customerId);
+        return orders.stream()
+                .map(order -> mapToResponse(order, labOrderItemRepository.findByOrderId(order.getId())))
+                .toList();
+    }
+
+    @Transactional(readOnly = true)
     public LabOrderResponse getOrderById(UUID orderId) {
         LabOrder order = labOrderRepository.findById(orderId)
                 .orElseThrow(() -> ResourceNotFoundException.order(orderId));

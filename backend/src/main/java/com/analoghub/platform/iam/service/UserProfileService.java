@@ -2,6 +2,7 @@ package com.analoghub.platform.iam.service;
 
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
+import com.analoghub.platform.common.storage.StorageCategory;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.domain.User;
 import com.analoghub.platform.iam.dto.RoleCode;
@@ -16,8 +17,10 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.multipart.MultipartFile;
 import tools.jackson.databind.ObjectMapper;
 
+import java.io.IOException;
 import java.time.Duration;
 import java.util.LinkedHashSet;
 import java.util.List;
@@ -102,6 +105,100 @@ public class UserProfileService {
             user.setStylePreferences(request.stylePreferences().toMap());
         }
 
+        user = userRepository.saveAndFlush(user);
+        evictUserProfileCache(currentUserId);
+
+        Set<RoleCode> roles = resolveUserRoles(currentUserId);
+        return toUserProfileDto(user, roles);
+    }
+
+    public record PresignedAvatarUpload(
+            String objectKey,
+            String uploadPutUrl,
+            String publicPreviewUrl,
+            long expiresInSeconds
+    ) {}
+
+    @Transactional
+    public UserProfileDto uploadMyAvatar(MultipartFile file) {
+        if (file == null || file.isEmpty()) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Vui lòng chọn tệp ảnh đại diện hợp lệ.");
+        }
+        UUID currentUserId = SecurityContextUtils.getRequiredCurrentUserId();
+        User user = userRepository.findByIdForUpdate(currentUserId)
+                .or(() -> userRepository.findByIdAndDeletedAtIsNull(currentUserId))
+                .orElseThrow(() -> new BusinessException(
+                        ErrorCode.USER_NOT_FOUND,
+                        "Không tìm thấy hồ sơ người dùng hoặc tài khoản đã bị vô hiệu hóa."
+                ));
+
+        byte[] bytes;
+        try {
+            bytes = file.getBytes();
+        } catch (IOException ex) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Không thể đọc dữ liệu ảnh đại diện tải lên.");
+        }
+
+        String contentType = (file.getContentType() != null && !file.getContentType().isBlank())
+                ? file.getContentType().trim()
+                : "image/jpeg";
+        String originalFileName = (file.getOriginalFilename() != null && !file.getOriginalFilename().isBlank())
+                ? file.getOriginalFilename().trim()
+                : "avatar.jpg";
+
+        String objectKey = storageService.uploadPublicBytes(
+                StorageCategory.AVATAR,
+                currentUserId,
+                originalFileName,
+                contentType,
+                bytes
+        );
+
+        user.setAvatarKey(objectKey);
+        user = userRepository.saveAndFlush(user);
+        evictUserProfileCache(currentUserId);
+
+        Set<RoleCode> roles = resolveUserRoles(currentUserId);
+        return toUserProfileDto(user, roles);
+    }
+
+    public PresignedAvatarUpload presignMyAvatar(String fileName, String contentType, long fileSizeBytes) {
+        UUID currentUserId = SecurityContextUtils.getRequiredCurrentUserId();
+        StorageService.PresignedUploadResult result = storageService.generatePublicUploadUrl(
+                StorageCategory.AVATAR,
+                currentUserId,
+                fileName,
+                contentType,
+                fileSizeBytes
+        );
+        return new PresignedAvatarUpload(
+                result.objectKey(),
+                result.uploadPutUrl(),
+                storageService.resolveReadUrl(result.objectKey()),
+                result.expiresInSeconds()
+        );
+    }
+
+    @Transactional
+    public UserProfileDto updateMyAvatarKey(String rawAvatarKey) {
+        UUID currentUserId = SecurityContextUtils.getRequiredCurrentUserId();
+        String normalizedKey = rawAvatarKey != null ? rawAvatarKey.trim() : "";
+        String expectedPrefix = "public/avatars/" + currentUserId + "/";
+        if (!normalizedKey.startsWith(expectedPrefix) || !storageService.exists(normalizedKey)) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Ảnh đại diện chưa được tải lên hợp lệ hoặc không thuộc quyền sở hữu của bạn."
+            );
+        }
+
+        User user = userRepository.findByIdForUpdate(currentUserId)
+                .or(() -> userRepository.findByIdAndDeletedAtIsNull(currentUserId))
+                .orElseThrow(() -> new BusinessException(
+                        ErrorCode.USER_NOT_FOUND,
+                        "Không tìm thấy hồ sơ người dùng hoặc tài khoản đã bị vô hiệu hóa."
+                ));
+
+        user.setAvatarKey(normalizedKey);
         user = userRepository.saveAndFlush(user);
         evictUserProfileCache(currentUserId);
 

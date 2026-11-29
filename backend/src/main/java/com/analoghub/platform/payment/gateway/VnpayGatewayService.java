@@ -76,7 +76,7 @@ public class VnpayGatewayService {
         vnpParams.put("vnp_OrderType", VNP_ORDER_TYPE);
         vnpParams.put("vnp_Locale", (locale != null && !locale.isBlank()) ? locale.trim() : "vn");
         vnpParams.put("vnp_ReturnUrl", returnUrl);
-        vnpParams.put("vnp_IpAddr", (clientIp != null && !clientIp.isBlank()) ? clientIp.trim() : "127.0.0.1");
+        vnpParams.put("vnp_IpAddr", normalizeClientIp(clientIp));
         vnpParams.put("vnp_CreateDate", VNP_DATE_FORMATTER.format(createdAt));
         vnpParams.put("vnp_ExpireDate", VNP_DATE_FORMATTER.format(expiresAt));
 
@@ -201,6 +201,21 @@ public class VnpayGatewayService {
                     .orElse(vnpayProperties.getReturnUrl());
         }
         return vnpayProperties.getReturnUrl();
+    }
+
+    private String normalizeClientIp(String clientIp) {
+        if (clientIp == null || clientIp.isBlank()) {
+            return "127.0.0.1";
+        }
+        String ip = clientIp.trim();
+        if (ip.length() >= 7 && ip.substring(0, 7).equalsIgnoreCase("::ffff:")) {
+            String mapped = ip.substring(7).trim();
+            return mapped.isBlank() ? "127.0.0.1" : mapped;
+        }
+        if ("0:0:0:0:0:0:0:1".equals(ip) || "::1".equals(ip) || ip.contains(":")) {
+            return "127.0.0.1";
+        }
+        return ip;
     }
 
     private TreeMap<String, String> filterAndSortVnpParams(Map<String, String> params) {
