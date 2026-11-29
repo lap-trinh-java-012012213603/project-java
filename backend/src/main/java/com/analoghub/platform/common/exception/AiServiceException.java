@@ -21,8 +21,7 @@ public class AiServiceException extends BusinessException {
         );
     }
 
-    // Đã đổi từ openAiProviderError -> geminiProviderError
-    public static AiServiceException geminiProviderError(Throwable cause) {
+    public static AiServiceException ollamaProviderError(Throwable cause) {
         return new AiServiceException(
                 ErrorCode.AI_PROVIDER_ERROR,
                 ErrorCode.AI_PROVIDER_ERROR.getMessage(),

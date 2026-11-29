@@ -83,9 +83,16 @@ export interface ConsumerHybridCitation {
   }>;
 }
 
+export interface ConsumerRagAnswerMeta {
+  abstained: boolean;
+  safetyWarningAttached: boolean;
+  safetyNoticeVi?: string;
+}
+
 export interface ConsumerHybridSearchResult {
   answerSummaryVi: string;
   citations: ConsumerHybridCitation;
+  ragMeta?: ConsumerRagAnswerMeta;
 }
 
 export interface AiChatTurn {
@@ -101,10 +108,12 @@ export interface AiChatTurn {
     thumbUrl?: string | null;
   };
   hybridCitations?: ConsumerHybridCitation;
+  ragMeta?: ConsumerRagAnswerMeta;
 }
 
 export interface AiSessionThread {
   id: string;
+  backendSessionId?: string;
   title: string;
   mode: AiAssistantMode;
   updatedAt: string;

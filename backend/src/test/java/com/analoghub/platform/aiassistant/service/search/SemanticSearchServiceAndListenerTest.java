@@ -2,9 +2,7 @@ package com.analoghub.platform.aiassistant.service.search;
 
 import com.analoghub.platform.aiassistant.client.AiModelRouter;
 import com.analoghub.platform.aiassistant.client.EmbeddingClient;
-import com.analoghub.platform.aiassistant.client.GeminiModelAdapter;
-import com.analoghub.platform.aiassistant.client.ModelProvider;
-import com.analoghub.platform.aiassistant.client.OpenAiModelAdapter;
+import com.analoghub.platform.aiassistant.client.OllamaModelAdapter;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.KnowledgeChunk;
 import com.analoghub.platform.aiassistant.domain.LabEmbedding;
@@ -38,10 +36,8 @@ import com.analoghub.platform.search.dto.ListingSearchHitDto;
 import com.analoghub.platform.search.dto.ListingSearchResponse;
 import com.analoghub.platform.search.facade.SearchFacade;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.google.genai.Client;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import org.springframework.beans.factory.ObjectProvider;
 
 import java.lang.reflect.Proxy;
 import java.math.BigDecimal;
@@ -75,36 +71,11 @@ class SemanticSearchServiceAndListenerTest {
         simulateEsFailure.set(false);
 
         AiProperties aiProperties = new AiProperties();
-        aiProperties.setActiveProvider(ModelProvider.GEMINI);
-        aiProperties.setEmbeddingProvider(ModelProvider.GEMINI);
-        aiProperties.getGemini().setApiKey("test");
-        aiProperties.getOpenai().setApiKey("test");
+        aiProperties.getOllama().setEnabled(false);
 
         ObjectMapper objectMapper = new ObjectMapper();
-        ObjectProvider<Client> nullGeminiClientProvider = new ObjectProvider<>() {
-            @Override
-            public Client getObject(Object... args) {
-                return null;
-            }
 
-            @Override
-            public Client getIfAvailable() {
-                return null;
-            }
-
-            @Override
-            public Client getIfUnique() {
-                return null;
-            }
-
-            @Override
-            public Client getObject() {
-                return null;
-            }
-        };
-
-        GeminiModelAdapter geminiAdapter = new GeminiModelAdapter(nullGeminiClientProvider, aiProperties, objectMapper);
-        OpenAiModelAdapter openAiAdapter = new OpenAiModelAdapter(aiProperties, objectMapper);
+        OllamaModelAdapter ollamaAdapter = new OllamaModelAdapter(aiProperties, objectMapper);
 
         AiUsageLogRepository usageLogRepository = createUsageLogRepositoryStub();
         AiCostEstimator costEstimator = new AiCostEstimator();
@@ -113,9 +84,9 @@ class SemanticSearchServiceAndListenerTest {
         AiModelRouter aiModelRouter = new AiModelRouter(
                 aiProperties,
                 usageLogger,
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter),
-                List.of(geminiAdapter, openAiAdapter)
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter),
+                List.of(ollamaAdapter)
         );
 
         MarkdownHeadingChunker chunker = new MarkdownHeadingChunker();

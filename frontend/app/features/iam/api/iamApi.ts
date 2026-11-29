@@ -104,12 +104,7 @@ export const iamApi = {
     formData.append("file", file, file.name || "avatar.jpg");
     const { data } = await httpClient.post<ApiResponse<UserProfileDto>>(
       "/api/v1/users/me/avatar",
-      formData,
-      {
-        headers: {
-          "Content-Type": "multipart/form-data",
-        },
-      }
+      formData
     );
     return unwrapApiData(data);
   },

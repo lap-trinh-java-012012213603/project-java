@@ -1,5 +1,5 @@
 # ===================================================================
-# 1. ENVIRONMENT & SECRETS (QUAN TRỌNG NHẤT - CHẶN LỘ GEMINI API KEY)
+# 1. ENVIRONMENT & SECRETS (QUAN TRỌNG NHẤT - BẢO MẬT BIẾN MÔI TRƯỜNG)
 # ===================================================================
 .env
 .env.*
@@ -34,6 +34,7 @@ minio_data/
 postgres_data/
 es_data/
 redis_data/
+ollama_data/
 
 # ===================================================================
 # 4. IDEs & EDITORS (IntelliJ, VSCode, Eclipse, NetBeans)

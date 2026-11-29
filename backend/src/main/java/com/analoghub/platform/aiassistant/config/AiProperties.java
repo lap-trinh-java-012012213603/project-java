@@ -14,53 +14,33 @@ public class AiProperties {
 
     public static final int STANDARD_EMBEDDING_DIMENSIONS = 768;
 
-    private ModelProvider defaultProvider = ModelProvider.GEMINI;
-    private ModelProvider activeProvider;
-    private ModelProvider embeddingProvider = ModelProvider.GEMINI;
-    private boolean fallbackEnabled = true;
-
-    private GeminiProperties gemini = new GeminiProperties();
-    private OpenAiProperties openai = new OpenAiProperties();
+    private OllamaProperties ollama = new OllamaProperties();
     private RateLimitProperties rateLimit = new RateLimitProperties();
     private BulkheadProperties bulkhead = new BulkheadProperties();
 
     public ModelProvider resolvePrimaryProvider() {
-        if (activeProvider != null) {
-            return activeProvider;
-        }
-        return defaultProvider != null ? defaultProvider : ModelProvider.GEMINI;
+        return ModelProvider.OLLAMA;
     }
 
     public ModelProvider resolveEmbeddingProvider() {
-        return embeddingProvider != null ? embeddingProvider : ModelProvider.GEMINI;
+        return ModelProvider.OLLAMA;
     }
 
     @Getter
     @Setter
-    public static class GeminiProperties {
-        private String apiKey;
-        private String chatModel = "gemini-2.5-flash";
-        private String proModel = "gemini-2.5-pro";
-        private String visionModel = "gemini-2.5-flash";
-        private String embeddingModel = "text-embedding-004";
+    public static class OllamaProperties {
+        private boolean enabled = true;
+        private String baseUrl = "http://localhost:11434";
+        private String chatModel = "gemma3:4b";
+        private String proModel = "gemma3:4b";
+        private String visionModel = "gemma3:4b";
+        private String embeddingModel = "nomic-embed-text";
         private int embeddingDimensions = STANDARD_EMBEDDING_DIMENSIONS;
         private double temperature = 0.2;
         private int maxOutputTokens = 2048;
-    }
-
-    @Getter
-    @Setter
-    public static class OpenAiProperties {
-        private String apiKey;
-        private String baseUrl = "https://api.openai.com/v1";
-        private String chatModel = "gpt-4o-mini";
-        private String proModel = "gpt-4o";
-        private String visionModel = "gpt-4o-mini";
-        private String embeddingModel = "text-embedding-3-small";
-        private int embeddingDimensions = STANDARD_EMBEDDING_DIMENSIONS;
-        private double temperature = 0.15;
-        private int maxOutputTokens = 1024;
-        private int timeoutSeconds = 30;
+        private String keepAlive = "30m";
+        private int connectTimeoutSeconds = 5;
+        private int readTimeoutSeconds = 120;
     }
 
     @Getter
@@ -79,4 +59,3 @@ public class AiProperties {
         private int maxConcurrentEmbeddings = 20;
     }
 }
-

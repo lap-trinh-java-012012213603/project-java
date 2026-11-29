@@ -3,7 +3,6 @@ package com.analoghub.platform.aiassistant.service.search;
 import com.analoghub.platform.aiassistant.client.AiModelRouter;
 import com.analoghub.platform.aiassistant.client.EmbeddingClient;
 import com.analoghub.platform.aiassistant.client.EmbeddingTaskType;
-import com.analoghub.platform.aiassistant.client.ModelProvider;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.LabEmbedding;
 import com.analoghub.platform.aiassistant.domain.ListingEmbedding;
@@ -69,7 +68,7 @@ public class SemanticSearchService {
     public static final int DEFAULT_LIMIT = 10;
     public static final int MAX_LIMIT = 30;
     public static final int CANDIDATE_POOL_SIZE = 50;
-    public static final long BRANCH_TIMEOUT_MS = 800L;
+    public static final long BRANCH_TIMEOUT_MS = 5000L;
 
     @Builder
     public record HybridSearchQuery(
@@ -990,13 +989,8 @@ public class SemanticSearchService {
     }
 
     private String resolveEmbeddingModelName() {
-        ModelProvider provider = aiProperties.resolveEmbeddingProvider();
-        if (provider == ModelProvider.OPENAI) {
-            String m = aiProperties.getOpenai().getEmbeddingModel();
-            return StringUtils.hasText(m) ? m : "text-embedding-3-small";
-        }
-        String m = aiProperties.getGemini().getEmbeddingModel();
-        return StringUtils.hasText(m) ? m : "text-embedding-004";
+        String m = aiProperties.getOllama().getEmbeddingModel();
+        return StringUtils.hasText(m) ? m : "nomic-embed-text";
     }
 
     public static double cosineSimilarity(float[] a, float[] b) {

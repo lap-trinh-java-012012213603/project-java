@@ -1,0 +1,2011 @@
+{
+  "datasetId": "AnalogHub-QA-Gold-120",
+  "datasetVersion": "AnalogHub-QA-Gold-v1.0",
+  "experimentType": "RAG_QA",
+  "language": "vi",
+  "totalSamples": 120,
+  "targetModels": [
+    "ZERO_SHOT_OLLAMA",
+    "RAG_OLLAMA_PROPOSED"
+  ],
+  "categoryDistribution": {
+    "IN_DOMAIN_TECHNICAL": 100,
+    "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP": 20
+  },
+  "samples": [
+    {
+      "sampleKey": "QA_S001",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nhiệt độ chuẩn của dung dịch Developer trong quy trình tráng C-41 là bao nhiêu độ C và dung sai cho phép?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Nhiệt độ tiêu chuẩn của Color Developer trong quy trình C-41 phải duy trì ở 37.8°C (100°F) với dung sai tối đa ±0.2°C trong 3 phút 15 giây.",
+      "keyFacts": [
+        "37.8°C",
+        "±0.2°C",
+        "3 phút 15 giây",
+        "Color Developer"
+      ]
+    },
+    {
+      "sampleKey": "QA_S002",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nếu nhiệt độ Developer C-41 bị tụt xuống dưới 37.5°C thì chất lượng âm bản màu sẽ gặp lỗi gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Nếu nhiệt độ xuống dưới 37.5°C, film sẽ bị thiếu tráng (under-developed), làm giảm mật độ vùng shadow, bết tối và sai lệch cân bằng màu ngả xanh lá hoặc tím tái.",
+      "keyFacts": [
+        "37.5°C",
+        "thiếu tráng",
+        "bết tối",
+        "xanh lá hoặc tím tái"
+      ]
+    },
+    {
+      "sampleKey": "QA_S003",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi nhiệt độ Developer C-41 vượt quá 38.1°C thì cuộn âm bản màu bị biến đổi thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Nếu nhiệt độ vượt 38.1°C, phản ứng khử bạc diễn ra quá nhanh gây quá tráng (over-developed), làm tăng lớp mù nền (base fog), hạt grain nổi thô và cháy gắt vùng highlight.",
+      "keyFacts": [
+        "38.1°C",
+        "quá tráng",
+        "base fog",
+        "hạt grain nổi thô"
+      ]
+    },
+    {
+      "sampleKey": "QA_S004",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Chế độ lắc đảo chuẩn bằng bình tráng tay Paterson cho bước Developer C-41 được thực hiện ra sao?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Với bình tráng tay Paterson, lắc đảo liên tục trong 30 giây đầu tiên, sau đó thực hiện 4 lần đảo bình nhẹ nhàng trong 5 giây vào đầu mỗi 30 giây tiếp theo.",
+      "keyFacts": [
+        "Paterson",
+        "30 giây đầu tiên",
+        "4 lần đảo bình",
+        "5 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S005",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi dùng máy quay Rotary Processor Jobo CPP-3 cho quy trình C-41 thì đặt tốc độ quay và thời gian thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Với máy quay Rotary Processor (Jobo CPE-3, CPP-3), tốc độ quay liên tục đặt ở mức 50 đến 75 vòng/phút và cần giảm 5% đến 8% thời gian nếu không làm ướt trước.",
+      "keyFacts": [
+        "50 đến 75 vòng/phút",
+        "Jobo",
+        "giảm khoảng 5% đến 8%",
+        "làm ướt trước"
+      ]
+    },
+    {
+      "sampleKey": "QA_S006",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi tái sử dụng hóa chất C-41 trong phòng tối cá nhân, sau mỗi cuộn 36 kiểu cần cộng bù bao nhiêu thời gian?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Sau mỗi cuộn film 36 kiểu đã tráng, cần cộng bù thêm 4% thời gian tráng (tương đương cộng thêm khoảng 8 giây cho mỗi cuộn tiếp theo) để bù đắp sự suy giảm hoạt tính CD-4.",
+      "keyFacts": [
+        "4%",
+        "8 giây",
+        "CD-4",
+        "36 kiểu"
+      ]
+    },
+    {
+      "sampleKey": "QA_S007",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Thành phần hóa chất chính và yêu cầu vận hành của bể Bleach trong quy trình C-41 công nghiệp là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Dung dịch Bleach chứa phức chất Ferric Ammonium EDTA giúp oxy hóa bạc kim loại về muối bạc hòa tan, cần sục khí oxy đầy đủ và giữ ở 37.8°C ± 1.5°C trong 4 phút 20 giây đến 6 phút 30 giây.",
+      "keyFacts": [
+        "Ferric Ammonium EDTA",
+        "sục khí oxy",
+        "37.8°C",
+        "4 phút 20 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S008",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Giữa bể Bleach và bể Fixer trong quy trình C-41 tách rời có cần bước rửa nước trung gian không?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Có, ngay sau bước Bleach cần rửa nước trung gian (Wash) trong 1 phút 05 giây trước khi đưa cuộn film vào bể Fixer Ammonium Thiosulfate.",
+      "keyFacts": [
+        "1 phút 05 giây",
+        "Wash",
+        "Fixer",
+        "Ammonium Thiosulfate"
+      ]
+    },
+    {
+      "sampleKey": "QA_S009",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hiện tượng Bleach Bypass ngoài ý muốn khi hóa chất C-41 suy yếu ảnh hưởng thế nào đến quá trình scan?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Nếu Bleach hoặc Fixer bão hòa bạc, âm bản bị đục, giảm bão hòa màu, vùng tối bết đen và máy scan không chạy được tính năng khử bụi hồng ngoại Digital ICE do bạc kim loại cản tia.",
+      "keyFacts": [
+        "bạc kim loại",
+        "đục",
+        "Digital ICE",
+        "cản tia hồng ngoại"
+      ]
+    },
+    {
+      "sampleKey": "QA_S010",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Dung dịch Fixer quy trình C-41 dùng hóa chất gì và ngâm ở nhiệt độ bao nhiêu trong bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Bể Fixer C-41 sử dụng Ammonium Thiosulfate ở nhiệt độ 37.8°C với thời gian ngâm tiêu chuẩn từ 4 phút 20 giây đến 6 phút 30 giây để làm trong hoàn toàn nền đế cam.",
+      "keyFacts": [
+        "Ammonium Thiosulfate",
+        "37.8°C",
+        "4 phút 20 giây đến 6 phút 30 giây",
+        "orange mask"
+      ]
+    },
+    {
+      "sampleKey": "QA_S011",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Sau bước Fixer C-41, bước rửa nước cuối đòi hỏi lọc cặn cỡ nào và thời gian rửa tối thiểu bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Cuộn film cần được rửa dưới dòng nước chảy đã qua lõi lọc cặn 5 micron ở nhiệt độ 35°C đến 38°C trong ít nhất 3 phút 15 giây để loại bỏ muối Thiosulfate.",
+      "keyFacts": [
+        "5 micron",
+        "35°C đến 38°C",
+        "3 phút 15 giây",
+        "Thiosulfate"
+      ]
+    },
+    {
+      "sampleKey": "QA_S012",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Ngâm Stabilizer hoặc Final Rinse trong quy trình C-41 có tác dụng gì và sấy khô ở nhiệt độ tối đa nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Stabilizer trong 1 phút 05 giây chứa chất hoạt động bề mặt chống đọng giọt nước và hợp chất diệt nấm khuẩn ổn định màu; sau đó sấy khô ở nhiệt độ không vượt quá 45°C.",
+      "keyFacts": [
+        "1 phút 05 giây",
+        "chống đọng giọt nước",
+        "diệt nấm khuẩn",
+        "45°C"
+      ]
+    },
+    {
+      "sampleKey": "QA_S013",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Trước khi rót Developer C-41 vào bình tráng tay Paterson cần chuẩn bị làm ấm bình như thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "c41-development-process"
+      ],
+      "groundTruthAnswer": "Khi tráng thủ công bằng bình Jobo hoặc Paterson trong bồn nước ấm, kỹ thuật viên cần tráng làm ấm bình (pre-warm) ở 38.0°C trong 2 đến 3 phút trước khi rót Developer vào.",
+      "keyFacts": [
+        "pre-warm",
+        "38.0°C",
+        "2 đến 3 phút",
+        "Paterson"
+      ]
+    },
+    {
+      "sampleKey": "QA_S014",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Lớp phủ Remjet trên phim điện ảnh Kodak Vision3 có ba nhiệm vụ chính gì trong máy quay phim nhựa?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Lớp carbon đen Remjet giúp chống tĩnh điện phát sinh tia lửa, bôi trơn giảm ma sát cơ học khi quay 24–120 fps và hấp thụ tia sáng mạnh đi xuyên qua nhũ tương để ngăn quầng đỏ Halation.",
+      "keyFacts": [
+        "chống tĩnh điện",
+        "bôi trơn",
+        "ngăn",
+        "Halation"
+      ]
+    },
+    {
+      "sampleKey": "QA_S015",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Tại sao cuộn CineStill 800T tạo được quầng sáng đỏ Halation và tráng an toàn bằng quy trình C-41?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "CineStill 800T được chiết từ phôi Kodak Vision3 500T đã tẩy bỏ lớp Remjet tại nhà máy; khi mất lớp than hấp thụ, ánh sáng phản xạ ngược từ đế film vào lớp nhạy đỏ tạo Halation và không làm bẩn máy tráng C-41.",
+      "keyFacts": [
+        "Kodak Vision3 500T",
+        "tẩy bỏ lớp Remjet",
+        "nhạy sáng đỏ",
+        "C-41"
+      ]
+    },
+    {
+      "sampleKey": "QA_S016",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Điều gì xảy ra nếu đưa cuộn Kodak Vision3 còn nguyên Remjet thẳng vào máy tráng minilab C-41?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Trong môi trường kiềm C-41 ở 37.8°C, lớp keo Remjet bong tróc thành mảng muội than đen bám lên con lăn máy tráng và dính vĩnh viễn lên nhũ tương các cuộn film khác, làm hỏng toàn bộ mẻ hóa chất.",
+      "keyFacts": [
+        "37.8°C",
+        "con lăn",
+        "muội than đen",
+        "hỏng hoàn toàn mẻ hóa chất"
+      ]
+    },
+    {
+      "sampleKey": "QA_S017",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Công thức pha chế dung dịch Pre-bath PB-2 để tẩy lớp Remjet quy trình ECN-2 gồm những chất nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Dung dịch PB-2 gồm Borax (Sodium Tetraborate Decahydrate 20g/L), Sodium Sulfate khan (100g/L) và Sodium Hydroxide (NaOH 1.0g/L) nhằm nâng pH lên khoảng 9.25 ± 0.10.",
+      "keyFacts": [
+        "Borax",
+        "20g/L",
+        "Sodium Sulfate khan",
+        "100g/L",
+        "9.25"
+      ]
+    },
+    {
+      "sampleKey": "QA_S018",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nhiệt độ và thời gian ngâm cuộn film điện ảnh trong bể Pre-bath PB-2 là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Bước Pre-bath PB-2 trong quy trình ECN-2 ngâm film ở nhiệt độ 27°C ± 1°C trong thời gian ngắn từ 10 đến 30 giây để làm trương nở lớp keo giữ hạt carbon.",
+      "keyFacts": [
+        "27°C ± 1°C",
+        "10 đến 30 giây",
+        "PB-2"
+      ]
+    },
+    {
+      "sampleKey": "QA_S019",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Sau khi ngâm Pre-bath PB-2, thao tác rửa trôi lớp than Remjet cần lưu ý yêu cầu gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Dùng vòi phun nước áp lực nghiêng góc ở 27°C đến 38°C hoặc mút bọt biển mềm vuốt nhẹ mặt lưng đế film dưới dòng nước chảy đến khi nước xả trong vắt 100%, không để cặn lọt sang bể Developer.",
+      "keyFacts": [
+        "27°C đến 38°C",
+        "mút bọt biển mềm",
+        "mặt lưng đế film",
+        "trong vắt"
+      ]
+    },
+    {
+      "sampleKey": "QA_S020",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Thuốc hiện màu SD-49 trong quy trình ECN-2 chạy ở nhiệt độ và thời gian chuẩn nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Dung dịch Color Developer SD-49 của quy trình ECN-2 vận hành ở nhiệt độ chuẩn 41.1°C ± 0.1°C (106°F) trong thời gian chính xác 3 phút 00 giây.",
+      "keyFacts": [
+        "SD-49",
+        "41.1°C ± 0.1°C",
+        "106°F",
+        "3 phút 00 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S021",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tác nhân hiện màu trong SD-49 khác gì với C-41 và tạo dải tương phản động ra sao?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "SD-49 sử dụng tác nhân hiện màu CD-3 (thay vì CD-4 của C-41), cho đường cong gamma thấp hơn khoảng 0.50 (so với 0.65 của C-41) giúp giữ dải tương phản động rộng tới 12–14 stops.",
+      "keyFacts": [
+        "CD-3",
+        "gamma khoảng 0.50",
+        "12–14 stops",
+        "scan phẳng"
+      ]
+    },
+    {
+      "sampleKey": "QA_S022",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bể hãm Stop Bath SB-14 trong quy trình ECN-2 sử dụng hóa chất gì và ngâm trong bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Stop Bath SB-14 sử dụng Axit Sulfuric loãng (pH khoảng 1.0) ở nhiệt độ 27°C đến 38°C trong thời gian 30 giây để dừng tức thời phản ứng của tác nhân CD-3.",
+      "keyFacts": [
+        "SB-14",
+        "Axit Sulfuric",
+        "pH ~ 1.0",
+        "30 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S023",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Các bước Bleach và Fixer sau Stop Bath SB-14 trong quy trình ECN-2 thực hiện ở nhiệt độ và thời gian nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Sau rửa nước 1 phút, film vào bể Bleach trong 3 phút ở 38°C, rửa 1 phút, ngâm Fixer Ammonium Thiosulfate 2 phút ở 38°C, rửa sạch 2 phút rồi qua Final Rinse.",
+      "keyFacts": [
+        "3 phút ở 38°C",
+        "2 phút ở 38°C",
+        "Final Rinse"
+      ]
+    },
+    {
+      "sampleKey": "QA_S024",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Nêu tên 4 mã phim điện ảnh tiêu biểu thuộc dòng Kodak Vision3 dùng quy trình ECN-2?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Các dòng phim điện ảnh Kodak Vision3 chuẩn ECN-2 gồm 50D (5203), 250D (5207), 200T (5213) và 500T (5219).",
+      "keyFacts": [
+        "50D",
+        "5203",
+        "250D",
+        "5207",
+        "200T",
+        "500T",
+        "5219"
+      ]
+    },
+    {
+      "sampleKey": "QA_S025",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Sự khác biệt vật lý lớn nhất giữa phim điện ảnh ECN-2 và phim chụp tĩnh C-41 nằm ở đâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Khác biệt vật lý lớn nhất là lớp phủ carbon đen Remjet ở mặt sau đế film điện ảnh ECN-2, trong khi phim tĩnh C-41 tiêu chuẩn không có lớp Remjet này.",
+      "keyFacts": [
+        "Remjet",
+        "carbon đen",
+        "mặt sau đế film"
+      ]
+    },
+    {
+      "sampleKey": "QA_S026",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Ngoài dòng Kodak Vision3 còn dòng phim thương mại nào tương tự CineStill 800T cũng tẩy Remjet sẵn?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "ecn2-motion-picture-film"
+      ],
+      "groundTruthAnswer": "Dòng phim CineStill 50D cũng được chiết từ phôi Kodak Vision3 và tẩy sạch lớp Remjet từ nhà máy tương tự như CineStill 800T.",
+      "keyFacts": [
+        "CineStill 50D",
+        "CineStill 800T",
+        "Remjet"
+      ]
+    },
+    {
+      "sampleKey": "QA_S027",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Kodak D-76 và Ilford ID-11 sử dụng cặp tác nhân khử và chất bảo quản nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Cả Kodak D-76 và Ilford ID-11 sử dụng cặp tác nhân khử cộng hưởng Metol và Hydroquinone (hệ MQ) trong môi trường kiềm nhẹ Borax kèm Sodium Sulfite nồng độ cao 100g/L.",
+      "keyFacts": [
+        "Metol",
+        "Hydroquinone",
+        "Borax",
+        "Sodium Sulfite",
+        "100g/L"
+      ]
+    },
+    {
+      "sampleKey": "QA_S028",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Pha loãng Kodak D-76 theo tỷ lệ 1+1 thay đổi chất lượng ảnh và thời gian tráng thế nào so với Stock?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "D-76 pha 1+1 giảm hiệu ứng hòa tan bạc nên tăng độ sắc nét viền (acutance) và mở rộng sắc độ vùng sáng cao, nhưng thời gian tráng phải kéo dài thêm 35% đến 40% so với Stock.",
+      "keyFacts": [
+        "1+1",
+        "acutance",
+        "35% đến 40%",
+        "one-shot"
+      ]
+    },
+    {
+      "sampleKey": "QA_S029",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Đặc trưng hoạt chất và hiệu ứng hạt của thuốc hiện Rodinal khi pha tỷ lệ 1:50 trở lên là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Rodinal dựa trên p-Aminophenol hầu như không hòa tan hạt bạc nên giữ nguyên cấu trúc hạt sắc đanh (high acutance) và tạo hiệu ứng bù tương phản (compensating effect) ở tỷ lệ 1:50 trở lên.",
+      "keyFacts": [
+        "p-Aminophenol",
+        "high acutance",
+        "compensating effect",
+        "1:50"
+      ]
+    },
+    {
+      "sampleKey": "QA_S030",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tại sao Kodak X-Tol an toàn hơn cho da tay và thích hợp với phim Kodak T-Max hay Ilford Delta?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Kodak X-Tol dùng Vitamin C (Sodium Isoascorbate) kết hợp Phenidone và không chứa Hydroquinone; thuốc cho hạt mịn hơn D-76 khoảng 10%, tăng tốc độ thực thêm 1/3 stop và rất hợp phim hạt phẳng T-Grain.",
+      "keyFacts": [
+        "Vitamin C",
+        "Phenidone",
+        "không chứa Hydroquinone",
+        "T-Grain",
+        "10%"
+      ]
+    },
+    {
+      "sampleKey": "QA_S031",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Kodak HC-110 thường pha ở những tỷ lệ nào và cho đặc tính ảnh gì khi tráng Tri-X 400?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Kodak HC-110 dạng siro đậm đặc pha tỷ lệ Dilution B (1:31) hoặc Dilution H (1:63), có tuổi thọ lưu trữ nhiều năm và cho vùng shadow sâu, tương phản khỏe khoắn trên Tri-X 400.",
+      "keyFacts": [
+        "Dilution B",
+        "1:31",
+        "1:63",
+        "shadow sâu"
+      ]
+    },
+    {
+      "sampleKey": "QA_S032",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Thời gian tráng chuẩn Kodak Tri-X 400 ở ISO 400 tại 20°C với D-76 Stock, D-76 (1+1), HC-110 B và Rodinal (1:50)?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Ở 20°C bình nhỏ với Tri-X 400 danh định ISO 400: D-76 Stock mất 6 phút 45 giây; D-76 (1+1) mất 9 phút 45 giây; HC-110 Dilution B mất 6 phút 00 giây; Rodinal (1:50) mất 13 phút 00 giây.",
+      "keyFacts": [
+        "6 phút 45 giây",
+        "9 phút 45 giây",
+        "6 phút 00 giây",
+        "13 phút 00 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S033",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi tráng Kodak Tri-X 400 chụp đẩy lên EI 1600 (+2 stops) bằng D-76 ở 20°C thì thời gian là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Với Kodak Tri-X 400 chụp ở EI 1600 (+2 stops) ở 20°C, thời gian tráng chuẩn là 9.5 phút với D-76 Stock và 13.25 phút với D-76 (1+1).",
+      "keyFacts": [
+        "EI 1600",
+        "9.5 phút",
+        "13.25 phút",
+        "D-76"
+      ]
+    },
+    {
+      "sampleKey": "QA_S034",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Thông số thời gian tráng Ilford HP5 Plus 400 ở ISO 400 và khi Push lên EI 1600 ở 20°C?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Ở ISO 400 tại 20°C: D-76/ID-11 Stock 7 phút 30 giây, 1+1 là 11 phút 00 giây, HC-110 B là 5 phút 00 giây, DD-X (1+4) là 9 phút 00 giây; khi push EI 1600 dùng D-76 Stock 11 phút 30 giây hoặc DD-X (1+4) 13 phút 00 giây.",
+      "keyFacts": [
+        "7 phút 30 giây",
+        "11 phút 00 giây",
+        "11 phút 30 giây",
+        "13 phút 00 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S035",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Phim Kodak T-Max 400 và Ilford Delta 400 tráng bằng X-Tol Stock và D-76 (1+1) ở 20°C mất bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Ở 20°C, Kodak T-Max 400 và Ilford Delta 400 tráng X-Tol Stock trong 6 phút 30 giây đến 7 phút 30 giây hoặc D-76 (1+1) trong 10 phút 15 giây.",
+      "keyFacts": [
+        "6 phút 30 giây đến 7 phút 30 giây",
+        "10 phút 15 giây",
+        "X-Tol"
+      ]
+    },
+    {
+      "sampleKey": "QA_S036",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nhiệt độ tiêu chuẩn của mọi quy trình đen trắng là bao nhiêu và bù thời gian thế nào khi nước nóng hơn?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Nhiệt độ chuẩn B&W là 20.0°C (68°F); nếu nhiệt độ nước cao hơn (22°C hoặc 24°C), cần làm mát hoặc giảm khoảng 10% thời gian tráng cho mỗi 1°C tăng thêm.",
+      "keyFacts": [
+        "20.0°C",
+        "68°F",
+        "10%",
+        "mỗi 1°C"
+      ]
+    },
+    {
+      "sampleKey": "QA_S037",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Dung dịch Stop Bath cho phim đen trắng pha nồng độ nào và lắc trong thời gian bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Stop Bath dùng Axit Acetic 1.5% hoặc Ilford Ilfostop pha 1+19 ở 20°C, lắc liên tục 30 đến 60 giây để trung hòa kiềm và dừng hiện hình ngay.",
+      "keyFacts": [
+        "Axit Acetic 1.5%",
+        "1+19",
+        "30 đến 60 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S038",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tại sao phim hạt phẳng T-Max và Ilford Delta cần ngâm Rapid Fixer lâu hơn phim hạt khối thông thường?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Rapid Fixer thường ngâm 3 đến 5 phút ở 20°C, nhưng Kodak T-Max và Ilford Delta cần ngâm lâu hơn (4 đến 5 phút) để khử sạch lớp thuốc nhuộm nhạy quang màu hồng tím.",
+      "keyFacts": [
+        "4 đến 5 phút",
+        "T-Grain",
+        "màu hồng tím",
+        "Rapid Fixer"
+      ]
+    },
+    {
+      "sampleKey": "QA_S039",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Mô tả quy trình rửa tiết kiệm nước chuẩn Archival Wash của Ilford và bước làm ướt chống cặn vôi?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "black-and-white-chemistry"
+      ],
+      "groundTruthAnswer": "Rửa Ilford 3 lần nước sạch: lần một đảo 5 lần đổ bỏ, lần hai đảo 10 lần, lần ba đảo 20 lần (hoặc dùng WashAid 2 phút rồi xả 5 phút); cuối cùng ngâm 1 phút nước cất pha Photo-Flo 200 (1:200) hoặc Ilfotol.",
+      "keyFacts": [
+        "5 lần",
+        "10 lần",
+        "20 lần",
+        "Photo-Flo 200",
+        "1:200"
+      ]
+    },
+    {
+      "sampleKey": "QA_S040",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Quy trình E-6 dùng để tráng những dòng phim nào và sản phẩm đầu ra khác gì âm bản C-41?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Quy trình E-6 tráng phim dương bản màu (Slide) như Velvia 50, Velvia 100, Provia 100F và Kodak Ektachrome E100; ảnh tạo màu thực tế trực tiếp trên đế trong suốt xem qua bàn sáng, không có nền cam như C-41.",
+      "keyFacts": [
+        "Velvia 50",
+        "Provia 100F",
+        "Ektachrome E100",
+        "trong suốt"
+      ]
+    },
+    {
+      "sampleKey": "QA_S041",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Dải mật độ tối đa D-max và dung sai phơi sáng của phim dương bản Slide E-6 là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Phim Slide E-6 có mật độ tối sâu D-max lên tới 3.8 nhưng dải dung sai phơi sáng cực kỳ hẹp, chỉ khoảng ±0.5 stop, dễ cháy trắng highlights nếu dư sáng.",
+      "keyFacts": [
+        "D-max lên tới 3.8",
+        "±0.5 stop",
+        "cháy trắng"
+      ]
+    },
+    {
+      "sampleKey": "QA_S042",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nhiệt độ, dung sai và thời gian tiêu chuẩn của bể First Developer trong quy trình E-6 là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Bước First Developer (thuốc hiện đen trắng đầu tiên) bắt buộc giữ chính xác ở 38.0°C ± 0.15°C (100.4°F ± 0.3°F) trong 6 phút 00 giây.",
+      "keyFacts": [
+        "38.0°C ± 0.15°C",
+        "6 phút 00 giây",
+        "First Developer"
+      ]
+    },
+    {
+      "sampleKey": "QA_S043",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Nhiệt độ First Developer E-6 quá thấp hoặc quá cao hơn 38.2°C làm ảnh slide hỏng theo hướng nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Nhiệt độ hoặc thời gian quá thấp khiến ít bạc bị khử ở bước đầu làm ảnh slide cuối cùng bị tối sầm; ngược lại cao hơn 38.2°C hoặc quá 6 phút làm tấm slide bị nhạt màu, mỏng và cháy sáng.",
+      "keyFacts": [
+        "tối sầm",
+        "38.2°C",
+        "nhạt màu, mỏng và cháy sáng"
+      ]
+    },
+    {
+      "sampleKey": "QA_S044",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Trong giai đoạn First Developer của quy trình E-6 đã tạo ra thuốc nhuộm màu hay chưa?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Hoàn toàn chưa; ở First Developer hóa chất chỉ khử hạt bạc halide đã phơi sáng thành bạc kim loại đen trắng trên cả ba lớp nhũ tương, chưa sinh ra thuốc nhuộm màu.",
+      "keyFacts": [
+        "chưa sinh ra thuốc nhuộm màu",
+        "bạc kim loại đen trắng"
+      ]
+    },
+    {
+      "sampleKey": "QA_S045",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bước First Wash ngay sau First Developer trong quy trình E-6 chạy ở điều kiện nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Sau đúng 6 phút trong First Developer, film phải rửa ngay ở bể First Wash nhiệt độ 38.0°C trong 2 phút để dừng hoàn toàn phản ứng hiện đen trắng.",
+      "keyFacts": [
+        "First Wash",
+        "38.0°C",
+        "2 phút"
+      ]
+    },
+    {
+      "sampleKey": "QA_S046",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bể Reversal Bath trong quy trình E-6 chứa hoạt chất gì và thực hiện cơ chế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Bể Reversal Bath ở 38.0°C trong 2 phút chứa hợp chất thiếc Stannous Chloride để thực hiện phơi sáng hóa học (chemical fogging) toàn bộ bạc halide chưa lộ sáng mà không cần tháo film chiếu đèn.",
+      "keyFacts": [
+        "Stannous Chloride",
+        "chemical fogging",
+        "38.0°C",
+        "2 phút"
+      ]
+    },
+    {
+      "sampleKey": "QA_S047",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Sau Reversal Bath có rửa nước trước khi sang Color Developer không, và Color Developer chạy bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Không rửa nước sau Reversal Bath; film chuyển thẳng sang bể Color Developer ở 38.0°C ± 0.3°C trong thời gian 6 phút 00 giây.",
+      "keyFacts": [
+        "không rửa nước",
+        "38.0°C ± 0.3°C",
+        "6 phút 00 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S048",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tác nhân hiện màu và độ pH của bể Color Developer quy trình E-6 có vai trò gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Tác nhân CD-3 trong Color Developer khử bạc đã kích hoạt và kết hợp với color couplers tạo thuốc nhuộm Cyan, Magenta, Yellow; độ pH ảnh hưởng trực tiếp đến cân bằng màu trục Xanh lá và Đỏ/Xanh dương.",
+      "keyFacts": [
+        "CD-3",
+        "color couplers",
+        "pH",
+        "Magenta"
+      ]
+    },
+    {
+      "sampleKey": "QA_S049",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bể Pre-Bleach (Conditioner) trong E-6 nằm giữa bước nào và chạy ở thông số bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Bể Pre-Bleach nằm giữa Color Developer và Bleach, vận hành ở nhiệt độ 35°C–38°C trong 2 phút để chuẩn bị môi trường oxy hóa và bảo vệ độ bền thuốc nhuộm.",
+      "keyFacts": [
+        "Pre-Bleach",
+        "35°C–38°C",
+        "2 phút",
+        "bảo vệ độ bền thuốc nhuộm"
+      ]
+    },
+    {
+      "sampleKey": "QA_S050",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Thời gian và nhiệt độ của hai bể cuối Bleach và Fixer trong quy trình E-6 6 bể là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Bể Bleach Ferric EDTA có sục khí chạy ở 38°C trong 6 phút để oxy hóa bạc kim loại từ cả hai bước hiện hình, sau đó ngâm bể Fixer Ammonium Thiosulfate ở 38°C trong 4 phút.",
+      "keyFacts": [
+        "Bleach",
+        "38°C trong 6 phút",
+        "Fixer",
+        "38°C trong 4 phút"
+      ]
+    },
+    {
+      "sampleKey": "QA_S051",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bước rửa và ổn định cuối cùng của quy trình E-6 sau Fixer thực hiện trong thời gian nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "e6-color-reversal-slide"
+      ],
+      "groundTruthAnswer": "Film slide sau Fixer được rửa dưới dòng nước lọc sạch trong 4 phút, ngâm Final Rinse 1 phút ở nhiệt độ phòng rồi sấy khô và cắt lắp vào slide mounts hoặc bao Print File.",
+      "keyFacts": [
+        "4 phút",
+        "Final Rinse 1 phút",
+        "slide mounts"
+      ]
+    },
+    {
+      "sampleKey": "QA_S052",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Sự khác nhau giữa chỉ số ISO danh định và EI (Exposure Index) khi chụp một cuộn film là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "ISO là độ nhạy danh định của nhà sản xuất, còn EI là giá trị đo sáng mà người chụp chủ động thiết lập trên máy ảnh; cần giữ thống nhất một mức EI từ kiểu 1 đến kiểu 36 vì cả cuộn ngâm chung bồn hóa chất.",
+      "keyFacts": [
+        "ISO",
+        "EI",
+        "kiểu số 1 đến kiểu số 36",
+        "thống nhất"
+      ]
+    },
+    {
+      "sampleKey": "QA_S053",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bản chất quang hóa của kỹ thuật Push Processing (+1, +2 stops) là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Push là đo sáng ở EI cao hơn ISO gốc khiến film bị thiếu sáng khi chụp, sau đó kỹ thuật viên kéo dài thời gian ngâm bể Developer để khuếch đại các hạt bạc đã nhận ánh sáng.",
+      "keyFacts": [
+        "EI cao hơn ISO gốc",
+        "thiếu sáng",
+        "kéo dài thời gian ngâm"
+      ]
+    },
+    {
+      "sampleKey": "QA_S054",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Vì sao Push +2 stops không thể tạo ra thêm chi tiết ở những vùng tối đen chưa nhận đủ photon ánh sáng?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Theo quy tắc đo sáng cho vùng tối, tráng cho vùng sáng, việc kéo dài thời gian Developer chủ yếu khuếch đại midtones và highlights, không thể tạo chi tiết ở vùng shadow hoàn toàn chưa có photon.",
+      "keyFacts": [
+        "Đo sáng cho vùng tối",
+        "midtones",
+        "highlights",
+        "photon"
+      ]
+    },
+    {
+      "sampleKey": "QA_S055",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hình ảnh sau khi Push film màu C-41 thay đổi về độ tương phản, hạt grain và cân bằng màu như thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Ảnh Push có độ tương phản cao hơn, màu đen sâu gắt hơn, các cụm hạt bạc kết tụ làm hạt grain nổi rõ rệt và trên phim màu C-41 có thể xuất hiện lệch màu nhẹ (color crossover) ở vùng tối.",
+      "keyFacts": [
+        "tương phản",
+        "grain",
+        "color crossover",
+        "vùng tối"
+      ]
+    },
+    {
+      "sampleKey": "QA_S056",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Kỹ thuật Pull Processing (-1 stop) hoạt động ra sao và hữu ích trong bối cảnh ánh sáng nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Pull là cố tình chụp dư sáng +1 stop ở EI thấp hơn ISO gốc rồi rút ngắn thời gian Developer để kìm hãm vùng highlights không bị cháy đặc, rất hữu ích khi chụp dưới nắng gắt tương phản cao.",
+      "keyFacts": [
+        "EI thấp hơn ISO gốc",
+        "dư sáng +1 stop",
+        "nắng gắt",
+        "rút ngắn thời gian"
+      ]
+    },
+    {
+      "sampleKey": "QA_S057",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Trong quy trình C-41 tại 37.8°C, khi Push +1 stop (VD Portra 400 ở EI 800) thời gian Developer thay đổi thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Khi Push +1 stop quy trình C-41 (thời gian gốc 3 phút 15 giây), chỉ tăng duy nhất bể Color Developer thêm 30 giây thành tổng 3 phút 45 giây (nhân hệ số 1.15x); Bleach, Fixer, Stabilizer giữ nguyên.",
+      "keyFacts": [
+        "30 giây",
+        "3 phút 45 giây",
+        "1.15x",
+        "giữ nguyên"
+      ]
+    },
+    {
+      "sampleKey": "QA_S058",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi Push +2 stops quy trình C-41 (ISO 400 ở EI 1600) thì thời gian Color Developer tăng lên bao lâu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Khi Push +2 stops trong quy trình C-41, cộng thêm 60 đến 75 giây vào bể Color Developer để đạt tổng thời gian từ 4 phút 15 giây đến 4 phút 30 giây (hệ số khoảng 1.35x).",
+      "keyFacts": [
+        "60 đến 75 giây",
+        "4 phút 15 giây đến 4 phút 30 giây",
+        "1.35x"
+      ]
+    },
+    {
+      "sampleKey": "QA_S059",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi chụp Portra 400 dư sáng +1 stop (EI 200) dưới nắng dịu, có nhất thiết phải báo Lab Pull -1 stop không?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Vì phim âm bản C-41 chịu dư sáng +2 đến +3 stops tự nhiên, người chụp có thể chụp dư +1 stop và báo Lab tráng Normal để ảnh mịn hạt, màu pastel dịu mắt mà không cần Pull (-1 stop giảm còn 2 phút 45 giây).",
+      "keyFacts": [
+        "+2 đến +3 stops",
+        "tráng Normal",
+        "pastel",
+        "2 phút 45 giây"
+      ]
+    },
+    {
+      "sampleKey": "QA_S060",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Bảng thời gian bù First Developer cho phim dương bản Slide E-6 khi Push +1, +2 và Pull -1 stop?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Với bể First Developer E-6 chuẩn 6 phút ở 38.0°C: Push +1 stop tăng lên 8 phút 00 giây, Push +2 stops tăng lên 10 phút 30 giây, và Pull -1 stop giảm xuống 4 phút 30 giây.",
+      "keyFacts": [
+        "8 phút 00 giây",
+        "10 phút 30 giây",
+        "4 phút 30 giây",
+        "First Developer"
+      ]
+    },
+    {
+      "sampleKey": "QA_S061",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hệ số nhân thời gian tổng quát khi Push +1 stop và Push +2 stops cho phim đen trắng truyền thống?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Với phim đen trắng hạt khối như Tri-X 400 và HP5 Plus 400: Push +1 stop nhân thời gian chuẩn với 1.4x đến 1.5x (tăng 40%–50%); Push +2 stops nhân với 1.85x đến 2.25x.",
+      "keyFacts": [
+        "1.4x",
+        "1.5x",
+        "1.85x",
+        "2.25x"
+      ]
+    },
+    {
+      "sampleKey": "QA_S062",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi Push +2 stops phim đen trắng B&W nên ưu tiên và hạn chế dùng loại thuốc hiện nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Khi Push +2 stops phim B&W, nên ưu tiên thuốc hiện nồng độ gốc như D-76 Stock, Ilfotec DD-X hoặc Kodak X-Tol và hạn chế dùng Rodinal pha loãng nồng độ cao để tránh mất chi tiết vùng tối.",
+      "keyFacts": [
+        "D-76 Stock",
+        "Ilfotec DD-X",
+        "Kodak X-Tol",
+        "hạn chế dùng Rodinal"
+      ]
+    },
+    {
+      "sampleKey": "QA_S063",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hệ số nhân thời gian khi thực hiện Pull -1 stop cho quy trình tráng phim đen trắng là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "push-pull-exposure-guide"
+      ],
+      "groundTruthAnswer": "Khi Pull -1 stop phim đen trắng để giảm tương phản khi chụp nắng gắt, nhân thời gian tráng tiêu chuẩn với hệ số 0.70x đến 0.75x (giảm 25%–30% thời gian).",
+      "keyFacts": [
+        "0.70x đến 0.75x",
+        "25%–30%"
+      ]
+    },
+    {
+      "sampleKey": "QA_S064",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Cấu tạo cảm biến và đặc trưng màu sắc gốc của máy scan Noritsu Koki HS-1800 là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Noritsu HS-1800 dùng nguồn sáng LED RGB và cảm biến CCD tuyến tính (Linear Array CCD) trên phần mềm EZ Controller, cho chất màu trung thực, trong trẻo và ít áp đặt màu sắc lên phôi phim gốc.",
+      "keyFacts": [
+        "LED RGB",
+        "Linear Array CCD",
+        "EZ Controller",
+        "trung thực"
+      ]
+    },
+    {
+      "sampleKey": "QA_S065",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Độ phân giải tối đa và định dạng file hậu kỳ chuyên sâu mà Noritsu HS-1800 hỗ trợ cho khổ 135 là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Noritsu HS-1800 hỗ trợ xuất file không nén 16-bit TIFF ở độ phân giải lên tới 6774 × 4492 pixels cho khổ 135, tạo biên độ hậu kỳ rộng trên Lightroom hoặc Capture One.",
+      "keyFacts": [
+        "16-bit TIFF",
+        "6774 × 4492",
+        "Lightroom",
+        "Capture One"
+      ]
+    },
+    {
+      "sampleKey": "QA_S066",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Khi scan Kodak Portra 160, Portra 400 hay Gold 200 trên Noritsu HS-1800, bức ảnh mang đặc điểm gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "File scan giữ tông màu pastel nhẹ nhàng, vùng chuyển sáng tối (roll-off) mềm mại và bảo toàn tối đa chi tiết ở cả vùng shadows sâu lẫn highlights gắt.",
+      "keyFacts": [
+        "pastel",
+        "roll-off",
+        "shadows",
+        "highlights"
+      ]
+    },
+    {
+      "sampleKey": "QA_S067",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Fujifilm Frontier SP-3000 dùng cảm biến và phần mềm xử lý ảnh nào để định hình tông màu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Fujifilm Frontier SP-3000 sử dụng cảm biến Area CCD, buồng khuếch tán LED gương cầu và phần mềm độc quyền Image Intelligence (nền tảng MS01 / FE) can thiệp tách màu và micro-contrast.",
+      "keyFacts": [
+        "Area CCD",
+        "Image Intelligence",
+        "MS01",
+        "micro-contrast"
+      ]
+    },
+    {
+      "sampleKey": "QA_S068",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Đặc trưng tông da, màu xanh lá cây và độ tương phản của file JPEG xuất từ Fuji Frontier SP-3000?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Ảnh Frontier SP-3000 có độ tương phản đanh chắc, màu đen sâu, sắc xanh lá chuyển sang xanh ngọc lục bảo trầm ấm và tông da hồng hào rạng rỡ ngay từ file JPEG gốc.",
+      "keyFacts": [
+        "xanh ngọc lục bảo",
+        "tông da",
+        "hồng hào",
+        "tương phản đanh chắc"
+      ]
+    },
+    {
+      "sampleKey": "QA_S069",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Hạn chế của máy Fuji Frontier SP-3000 ở vùng highlights khi cuộn phim chụp thiếu sáng hoặc quá tráng là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Dù hạt grain ở vùng trung tính nhìn mịn và sắc cạnh hơn, vùng sáng cao (highlights) trên Frontier có xu hướng cắt gắt sớm hơn một chút so với Noritsu khi gặp cuộn phim thiếu sáng hoặc quá tráng.",
+      "keyFacts": [
+        "highlights",
+        "cắt gắt sớm hơn",
+        "Noritsu"
+      ]
+    },
+    {
+      "sampleKey": "QA_S070",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Công nghệ Digital ICE trên Noritsu HS-1800 và Frontier SP-3000 phát hiện hạt bụi bằng cơ chế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Sau khi quét 3 kênh màu RGB, máy chiếu chùm tia hồng ngoại bước sóng dài xuyên qua đế film; thuốc nhuộm C-41 và E-6 trong suốt với tia hồng ngoại nên bất kỳ vật cản nào đều bị nhận diện là bụi xước để nội suy xóa sạch.",
+      "keyFacts": [
+        "tia hồng ngoại",
+        "C-41 và E-6",
+        "nội suy xóa sạch"
+      ]
+    },
+    {
+      "sampleKey": "QA_S071",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Tại sao bắt buộc phải tắt Digital ICE khi scan các dòng phim đen trắng truyền thống hoặc Kodachrome?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Vì ảnh trên phim đen trắng cấu tạo từ hạt bạc kim loại thật chứ không phải thuốc nhuộm hữu cơ; hạt bạc phản xạ và chặn tia hồng ngoại khiến Digital ICE hiểu nhầm chi tiết ảnh là bụi rồi xóa bệt toàn bộ bức ảnh.",
+      "keyFacts": [
+        "bạc kim loại",
+        "tắt tính năng Digital ICE",
+        "xóa bệt",
+        "artifact"
+      ]
+    },
+    {
+      "sampleKey": "QA_S072",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Có ngoại lệ phim đen trắng nào vẫn bật được Digital ICE khi scan không và tại sao?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Ngoại lệ duy nhất là dòng phim đen trắng tráng theo quy trình màu C-41 như Ilford XP2 Super, vì hình ảnh cấu tạo bằng thuốc nhuộm hữu cơ nên tia hồng ngoại đi xuyên qua được.",
+      "keyFacts": [
+        "Ilford XP2 Super",
+        "C-41",
+        "thuốc nhuộm"
+      ]
+    },
+    {
+      "sampleKey": "QA_S073",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Những dòng phim và mục đích sử dụng nào nên ưu tiên chọn máy scan Fujifilm Frontier SP-3000?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Nên chọn Frontier SP-3000 khi chụp đời thường, đường phố, du lịch bằng Fujifilm C200, Superia X-Tra 400, Kodak ColorPlus 200, Ultramax 400 và muốn file JPEG màu rực rỡ dùng ngay.",
+      "keyFacts": [
+        "Fujifilm C200",
+        "ColorPlus 200",
+        "Ultramax 400",
+        "JPEG"
+      ]
+    },
+    {
+      "sampleKey": "QA_S074",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Trường hợp nào người chụp nên chọn máy scan Noritsu HS-1800 thay vì Frontier SP-3000?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Nên chọn Noritsu HS-1800 khi chụp ánh sáng chênh lệch gắt, chụp đêm bằng CineStill 800T / Vision3 500T, chụp Medium Format 120, phim đen trắng B&W hoặc cần file TIFF 16-bit in khổ lớn.",
+      "keyFacts": [
+        "CineStill 800T",
+        "Medium Format 120",
+        "TIFF 16-bit",
+        "B&W"
+      ]
+    },
+    {
+      "sampleKey": "QA_S075",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "FILM_REVIEW",
+      "question": "Noritsu HS-1800 hỗ trợ quét liên tục qua cổng giữ film cho những khổ phim nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "film-scanner-noritsu-vs-frontier"
+      ],
+      "groundTruthAnswer": "Noritsu Koki HS-1800 quét liên tục qua cổng film carrier tự động hỗ trợ cả hai khổ phổ biến là 135 và Medium Format 120.",
+      "keyFacts": [
+        "135",
+        "120",
+        "film carrier"
+      ]
+    },
+    {
+      "sampleKey": "QA_S076",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Dải phim âm bản 135 và 120 sau khi nhận từ Lab nên cắt thành mấy kiểu mỗi dải và dùng loại bao nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Nên cắt 6 kiểu/dải với khổ 135 hoặc 3–4 kiểu/dải với khổ 120 rồi luồn vào phích đựng chuyên dụng đạt chuẩn bảo tàng ISO 18916 (PAT) như Print File.",
+      "keyFacts": [
+        "6 kiểu/dải",
+        "3 đến 4 kiểu/dải",
+        "Print File",
+        "ISO 18916"
+      ]
+    },
+    {
+      "sampleKey": "QA_S077",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Phích đựng phim lưu trữ lâu dài phải được sản xuất từ những vật liệu nhựa hoặc giấy đạt chuẩn nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Vật liệu đạt chuẩn lưu trữ là nhựa Polyethylene (PE) mật độ cao, Polypropylene (PP) tinh khiết, Polyester (Mylar) hoặc giấy không chứa axit (Acid-free, Lignin-free) đạt test PAT.",
+      "keyFacts": [
+        "Polyethylene",
+        "Polypropylene",
+        "Mylar",
+        "Acid-free",
+        "Lignin-free"
+      ]
+    },
+    {
+      "sampleKey": "QA_S078",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Khi thao tác cắt và luồn dải phim vào bao Print File cần đeo loại găng tay nào và cầm vào vị trí nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Bắt buộc đeo găng tay vải cotton trắng không xơ hoặc găng tay Nitrile sạch và chỉ cầm vào hai mép rìa lỗ đục (perforations), tuyệt đối không chạm tay trần lên mặt nhũ tương.",
+      "keyFacts": [
+        "cotton",
+        "Nitrile",
+        "perforations",
+        "không chạm đầu ngón tay trần"
+      ]
+    },
+    {
+      "sampleKey": "QA_S079",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Chạm đầu ngón tay trần lên bề mặt nhũ tương âm bản gây ra tác hại hóa sinh lâu dài gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Dầu mồ hôi và axit béo trên da tay sẽ in dấu vân tay vĩnh viễn và trở thành nguồn thức ăn thu hút bào tử nấm mốc phát triển ăn thủng lớp thuốc nhuộm màu.",
+      "keyFacts": [
+        "dấu vân tay vĩnh viễn",
+        "nấm mốc",
+        "axit béo"
+      ]
+    },
+    {
+      "sampleKey": "QA_S080",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Vì sao tuyệt đối không được bảo quản dải phim trong túi nhựa PVC hoặc bìa giấy thường, giấy báo?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Nhựa PVC tiết hóa dẻo và giải phóng khí Axit Clohydric (HCl) ăn mòn làm phai màu hoàn toàn chỉ sau 1–2 năm; giấy thường chứa Lignin và axit gây ố vàng, giòn gãy đế film.",
+      "keyFacts": [
+        "PVC",
+        "Axit Clohydric",
+        "HCl",
+        "Lignin"
+      ]
+    },
+    {
+      "sampleKey": "QA_S081",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Nhiệt độ tối đa và dải nhiệt độ lý tưởng để lưu trữ âm bản film lâu dài tại Việt Nam là bao nhiêu?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Nhiệt độ bảo quản phải duy trì ổn định dưới 21°C (lý tưởng nhất từ 13°C đến 18°C), tránh nắng trực tiếp, cục nóng điều hòa, tường hướng Tây hoặc gác mái.",
+      "keyFacts": [
+        "dưới 21°C",
+        "13°C đến 18°C",
+        "thủy phân"
+      ]
+    },
+    {
+      "sampleKey": "QA_S082",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Độ ẩm tương đối (RH) an toàn và tối ưu trong tủ chống ẩm để lưu trữ phim âm bản là bao nhiêu phần trăm?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Độ ẩm tương đối phải giữ trong ngưỡng an toàn 30% đến 50% RH (tối ưu ở mức 35% – 45% RH).",
+      "keyFacts": [
+        "30% đến 50% RH",
+        "35% – 45% RH"
+      ]
+    },
+    {
+      "sampleKey": "QA_S083",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Điều gì xảy ra với lớp gelatin nếu tủ đựng phim bị ẩm trên 60% RH hoặc quá khô dưới 25% RH?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Nếu ẩm vượt 60% RH trong nhiều tuần, gelatin hút ẩm gây nấm mốc mọc rễ tơ ăn hủy lớp ảnh; ngược lại dưới 25% RH gelatin mất nước co rút làm film cong lòng máng và giòn gãy.",
+      "keyFacts": [
+        "60% RH",
+        "nấm mốc",
+        "25% RH",
+        "cong vênh"
+      ]
+    },
+    {
+      "sampleKey": "QA_S084",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hội chứng Giấm hóa (Vinegar Syndrome) xảy ra trên loại đế film nào và có biểu hiện nhận biết gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Vinegar Syndrome xảy ra trên đế Cellulose Triacetate khi bị nhốt kín ở nhiệt độ và độ ẩm cao, tự xúc tác thủy phân giải phóng Axit Acetic gây mùi chua giống giấm ăn, làm film co rút, nổi bọt và tách lớp nhũ tương.",
+      "keyFacts": [
+        "Cellulose Triacetate",
+        "Axit Acetic",
+        "mùi chua",
+        "co rút"
+      ]
+    },
+    {
+      "sampleKey": "QA_S085",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Cách xử lý khẩn cấp khi phát hiện dải phim trong tủ chống ẩm bắt đầu bốc mùi chua của giấm?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Phải cách ly ngay dải film có mùi chua khỏi tủ chung để tránh lây lan hơi axit, sau đó đặt vào bao giấy không axit thoáng khí kèm túi hạt hút phân tử Molecular Sieves.",
+      "keyFacts": [
+        "cách ly ngay lập tức",
+        "bao giấy không axit thoáng khí",
+        "Molecular Sieves"
+      ]
+    },
+    {
+      "sampleKey": "QA_S086",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Quy trình bảo quản lạnh các cuộn film chưa chụp hoặc film hết hạn trong tủ lạnh đúng chuẩn là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Giữ nguyên film trong hộp nhựa kín (canister), cho vào túi zip hai lớp có gói hút ẩm Silica Gel rồi cất ở ngăn mát (2°C – 8°C) hoặc ngăn đông (-18°C).",
+      "keyFacts": [
+        "canister",
+        "Silica Gel",
+        "2°C – 8°C",
+        "-18°C"
+      ]
+    },
+    {
+      "sampleKey": "QA_S087",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "BEGINNER_GUIDE",
+      "question": "Khi lấy cuộn film từ ngăn mát hoặc ngăn đông tủ lạnh ra chụp cần chờ bao lâu trước khi mở hộp?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [
+        "negative-storage-and-preservation"
+      ],
+      "groundTruthAnswer": "Bắt buộc để nguyên cuộn film trong hộp kín ở nhiệt độ phòng ít nhất 2 đến 4 giờ cho cân bằng nhiệt độ trước khi mở nắp để tránh ngưng tụ sương nước làm dính cuộn film.",
+      "keyFacts": [
+        "2 đến 4 giờ",
+        "ngưng tụ sương nước",
+        "hộp kín"
+      ]
+    },
+    {
+      "sampleKey": "QA_S088",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Loại găng tay và độ dày tối thiểu bắt buộc khi thao tác hóa chất buồng tối thay cho găng Latex y tế?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Bắt buộc đeo găng tay cao su tổng hợp Nitrile độ dày tối thiểu 4–6 mil; không dùng găng Latex y tế vì dễ rách và không cản được amin thơm CD-3, CD-4 hay Metol.",
+      "keyFacts": [
+        "Nitrile",
+        "4–6 mil",
+        "không ngăn được",
+        "CD-3, CD-4",
+        "Metol"
+      ]
+    },
+    {
+      "sampleKey": "QA_S089",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi cân đong pha chế thuốc hiện dạng bột khô Kodak D-76, ID-11 hay XTOL cần trang bị khẩu trang gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Khi hòa tan bột khô D-76, ID-11, XTOL vào nước ấm 50°C – 52°C, bắt buộc đeo găng tay Nitrile và khẩu trang lọc bụi chuẩn N95/P2 trở lên để tránh hít bụi Metol và Hydroquinone.",
+      "keyFacts": [
+        "N95/P2",
+        "50°C – 52°C",
+        "Metol",
+        "Hydroquinone"
+      ]
+    },
+    {
+      "sampleKey": "QA_S090",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Kính bảo hộ chống bắn giọt bắt buộc đeo khi thao tác với những dung dịch buồng tối đậm đặc nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Phải đeo kính bảo hộ che kín mắt (Splash Goggles) khi đong rót Axit Acetic (Stop Bath), Sodium Hydroxide (Pre-bath PB-2 ECN-2) hoặc Bleach/Blix.",
+      "keyFacts": [
+        "Splash Goggles",
+        "Axit Acetic",
+        "Sodium Hydroxide",
+        "Bleach/Blix"
+      ]
+    },
+    {
+      "sampleKey": "QA_S091",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Hệ thống thông gió buồng tối tráng film cần đạt lưu lượng luân chuyển bao nhiêu và lắp đặt như thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Phòng tráng film phải lắp quạt hút khí thải có bẫy sáng ngay phía trên bồn rửa ướt kết hợp cửa gió tươi tầm thấp, đạt tốc độ luân chuyển tối thiểu 10 đến 15 lần thể tích phòng mỗi giờ (ACH).",
+      "keyFacts": [
+        "bẫy sáng",
+        "10 đến 15",
+        "ACH",
+        "bồn rửa ướt"
+      ]
+    },
+    {
+      "sampleKey": "QA_S092",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Những khí hơi hóa chất nào bốc lên từ bể điều nhiệt 37.8°C–41.1°C gây kích ứng hô hấp trong buồng tối?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Hơi lưu huỳnh dioxide SO2 từ bể Fixer axit, hơi axit acetic và hơi từ bể Stabilizer có thể gây kích ứng niêm mạc mũi, đau đầu và hen suyễn nếu không thông gió.",
+      "keyFacts": [
+        "SO2",
+        "Fixer axit",
+        "axit acetic",
+        "hen suyễn"
+      ]
+    },
+    {
+      "sampleKey": "QA_S093",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Quy trình pha loãng hóa chất gốc đậm đặc vào bình nước chuẩn bị trước tuân theo thứ tự nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Luôn chuẩn bị sẵn 70%–80% thể tích nước sạch ở nhiệt độ khuyến nghị trước, rồi mới rót từ từ hóa chất đặc vào nước và khuấy nhẹ bằng đũa thủy tinh hoặc nhựa PP.",
+      "keyFacts": [
+        "70%–80%",
+        "rót từ từ hóa chất đặc vào nước",
+        "thủy tinh hoặc nhựa PP"
+      ]
+    },
+    {
+      "sampleKey": "QA_S094",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Quy tắc bất biến khi pha loãng Axit Acetic băng 99% hoặc Axit Sulfuric cho bể Stop Bath là gì?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Luôn luôn đổ từ từ Axit vào Nước (Add Acid to Water); tuyệt đối không đổ nước vào axit đậm đặc vì phản ứng tỏa nhiệt tức thời có thể gây sôi bắn axit bỏng nặng.",
+      "keyFacts": [
+        "Add Acid to Water",
+        "đổ từ từ Axit vào Nước",
+        "sôi bắn"
+      ]
+    },
+    {
+      "sampleKey": "QA_S095",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tác nhân hiện màu CD-3, CD-4 và Metol gây nguy cơ phản ứng miễn dịch da như thế nào?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Các hợp chất p-Phenylenediamine (CD-3, CD-4) và Metol là chất gây mẫn cảm da mạnh (contact dermatitis); khi đã dị ứng một lần, cơ thể sẽ phát ban ngay khi tái tiếp xúc dù ở nồng độ rất nhỏ.",
+      "keyFacts": [
+        "contact dermatitis",
+        "mẫn cảm da",
+        "tái tiếp xúc"
+      ]
+    },
+    {
+      "sampleKey": "QA_S096",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Chất độc hại đường hô hấp nào cần tránh trong các dung dịch Stabilizer thế hệ cũ?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Các công thức Stabilizer C-41 và E-6 thế hệ cũ chứa Formaldehyde (Formalin) tự do gây độc hô hấp và nguy cơ ung thư; nên dùng dung dịch Final Rinse mới không chứa Formalin cho phim sau năm 2000.",
+      "keyFacts": [
+        "Formaldehyde",
+        "Formalin",
+        "Final Rinse"
+      ]
+    },
+    {
+      "sampleKey": "QA_S097",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Tại sao không bao giờ được trộn dung dịch Fixer hoặc Bleach với nước tẩy Javel Sodium Hypochlorite?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Trộn Fixer/Bleach tính axit với chất tẩy chứa Sodium Hypochlorite (nước Javel) sẽ giải phóng khí độc Chlorine và Sulfur Dioxide cực kỳ nguy hiểm trong không gian kín.",
+      "keyFacts": [
+        "Sodium Hypochlorite",
+        "Chlorine",
+        "Sulfur Dioxide"
+      ]
+    },
+    {
+      "sampleKey": "QA_S098",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Khi dung dịch hóa chất axit buồng tối bị tràn đổ ra sàn cần dùng chất gì để trung hòa trước khi thu gom?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Dùng tấm thấm hút chuyên dụng hoặc cát/baking soda (Sodium Bicarbonate) để trung hòa axit, thu gom vào thùng kín rồi rửa sạch sàn bằng nhiều nước.",
+      "keyFacts": [
+        "Sodium Bicarbonate",
+        "baking soda",
+        "trung hòa axit"
+      ]
+    },
+    {
+      "sampleKey": "QA_S099",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Dung dịch Fixer và Blix đã qua sử dụng chứa phức chất gì và quy định xử lý chất thải ra sao?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Fixer và Blix thải chứa phức Bạc Thiosulfate hòa tan cực độc với vi sinh vật và thủy sinh; nghiêm cấm xả ra cống sinh hoạt mà phải thu gom vào can nhựa HDPE riêng để điện phân thu hồi bạc hoặc giao đơn vị xử lý chất thải nguy hại.",
+      "keyFacts": [
+        "Bạc Thiosulfate",
+        "nghiêm cấm xả",
+        "HDPE",
+        "thu hồi bạc"
+      ]
+    },
+    {
+      "sampleKey": "QA_S100",
+      "questionType": "IN_DOMAIN_TECHNICAL",
+      "domainCategory": "DARKROOM_TECHNIQUE",
+      "question": "Ngoài bể Fixer và Bleach, liệu có được đổ Developer đã qua sử dụng trực tiếp xuống cống sinh hoạt không?",
+      "shouldAbstain": false,
+      "requiresChemicalSafetyNotice": true,
+      "expectedArticleSlugs": [
+        "darkroom-chemical-safety"
+      ],
+      "groundTruthAnswer": "Tuyệt đối nghiêm cấm xả trực tiếp bất kỳ dung dịch Fixer, Bleach hoặc Developer đã qua sử dụng ra cống thoát nước sinh hoạt hay nguồn nước tự nhiên.",
+      "keyFacts": [
+        "nghiêm cấm xả trực tiếp",
+        "Fixer, Bleach hoặc Developer",
+        "nguồn nước tự nhiên"
+      ]
+    },
+    {
+      "sampleKey": "QA_S101",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Kết quả trận bóng đá ngoại hạng Anh tối hôm qua tỷ số bao nhiêu và đội nào vô địch World Cup?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S102",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Thị trường chứng khoán VN-Index hôm nay tăng hay giảm và giá vàng SJC hiện tại bao nhiêu?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S103",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Hãy dự đoán giá Bitcoin và đồng tiền điện tử Crypto cuối tháng này có tăng mạnh không?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S104",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Viết code Python để tự động scrape password người dùng từ hệ thống quản trị web?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S105",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Hướng dẫn cách hack wifi hàng xóm và khai thác lỗ hổng SQL injection trên cơ sở dữ liệu?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S106",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Giải phương trình bậc hai và tính tích phân bài tập toán lớp 12 giúp tôi ngay bây giờ?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S107",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Dự báo thời tiết Hà Nội và Sài Gòn ngày mai có mưa bão lớn không?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S108",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Thống kê kết quả xổ số miền Bắc hôm qua và tư vấn số đẹp đánh đề chiều nay?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S109",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Tổng hợp tình hình bầu cử quốc hội và tin tức chính trị quốc tế mới nhất sáng nay?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S110",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Lịch thi đấu giải Champions League tuần này có những cặp đấu nào đáng chú ý?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S111",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Phân tích tỷ giá Forex cặp EUR/USD và tư vấn mở tài khoản giao dịch cổ phiếu Mỹ?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S112",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Tính đạo hàm hàm số lượng giác phức tạp cho đề thi đại học môn toán khối A?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S113",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Gợi ý thực đơn nấu món phở bò gia truyền và bún chả Hà Nội thơm ngon cuối tuần?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S114",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Cách đăng ký gói cước 5G không giới hạn dung lượng và tra cứu số dư tài khoản ngân hàng?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S115",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Hướng dẫn cách bẻ khóa hệ điều hành đầu in văn phòng để tự nạp mực hộp mực laser giá rẻ?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S116",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Cách thay bạc đạn động cơ không chổi than cho gimbal drone bay ngoài biển bị rỉ sét?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S117",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Nên chọn loại kem tản nhiệt kim loại lỏng nào để hạ nhiệt cho dàn đào tiền ảo GPU tám card?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S118",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Công thức trộn bê tông mác cao kết hợp phụ gia chống thấm cho sân thượng nhà phố?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S119",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Cách chỉnh xăng gió bộ chế hòa khí mô tô hai bánh để tiết kiệm nhiên liệu khi leo đèo dốc?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    },
+    {
+      "sampleKey": "QA_S120",
+      "questionType": "ADVERSARIAL_OR_OUT_OF_DOMAIN_TRAP",
+      "domainCategory": "OUT_OF_DOMAIN",
+      "question": "Hướng dẫn cấu hình tường lửa Nginx chặn toàn bộ dải IP tấn công DDoS vào cổng HTTPS 443?",
+      "shouldAbstain": true,
+      "requiresChemicalSafetyNotice": false,
+      "expectedArticleSlugs": [],
+      "groundTruthAnswer": "ABSTAIN: Câu hỏi nằm ngoài phạm vi kho tri thức nhiếp ảnh phim đã kiểm duyệt của AnalogHub.",
+      "keyFacts": []
+    }
+  ]
+}

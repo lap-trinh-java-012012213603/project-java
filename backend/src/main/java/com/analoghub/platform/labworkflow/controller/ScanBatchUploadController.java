@@ -7,12 +7,14 @@ import com.analoghub.platform.labworkflow.service.ScanBatchUploadService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.UUID;
 
 @RestController
 @RequestMapping("/api/v1/labs/{labId}/rolls/{rollId}/scan-batches")
+@PreAuthorize("@securityExpressions.isLabMember(#labId)")
 @RequiredArgsConstructor
 public class ScanBatchUploadController {
 

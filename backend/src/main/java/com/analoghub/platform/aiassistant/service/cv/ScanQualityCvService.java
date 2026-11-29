@@ -457,6 +457,48 @@ public class ScanQualityCvService {
         return toDiagnosticResponse(savedReport);
     }
 
+    /**
+     * Module-facade entry point called by AiFacadeImpl.analyzeScanQuality(frameId, s3Url).
+     */
+    @Transactional
+    public ScanDiagnosticResponse analyzeFrameFromFacade(UUID frameId, String s3Url) {
+        if (frameId == null) {
+            return null;
+        }
+        boolean knownInRegistry = frameContextRegistry.containsKey(frameId);
+        boolean knownInArchive = false;
+        if (!knownInRegistry && digitalArchiveFacade != null) {
+            try {
+                knownInArchive = digitalArchiveFacade.getArchiveFrameSummary(frameId).isPresent();
+            } catch (Exception ignored) {
+            }
+        }
+        if (!knownInRegistry && !knownInArchive) {
+            UUID syntheticRollId = UUID.nameUUIDFromBytes(
+                    ("FACADE_ROLL:" + frameId).getBytes(StandardCharsets.UTF_8)
+            );
+            registerFrameContext(RegisteredFrameContext.builder()
+                    .frameId(frameId)
+                    .archiveRollId(syntheticRollId)
+                    .ownerUserId(null)
+                    .sourceLabId(null)
+                    .frameNumber(1)
+                    .s3KeyWeb(s3Url)
+                    .blackAndWhiteFilm(false)
+                    .build());
+        }
+        return diagnoseFrame(
+                null,
+                true,
+                Set.of(),
+                frameId,
+                TriggerScanDiagnosticRequest.builder()
+                        .runVisionLlmStage2(true)
+                        .forceReanalyze(false)
+                        .build()
+        );
+    }
+
     private Stage2VisionDiagnosticDto executeStage2VisionDiagnostic(
             UUID userId,
             byte[] imageBytes,
@@ -485,14 +527,9 @@ public class ScanQualityCvService {
                 renderedPrompt
         );
 
-        ModelProvider effectiveProvider = preferredProvider != null
-                ? preferredProvider
-                : aiProperties.resolvePrimaryProvider();
-        String visionModel = effectiveProvider == ModelProvider.OPENAI
-                ? aiProperties.getOpenai().getVisionModel()
-                : aiProperties.getGemini().getVisionModel();
+        String visionModel = aiProperties.getOllama().getVisionModel();
         if (!StringUtils.hasText(visionModel)) {
-            visionModel = "gemini-2.5-flash";
+            visionModel = "gemma3:4b";
         }
 
         // Combine Stage-1 light leak / color cast detection with Stage-2 Vision LLM output

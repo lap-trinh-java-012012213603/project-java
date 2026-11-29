@@ -4,6 +4,7 @@ import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { generateBulkSqlAndSearchDocs } from "./seed_bulk_generator.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -11,6 +12,7 @@ const ROOT_DIR = path.resolve(__dirname, "..", "..");
 const ENV_PATH = path.join(ROOT_DIR, ".env");
 const ASSETS_DIR = path.join(__dirname, ".generated-assets");
 const SQL_PATH = path.join(__dirname, "seed_data.sql");
+const BULK_SQL_PATH = path.join(ASSETS_DIR, "seed_bulk.sql");
 
 // Generated via Spring BCryptPasswordEncoder(10) for plain password: Analog@123
 const BCRYPT_ANALOG_123 =
@@ -193,10 +195,66 @@ async function uploadFileToMinio(localFile, objectKey) {
     contentType: "image/jpeg",
   });
   return {
+    key: objectKey,
     sizeBytes: buf.length,
     sha256: sha256Hex(buf),
     publicUrl: `${STORAGE_PUBLIC_BASE_URL}/${objectKey}`,
   };
+}
+
+async function runWithConcurrency(items, concurrency, workerFn) {
+  const results = new Array(items.length);
+  let nextIdx = 0;
+  const workerCount = Math.min(concurrency, items.length);
+  await Promise.all(
+    Array.from({ length: workerCount }, async () => {
+      while (true) {
+        const idx = nextIdx++;
+        if (idx >= items.length) break;
+        results[idx] = await workerFn(items[idx], idx);
+      }
+    })
+  );
+  return results;
+}
+
+function queryPostgresMap(sql) {
+  const res = spawnSync(
+    "docker",
+    ["exec", "-i", PG_CONTAINER, "psql", "-U", PG_USER, "-d", PG_DB, "-Atc", sql],
+    { encoding: "utf8" }
+  );
+  if (res.status !== 0) {
+    throw new Error(`Postgres query failed: ${res.stderr || res.stdout}`);
+  }
+  const map = {};
+  for (const line of res.stdout.split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+    const [k, v] = trimmed.split("|");
+    if (k && v) map[k] = v;
+  }
+  return map;
+}
+
+async function postEsBulkInChunks(docPairs, chunkSize = 200) {
+  for (let i = 0; i < docPairs.length; i += chunkSize) {
+    const slice = docPairs.slice(i, i + chunkSize);
+    const lines = [];
+    for (const pair of slice) {
+      lines.push(JSON.stringify(pair.action));
+      lines.push(JSON.stringify(pair.doc));
+    }
+    const res = await fetch(`${ES_BASE_URL}/_bulk`, {
+      method: "POST",
+      headers: { "Content-Type": "application/x-ndjson" },
+      body: lines.join("\n") + "\n",
+    });
+    const json = await res.json();
+    if (!res.ok || json.errors) {
+      throw new Error(`ES bulk chunk [${i}..${i + slice.length}] failed: ${JSON.stringify(json).slice(0, 1200)}`);
+    }
+  }
 }
 
 // ---------- Deterministic Seed UUIDs ----------
@@ -417,7 +475,75 @@ async function main() {
     roll2FramesMeta.push({ n, kOrig, kWeb, kThumb, sizeBytes: origMeta.sizeBytes, sha256: origMeta.sha256 });
   }
 
-  console.log("3/4 Generating idempotent PostgreSQL seed script and executing against " + PG_CONTAINER + "...");
+  // Upload 218 Seed Image Pool files to MinIO concurrently
+  const POOL_DIR = path.join(ASSETS_DIR, "pool");
+  const poolTasks = [];
+  for (let i = 1; i <= 32; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "avatars", idx: i - 1, file: `avatar-${p}.jpg`, key: `public/avatars/seed/avatar-${p}.jpg` });
+  }
+  for (let i = 1; i <= 20; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "labs", idx: i - 1, file: `lab-${p}.jpg`, key: `public/labs/seed/lab-${p}.jpg` });
+  }
+  for (let i = 1; i <= 30; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "mkt", idx: i - 1, file: `mkt-${p}.jpg`, key: `public/marketplace/seed/mkt-${p}.jpg` });
+  }
+  for (let i = 1; i <= 30; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "frameOrig", idx: i - 1, file: `frame-${p}_orig.jpg`, key: `private/tenants/seed-pool/frames/frame-${p}_original.jpg` });
+    poolTasks.push({ group: "frameWeb", idx: i - 1, file: `frame-${p}_web.jpg`, key: `private/tenants/seed-pool/frames/frame-${p}_preview.jpg` });
+    poolTasks.push({ group: "frameThumb", idx: i - 1, file: `frame-${p}_thumb.jpg`, key: `private/tenants/seed-pool/frames/frame-${p}_thumb.jpg` });
+  }
+  for (let i = 1; i <= 12; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "contactSheets", idx: i - 1, file: `contact-${p}.jpg`, key: `private/tenants/seed-pool/contact-sheets/contact-${p}.jpg` });
+  }
+  for (let i = 1; i <= 10; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "pods", idx: i - 1, file: `pod-${p}.jpg`, key: `public/community/seed/pod-${p}.jpg` });
+  }
+  for (let i = 1; i <= 12; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "evidences", idx: i - 1, file: `evidence-${p}.jpg`, key: `public/community/seed/evidence-${p}.jpg` });
+  }
+  for (let i = 1; i <= 12; i++) {
+    const p = String(i).padStart(2, "0");
+    poolTasks.push({ group: "community", idx: i - 1, file: `community-${p}.jpg`, key: `public/community/seed/community-${p}.jpg` });
+  }
+
+  console.log(`Uploading ${poolTasks.length} seed pool images to MinIO (concurrency=16)...`);
+  const uploadedPoolResults = await runWithConcurrency(poolTasks, 16, async (task) => {
+    const meta = await uploadFileToMinio(path.join(POOL_DIR, task.file), task.key);
+    return { ...task, ...meta };
+  });
+
+  const poolAssets = {
+    avatars: new Array(32),
+    labs: new Array(20),
+    mkt: new Array(30),
+    frames: Array.from({ length: 30 }, () => ({})),
+    contactSheets: new Array(12),
+    pods: new Array(10),
+    evidences: new Array(12),
+    community: new Array(12),
+  };
+  for (const r of uploadedPoolResults) {
+    if (r.group === "frameOrig") {
+      poolAssets.frames[r.idx].origKey = r.key;
+      poolAssets.frames[r.idx].sizeBytes = r.sizeBytes;
+      poolAssets.frames[r.idx].sha256 = r.sha256;
+    } else if (r.group === "frameWeb") {
+      poolAssets.frames[r.idx].webKey = r.key;
+    } else if (r.group === "frameThumb") {
+      poolAssets.frames[r.idx].thumbKey = r.key;
+    } else {
+      poolAssets[r.group][r.idx] = { key: r.key, publicUrl: r.publicUrl, sizeBytes: r.sizeBytes, sha256: r.sha256 };
+    }
+  }
+
+  console.log("3/4 Generating idempotent PostgreSQL seed script (demo + bulk) and executing against " + PG_CONTAINER + "...");
 
   const roll1TotalBytes = roll1FramesMeta.reduce((acc, f) => acc + f.sizeBytes, 0);
   const roll2TotalBytes = roll2FramesMeta.reduce((acc, f) => acc + f.sizeBytes, 0);
@@ -1231,11 +1357,34 @@ VALUES
 (gen_random_uuid(), ${sqlStr(IDS.customerUser)}, 'NEW_OFFER_RECEIVED', 'Có đề nghị trả giá mới cho Pentax K1000 SE', 'Trần Minh Quân đã gửi đề nghị giá 3.900.000 ₫ trong hộp thư thương lượng.', '{"conversationId": "${IDS.convMarket}", "offerId": "${IDS.offerToCustomerListing}"}'::jsonb, false, now() - interval '25 minutes'),
 (gen_random_uuid(), ${sqlStr(IDS.customerUser)}, 'ARCHIVE_ROLL_READY', 'Ảnh scan Đà Lạt đã sẵn sàng trong Kho số', '6 khung hình từ cuộn Kodak Portra 400 đã được Nắng Film Lab trả về Kho ảnh số.', '{"rollId": "${IDS.arcRoll1}"}'::jsonb, true, now() - interval '3 days');`);
 
+  const roleIdByCode = queryPostgresMap("SELECT code, id FROM iam_roles;");
+  const existingStockIdByCode = queryPostgresMap("SELECT code, id FROM lab_film_stock_catalog;");
+  existingStockIdByCode.KODAK_PORTRA_160_120 ??= IDS.stockPortra160_120;
+  existingStockIdByCode.ILFORD_DELTA_3200 ??= IDS.stockDelta3200;
+  existingStockIdByCode.FUJI_PROVIA_100F ??= IDS.stockProvia100f;
+  existingStockIdByCode.KODAK_EKTAR_100 ??= IDS.stockEktar100;
+
+  const bulkResult = generateBulkSqlAndSearchDocs({
+    demoIds: IDS,
+    demoLabs: labsData,
+    demoListings: listingsData,
+    bcryptHash: BCRYPT_ANALOG_123,
+    roleIdByCode,
+    existingStockIdByCode,
+    poolAssets,
+    storagePublicBaseUrl: STORAGE_PUBLIC_BASE_URL,
+  });
+
+  sqlLines.push("");
+  sqlLines.push("-- =========================================================================");
+  sqlLines.push("-- BULK SEED DATA (100-1,000 ROWS PER TABLE)");
+  sqlLines.push("-- =========================================================================");
+  sqlLines.push(...bulkResult.sqlChunks);
   sqlLines.push("COMMIT;");
 
-  fs.writeFileSync(SQL_PATH, sqlLines.join("\n"), "utf8");
+  fs.writeFileSync(BULK_SQL_PATH, sqlLines.join("\n"), "utf8");
 
-  const sqlBuffer = fs.readFileSync(SQL_PATH);
+  const sqlBuffer = fs.readFileSync(BULK_SQL_PATH);
   const psqlResult = spawnSync(
     "docker",
     [
@@ -1247,12 +1396,14 @@ VALUES
       PG_USER,
       "-d",
       PG_DB,
+      "-q",
       "-v",
       "ON_ERROR_STOP=1",
     ],
     {
       input: sqlBuffer,
       encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
     }
   );
   if (psqlResult.status !== 0) {
@@ -1260,7 +1411,7 @@ VALUES
     console.error(psqlResult.stderr);
     throw new Error(`psql execution failed with exit code ${psqlResult.status}`);
   }
-  console.log("PostgreSQL seeded successfully.");
+  console.log("PostgreSQL seeded successfully (demo + bulk).");
 
   console.log("4/4 Indexing Labs & Listings into Elasticsearch (" + ES_BASE_URL + ")...");
 
@@ -1291,13 +1442,13 @@ VALUES
     }
   }
 
-  // Bulk index Labs
+  // Bulk index Labs (demo + bulk) in chunks of 200
   const nowIso = new Date().toISOString();
-  const labBulkLines = [];
+  const labEsPairs = [];
   for (const lab of labsData) {
-    labBulkLines.push(JSON.stringify({ index: { _index: "analoghub_labs_v1", _id: lab.id } }));
-    labBulkLines.push(
-      JSON.stringify({
+    labEsPairs.push({
+      action: { index: { _index: "analoghub_labs_v1", _id: lab.id } },
+      doc: {
         labId: lab.id,
         slug: lab.slug,
         name: lab.name,
@@ -1318,29 +1469,26 @@ VALUES
         avgRating: lab.rating,
         reviewCount: lab.reviews,
         updatedAt: nowIso,
-      })
-    );
+      },
+    });
   }
-
-  const labBulkRes = await fetch(`${ES_BASE_URL}/_bulk`, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-ndjson" },
-    body: labBulkLines.join("\n") + "\n",
-  });
-  const labBulkJson = await labBulkRes.json();
-  if (!labBulkRes.ok || labBulkJson.errors) {
-    throw new Error(`ES lab bulk failed: ${JSON.stringify(labBulkJson)}`);
+  for (const labDoc of bulkResult.extraLabsForEs) {
+    labEsPairs.push({
+      action: { index: { _index: "analoghub_labs_v1", _id: labDoc.labId } },
+      doc: { ...labDoc, updatedAt: nowIso },
+    });
   }
+  await postEsBulkInChunks(labEsPairs, 200);
 
-  // Bulk index Marketplace Listings
-  const mktBulkLines = [];
+  // Bulk index Marketplace Listings (demo + bulk) in chunks of 200
+  const mktEsPairs = [];
   for (let i = 0; i < listingsData.length; i++) {
     const m = listingsData[i];
     const thumb = (mktUploadedById[m.id] || [])[0]?.url || null;
     const createdIso = new Date(Date.now() - i * 3600 * 1000).toISOString();
-    mktBulkLines.push(JSON.stringify({ index: { _index: "analoghub_listings_v1", _id: m.id } }));
-    mktBulkLines.push(
-      JSON.stringify({
+    mktEsPairs.push({
+      action: { index: { _index: "analoghub_listings_v1", _id: m.id } },
+      doc: {
         listingId: m.id,
         sellerUserId: m.sellerId,
         slug: m.slug,
@@ -1359,25 +1507,25 @@ VALUES
         districtCode: m.districtCode,
         status: "PUBLISHED",
         createdAt: createdIso,
-      })
-    );
+      },
+    });
   }
-
-  const mktBulkRes = await fetch(`${ES_BASE_URL}/_bulk`, {
-    method: "POST",
-    headers: { "Content-Type": "application/x-ndjson" },
-    body: mktBulkLines.join("\n") + "\n",
-  });
-  const mktBulkJson = await mktBulkRes.json();
-  if (!mktBulkRes.ok || mktBulkJson.errors) {
-    throw new Error(`ES listing bulk failed: ${JSON.stringify(mktBulkJson)}`);
+  for (const mDoc of bulkResult.extraListingsForEs) {
+    mktEsPairs.push({
+      action: { index: { _index: "analoghub_listings_v1", _id: mDoc.listingId } },
+      doc: mDoc,
+    });
   }
+  await postEsBulkInChunks(mktEsPairs, 200);
 
   await fetch(`${ES_BASE_URL}/analoghub_labs_v1,analoghub_listings_v1/_refresh`, {
     method: "POST",
   });
 
-  console.log("✅ All PostgreSQL, MinIO, and Elasticsearch real seed data loaded cleanly!");
+  console.log("✅ All PostgreSQL, MinIO, and Elasticsearch seed data loaded cleanly!");
+  console.log(`   - MinIO images uploaded: 52 demo + ${poolTasks.length} pool = ${52 + poolTasks.length}`);
+  console.log(`   - Elasticsearch indexed: ${labEsPairs.length} labs, ${mktEsPairs.length} listings`);
+  console.log("   - Summary target counts:", JSON.stringify(bulkResult.summaryCounts));
 }
 
 main().catch((err) => {
