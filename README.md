@@ -174,7 +174,7 @@ npm test              # Vitest
 ### Build Production
 
 ```bash
-# Backend -> backend/target/filmlab-0.0.1-SNAPSHOT.jar
+# Backend -> backend/target/filmlab-0.0.1-SNAPSHOT.jar (hoặc dùng backend/Dockerfile)
 cd backend && ./mvnw clean package -DskipTests
 
 # Frontend (hoặc dùng frontend/Dockerfile)
@@ -201,7 +201,7 @@ Toàn bộ bộ tài liệu kỹ thuật được biên soạn trực tiếp t�
 
 1. Tạo nhánh tính năng từ `dev`: `git checkout -b feat/ten-tinh-nang`
 2. Tuân thủ Conventional Commits (`feat(<scope>): ...`, `fix(<scope>): ...`, `test(<scope>): ...`)
-3. Đảm bảo `ModuleBoundaryTests`, unit tests và `npm run typecheck` / `npm test` chạy ổn trước khi mở PR (repo chưa cấu hình GitHub Actions CI tự động)
+3. Đảm bảo `ModuleBoundaryTests`, unit tests và `npm run typecheck` / `npx vitest run --testTimeout=15000` chạy ổn trước khi mở PR (workflow [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) tự động chạy kiểm tra trên nhánh `main` và `dev`)
 
 ## 📄 Giấy phép
 

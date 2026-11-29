@@ -51,7 +51,12 @@ Backend có **37 file test** trong `backend/src/test/java/com/analoghub/platform
 - Làm việc qua Pull Request vào `dev` rồi merge `dev` → `main`.
 
 ### 3.2. Trạng thái CI/CD trong repo
-- Thư mục `.github/` hiện **chỉ có** script phụ trợ `.github/modernize/java-upgrade/`, **chưa có GitHub Actions workflow** (`.github/workflows/`) chạy test hay lint tự động. Vì vậy cần tự chạy `typecheck`, Vitest và `ModuleBoundaryTests` + unit tests trước khi mở PR.
+- GitHub Actions workflow [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml) kích hoạt khi `push` hoặc `pull_request` vào `main` / `dev`, gồm 4 job:
+  - `backend-architecture`: JDK 21 (Temurin) chạy `./mvnw -B test -Dtest=ModuleBoundaryTests`.
+  - `backend-unit-and-build`: chạy `./mvnw -B test "-Dtest=!AnaloghubBackendApplicationTests"` và `./mvnw -B package -DskipTests` *(lưu ý: sẽ fail ở test `RblRetrievalAndRagEvaluatorTest` cho tới khi bug retrieval score được sửa)*.
+  - `frontend-ci`: Node 24 chạy `npm ci`, `npm run typecheck`, `npx vitest run --testTimeout=15000`, `npm run build`.
+  - `docker-build`: build kiểm tra cả `./backend/Dockerfile` và `./frontend/Dockerfile` (`push: false`).
+- Thư mục `.github/modernize/java-upgrade/` chứa script phụ trợ nâng cấp Java.
 
 ---
 
