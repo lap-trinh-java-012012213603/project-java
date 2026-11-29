@@ -1,97 +1,71 @@
 @import "tailwindcss";
 
 @theme {
-  /* Bảng màu Nền Buồng Tối */
-  --color-darkroom-950: #0a0a0a;
-  --color-darkroom-900: #121212;
-  --color-darkroom-800: #1c1c1c;
-  --color-darkroom-750: #242424;
-  --color-darkroom-700: #2d2d2d;
-  --color-darkroom-600: #3f3f3f;
+  /* Bảng màu Warm Editorial Minimalism */
+  --color-canvas: #ffffff;
+  --color-surface: #fafafa;
+  --color-pill: #f6f6f6;
+  --color-border: #eaeaea;
+  --color-border-strong: #e0e0e0;
 
-  /* Điểm nhấn Vàng Phim Kodak */
-  --color-kodak-amber: #f59e0b;
-  --color-kodak-gold: #d97706;
-  --color-kodak-light: #fbbf24;
-  --color-kodak-subtle: rgba(245, 158, 11, 0.12);
+  /* Chữ ấm độ tương phản cao */
+  --color-ink: #191919;
+  --color-ink-secondary: #5c5c5c;
+  --color-ink-muted: #8a8a8a;
 
-  /* Đèn Đỏ An Toàn Buồng Tối */
-  --color-safelight-red: #ef4444;
-  --color-safelight-deep: #dc2626;
-  --color-safelight-subtle: rgba(239, 68, 68, 0.12);
+  /* Điểm nhấn Terracotta thương hiệu */
+  --color-terracotta: #d97757;
+  --color-terracotta-cta: #c6613f;
+  --color-terracotta-hover: #b05233;
+  --color-terracotta-subtle: #fdf3ef;
 
-  /* Xanh Lá Fuji Film */
-  --color-fuji-emerald: #10b981;
-  --color-fuji-deep: #059669;
-  --color-fuji-subtle: rgba(16, 185, 129, 0.12);
-
-  /* Giấy Rọi Sepia */
-  --color-sepia-surface: #fdfbf7;
-  --color-sepia-border: #e7dfd5;
-  --color-sepia-text: #4a3e35;
+  /* Liên kết & Trạng thái ngữ nghĩa dịu nhẹ */
+  --color-link-blue: #257de0;
+  --color-sage-text: #2e7d5b;
+  --color-sage-bg: #edf7f2;
+  --color-amber-text: #b45309;
+  --color-amber-bg: #fef7ec;
+  --color-brick-text: #b91c1c;
+  --color-brick-bg: #fef2f2;
 
   /* Typography */
+  --font-serif: "Source Serif 4", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-mono: "JetBrains Mono", "Courier New", monospace;
 
   /* Radii */
-  --radius-film: 4px;
-  --radius-card: 10px;
-  --radius-modal: 16px;
+  --radius-pill: 9999px;
+  --radius-control: 8px;
+  --radius-card: 14px;
+  --radius-modal: 18px;
 
   /* Box Shadows */
-  --shadow-darkroom-sm: 0 1px 2px rgba(0, 0, 0, 0.6);
-  --shadow-darkroom-md: 0 4px 12px rgba(0, 0, 0, 0.7);
-  --shadow-darkroom-lg: 0 12px 32px rgba(0, 0, 0, 0.85);
-  --shadow-amber-glow: 0 0 16px rgba(245, 158, 11, 0.35);
-  --shadow-red-glow: 0 0 16px rgba(239, 68, 68, 0.35);
+  --shadow-editorial-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-editorial-card: 0 2px 12px rgba(0, 0, 0, 0.05);
+  --shadow-editorial-float: 0 8px 28px rgba(25, 25, 25, 0.08);
 }
 
-/* Base Styles */
 html,
 body {
-  @apply bg-darkroom-950 text-gray-100 antialiased font-sans selection:bg-kodak-amber selection:text-darkroom-950;
-  color-scheme: dark;
+  @apply bg-canvas text-ink antialiased font-sans selection:bg-terracotta-subtle selection:text-terracotta-cta;
+  color-scheme: light;
 }
 
-/* Lớp Phủ Hạt Phim Cổ Điển (Film Grain Texture) */
-.film-grain-bg {
-  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
-  background-size: 20px 20px;
+.font-editorial {
+  font-family: var(--font-serif);
 }
 
-/* Viền Đục Lỗ Cuộn Phim 35mm (Film Sprocket Effect) */
-.film-sprocket-top {
-  position: relative;
-}
-.film-sprocket-top::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 8px;
-  background-image: repeating-linear-gradient(
-    90deg,
-    transparent,
-    transparent 12px,
-    rgba(255, 255, 255, 0.15) 12px,
-    rgba(255, 255, 255, 0.15) 18px
-  );
-}
-
-/* Custom Scrollbar Buồng Tối */
+/* Custom Scrollbar Sáng Mảnh */
 ::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #121212;
+  background: #fafafa;
 }
 ::-webkit-scrollbar-thumb {
-  background: #2d2d2d;
+  background: #dcdcdc;
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #f59e0b;
+  background: #b8b8b8;
 }

@@ -7,10 +7,10 @@ import { Input } from "@/shared/components/ui/Input";
 import { Modal } from "@/shared/components/ui/Modal";
 import { cn } from "@/shared/utils/cn";
 
-describe("FE-C03 Shared UI Primitives & cn utility", () => {
+describe("Editorial Light UI Primitives & cn utility", () => {
   it("merges conflicting Tailwind classes cleanly via cn()", () => {
-    expect(cn("px-2 py-1 bg-darkroom-900", false && "hidden", "px-4 bg-kodak-amber")).toBe(
-      "py-1 px-4 bg-kodak-amber"
+    expect(cn("px-2 py-1 bg-canvas", false && "hidden", "px-4 bg-terracotta-cta")).toBe(
+      "py-1 px-4 bg-terracotta-cta"
     );
   });
 
@@ -18,23 +18,23 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
     const onClick = vi.fn();
     const { rerender } = render(
       <Button variant="primary" onClick={onClick}>
-        Đặt Tráng Scan
+        Đặt lịch tráng phim
       </Button>
     );
 
-    const btn = screen.getByRole("button", { name: "Đặt Tráng Scan" });
-    expect(btn.className).toContain("bg-kodak-amber");
+    const btn = screen.getByRole("button", { name: "Đặt lịch tráng phim" });
+    expect(btn.className).toContain("bg-terracotta-cta");
     fireEvent.click(btn);
     expect(onClick).toHaveBeenCalledTimes(1);
 
     rerender(
-      <Button variant="safelight" isLoading onClick={onClick}>
+      <Button variant="danger" isLoading onClick={onClick}>
         Đang xử lý
       </Button>
     );
     const loadingBtn = screen.getByRole("button", { name: "Đang xử lý" }) as HTMLButtonElement;
     expect(loadingBtn.disabled).toBe(true);
-    expect(loadingBtn.className).toContain("bg-safelight-red");
+    expect(loadingBtn.className).toContain("bg-brick-text");
     fireEvent.click(loadingBtn);
     expect(onClick).toHaveBeenCalledTimes(1);
   });
@@ -55,18 +55,18 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
     expect(screen.getByText("Email không đúng định dạng")).toBeTruthy();
   });
 
-  it("renders Badge variants for film format and process tags", () => {
+  it("renders Badge variants for consumer labels", () => {
     render(
       <div>
-        <Badge variant="amber">135mm</Badge>
-        <Badge variant="emerald" size="sm">
-          C-41
+        <Badge variant="amber">Phim 35mm</Badge>
+        <Badge variant="sage" size="sm">
+          Đang nhận phim
         </Badge>
       </div>
     );
 
-    expect(screen.getByText("135mm").className).toContain("text-kodak-amber");
-    expect(screen.getByText("C-41").className).toContain("text-fuji-emerald");
+    expect(screen.getByText("Phim 35mm").className).toContain("text-amber-text");
+    expect(screen.getByText("Đang nhận phim").className).toContain("text-sage-text");
   });
 
   it("traps Tab / Shift+Tab focus inside Modal and closes on Escape key", () => {
@@ -76,8 +76,8 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
       <Modal
         isOpen
         onClose={onClose}
-        title="Báo cáo cuộn phim trắng"
-        description="Xác nhận hoàn phí scan cho khách hàng"
+        title="Xác nhận đặt lịch"
+        description="Kiểm tra thông tin trước khi thanh toán"
         footer={
           <>
             <button type="button">Hủy bỏ</button>
@@ -85,7 +85,7 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
           </>
         }
       >
-        <input aria-label="Ghi chú kỹ thuật" />
+        <input aria-label="Lời dặn tiệm" />
       </Modal>
     );
 
@@ -94,40 +94,34 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
     expect(document.body.style.overflow).toBe("hidden");
 
     const closeBtn = screen.getByLabelText("Đóng hộp thoại");
-    const noteInput = screen.getByLabelText("Ghi chú kỹ thuật");
+    const noteInput = screen.getByLabelText("Lời dặn tiệm");
     const cancelBtn = screen.getByRole("button", { name: "Hủy bỏ" });
     const confirmBtn = screen.getByRole("button", { name: "Xác nhận" });
 
-    // Mở Modal -> tiêu điểm tự động đặt vào phần tử focusable đầu tiên bên trong Modal
     expect(document.activeElement).toBe(closeBtn);
 
-    // Đứng ở phần tử cuối cùng bấm Tab -> vòng ngược về phần tử đầu tiên (Focus Trap)
     confirmBtn.focus();
     expect(document.activeElement).toBe(confirmBtn);
     fireEvent.keyDown(window, { key: "Tab", shiftKey: false });
     expect(document.activeElement).toBe(closeBtn);
 
-    // Đứng ở phần tử đầu tiên bấm Shift+Tab -> vòng xuống phần tử cuối cùng (Focus Trap)
     closeBtn.focus();
     fireEvent.keyDown(window, { key: "Tab", shiftKey: true });
     expect(document.activeElement).toBe(confirmBtn);
 
-    // Kiểm tra các phần tử bên trong vẫn tồn tại đầy đủ
     expect(noteInput).toBeTruthy();
     expect(cancelBtn).toBeTruthy();
 
-    // Bấm phím Escape -> gọi hàm onClose
     fireEvent.keyDown(window, { key: "Escape" });
     expect(onClose).toHaveBeenCalledTimes(1);
 
-    // Click backdrop -> gọi hàm onClose
     fireEvent.click(screen.getByTestId("modal-backdrop"));
     expect(onClose).toHaveBeenCalledTimes(2);
   });
 
   it("preserves focus inside Modal input across parent re-renders with inline onClose", () => {
     const { rerender } = render(
-      <Modal isOpen onClose={() => {}} title="Ghi chú buồng tối">
+      <Modal isOpen onClose={() => {}} title="Ghi chú cuộn phim">
         <input aria-label="Ghi chú Push/Pull" value="" onChange={() => {}} />
       </Modal>
     );
@@ -137,8 +131,8 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
     expect(document.activeElement).toBe(input);
 
     rerender(
-      <Modal isOpen onClose={() => {}} title="Ghi chú buồng tối">
-        <input aria-label="Ghi chú Push/Pull" value="Push +1" onChange={() => {}} />
+      <Modal isOpen onClose={() => {}} title="Ghi chú cuộn phim">
+        <input aria-label="Ghi chú Push/Pull" value="Tăng sáng +1 stop" onChange={() => {}} />
       </Modal>
     );
 
@@ -149,13 +143,13 @@ describe("FE-C03 Shared UI Primitives & cn utility", () => {
     const onClose = vi.fn();
 
     render(
-      <Drawer isOpen onClose={onClose} title="AI Film Doctor" side="right">
-        <p>Tư vấn công thức tráng C-41</p>
+      <Drawer isOpen onClose={onClose} title="Trợ lý Nhiếp ảnh AI" side="right">
+        <p>Tư vấn chọn phim và đọc ảnh scan</p>
       </Drawer>
     );
 
-    expect(screen.getByText("AI Film Doctor")).toBeTruthy();
-    expect(screen.getByText("Tư vấn công thức tráng C-41")).toBeTruthy();
+    expect(screen.getByText("Trợ lý Nhiếp ảnh AI")).toBeTruthy();
+    expect(screen.getByText("Tư vấn chọn phim và đọc ảnh scan")).toBeTruthy();
 
     fireEvent.keyDown(window, { key: "Escape" });
     expect(onClose).toHaveBeenCalledTimes(1);

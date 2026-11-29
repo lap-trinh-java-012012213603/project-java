@@ -33,6 +33,12 @@ public class BookingCustomerController {
                 .body(ApiResponse.success("Tạo đơn đặt lịch tráng/scan thành công", response));
     }
 
+    @GetMapping("/me")
+    public ResponseEntity<ApiResponse<java.util.List<LabOrderResponse>>> getMyOrders() {
+        UUID customerId = SecurityContextUtils.getRequiredCurrentUserId();
+        return ResponseEntity.ok(ApiResponse.success(labOrderService.getOrdersByCustomer(customerId)));
+    }
+
     @GetMapping("/{orderId}")
     public ResponseEntity<ApiResponse<LabOrderResponse>> getOrder(@PathVariable UUID orderId) {
         return ResponseEntity.ok(ApiResponse.success(labOrderService.getOrderById(orderId)));

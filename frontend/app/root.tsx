@@ -1,6 +1,7 @@
 import {
   isRouteErrorResponse,
   Links,
+  Link,
   Meta,
   Outlet,
   Scripts,
@@ -22,20 +23,24 @@ export const links: Route.LinksFunction = () => [
   },
   {
     rel: "stylesheet",
-    href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,400..800;1,400..800&display=swap",
+    href: "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..600&display=swap",
+  },
+  {
+    rel: "stylesheet",
+    href: "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css",
   },
 ];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" className="dark">
+    <html lang="vi">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <Meta />
         <Links />
       </head>
-      <body className="min-h-screen bg-darkroom-950 text-gray-100 antialiased font-sans selection:bg-kodak-amber selection:text-darkroom-950">
+      <body className="min-h-screen bg-canvas text-ink antialiased font-sans selection:bg-terracotta-subtle selection:text-terracotta-cta">
         <RootLayout>{children}</RootLayout>
         <ScrollRestoration />
         <Scripts />
@@ -49,34 +54,43 @@ export default function App() {
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
-  let message = "Đã xảy ra lỗi!";
-  let details = "Hệ thống gặp sự cố không mong muốn.";
+  let heading = "Không tìm thấy trang";
+  let details = "Trang bạn đang tìm có thể đã đổi địa chỉ hoặc tạm thời không khả dụng.";
   let stack: string | undefined;
 
   if (isRouteErrorResponse(error)) {
-    message = error.status === 404 ? "404" : `Lỗi ${error.status}`;
+    heading = error.status === 404 ? "Trang không tồn tại" : `Đã xảy ra sự cố (${error.status})`;
     details =
       error.status === 404
-        ? "Trang bạn tìm kiếm không tồn tại trong buồng tối AnalogHub."
+        ? "Có vẻ cuộn phim này không nằm trong kho lưu trữ của bạn."
         : error.statusText || details;
   } else if (import.meta.env.DEV && error && error instanceof Error) {
+    heading = "Có lỗi hiển thị xảy ra";
     details = error.message;
     stack = error.stack;
   }
 
   return (
-    <main className="min-h-screen flex items-center justify-center p-6 bg-darkroom-950 text-gray-100 film-grain-bg">
-      <div className="max-w-xl w-full p-6 bg-darkroom-900 border border-darkroom-800 rounded-[var(--radius-card)] shadow-[var(--shadow-darkroom-lg)] space-y-4">
-        <span className="inline-block px-2.5 py-0.5 text-xs font-mono uppercase rounded-[var(--radius-film)] bg-safelight-subtle text-safelight-red border border-safelight-red/30">
-          Darkroom Alert
+    <main className="min-h-screen flex items-center justify-center p-6 bg-surface text-ink">
+      <div className="max-w-lg w-full p-8 bg-canvas border border-border rounded-[var(--radius-card)] shadow-[var(--shadow-editorial-card)] space-y-4 text-center">
+        <span className="inline-flex items-center px-3 py-1 text-xs font-medium rounded-full bg-terracotta-subtle text-terracotta-cta">
+          AnalogHub
         </span>
-        <h1 className="text-3xl font-bold font-mono text-kodak-amber">{message}</h1>
-        <p className="text-sm text-gray-300">{details}</p>
+        <h1 className="text-2xl sm:text-3xl font-semibold font-serif text-ink">{heading}</h1>
+        <p className="text-sm text-ink-secondary leading-relaxed">{details}</p>
         {stack && (
-          <pre className="w-full p-4 overflow-x-auto text-xs font-mono bg-darkroom-950 border border-darkroom-800 rounded-[var(--radius-film)] text-gray-400">
+          <pre className="w-full p-4 overflow-x-auto text-left text-xs font-sans bg-surface border border-border rounded-[var(--radius-control)] text-ink-secondary">
             <code>{stack}</code>
           </pre>
         )}
+        <div className="pt-2">
+          <Link
+            to="/"
+            className="inline-flex items-center justify-center h-10 px-5 rounded-[var(--radius-control)] bg-terracotta-cta text-white text-sm font-medium hover:bg-terracotta-hover transition-colors"
+          >
+            Quay về Trang chủ
+          </Link>
+        </div>
       </div>
     </main>
   );

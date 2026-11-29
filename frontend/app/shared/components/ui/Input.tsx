@@ -21,15 +21,15 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         {label && (
           <label
             htmlFor={inputId}
-            className="block text-xs font-medium text-gray-300 uppercase tracking-wider"
+            className="block text-xs font-medium text-ink-secondary"
           >
             {label}
-            {props.required && <span className="text-safelight-red ml-1">*</span>}
+            {props.required && <span className="text-brick-text ml-1">*</span>}
           </label>
         )}
         <div className="relative flex items-center">
           {leftIcon && (
-            <div className="absolute left-3 flex items-center pointer-events-none text-gray-400">
+            <div className="absolute left-3 flex items-center pointer-events-none text-ink-muted">
               {leftIcon}
             </div>
           )}
@@ -39,27 +39,27 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
             aria-invalid={error ? true : undefined}
             aria-describedby={error || helperText ? messageId : undefined}
             className={cn(
-              "w-full h-10 px-3 bg-darkroom-900 border border-darkroom-700 rounded-[var(--radius-film)] text-sm text-gray-100 placeholder-gray-500 transition-colors focus:outline-none focus:border-kodak-amber focus:ring-1 focus:ring-kodak-amber disabled:opacity-50 disabled:bg-darkroom-950",
+              "w-full h-10 px-3.5 bg-canvas border border-border-strong rounded-[var(--radius-control)] text-sm text-ink placeholder-ink-muted transition-colors focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta disabled:opacity-50 disabled:bg-surface",
               leftIcon && "pl-9",
               rightIcon && "pr-9",
-              error && "border-safelight-red focus:border-safelight-red focus:ring-safelight-red",
+              error && "border-brick-text focus:border-brick-text focus:ring-brick-text",
               className
             )}
             {...props}
           />
           {rightIcon && (
-            <div className="absolute right-3 flex items-center text-gray-400">
+            <div className="absolute right-3 flex items-center text-ink-muted">
               {rightIcon}
             </div>
           )}
         </div>
         {error ? (
-          <p id={messageId} className="flex items-center text-xs text-safelight-red gap-1 mt-1">
+          <p id={messageId} className="flex items-center text-xs text-brick-text gap-1 mt-1">
             <AlertCircle className="w-3.5 h-3.5 shrink-0" />
             <span>{error}</span>
           </p>
         ) : helperText ? (
-          <p id={messageId} className="text-xs text-gray-400 mt-1">
+          <p id={messageId} className="text-xs text-ink-muted mt-1">
             {helperText}
           </p>
         ) : null}

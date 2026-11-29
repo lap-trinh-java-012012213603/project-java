@@ -46,3 +46,37 @@ export interface CursorPageResponse<T> {
   hasMore: boolean;
   limit: number;
 }
+
+export function unwrapApiData<T>(payload: ApiResponse<T> | T): T {
+  if (
+    payload !== null &&
+    typeof payload === "object" &&
+    "data" in payload &&
+    "success" in payload
+  ) {
+    return (payload as ApiResponse<T>).data;
+  }
+  return payload as T;
+}
+
+export function extractPageItems<T>(page?: PageResponse<T> | T[] | null): T[] {
+  if (!page) return [];
+  if (Array.isArray(page)) return page;
+  if (Array.isArray(page.items)) return page.items;
+  if (Array.isArray(page.item)) return page.item;
+  return [];
+}
+
+export function normalizePageResponse<T>(
+  page?: PageResponse<T> | null
+): PageResponse<T> {
+  if (!page) {
+    return { items: [], page: 0, size: 20, totalElements: 0, totalPages: 0 };
+  }
+  const resolved = extractPageItems(page);
+  return {
+    ...page,
+    items: resolved,
+    item: page.item ?? resolved,
+  };
+}

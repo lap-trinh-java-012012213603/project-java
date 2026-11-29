@@ -2,34 +2,30 @@ import { AxiosError } from "axios";
 import type { ApiErrorResponse } from "./apiEnvelope";
 
 const ERROR_MESSAGE_MAP: Record<string, string> = {
-  // Lỗi Xác thực & Quyền
-  UNAUTHORIZED: "Phiên làm việc đã hết hạn. Vui lòng đăng nhập lại.",
-  SEC_TOKEN_EXPIRED: "Phiên làm việc đã hết hạn. Vui lòng đăng nhập lại.",
-  SEC_TOKEN_MISSING: "Phiên làm việc đã hết hạn. Vui lòng đăng nhập lại.",
+  // Xác thực & Bảo mật tài khoản
+  UNAUTHORIZED: "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
+  SEC_TOKEN_EXPIRED: "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
+  SEC_TOKEN_MISSING: "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại.",
   FORBIDDEN: "Bạn không có quyền thực hiện thao tác này.",
-  LAB_TENANT_ACCESS_DENIED: "Bạn không có quyền thao tác trên phòng Lab này.",
-  SEC_LAB_TENANT_FORBIDDEN: "Bạn không có quyền thao tác trên phòng Lab này.",
-  TOKEN_REUSE_DETECTED: "Cảnh báo bảo mật: Phiên truy cập bị nghi ngờ đã bị đánh cắp.",
+  TOKEN_REUSE_DETECTED: "Cảnh báo bảo mật: Vui lòng đăng nhập lại để bảo vệ tài khoản.",
   IAM_REFRESH_TOKEN_REUSE_DETECTED:
-    "Cảnh báo bảo mật: Phiên truy cập bị nghi ngờ đã bị đánh cắp.",
-  SEC_ACCOUNT_SUSPENDED: "Tài khoản của bạn hiện đang bị tạm khóa hoặc đình chỉ.",
+    "Cảnh báo bảo mật: Vui lòng đăng nhập lại để bảo vệ tài khoản.",
+  SEC_ACCOUNT_SUSPENDED: "Tài khoản của bạn hiện đang tạm khóa. Vui lòng liên hệ hỗ trợ.",
 
-  // Lỗi Vận hành & Booking
-  LAB_CAPACITY_EXCEEDED: "Phòng Lab đã đạt giới hạn công suất nhận phim trong ngày.",
-  ORDER_PAYMENT_TIMEOUT: "Đơn hàng đã hết hạn thanh toán 15 phút.",
-  INVALID_ROLL_STATUS_TRANSITION: "Bước chuyển trạng thái cuộn phim không hợp lệ.",
-  ALREADY_CHECKED_IN: "Cuộn phim này đã được quét check-in trước đó.",
+  // Đặt lịch Phòng Lab
+  LAB_CAPACITY_EXCEEDED: "Phòng Lab đã nhận đủ số cuộn phim trong ngày. Vui lòng chọn ngày hoặc tiệm khác.",
+  ORDER_PAYMENT_TIMEOUT: "Đơn hàng đã quá thời gian thanh toán 15 phút. Vui lòng đặt lại đơn mới.",
 
-  // Lỗi Ký quỹ Escrow & Thanh toán
-  INSUFFICIENT_WALLET_BALANCE: "Số dư ví khả dụng không đủ để thực hiện thanh toán.",
-  ESCROW_HOLD_FROZEN: "Khoản ký quỹ đang bị đóng băng để giải quyết tranh chấp.",
-  DISPUTE_WINDOW_EXPIRED: "Đã hết thời hạn 72 giờ khiếu nại đơn hàng.",
+  // Chợ máy ảnh, Ví & Khiếu nại
+  INSUFFICIENT_WALLET_BALANCE: "Số dư khả dụng trong ví hiện chưa đủ để thực hiện giao dịch này.",
+  ESCROW_HOLD_FROZEN: "Khoản tiền đơn hàng đang được tạm giữ để bộ phận hỗ trợ xác minh.",
+  DISPUTE_WINDOW_EXPIRED: "Đơn hàng đã quá thời hạn 72 giờ kiểm tra và gửi yêu cầu hỗ trợ.",
 
-  // Lỗi AI & Hệ thống
-  CV_IMAGE_UNREADABLE: "Tệp ảnh scan bị lỗi định dạng hoặc không thể phân tích độ nét.",
-  RAG_NO_RELEVANT_KNOWLEDGE: "Hệ thống tri thức buồng tối chưa có thông tin về vấn đề này.",
-  RATE_LIMIT_EXCEEDED: "Bạn đã thực hiện quá nhiều thao tác. Vui lòng thử lại sau 1 phút.",
-  CMN_RATE_LIMIT_EXCEEDED: "Bạn đã thực hiện quá nhiều thao tác. Vui lòng thử lại sau 1 phút.",
+  // Trợ lý AI & Tần suất thao tác
+  CV_IMAGE_UNREADABLE: "Tệp ảnh chưa rõ nét để Trợ lý AI phân tích. Vui lòng thử lại với tấm ảnh khác.",
+  RAG_NO_RELEVANT_KNOWLEDGE: "Trợ lý chưa tìm thấy tài liệu phù hợp cho câu hỏi này. Bạn hãy thử diễn đạt chi tiết hơn nhé.",
+  RATE_LIMIT_EXCEEDED: "Bạn đang thao tác hơi nhanh. Vui lòng chờ khoảng 1 phút rồi thử lại.",
+  CMN_RATE_LIMIT_EXCEEDED: "Bạn đang thao tác hơi nhanh. Vui lòng chờ khoảng 1 phút rồi thử lại.",
 };
 
 export function parseApiError(error: unknown): string {
@@ -43,11 +39,11 @@ export function parseApiError(error: unknown): string {
       return data.message;
     }
     if (error.response?.status === 500) {
-      return "Lỗi máy chủ nội bộ. Kỹ thuật viên đã được thông báo.";
+      return "Hệ thống đang bận xử lý. Vui lòng thử lại sau ít phút.";
     }
   }
   if (error instanceof Error) {
     return error.message;
   }
-  return "Đã có lỗi không xác định xảy ra. Vui lòng thử lại.";
+  return "Đã có sự cố xảy ra. Vui lòng thử lại.";
 }

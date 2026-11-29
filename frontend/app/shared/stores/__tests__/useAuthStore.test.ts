@@ -5,13 +5,16 @@ const sampleUser: AuthUser = {
   id: "0192e8f0-3b4a-7c11-8a22-3f4e5a6b7c8e",
   email: "minh.nguyen@analoghub.vn",
   fullName: "Nguyễn Quang Minh",
+  phoneNumber: "0901234567",
   avatarUrl: "https://cdn.analoghub.vn/avatars/minh.webp",
-  roles: ["CUSTOMER", "LAB_OWNER"],
-  labIds: ["lab-hanoi-01", "lab-saigon-02"],
-  activeLabId: "lab-hanoi-01",
+  roles: ["CUSTOMER", "EXPERT"],
+  stylePreferences: {
+    favoriteFormats: ["FMT_135"],
+    favoriteProcesses: ["C41"],
+  },
 };
 
-describe("FE-C02 useAuthStore (Zustand + localStorage)", () => {
+describe("useAuthStore (Consumer Session + localStorage)", () => {
   beforeEach(() => {
     window.localStorage.clear();
     useAuthStore.getState().logout();
@@ -35,31 +38,17 @@ describe("FE-C02 useAuthStore (Zustand + localStorage)", () => {
     expect(parsed.state.user.id).toBe(sampleUser.id);
   });
 
-  it("checks single and multiple RBAC roles accurately via hasRole", () => {
+  it("checks single and multiple consumer roles via hasRole and supports updateUser", () => {
     useAuthStore.getState().setAuth("jwt-access-01", sampleUser);
 
     expect(useAuthStore.getState().hasRole("CUSTOMER")).toBe(true);
-    expect(useAuthStore.getState().hasRole("LAB_OWNER")).toBe(true);
-    expect(useAuthStore.getState().hasRole("SUPER_ADMIN")).toBe(false);
-    expect(useAuthStore.getState().hasRole(["SHIPPER", "LAB_OWNER"])).toBe(true);
-    expect(useAuthStore.getState().hasRole(["SHIPPER", "SUPER_ADMIN"])).toBe(false);
-  });
+    expect(useAuthStore.getState().hasRole("EXPERT")).toBe(true);
+    expect(useAuthStore.getState().hasRole("LAB_OWNER")).toBe(false);
+    expect(useAuthStore.getState().hasRole(["LAB_OWNER", "EXPERT"])).toBe(true);
 
-  it("enforces multi-tenant lab isolation via hasLabAccess and allows SUPER_ADMIN", () => {
-    useAuthStore.getState().setAuth("jwt-access-01", sampleUser);
-
-    expect(useAuthStore.getState().hasLabAccess("lab-hanoi-01")).toBe(true);
-    expect(useAuthStore.getState().hasLabAccess("lab-other-99")).toBe(false);
-
-    useAuthStore.getState().setActiveLabId("lab-saigon-02");
-    expect(useAuthStore.getState().user?.activeLabId).toBe("lab-saigon-02");
-
-    useAuthStore.getState().setAuth("jwt-admin", {
-      ...sampleUser,
-      roles: ["SUPER_ADMIN"],
-      labIds: [],
-    });
-    expect(useAuthStore.getState().hasLabAccess("lab-other-99")).toBe(true);
+    useAuthStore.getState().updateUser({ fullName: "Nguyễn Minh", phoneNumber: "0912345678" });
+    expect(useAuthStore.getState().user?.fullName).toBe("Nguyễn Minh");
+    expect(useAuthStore.getState().user?.phoneNumber).toBe("0912345678");
   });
 
   it("clears tokens, user and authentication flag on logout", () => {

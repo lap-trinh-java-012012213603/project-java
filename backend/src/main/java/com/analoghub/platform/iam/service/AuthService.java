@@ -3,6 +3,7 @@ package com.analoghub.platform.iam.service;
 import com.analoghub.platform.common.exception.AuthException;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
+import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.domain.Role;
 import com.analoghub.platform.iam.domain.User;
 import com.analoghub.platform.iam.domain.UserRole;
@@ -79,6 +80,7 @@ public class AuthService {
     private final StringRedisTemplate stringRedisTemplate;
     private final GoogleIdTokenVerifier googleIdTokenVerifier;
     private final ApplicationEventPublisher eventPublisher;
+    private final StorageService storageService;
 
     /**
      * API 4.1: Registers a new local user account, assigns default {@code CUSTOMER} role,
@@ -398,7 +400,7 @@ public class AuthService {
                 .email(user.getEmail())
                 .phoneNumber(user.getPhoneNumber())
                 .fullName(user.getFullName())
-                .avatarUrl(user.getAvatarKey() != null ? user.getAvatarKey() : fallbackAvatarUrl)
+                .avatarUrl(resolveAvatarReadUrl(user.getAvatarKey(), fallbackAvatarUrl))
                 .accountStatus(user.getAccountStatus())
                 .authProvider(user.getAuthProvider())
                 .roles(roles)
@@ -416,6 +418,27 @@ public class AuthService {
                 .isNewUser(isNewUser)
                 .user(userDto)
                 .build();
+    }
+
+    private String resolveAvatarReadUrl(String avatarKey, String fallbackAvatarUrl) {
+        if (avatarKey == null || avatarKey.isBlank()) {
+            return fallbackAvatarUrl;
+        }
+        String trimmed = avatarKey.trim();
+        if (trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
+            return trimmed;
+        }
+        if (storageService != null) {
+            try {
+                String resolved = storageService.resolveReadUrl(trimmed);
+                if (resolved != null && !resolved.isBlank()) {
+                    return resolved;
+                }
+            } catch (Exception ex) {
+                log.debug("[AuthService] Fallback avatarUrl for key={}: {}", trimmed, ex.getMessage());
+            }
+        }
+        return trimmed;
     }
 
     private void requireActiveAccount(User user) {
