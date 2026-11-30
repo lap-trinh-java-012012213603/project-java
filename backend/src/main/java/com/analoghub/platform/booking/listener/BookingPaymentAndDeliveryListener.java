@@ -85,11 +85,6 @@ public class BookingPaymentAndDeliveryListener {
             if ("CHECKED_IN".equals(event.toStatus()) && !"IN_LAB_PROCESSING".equals(order.getStatus())) {
                 order.setStatus("IN_LAB_PROCESSING");
                 labOrderRepository.save(order);
-            } else if ("COMPLETED".equals(event.toStatus()) || "BLANK_ROLL_DETECTED".equals(event.toStatus())) {
-                if (labWorkflowFacade.areAllRollsCompletedForOrder(event.orderId())) {
-                    order.setStatus("SCAN_DELIVERED");
-                    labOrderRepository.save(order);
-                }
             }
         });
     }

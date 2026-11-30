@@ -53,4 +53,8 @@ public interface FilmLabFacade {
     default Optional<LabReviewModerationInfo> hideReviewByAdmin(UUID reviewId) {
         return Optional.empty();
     }
+
+    default void recordOrderMetrics(UUID labId, int completedRolls, BigDecimal orderRevenueVnd) {
+        // Default no-op; được ghi đè ở tầng triển khai khi cần ghi nhận metrics đơn hàng
+    }
 }
