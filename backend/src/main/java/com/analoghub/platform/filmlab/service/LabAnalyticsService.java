@@ -1,24 +1,37 @@
 package com.analoghub.platform.filmlab.service;
 
 import com.analoghub.platform.filmlab.domain.LabCapacityRule;
+import com.analoghub.platform.filmlab.domain.LabDailyAnalytics;
 import com.analoghub.platform.filmlab.repository.LabCapacityRuleRepository;
+import com.analoghub.platform.filmlab.repository.LabDailyAnalyticsRepository;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Optional;
-import java.util.UUID; // Thêm import UUID
-import java.math.BigDecimal;
+import java.util.UUID;
 
 @Service
 public class LabAnalyticsService {
 
     private final LabCapacityRuleRepository capacityRuleRepository;
+    private final LabDailyAnalyticsRepository dailyAnalyticsRepository;
+
+    @Autowired
+    public LabAnalyticsService(
+            LabCapacityRuleRepository capacityRuleRepository,
+            LabDailyAnalyticsRepository dailyAnalyticsRepository
+    ) {
+        this.capacityRuleRepository = capacityRuleRepository;
+        this.dailyAnalyticsRepository = dailyAnalyticsRepository;
+    }
 
     public LabAnalyticsService(LabCapacityRuleRepository capacityRuleRepository) {
-        this.capacityRuleRepository = capacityRuleRepository;
+        this(capacityRuleRepository, null);
     }
 
     /**
@@ -29,13 +42,21 @@ public class LabAnalyticsService {
         Map<String, Object> metrics = new HashMap<>();
 
         Optional<LabCapacityRule> ruleOpt = capacityRuleRepository.findById(labId);
-
         int maxRolls = ruleOpt.map(LabCapacityRule::getMaxDailyRolls).orElse(0);
+
+        LabDailyAnalytics daily = dailyAnalyticsRepository != null
+                ? dailyAnalyticsRepository.findByLabIdAndMetricDate(labId, targetDate).orElse(null)
+                : null;
 
         metrics.put("labId", labId);
         metrics.put("targetDate", targetDate);
         metrics.put("maxDailyCapacity", maxRolls);
         metrics.put("capacityUtilizationRate", 0.0);
+        metrics.put("ordersReceived", daily != null ? daily.getOrdersReceived() : 0);
+        metrics.put("ordersCompleted", daily != null ? daily.getOrdersCompleted() : 0);
+        metrics.put("rollsProcessed", daily != null ? daily.getRollsProcessed() : 0);
+        metrics.put("grossRevenueVnd", daily != null ? daily.getGrossRevenueVnd() : BigDecimal.ZERO);
+        metrics.put("netRevenueVnd", daily != null ? daily.getNetRevenueVnd() : BigDecimal.ZERO);
 
         return metrics;
     }
@@ -53,7 +74,24 @@ public class LabAnalyticsService {
         }
         return (double) currentBookedRolls / rule.getMaxDailyRolls() * 100.0;
     }
+
+    @Transactional
     public void recordDailyMetrics(UUID labId, BigDecimal orderAmount) {
-        // TODO: Logic ghi nhận doanh thu và số lượng đơn hàng vào bảng LabDailyAnalytics theo ngày
+        if (dailyAnalyticsRepository == null || labId == null) {
+            return;
+        }
+        LocalDate today = LocalDate.now();
+        LabDailyAnalytics analytics = dailyAnalyticsRepository
+                .findByLabIdAndMetricDate(labId, today)
+                .orElseGet(() -> LabDailyAnalytics.builder()
+                        .labId(labId)
+                        .metricDate(today)
+                        .build());
+
+        analytics.setOrdersCompleted(analytics.getOrdersCompleted() + 1);
+        if (orderAmount != null && orderAmount.compareTo(BigDecimal.ZERO) > 0) {
+            analytics.setGrossRevenueVnd(analytics.getGrossRevenueVnd().add(orderAmount));
+        }
+        dailyAnalyticsRepository.save(analytics);
     }
 }
