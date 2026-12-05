@@ -1,0 +1,218 @@
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../storage/auth_session.dart';
+import '../widgets/analog_badge.dart';
+import 'app_routes.dart';
+import 'app_shells.dart';
+
+/// Hàm kiểm tra RoleGuard thuần để dùng trong `GoRouter.redirect` và unit test.
+String? evaluateAppRedirect(AuthSessionState session, String location) {
+  final isShipperRoute = location.startsWith(AppRoutes.shipperPrefix);
+
+  if (isShipperRoute) {
+    if (!session.isAuthenticated) {
+      final encoded = Uri.encodeQueryComponent(location);
+      return '${AppRoutes.login}?from=$encoded';
+    }
+    if (!session.canUseShipperMode) {
+      return AppRoutes.profile;
+    }
+  }
+
+  if (location == AppRoutes.login && session.isAuthenticated) {
+    return session.mode == AppMode.shipper && session.canUseShipperMode
+        ? AppRoutes.shipperAvailable
+        : AppRoutes.explore;
+  }
+
+  return null;
+}
+
+class _RouterRefreshListenable extends ChangeNotifier {
+  void notify() => notifyListeners();
+}
+
+final appRouterProvider = Provider<GoRouter>((ref) {
+  final refreshListenable = _RouterRefreshListenable();
+  ref.listen<AuthSessionState>(authSessionProvider, (_, _) {
+    refreshListenable.notify();
+  });
+  ref.onDispose(refreshListenable.dispose);
+
+  final rootNavigatorKey = GlobalKey<NavigatorState>(debugLabel: 'root');
+
+  final router = GoRouter(
+    navigatorKey: rootNavigatorKey,
+    initialLocation: AppRoutes.explore,
+    refreshListenable: refreshListenable,
+    redirect: (context, state) {
+      final session = ref.read(authSessionProvider);
+      return evaluateAppRedirect(session, state.matchedLocation);
+    },
+    routes: [
+      GoRoute(
+        path: AppRoutes.login,
+        builder: (context, state) => const LoginPlaceholderScreen(),
+      ),
+
+      // 1. Photographer 5-tab Shell
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, navigationShell) {
+          return PhotographerShellScaffold(navigationShell: navigationShell);
+        },
+        branches: [
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.explore,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Khám phá Phòng Lab',
+                  description:
+                      'Tìm phòng tráng và quét phim gần bạn, so sánh máy scan và đặt lịch chỉ trong vài bước.',
+                  icon: Icons.explore_outlined,
+                  badgeLabel: 'Phòng Lab uy tín',
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.marketplace,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Chợ máy ảnh phim',
+                  description:
+                      'Mua bán và giao lưu thân máy, ống kính phim với bảo vệ kiểm tra máy trong 72 giờ.',
+                  icon: Icons.storefront_outlined,
+                  badgeLabel: 'Bảo vệ 72 giờ',
+                  badgeVariant: AnalogBadgeVariant.sage,
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.archive,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Kho ảnh số của tôi',
+                  description:
+                      'Lưu giữ trọn vẹn từng cuộn phim theo đúng tỉ lệ khung hình gốc và bảng Contact Sheet.',
+                  icon: Icons.photo_library_outlined,
+                  badgeLabel: 'Ảnh gốc sắc nét',
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.aiAssistant,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Trợ lý Nhiếp ảnh AI',
+                  description:
+                      'Gợi ý chọn dòng phim theo ánh sáng, nhận xét ảnh scan và giải đáp kỹ thuật buồng tối.',
+                  icon: Icons.auto_awesome_outlined,
+                  badgeLabel: 'Tư vấn tức thì',
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.profile,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Hồ sơ Cá nhân',
+                  description:
+                      'Quản lý đơn tráng phim, ví AnalogHub, sổ địa chỉ nhận trả phim và chuyển chế độ Đối tác Giao nhận.',
+                  icon: Icons.person_outline_rounded,
+                  badgeLabel: 'Tài khoản AnalogHub',
+                  showModeSwitcher: true,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+
+      // 2. Shipper 4-tab Shell (Delivery Partner)
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, navigationShell) {
+          return ShipperShellScaffold(navigationShell: navigationShell);
+        },
+        branches: [
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.shipperAvailable,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Đơn quanh đây',
+                  description:
+                      'Nhận các chuyến lấy cuộn phim từ khách hàng đến phòng Lab và giao trả phim âm bản gần bạn.',
+                  icon: Icons.explore_outlined,
+                  badgeLabel: 'Đang nhận đơn',
+                  badgeVariant: AnalogBadgeVariant.sage,
+                  isShipperMode: true,
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.shipperActive,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Chuyến đang giao',
+                  description:
+                      'Theo dõi lộ trình Khách hàng ↔ Phòng Lab, quét mã QR túi phim và chụp ảnh xác nhận bàn giao.',
+                  icon: Icons.local_shipping_outlined,
+                  badgeLabel: 'Bảo quản tránh nắng nóng',
+                  badgeVariant: AnalogBadgeVariant.amber,
+                  isShipperMode: true,
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.shipperEarnings,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Thu nhập đối tác',
+                  description:
+                      'Xem cước phí hoàn thành trong ngày, lịch sử chuyến giao và số dư sẵn sàng rút về ngân hàng.',
+                  icon: Icons.account_balance_wallet_outlined,
+                  badgeLabel: 'Minh bạch theo chuyến',
+                  badgeVariant: AnalogBadgeVariant.sage,
+                  isShipperMode: true,
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: [
+              GoRoute(
+                path: AppRoutes.shipperAccount,
+                builder: (context, state) => const ShellPlaceholderScreen(
+                  title: 'Tài khoản Đối tác',
+                  description:
+                      'Cập nhật trạng thái nhận đơn và chuyển nhanh về chế độ Nhiếp ảnh gia bất cứ lúc nào.',
+                  icon: Icons.person_outline_rounded,
+                  badgeLabel: 'Đối tác Giao nhận',
+                  isShipperMode: true,
+                  showModeSwitcher: true,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    ],
+  );
+
+  ref.onDispose(router.dispose);
+  return router;
+});
