@@ -136,13 +136,17 @@ cd backend
 - Swagger UI: `http://localhost:8080/swagger-ui.html`
 - Flyway tự áp dụng migration `V1`–`V6`; `KnowledgeSeedLoader` tự nạp 8 tài liệu RAG buồng tối vào `ai_knowledge_chunks`.
 
-### 4. Seed dữ liệu demo (tùy chọn)
+### 4. Seed dữ liệu thật (tùy chọn)
 
-Chạy từ thư mục gốc sau khi hạ tầng và Backend đã khởi động xong (đã có schema DB và index ES):
+Chạy từ thư mục gốc sau khi hạ tầng và Backend đã khởi động xong (chỉ cần Node.js, không cần Java):
 
 ```bash
 node scripts/seed/seed_all.mjs
+# Tùy chọn hay dùng: --fresh (làm sạch dữ liệu seed cũ trước khi nạp), --reset-minio, --force-upload, --skip-es, --embed-ollama, --sql-only
 ```
+
+- Nạp bộ dữ liệu thật (`94` lab/minilab tại Việt Nam, `270` địa chỉ thật chuẩn GSO, `116` cuộn film, `194` mẫu thiết bị chợ C2C, `132` scan film thật + `22` contact sheet, `1.001` ảnh JPEG `61.02 MB`, `65` bảng PostgreSQL với `36.424` dòng và `94` lab + `650` listing Elasticsearch).
+- Mặc định kiểm tra `HEAD` trước khi `PUT` lên MinIO nên giữ nguyên ảnh đã tồn tại khi chạy lại. Xem chi tiết và bản quyền ảnh tại [02-database-and-seeding.md](docs/development/02-database-and-seeding.md) và [scripts/seed/ATTRIBUTIONS.md](scripts/seed/ATTRIBUTIONS.md).
 
 Tài khoản demo (mật khẩu chung dev: `Analog@123`):
 
@@ -153,6 +157,7 @@ Tài khoản demo (mật khẩu chung dev: `Analog@123`):
 | Lab Owner | `labowner@analoghub.vn` |
 | Expert | `chuyengia@analoghub.vn` |
 | Admin | `admin@analoghub.vn` |
+| Shipper (`DELIVERY_PARTNER`) | `shipper@analoghub.vn` |
 
 ### 5. Chạy Frontend
 

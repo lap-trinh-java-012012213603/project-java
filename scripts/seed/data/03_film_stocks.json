@@ -1,0 +1,1974 @@
+[
+  {
+    "code": "KODAK_GOLD_200",
+    "brand": "Kodak",
+    "name": "Kodak Gold 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Ấm áp, dịu da (Daylight)",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "ấm áp",
+      "nắng đẹp",
+      "đời thường"
+    ],
+    "photoAssetId": "stock-kodak-gold-200",
+    "photoObjectKey": "public/film-stocks/kodak-gold-200.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_400",
+    "brand": "Kodak",
+    "name": "Kodak Portra 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Trung tính ấm, chuyển sắc chân dung mượt",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "chân dung",
+      "ánh sáng tự nhiên",
+      "đa dụng"
+    ],
+    "photoAssetId": "stock-kodak-portra-400",
+    "photoObjectKey": "public/film-stocks/kodak-portra-400.jpg"
+  },
+  {
+    "code": "KODAK_ULTRAMAX_400",
+    "brand": "Kodak",
+    "name": "Kodak UltraMax 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Tươi tắn, hơi rực xanh vàng",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "du lịch",
+      "đường phố",
+      "tiết kiệm"
+    ],
+    "photoAssetId": "stock-kodak-ultramax-400",
+    "photoObjectKey": "public/film-stocks/kodak-ultramax-400.jpg"
+  },
+  {
+    "code": "FUJI_C200",
+    "brand": "Fujifilm",
+    "name": "Fujicolor C200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Hoài cổ ngả xanh dịu (Fuji tone)",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "nhẹ nhàng",
+      "phong cảnh",
+      "hoài cổ"
+    ],
+    "photoAssetId": "stock-fuji-c200",
+    "photoObjectKey": "public/film-stocks/fuji-c200.jpg"
+  },
+  {
+    "code": "FUJI_SUPERIA_400",
+    "brand": "Fujifilm",
+    "name": "Fujicolor Superia X-TRA 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Xanh lá và đỏ nổi khối tương phản tốt",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đường phố",
+      "trời râm",
+      "ban chiều"
+    ],
+    "photoAssetId": "stock-fuji-superia-400",
+    "photoObjectKey": "public/film-stocks/fuji-superia-400.jpg"
+  },
+  {
+    "code": "ILFORD_HP5_PLUS",
+    "brand": "Ilford",
+    "name": "Ilford HP5 Plus 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng giàu chi tiết vùng tối",
+    "grainLevel": "Hạt cổ điển đẹp",
+    "characteristicTags": [
+      "đen trắng",
+      "đẩy sáng tốt",
+      "đời thường"
+    ],
+    "photoAssetId": "stock-ilford-hp5-plus",
+    "photoObjectKey": "public/film-stocks/ilford-hp5-plus.jpg"
+  },
+  {
+    "code": "KODAK_VISION3_250D",
+    "brand": "Kodak",
+    "name": "Kodak Vision3 250D",
+    "iso": 250,
+    "filmFormat": "FMT_135",
+    "processType": "ECN2",
+    "colorBalance": "Tông điện ảnh trung tính chuẩn Daylight",
+    "grainLevel": "Siêu mịn (ECN-2)",
+    "characteristicTags": [
+      "điện ảnh",
+      "ngược sáng",
+      "ECN-2"
+    ],
+    "photoAssetId": "stock-kodak-vision3-250d",
+    "photoObjectKey": "public/film-stocks/kodak-vision3-250d.jpg"
+  },
+  {
+    "code": "CINESTILL_800T",
+    "brand": "CineStill",
+    "name": "CineStill 800T",
+    "iso": 800,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Lạnh điện ảnh, quầng halation đỏ ở đèn neon",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "ban đêm",
+      "đèn neon",
+      "điện ảnh"
+    ],
+    "photoAssetId": "stock-cinestill-800t",
+    "photoObjectKey": "public/film-stocks/cinestill-800t.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_160",
+    "brand": "Kodak",
+    "name": "Kodak Portra 160",
+    "iso": 160,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Da người tự nhiên, pastel nhẹ",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "chân dung",
+      "studio",
+      "nắng nhẹ"
+    ],
+    "photoAssetId": "stock-kodak-portra-160",
+    "photoObjectKey": "public/film-stocks/kodak-portra-160.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_160_120",
+    "brand": "Kodak",
+    "name": "Kodak Portra 160 (120)",
+    "iso": 160,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Da người mượt, dải động rộng",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "chân dung",
+      "khổ trung",
+      "thời trang"
+    ],
+    "photoAssetId": "stock-kodak-portra-160-120",
+    "photoObjectKey": "public/film-stocks/kodak-portra-160-120.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_400_120",
+    "brand": "Kodak",
+    "name": "Kodak Portra 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Trung tính ấm, chuyển sắc mịn",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "cưới",
+      "đa dụng"
+    ],
+    "photoAssetId": "stock-kodak-portra-400-120",
+    "photoObjectKey": "public/film-stocks/kodak-portra-400-120.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_400_4X5",
+    "brand": "Kodak",
+    "name": "Kodak Portra 400 (4x5 Sheet)",
+    "iso": 400,
+    "filmFormat": "FMT_SHEET",
+    "processType": "C41",
+    "colorBalance": "Trung tính chuẩn mực Large Format",
+    "grainLevel": "Không hạt",
+    "characteristicTags": [
+      "4x5",
+      "kiến trúc",
+      "chân dung"
+    ],
+    "photoAssetId": "stock-kodak-portra-400-4x5",
+    "photoObjectKey": "public/film-stocks/kodak-portra-400-4x5.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_800",
+    "brand": "Kodak",
+    "name": "Kodak Portra 800",
+    "iso": 800,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Ấm áp, giữ chi tiết thiếu sáng tốt",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "thiếu sáng",
+      "ban tối",
+      "chân dung"
+    ],
+    "photoAssetId": "stock-kodak-portra-800",
+    "photoObjectKey": "public/film-stocks/kodak-portra-800.jpg"
+  },
+  {
+    "code": "KODAK_PORTRA_800_120",
+    "brand": "Kodak",
+    "name": "Kodak Portra 800 (120)",
+    "iso": 800,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Tông ấm rực nhẹ cho ánh sáng yếu",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "thiếu sáng",
+      "khổ trung",
+      "tiệc tối"
+    ],
+    "photoAssetId": "stock-kodak-portra-800",
+    "photoObjectKey": "public/film-stocks/kodak-portra-800.jpg"
+  },
+  {
+    "code": "KODAK_EKTAR_100",
+    "brand": "Kodak",
+    "name": "Kodak Ektar 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Rực rỡ, bão hòa màu cao, tương phản gắt",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "phong cảnh",
+      "du lịch",
+      "nắng gắt"
+    ],
+    "photoAssetId": "stock-kodak-ektar-100",
+    "photoObjectKey": "public/film-stocks/kodak-ektar-100.jpg"
+  },
+  {
+    "code": "KODAK_EKTAR_100_120",
+    "brand": "Kodak",
+    "name": "Kodak Ektar 100 (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Màu sắc sống động, chi tiết sắc bén",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "phong cảnh",
+      "khổ trung",
+      "kiến trúc"
+    ],
+    "photoAssetId": "stock-kodak-ektar-100-120",
+    "photoObjectKey": "public/film-stocks/kodak-ektar-100-120.jpg"
+  },
+  {
+    "code": "KODAK_EKTAR_100_4X5",
+    "brand": "Kodak",
+    "name": "Kodak Ektar 100 (4x5 Sheet)",
+    "iso": 100,
+    "filmFormat": "FMT_SHEET",
+    "processType": "C41",
+    "colorBalance": "Độ phân giải cực cao, màu rực",
+    "grainLevel": "Không hạt",
+    "characteristicTags": [
+      "4x5",
+      "phong cảnh",
+      "mỹ thuật"
+    ],
+    "photoAssetId": "stock-kodak-ektar-100-4x5",
+    "photoObjectKey": "public/film-stocks/kodak-ektar-100-4x5.jpg"
+  },
+  {
+    "code": "KODAK_GOLD_200_120",
+    "brand": "Kodak",
+    "name": "Kodak Gold 200 (120)",
+    "iso": 200,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Vàng ấm hoài cổ kinh điển",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "khổ trung",
+      "nắng chiều",
+      "tiết kiệm"
+    ],
+    "photoAssetId": "stock-kodak-gold-200-120",
+    "photoObjectKey": "public/film-stocks/kodak-gold-200-120.jpg"
+  },
+  {
+    "code": "KODAK_COLORPLUS_200",
+    "brand": "Kodak",
+    "name": "Kodak ColorPlus 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Vàng hoài cổ đặc trưng, tương phản vừa",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đời thường",
+      "ngân sách",
+      "vintage"
+    ],
+    "photoAssetId": "stock-kodak-colorplus-200",
+    "photoObjectKey": "public/film-stocks/kodak-colorplus-200.jpg"
+  },
+  {
+    "code": "KODAK_PRO_IMAGE_100",
+    "brand": "Kodak",
+    "name": "Kodak Pro Image 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Da người trung thực, ít lệch màu nhiệt đới",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "chân dung",
+      "ngoại cảnh",
+      "bền nhiệt"
+    ],
+    "photoAssetId": "stock-kodak-pro-image-100",
+    "photoObjectKey": "public/film-stocks/kodak-pro-image-100.jpg"
+  },
+  {
+    "code": "KODAK_TRIX_400",
+    "brand": "Kodak",
+    "name": "Kodak Tri-X 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng tương phản mạnh, chất báo chí",
+    "grainLevel": "Hạt gai góc",
+    "characteristicTags": [
+      "báo chí",
+      "đường phố",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kodak-trix-400",
+    "photoObjectKey": "public/film-stocks/kodak-trix-400.jpg"
+  },
+  {
+    "code": "KODAK_TRIX_400_120",
+    "brand": "Kodak",
+    "name": "Kodak Tri-X 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Tương phản cổ điển, bóng sâu",
+    "grainLevel": "Hạt đẹp",
+    "characteristicTags": [
+      "khổ trung",
+      "đen trắng",
+      "chân dung"
+    ],
+    "photoAssetId": "stock-kodak-trix-400-120",
+    "photoObjectKey": "public/film-stocks/kodak-trix-400-120.jpg"
+  },
+  {
+    "code": "KODAK_TRIX_320_4X5",
+    "brand": "Kodak",
+    "name": "Kodak Tri-X 320 (4x5 Sheet)",
+    "iso": 320,
+    "filmFormat": "FMT_SHEET",
+    "processType": "BW",
+    "colorBalance": "Chuyển tông xám mượt chuẩn studio",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "4x5",
+      "studio",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kodak-trix-320-4x5",
+    "photoObjectKey": "public/film-stocks/kodak-trix-320-4x5.jpg"
+  },
+  {
+    "code": "KODAK_TMAX_100",
+    "brand": "Kodak",
+    "name": "Kodak T-Max 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "T-grain sắc nét cực cao, dải xám mịn",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "kiến trúc",
+      "phong cảnh",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kodak-tmax-100",
+    "photoObjectKey": "public/film-stocks/kodak-tmax-100.jpg"
+  },
+  {
+    "code": "KODAK_TMAX_100_120",
+    "brand": "Kodak",
+    "name": "Kodak T-Max 100 (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Độ nét cao, ít hạt cho in khổ lớn",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "kiến trúc",
+      "mỹ thuật"
+    ],
+    "photoAssetId": "stock-kodak-tmax-100",
+    "photoObjectKey": "public/film-stocks/kodak-tmax-100.jpg"
+  },
+  {
+    "code": "KODAK_TMAX_400",
+    "brand": "Kodak",
+    "name": "Kodak T-Max 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Hiện đại, sắc nét hơn Tri-X ở ISO 400",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "đời thường",
+      "thể thao",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kodak-tmax-400",
+    "photoObjectKey": "public/film-stocks/kodak-tmax-400.jpg"
+  },
+  {
+    "code": "KODAK_TMAX_400_120",
+    "brand": "Kodak",
+    "name": "Kodak T-Max 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Chi tiết cao, thích hợp đẩy sáng",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "đẩy sáng",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kodak-tmax-400",
+    "photoObjectKey": "public/film-stocks/kodak-tmax-400.jpg"
+  },
+  {
+    "code": "KODAK_TMAX_P3200",
+    "brand": "Kodak",
+    "name": "Kodak T-Max P3200",
+    "iso": 3200,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Chuyên trị ánh sáng cực yếu, push 3200+",
+    "grainLevel": "Hạt rõ",
+    "characteristicTags": [
+      "ban đêm",
+      "sân khấu",
+      "ISO cao"
+    ],
+    "photoAssetId": "stock-kodak-tmax-p3200",
+    "photoObjectKey": "public/film-stocks/kodak-tmax-p3200.jpg"
+  },
+  {
+    "code": "KODAK_EKTACHROME_E100",
+    "brand": "Kodak",
+    "name": "Kodak Ektachrome E100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "E6",
+    "colorBalance": "Dương bản màu sắc chuẩn xác, trắng tinh khiết",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "E-6",
+      "phong cảnh"
+    ],
+    "photoAssetId": "stock-kodak-ektachrome-e100",
+    "photoObjectKey": "public/film-stocks/kodak-ektachrome-e100.jpg"
+  },
+  {
+    "code": "KODAK_EKTACHROME_E100_120",
+    "brand": "Kodak",
+    "name": "Kodak Ektachrome E100 (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "E6",
+    "colorBalance": "Dương bản khổ trung rực rỡ, độ nét cao",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "khổ trung",
+      "E-6"
+    ],
+    "photoAssetId": "stock-kodak-ektachrome-e100-120",
+    "photoObjectKey": "public/film-stocks/kodak-ektachrome-e100-120.jpg"
+  },
+  {
+    "code": "KODAK_EKTACHROME_E100_4X5",
+    "brand": "Kodak",
+    "name": "Kodak Ektachrome E100 (4x5)",
+    "iso": 100,
+    "filmFormat": "FMT_SHEET",
+    "processType": "E6",
+    "colorBalance": "Slide khổ lớn ngắm trên bàn đèn",
+    "grainLevel": "Không hạt",
+    "characteristicTags": [
+      "4x5",
+      "slide",
+      "triển lãm"
+    ],
+    "photoAssetId": "stock-kodak-ektachrome-e100-4x5",
+    "photoObjectKey": "public/film-stocks/kodak-ektachrome-e100-4x5.jpg"
+  },
+  {
+    "code": "KODAK_VISION3_50D",
+    "brand": "Kodak",
+    "name": "Kodak Vision3 50D",
+    "iso": 50,
+    "filmFormat": "FMT_135",
+    "processType": "ECN2",
+    "colorBalance": "Phim điện ảnh ban ngày mịn nhất thế giới",
+    "grainLevel": "Cực mịn (ECN-2)",
+    "characteristicTags": [
+      "điện ảnh",
+      "nắng đẹp",
+      "ECN-2"
+    ],
+    "photoAssetId": "stock-kodak-vision3-50d",
+    "photoObjectKey": "public/film-stocks/kodak-vision3-50d.jpg"
+  },
+  {
+    "code": "KODAK_VISION3_200T",
+    "brand": "Kodak",
+    "name": "Kodak Vision3 200T",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "ECN2",
+    "colorBalance": "Cân bằng đèn Tungsten, chuyển sắc mềm",
+    "grainLevel": "Siêu mịn (ECN-2)",
+    "characteristicTags": [
+      "điện ảnh",
+      "trong nhà",
+      "ECN-2"
+    ],
+    "photoAssetId": "stock-kodak-vision3-200t",
+    "photoObjectKey": "public/film-stocks/kodak-vision3-200t.jpg"
+  },
+  {
+    "code": "KODAK_VISION3_500T",
+    "brand": "Kodak",
+    "name": "Kodak Vision3 500T",
+    "iso": 500,
+    "filmFormat": "FMT_135",
+    "processType": "ECN2",
+    "colorBalance": "Phim điện ảnh quay đêm Tungsten ISO 500",
+    "grainLevel": "Mịn (ECN-2)",
+    "characteristicTags": [
+      "ban đêm",
+      "điện ảnh",
+      "ECN-2"
+    ],
+    "photoAssetId": "stock-kodak-vision3-500t",
+    "photoObjectKey": "public/film-stocks/kodak-vision3-500t.jpg"
+  },
+  {
+    "code": "KODAK_VISION3_500T_120",
+    "brand": "Kodak",
+    "name": "Kodak Vision3 500T (120)",
+    "iso": 500,
+    "filmFormat": "FMT_120",
+    "processType": "ECN2",
+    "colorBalance": "Phim cine khổ trung chụp đêm tuyệt đẹp",
+    "grainLevel": "Mịn (ECN-2)",
+    "characteristicTags": [
+      "khổ trung",
+      "ban đêm",
+      "ECN-2"
+    ],
+    "photoAssetId": "stock-kodak-vision3-500t-120",
+    "photoObjectKey": "public/film-stocks/kodak-vision3-500t-120.jpg"
+  },
+  {
+    "code": "KODAK_DOUBLE_X_5222",
+    "brand": "Kodak",
+    "name": "Kodak Eastman Double-X 5222",
+    "iso": 250,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng điện ảnh cổ điển tương phản sâu",
+    "grainLevel": "Hạt điện ảnh",
+    "characteristicTags": [
+      "điện ảnh",
+      "đen trắng",
+      "cổ điển"
+    ],
+    "photoAssetId": "stock-kodak-double-x-5222",
+    "photoObjectKey": "public/film-stocks/kodak-double-x-5222.jpg"
+  },
+  {
+    "code": "KODAK_AEROCOLOR_IV",
+    "brand": "Kodak",
+    "name": "Kodak Aerocolor IV 125",
+    "iso": 125,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Không mặt cam, màu tươi đỏ nổi bật",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "hàng không",
+      "màu lạ",
+      "phong cảnh"
+    ],
+    "photoAssetId": "stock-kodak-aerocolor-iv",
+    "photoObjectKey": "public/film-stocks/kodak-aerocolor-iv.jpg"
+  },
+  {
+    "code": "FUJICOLOR_100_JP",
+    "brand": "Fujifilm",
+    "name": "Fujicolor 100 (Nội địa Nhật)",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Xanh lá tươi mát, da hồng nhẹ kiểu Nhật",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "nhật bản",
+      "chân dung",
+      "nắng nhẹ"
+    ],
+    "photoAssetId": "stock-fujicolor-100-jp",
+    "photoObjectKey": "public/film-stocks/fujicolor-100-jp.jpg"
+  },
+  {
+    "code": "FUJI_200",
+    "brand": "Fujifilm",
+    "name": "Fujifilm 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Tông ấm cân bằng, dễ chụp mọi hoàn cảnh",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "đa dụng",
+      "du lịch",
+      "tiết kiệm"
+    ],
+    "photoAssetId": "stock-fuji-200",
+    "photoObjectKey": "public/film-stocks/fuji-200.jpg"
+  },
+  {
+    "code": "FUJI_400",
+    "brand": "Fujifilm",
+    "name": "Fujifilm 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Đa dụng ánh sáng yếu, màu sắc cân bằng",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đời thường",
+      "đa dụng",
+      "ISO 400"
+    ],
+    "photoAssetId": "stock-fuji-400",
+    "photoObjectKey": "public/film-stocks/fuji-400.jpg"
+  },
+  {
+    "code": "FUJI_PRO_400H",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Pro 400H",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Lớp nhũ tương thứ 4, pastel xanh ngọc trứ danh",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "chân dung",
+      "pastel",
+      "huyền thoại"
+    ],
+    "photoAssetId": "stock-fuji-pro-400h",
+    "photoObjectKey": "public/film-stocks/fuji-pro-400h.jpg"
+  },
+  {
+    "code": "FUJI_PRO_400H_120",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Pro 400H (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Chân dung cưới pastel dịu nhẹ trên khổ 120",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "chân dung",
+      "cưới"
+    ],
+    "photoAssetId": "stock-fuji-pro-400h-120",
+    "photoObjectKey": "public/film-stocks/fuji-pro-400h-120.jpg"
+  },
+  {
+    "code": "FUJI_SUPERIA_PREMIUM_400",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Superia Premium 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Tái tạo da người châu Á rạng rỡ, xanh mát",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "nhật bản",
+      "chân dung",
+      "đời thường"
+    ],
+    "photoAssetId": "stock-fuji-superia-premium-400",
+    "photoObjectKey": "public/film-stocks/fuji-superia-premium-400.jpg"
+  },
+  {
+    "code": "FUJI_SUPERIA_VENUS_800",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Superia Venus 800",
+    "iso": 800,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "ISO 800 bắt khoảnh khắc đêm, xanh Fuji",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "ban đêm",
+      "ISO cao",
+      "sưu tầm"
+    ],
+    "photoAssetId": "stock-fuji-superia-venus-800",
+    "photoObjectKey": "public/film-stocks/fuji-superia-venus-800.jpg"
+  },
+  {
+    "code": "FUJI_NATURA_1600",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Natura 1600",
+    "iso": 1600,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Chụp đêm không flash huyền thoại của Fuji",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "ban đêm",
+      "không flash",
+      "hiếm"
+    ],
+    "photoAssetId": "stock-fuji-natura-1600",
+    "photoObjectKey": "public/film-stocks/fuji-natura-1600.jpg"
+  },
+  {
+    "code": "FUJI_ACROS_100_II",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Neopan Acros 100 II",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Orthopanchromatic, phơi sáng lâu không lệch",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "phơi sáng",
+      "kiến trúc",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fuji-acros-100-ii",
+    "photoObjectKey": "public/film-stocks/fuji-acros-100-ii.jpg"
+  },
+  {
+    "code": "FUJI_ACROS_100_II_120",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Neopan Acros 100 II (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Độ nét cực cao, chống sai lệch phơi sáng dài",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "phơi sáng",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fuji-acros-100-ii-120",
+    "photoObjectKey": "public/film-stocks/fuji-acros-100-ii-120.jpg"
+  },
+  {
+    "code": "FUJI_PROVIA_100F",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Provia 100F",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "E6",
+    "colorBalance": "Dương bản trung tính chuẩn xác, tương phản vừa",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "E-6",
+      "trung thực"
+    ],
+    "photoAssetId": "stock-fuji-provia-100f",
+    "photoObjectKey": "public/film-stocks/fuji-provia-100f.jpg"
+  },
+  {
+    "code": "FUJI_PROVIA_100F_120",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Provia 100F (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "E6",
+    "colorBalance": "Slide khổ trung màu sắc trung thực cao",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "khổ trung",
+      "E-6"
+    ],
+    "photoAssetId": "stock-fuji-provia-100f-120",
+    "photoObjectKey": "public/film-stocks/fuji-provia-100f-120.jpg"
+  },
+  {
+    "code": "FUJI_VELVIA_50",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Velvia 50",
+    "iso": 50,
+    "filmFormat": "FMT_135",
+    "processType": "E6",
+    "colorBalance": "Vua slide phong cảnh, màu bão hòa cực sâu",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "phong cảnh",
+      "E-6"
+    ],
+    "photoAssetId": "stock-fuji-velvia-50",
+    "photoObjectKey": "public/film-stocks/fuji-velvia-50.jpg"
+  },
+  {
+    "code": "FUJI_VELVIA_50_120",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Velvia 50 (120)",
+    "iso": 50,
+    "filmFormat": "FMT_120",
+    "processType": "E6",
+    "colorBalance": "Slide 120 rực rỡ cho hoàng hôn và thiên nhiên",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "khổ trung",
+      "phong cảnh"
+    ],
+    "photoAssetId": "stock-fuji-velvia-50",
+    "photoObjectKey": "public/film-stocks/fuji-velvia-50.jpg"
+  },
+  {
+    "code": "FUJI_VELVIA_100",
+    "brand": "Fujifilm",
+    "name": "Fujifilm Velvia 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "E6",
+    "colorBalance": "Slide rực rỡ nhanh hơn 1 stop so với Velvia 50",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "phong cảnh",
+      "E-6"
+    ],
+    "photoAssetId": "stock-fuji-velvia-100",
+    "photoObjectKey": "public/film-stocks/fuji-velvia-100.jpg"
+  },
+  {
+    "code": "ILFORD_HP5_PLUS_120",
+    "brand": "Ilford",
+    "name": "Ilford HP5 Plus 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Độ latitude rộng, đẩy sáng lên 1600/3200 tốt",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "đẩy sáng",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-hp5-plus-120",
+    "photoObjectKey": "public/film-stocks/ilford-hp5-plus-120.jpg"
+  },
+  {
+    "code": "ILFORD_HP5_PLUS_4X5",
+    "brand": "Ilford",
+    "name": "Ilford HP5 Plus 400 (4x5)",
+    "iso": 400,
+    "filmFormat": "FMT_SHEET",
+    "processType": "BW",
+    "colorBalance": "Phim tờ 4x5 linh hoạt cho phòng tối",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "4x5",
+      "đen trắng",
+      "chân dung"
+    ],
+    "photoAssetId": "stock-ilford-hp5-plus-4x5",
+    "photoObjectKey": "public/film-stocks/ilford-hp5-plus-4x5.jpg"
+  },
+  {
+    "code": "ILFORD_FP4_PLUS",
+    "brand": "Ilford",
+    "name": "Ilford FP4 Plus 125",
+    "iso": 125,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Độ sắc nét và chuyển tông xám trung tính mượt",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "chân dung",
+      "phong cảnh",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-fp4-plus",
+    "photoObjectKey": "public/film-stocks/ilford-fp4-plus.jpg"
+  },
+  {
+    "code": "ILFORD_FP4_PLUS_120",
+    "brand": "Ilford",
+    "name": "Ilford FP4 Plus 125 (120)",
+    "iso": 125,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Dải tương phản trung bình chuẩn phòng tối",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "studio",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-fp4-plus-120",
+    "photoObjectKey": "public/film-stocks/ilford-fp4-plus-120.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_100",
+    "brand": "Ilford",
+    "name": "Ilford Delta 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Nhũ tương lõi vỏ hiện đại, độ nét vượt trội",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "kiến trúc",
+      "chân dung",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-100",
+    "photoObjectKey": "public/film-stocks/ilford-delta-100.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_100_120",
+    "brand": "Ilford",
+    "name": "Ilford Delta 100 (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Hạt mịn như lụa cho khổ 6x6 và 6x7",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "kiến trúc",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-100",
+    "photoObjectKey": "public/film-stocks/ilford-delta-100.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_400",
+    "brand": "Ilford",
+    "name": "Ilford Delta 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Độ nhạy cao nhưng hạt rất mịn và sạch",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "đời thường",
+      "đa dụng",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-400",
+    "photoObjectKey": "public/film-stocks/ilford-delta-400.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_400_120",
+    "brand": "Ilford",
+    "name": "Ilford Delta 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Chi tiết cao cho chụp sự kiện và chân dung",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "sự kiện",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-400",
+    "photoObjectKey": "public/film-stocks/ilford-delta-400.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_3200",
+    "brand": "Ilford",
+    "name": "Ilford Delta 3200",
+    "iso": 3200,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng siêu nhạy cho đêm tối và concert",
+    "grainLevel": "Hạt to nghệ thuật",
+    "characteristicTags": [
+      "ban đêm",
+      "ISO cao",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-3200",
+    "photoObjectKey": "public/film-stocks/ilford-delta-3200.jpg"
+  },
+  {
+    "code": "ILFORD_DELTA_3200_120",
+    "brand": "Ilford",
+    "name": "Ilford Delta 3200 (120)",
+    "iso": 3200,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Chụp đêm cầm tay trên máy khổ trung 120",
+    "grainLevel": "Hạt đẹp",
+    "characteristicTags": [
+      "khổ trung",
+      "ban đêm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-delta-3200",
+    "photoObjectKey": "public/film-stocks/ilford-delta-3200.jpg"
+  },
+  {
+    "code": "ILFORD_XP2_SUPER",
+    "brand": "Ilford",
+    "name": "Ilford XP2 Super 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Phim đen trắng tráng thuốc màu C-41 cực tiện",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "C-41",
+      "đen trắng",
+      "tiện lợi"
+    ],
+    "photoAssetId": "stock-ilford-xp2-super",
+    "photoObjectKey": "public/film-stocks/ilford-xp2-super.jpg"
+  },
+  {
+    "code": "ILFORD_XP2_SUPER_120",
+    "brand": "Ilford",
+    "name": "Ilford XP2 Super 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Đen trắng C-41 khổ trung vùng sáng khó cháy",
+    "grainLevel": "Siêu mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "C-41",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-xp2-super-120",
+    "photoObjectKey": "public/film-stocks/ilford-xp2-super-120.jpg"
+  },
+  {
+    "code": "ILFORD_PAN_F_PLUS_50",
+    "brand": "Ilford",
+    "name": "Ilford Pan F Plus 50",
+    "iso": 50,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "ISO chậm độ phân giải cực đại, tương phản cao",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "nắng đẹp",
+      "phong cảnh",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-pan-f-plus-50",
+    "photoObjectKey": "public/film-stocks/ilford-pan-f-plus-50.jpg"
+  },
+  {
+    "code": "ILFORD_SFX_200",
+    "brand": "Ilford",
+    "name": "Ilford SFX 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Nhạy cận hồng ngoại tạo bầu trời đen kịch tính",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "hồng ngoại",
+      "phong cảnh",
+      "nghệ thuật"
+    ],
+    "photoAssetId": "stock-ilford-sfx-200",
+    "photoObjectKey": "public/film-stocks/ilford-sfx-200.jpg"
+  },
+  {
+    "code": "ILFORD_ORTHO_PLUS_80",
+    "brand": "Ilford",
+    "name": "Ilford Ortho Plus 80",
+    "iso": 80,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Nhạy xanh lam-lục, không nhạy đỏ (da sẫm kịch tính)",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "orthochromatic",
+      "chân dung",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-ortho-plus-80",
+    "photoObjectKey": "public/film-stocks/ilford-ortho-plus-80.jpg"
+  },
+  {
+    "code": "ILFORD_PAN_100",
+    "brand": "Ilford",
+    "name": "Ilford Pan 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Phim đen trắng kinh tế dễ chụp ngoài trời",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "sinh viên",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-pan-100",
+    "photoObjectKey": "public/film-stocks/ilford-pan-100.jpg"
+  },
+  {
+    "code": "ILFORD_PAN_400",
+    "brand": "Ilford",
+    "name": "Ilford Pan 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng giá tốt cho thực hành buồng tối",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "sinh viên",
+      "đời thường",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ilford-pan-400",
+    "photoObjectKey": "public/film-stocks/ilford-pan-400.jpg"
+  },
+  {
+    "code": "HARMAN_PHOENIX_200",
+    "brand": "Harman",
+    "name": "Harman Phoenix 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Màu thử nghiệm rực, tương phản cao và quầng sáng",
+    "grainLevel": "Hạt rõ",
+    "characteristicTags": [
+      "thử nghiệm",
+      "tương phản cao",
+      "màu mới"
+    ],
+    "photoAssetId": "stock-harman-phoenix-200",
+    "photoObjectKey": "public/film-stocks/harman-phoenix-200.jpg"
+  },
+  {
+    "code": "HARMAN_PHOENIX_200_120",
+    "brand": "Harman",
+    "name": "Harman Phoenix 200 (120)",
+    "iso": 200,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Nhũ tương màu mới khổ 120 không lớp chống lóa",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "khổ trung",
+      "thử nghiệm",
+      "C-41"
+    ],
+    "photoAssetId": "stock-harman-phoenix-200-120",
+    "photoObjectKey": "public/film-stocks/harman-phoenix-200-120.jpg"
+  },
+  {
+    "code": "KENTMERE_PAN_100",
+    "brand": "Kentmere",
+    "name": "Kentmere Pan 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Dải xám trung tính, giá thành dễ tiếp cận",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "tiết kiệm",
+      "đen trắng",
+      "thực hành"
+    ],
+    "photoAssetId": "stock-kentmere-pan-100",
+    "photoObjectKey": "public/film-stocks/kentmere-pan-100.jpg"
+  },
+  {
+    "code": "KENTMERE_PAN_400",
+    "brand": "Kentmere",
+    "name": "Kentmere Pan 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Độ xám dịu, kéo push 800-1600 ổn định",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "tiết kiệm",
+      "đường phố",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kentmere-pan-400",
+    "photoObjectKey": "public/film-stocks/kentmere-pan-400.jpg"
+  },
+  {
+    "code": "KENTMERE_PAN_400_120",
+    "brand": "Kentmere",
+    "name": "Kentmere Pan 400 (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Đen trắng 120 kinh tế do Harman Anh sản xuất",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "khổ trung",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-kentmere-pan-400",
+    "photoObjectKey": "public/film-stocks/kentmere-pan-400.jpg"
+  },
+  {
+    "code": "CINESTILL_50D",
+    "brand": "CineStill",
+    "name": "CineStill 50D",
+    "iso": 50,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Tông điện ảnh ban ngày không lớp remjet, siêu mịn",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "điện ảnh",
+      "nắng đẹp",
+      "halation"
+    ],
+    "photoAssetId": "stock-cinestill-50d",
+    "photoObjectKey": "public/film-stocks/cinestill-50d.jpg"
+  },
+  {
+    "code": "CINESTILL_50D_120",
+    "brand": "CineStill",
+    "name": "CineStill 50D (120)",
+    "iso": 50,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Chất điện ảnh khổ trung mịn mượt ở ISO 50",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "điện ảnh",
+      "nắng đẹp"
+    ],
+    "photoAssetId": "stock-cinestill-50d",
+    "photoObjectKey": "public/film-stocks/cinestill-50d.jpg"
+  },
+  {
+    "code": "CINESTILL_400D",
+    "brand": "CineStill",
+    "name": "CineStill 400D",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Phim cine Daylight đa dụng cho mọi thời tiết",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "điện ảnh",
+      "đa dụng",
+      "halation"
+    ],
+    "photoAssetId": "stock-cinestill-400d",
+    "photoObjectKey": "public/film-stocks/cinestill-400d.jpg"
+  },
+  {
+    "code": "CINESTILL_400D_120",
+    "brand": "CineStill",
+    "name": "CineStill 400D (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Màu điện ảnh ấm áp khổ 120",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "điện ảnh",
+      "đa dụng"
+    ],
+    "photoAssetId": "stock-cinestill-400d",
+    "photoObjectKey": "public/film-stocks/cinestill-400d.jpg"
+  },
+  {
+    "code": "CINESTILL_800T_120",
+    "brand": "CineStill",
+    "name": "CineStill 800T (120)",
+    "iso": 800,
+    "filmFormat": "FMT_120",
+    "processType": "C41",
+    "colorBalance": "Chụp đêm đèn neon khổ trung với halation đỏ",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "ban đêm",
+      "đèn neon"
+    ],
+    "photoAssetId": "stock-cinestill-800t",
+    "photoObjectKey": "public/film-stocks/cinestill-800t.jpg"
+  },
+  {
+    "code": "CINESTILL_BWXX",
+    "brand": "CineStill",
+    "name": "CineStill BwXX (Double-X)",
+    "iso": 250,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng điện ảnh cổ điển tương phản giàu kịch tính",
+    "grainLevel": "Hạt điện ảnh",
+    "characteristicTags": [
+      "điện ảnh",
+      "đen trắng",
+      "cổ điển"
+    ],
+    "photoAssetId": "stock-cinestill-bwxx",
+    "photoObjectKey": "public/film-stocks/cinestill-bwxx.jpg"
+  },
+  {
+    "code": "LOMO_CN_100",
+    "brand": "Lomography",
+    "name": "Lomography Color Negative 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Màu sắc rực rỡ tương phản tươi vui",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "rực rỡ",
+      "nắng đẹp",
+      "du lịch"
+    ],
+    "photoAssetId": "stock-lomo-cn-100",
+    "photoObjectKey": "public/film-stocks/lomo-cn-100.jpg"
+  },
+  {
+    "code": "LOMO_CN_400",
+    "brand": "Lomography",
+    "name": "Lomography Color Negative 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Màu tươi trẻ, hợp chụp đời thường ban ngày",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đa dụng",
+      "du lịch",
+      "rực rỡ"
+    ],
+    "photoAssetId": "stock-lomo-cn-400",
+    "photoObjectKey": "public/film-stocks/lomo-cn-400.jpg"
+  },
+  {
+    "code": "LOMO_CN_800",
+    "brand": "Lomography",
+    "name": "Lomography Color Negative 800",
+    "iso": 800,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Bắt sáng ban đêm tốt với tông vàng xanh nổi",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "ban đêm",
+      "ISO 800",
+      "đường phố"
+    ],
+    "photoAssetId": "stock-lomo-cn-800",
+    "photoObjectKey": "public/film-stocks/lomo-cn-800.jpg"
+  },
+  {
+    "code": "LOMO_PURPLE",
+    "brand": "Lomography",
+    "name": "LomoChrome Purple XR 100-400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Biến sắc xanh lá thành tím mộng mơ",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "sáng tạo",
+      "đổi màu",
+      "nghệ thuật"
+    ],
+    "photoAssetId": "stock-lomo-purple",
+    "photoObjectKey": "public/film-stocks/lomo-purple.jpg"
+  },
+  {
+    "code": "LOMO_METROPOLIS",
+    "brand": "Lomography",
+    "name": "LomoChrome Metropolis XR 100-400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Giảm bão hòa, lạnh đô thị tương phản cao",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "đô thị",
+      "trầm lắng",
+      "sáng tạo"
+    ],
+    "photoAssetId": "stock-lomo-metropolis",
+    "photoObjectKey": "public/film-stocks/lomo-metropolis.jpg"
+  },
+  {
+    "code": "LOMO_TURQUOISE",
+    "brand": "Lomography",
+    "name": "LomoChrome Turquoise XR 100-400",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Đảo kênh màu xanh ngọc và vàng cam ấn tượng",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "sáng tạo",
+      "xanh ngọc",
+      "nghệ thuật"
+    ],
+    "photoAssetId": "stock-lomo-turquoise",
+    "photoObjectKey": "public/film-stocks/lomo-turquoise.jpg"
+  },
+  {
+    "code": "LOMO_COLOR_92",
+    "brand": "Lomography",
+    "name": "LomoChrome Color '92",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Hồi ức thập niên 90 với hạt rõ và xanh lạnh",
+    "grainLevel": "Hạt cổ điển",
+    "characteristicTags": [
+      "retro",
+      "thập niên 90",
+      "đường phố"
+    ],
+    "photoAssetId": "stock-lomo-color-92",
+    "photoObjectKey": "public/film-stocks/lomo-color-92.jpg"
+  },
+  {
+    "code": "LOMO_EARL_GREY_100",
+    "brand": "Lomography",
+    "name": "Lomography Earl Grey 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng mượt tương phản vừa phải",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "đen trắng",
+      "chân dung",
+      "cổ điển"
+    ],
+    "photoAssetId": "stock-lomo-earl-grey-100",
+    "photoObjectKey": "public/film-stocks/lomo-earl-grey-100.jpg"
+  },
+  {
+    "code": "LOMO_LADY_GREY_400",
+    "brand": "Lomography",
+    "name": "Lomography Lady Grey 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng đa dụng cho đường phố thiếu sáng",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đen trắng",
+      "đường phố",
+      "ISO 400"
+    ],
+    "photoAssetId": "stock-lomo-lady-grey-400",
+    "photoObjectKey": "public/film-stocks/lomo-lady-grey-400.jpg"
+  },
+  {
+    "code": "LOMO_BERLIN_KINO_400",
+    "brand": "Lomography",
+    "name": "Lomography Berlin Kino 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Nhũ tương điện ảnh Đức tương phản kịch tính",
+    "grainLevel": "Hạt mịn",
+    "characteristicTags": [
+      "điện ảnh",
+      "đen trắng",
+      "Đức"
+    ],
+    "photoAssetId": "stock-lomo-berlin-kino-400",
+    "photoObjectKey": "public/film-stocks/lomo-berlin-kino-400.jpg"
+  },
+  {
+    "code": "LOMO_REDSCALE_XR",
+    "brand": "Lomography",
+    "name": "Lomography Redscale XR 50-200",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Phơi ngược đế phim tạo sắc đỏ cam rực cháy",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "redscale",
+      "sáng tạo",
+      "hoàng hôn"
+    ],
+    "photoAssetId": "stock-lomo-redscale-xr",
+    "photoObjectKey": "public/film-stocks/lomo-redscale-xr.jpg"
+  },
+  {
+    "code": "FOMAPAN_100",
+    "brand": "Foma",
+    "name": "Fomapan 100 Classic",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng truyền thống Séc, vùng sáng êm",
+    "grainLevel": "Hạt cổ điển",
+    "characteristicTags": [
+      "cổ điển",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fomapan-100",
+    "photoObjectKey": "public/film-stocks/fomapan-100.jpg"
+  },
+  {
+    "code": "FOMAPAN_100_120",
+    "brand": "Foma",
+    "name": "Fomapan 100 Classic (120)",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Khổ trung 120 giá mềm, độ sắc nét tốt",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "khổ trung",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fomapan-100-120",
+    "photoObjectKey": "public/film-stocks/fomapan-100-120.jpg"
+  },
+  {
+    "code": "FOMAPAN_200",
+    "brand": "Foma",
+    "name": "Fomapan 200 Creative",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Dải xám rộng, phù hợp mọi điều kiện ánh sáng",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "đa dụng",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fomapan-200",
+    "photoObjectKey": "public/film-stocks/fomapan-200.jpg"
+  },
+  {
+    "code": "FOMAPAN_400",
+    "brand": "Foma",
+    "name": "Fomapan 400 Action",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Độ tương phản khỏe, hạt gai cổ điển",
+    "grainLevel": "Hạt rõ",
+    "characteristicTags": [
+      "đường phố",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fomapan-400",
+    "photoObjectKey": "public/film-stocks/fomapan-400.jpg"
+  },
+  {
+    "code": "FOMAPAN_400_120",
+    "brand": "Foma",
+    "name": "Fomapan 400 Action (120)",
+    "iso": 400,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Đen trắng khổ trung tốc độ nhanh",
+    "grainLevel": "Hạt vừa",
+    "characteristicTags": [
+      "khổ trung",
+      "đời thường",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-fomapan-400",
+    "photoObjectKey": "public/film-stocks/fomapan-400.jpg"
+  },
+  {
+    "code": "FOMAPAN_R_100",
+    "brand": "Foma",
+    "name": "Fomapan R 100 (Slide B&W)",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Dương bản đen trắng chiếu máy cực kỳ trong trẻo",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "slide",
+      "đen trắng",
+      "hiếm"
+    ],
+    "photoAssetId": "stock-fomapan-r-100",
+    "photoObjectKey": "public/film-stocks/fomapan-r-100.jpg"
+  },
+  {
+    "code": "ROLLEI_RETRO_80S",
+    "brand": "Rollei",
+    "name": "Rollei Retro 80S",
+    "iso": 80,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đế phim trong suốt, mở rộng phổ cận hồng ngoại",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "đế trong",
+      "hồng ngoại",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-rollei-retro-80s",
+    "photoObjectKey": "public/film-stocks/rollei-retro-80s.jpg"
+  },
+  {
+    "code": "ROLLEI_RETRO_400S",
+    "brand": "Rollei",
+    "name": "Rollei Retro 400S",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Tương phản cao, nhạy cận hồng ngoại 730nm",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "tương phản cao",
+      "hồng ngoại",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-rollei-retro-400s",
+    "photoObjectKey": "public/film-stocks/rollei-retro-400s.jpg"
+  },
+  {
+    "code": "ROLLEI_RPX_100",
+    "brand": "Rollei",
+    "name": "Rollei RPX 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Cổ điển, vùng midtone mượt cho chân dung",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "chân dung",
+      "cổ điển",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-rollei-rpx-100",
+    "photoObjectKey": "public/film-stocks/rollei-rpx-100.jpg"
+  },
+  {
+    "code": "ROLLEI_RPX_400",
+    "brand": "Rollei",
+    "name": "Rollei RPX 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng linh hoạt dễ push lên 1600",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "đẩy sáng",
+      "đời thường",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-rollei-rpx-400",
+    "photoObjectKey": "public/film-stocks/rollei-rpx-400.jpg"
+  },
+  {
+    "code": "ROLLEI_INFRARED_400",
+    "brand": "Rollei",
+    "name": "Rollei Infrared 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Chuyên dụng chụp hồng ngoại với kính lọc R72",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "hồng ngoại",
+      "phong cảnh",
+      "nghệ thuật"
+    ],
+    "photoAssetId": "stock-rollei-infrared-400",
+    "photoObjectKey": "public/film-stocks/rollei-infrared-400.jpg"
+  },
+  {
+    "code": "ADOX_CMS_20_II",
+    "brand": "Adox",
+    "name": "Adox CMS 20 II Pro",
+    "iso": 20,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Độ phân giải cao nhất thế giới (>800 lp/mm)",
+    "grainLevel": "Không hạt",
+    "characteristicTags": [
+      "siêu nét",
+      "phong cảnh",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-adox-cms-20-ii",
+    "photoObjectKey": "public/film-stocks/adox-cms-20-ii.jpg"
+  },
+  {
+    "code": "ADOX_COLOR_MISSION_200",
+    "brand": "Adox",
+    "name": "Adox Color Mission 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Tông màu đỏ cam rực ấm sản xuất tại Đức",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "Đức",
+      "màu mới",
+      "C-41"
+    ],
+    "photoAssetId": "stock-adox-color-mission-200",
+    "photoObjectKey": "public/film-stocks/adox-color-mission-200.jpg"
+  },
+  {
+    "code": "ORWO_WOLFEN_NC500",
+    "brand": "ORWO",
+    "name": "ORWO Wolfen NC500",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Sắc xanh lạnh và trầm ấm điện ảnh kiểu Đức",
+    "grainLevel": "Hạt điện ảnh",
+    "characteristicTags": [
+      "Đức",
+      "trầm lắng",
+      "C-41"
+    ],
+    "photoAssetId": "stock-orwo-wolfen-nc500",
+    "photoObjectKey": "public/film-stocks/orwo-wolfen-nc500.jpg"
+  },
+  {
+    "code": "ORWO_UN54",
+    "brand": "ORWO",
+    "name": "ORWO Universal UN54",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Phim quay đen trắng kinh điển của Wolfen Đức",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "điện ảnh",
+      "đen trắng",
+      "Đức"
+    ],
+    "photoAssetId": "stock-orwo-un54",
+    "photoObjectKey": "public/film-stocks/orwo-un54.jpg"
+  },
+  {
+    "code": "FERRANIA_P30_ALPHA",
+    "brand": "Ferrania",
+    "name": "Film Ferrania P30 Alpha",
+    "iso": 80,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Phim điện ảnh Ý giàu bạc, tương phản sâu thẳm",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "Ý",
+      "giàu bạc",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-ferrania-p30-alpha",
+    "photoObjectKey": "public/film-stocks/ferrania-p30-alpha.jpg"
+  },
+  {
+    "code": "BERGGER_PANCRO_400",
+    "brand": "Bergger",
+    "name": "Bergger Pancro 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Hai lớp nhũ tương cho dải sắc xám rất dày",
+    "grainLevel": "Hạt đẹp",
+    "characteristicTags": [
+      "Pháp",
+      "dải rộng",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-bergger-pancro-400",
+    "photoObjectKey": "public/film-stocks/bergger-pancro-400.jpg"
+  },
+  {
+    "code": "AGFAPHOTO_APX_100",
+    "brand": "AgfaPhoto",
+    "name": "AgfaPhoto APX 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Sắc nét, phù hợp kiến trúc và đời thường ban ngày",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "kiến trúc",
+      "đen trắng",
+      "cổ điển"
+    ],
+    "photoAssetId": "stock-agfaphoto-apx-100",
+    "photoObjectKey": "public/film-stocks/agfaphoto-apx-100.jpg"
+  },
+  {
+    "code": "AGFAPHOTO_APX_400",
+    "brand": "AgfaPhoto",
+    "name": "AgfaPhoto APX 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Đen trắng tin cậy, tương phản vừa phải",
+    "grainLevel": "Trung bình",
+    "characteristicTags": [
+      "đời thường",
+      "đen trắng",
+      "đa dụng"
+    ],
+    "photoAssetId": "stock-agfaphoto-apx-400",
+    "photoObjectKey": "public/film-stocks/agfaphoto-apx-400.jpg"
+  },
+  {
+    "code": "AGFAPHOTO_VISTA_200",
+    "brand": "AgfaPhoto",
+    "name": "AgfaPhoto Vista Plus 200",
+    "iso": 200,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Đỏ rực đặc trưng Agfa, hoài niệm thập niên 2000",
+    "grainLevel": "Mịn vừa",
+    "characteristicTags": [
+      "đỏ rực",
+      "hoài cổ",
+      "sưu tầm"
+    ],
+    "photoAssetId": "stock-agfaphoto-vista-200",
+    "photoObjectKey": "public/film-stocks/agfaphoto-vista-200.jpg"
+  },
+  {
+    "code": "SHANGHAI_GP3_100",
+    "brand": "Shanghai",
+    "name": "Shanghai GP3 100",
+    "iso": 100,
+    "filmFormat": "FMT_120",
+    "processType": "BW",
+    "colorBalance": "Đen trắng 120 giá rẻ phổ biến tại châu Á",
+    "grainLevel": "Hạt vừa",
+    "characteristicTags": [
+      "khổ trung",
+      "tiết kiệm",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-shanghai-gp3-100",
+    "photoObjectKey": "public/film-stocks/shanghai-gp3-100.jpg"
+  },
+  {
+    "code": "JCH_STREETPAN_400",
+    "brand": "Japan Camera Hunter",
+    "name": "JCH StreetPan 400",
+    "iso": 400,
+    "filmFormat": "FMT_135",
+    "processType": "BW",
+    "colorBalance": "Tương phản cao chụp đường phố, nhạy đỏ sâu",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "đường phố",
+      "tương phản cao",
+      "đen trắng"
+    ],
+    "photoAssetId": "stock-jch-streetpan-400",
+    "photoObjectKey": "public/film-stocks/jch-streetpan-400.jpg"
+  },
+  {
+    "code": "SANTACOLOR_100",
+    "brand": "SantaColor",
+    "name": "SantaColor 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Màu sắc rực sạch không lớp cam, tông đỏ nổi",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "rực rỡ",
+      "nắng đẹp",
+      "C-41"
+    ],
+    "photoAssetId": "stock-santacolor-100",
+    "photoObjectKey": "public/film-stocks/santacolor-100.jpg"
+  },
+  {
+    "code": "REFLX_LAB_800T",
+    "brand": "Reflx Lab",
+    "name": "Reflx Lab 800T",
+    "iso": 800,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Phim cine 500T tẩy sẵn remjet chụp đêm tiện lợi",
+    "grainLevel": "Mịn",
+    "characteristicTags": [
+      "ban đêm",
+      "điện ảnh",
+      "halation"
+    ],
+    "photoAssetId": "stock-reflx-lab-800t",
+    "photoObjectKey": "public/film-stocks/reflx-lab-800t.jpg"
+  },
+  {
+    "code": "REFLX_LAB_PRO_100",
+    "brand": "Reflx Lab",
+    "name": "Reflx Lab Pro 100",
+    "iso": 100,
+    "filmFormat": "FMT_135",
+    "processType": "C41",
+    "colorBalance": "Phim màu không mặt cam chi tiết sắc nét",
+    "grainLevel": "Cực mịn",
+    "characteristicTags": [
+      "ban ngày",
+      "nét cao",
+      "C-41"
+    ],
+    "photoAssetId": "stock-reflx-lab-pro-100",
+    "photoObjectKey": "public/film-stocks/reflx-lab-pro-100.jpg"
+  }
+]
