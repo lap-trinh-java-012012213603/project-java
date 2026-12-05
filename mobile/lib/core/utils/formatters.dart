@@ -300,3 +300,17 @@ String formatNegativePolicyLabel(String? code) {
   return _negativePolicyLabels[code.toUpperCase()] ??
       'Tiệm giữ hộ phim gốc miễn phí 30 ngày';
 }
+
+const Map<String, String> _colorToneLabels = {
+  'WARM_PASTEL': 'Ấm áp, dịu mắt (Portra)',
+  'VINTAGE_GREEN': 'Hoài cổ ngả xanh (Fuji)',
+  'VIVID_SATURATED': 'Rực rỡ nịnh mắt (Ektar / Velvia)',
+  'CINEMATIC_TUNGSTEN': 'Ánh đèn điện ảnh (Cinestill)',
+  'HIGH_CONTRAST_BW': 'Đen trắng tương phản mạnh',
+  'FINE_GRAIN_BW': 'Đen trắng hạt mịn',
+};
+
+String formatColorToneLabel(String? tone) {
+  if (tone == null || tone.isEmpty) return 'Tự nhiên';
+  return _colorToneLabels[tone.toUpperCase()] ?? 'Tự nhiên';
+}
