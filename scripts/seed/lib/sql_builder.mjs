@@ -278,7 +278,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "cfg_system_configurations",
       ["config_key", "config_value", "value_type", "description", "version"],
       sysConfigs.map((c) => [sqlStr(c[0]), sqlStr(c[1]), sqlStr(c[2]), sqlStr(c[3]), 0]),
-      "ON CONFLICT (config_key) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.cfg_system_configurations = sysConfigs.length;
@@ -302,7 +302,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "cfg_service_categories",
       ["id", "code", "name", "category_group", "description", "display_order", "is_active", "version"],
       serviceCategories.map((c) => [sqlStr(c[0]), sqlStr(c[1]), sqlStr(c[2]), sqlStr(c[3]), sqlStr(c[4]), c[5], "true", 0]),
-      "ON CONFLICT (code) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.cfg_service_categories = serviceCategories.length;
@@ -512,7 +512,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "iam_user_roles",
       ["id", "user_id", "role_id", "granted_at", "version"],
       userRoleRows,
-      "ON CONFLICT (user_id, role_id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.iam_user_roles = userRoleRows.length;
@@ -559,7 +559,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "iam_user_addresses",
       ["id", "user_id", "recipient_name", "recipient_phone", "full_address", "ward_code", "district_code", "province_code", "latitude", "longitude", "is_default", "version"],
       addressRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.iam_user_addresses = addressRows.length;
@@ -584,7 +584,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "iam_refresh_tokens",
       ["id", "user_id", "token_family_id", "token_hash", "device_info", "expires_at", "revoked_at", "version"],
       refreshRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.iam_refresh_tokens = refreshRows.length;
@@ -624,7 +624,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "iam_role_applications",
       ["id", "user_id", "requested_role", "portfolio_payload", "status", "reviewed_by_admin_id", "review_note", "reviewed_at", "version"],
       roleAppRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.iam_role_applications = roleAppRows.length;
@@ -698,7 +698,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "lab_members",
       ["id", "lab_id", "user_id", "member_role", "is_active", "version"],
       labMemberRows,
-      "ON CONFLICT (lab_id, user_id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.lab_members = labMemberRows.length;
@@ -773,7 +773,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "lab_service_packages",
       ["id", "lab_id", "category_code", "name", "film_format", "process_type", "scan_resolution", "unit_price_vnd", "estimated_hours", "is_active", "version"],
       pkgRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.lab_service_packages = pkgRows.length;
@@ -817,7 +817,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "lab_daily_analytics",
       ["id", "lab_id", "metric_date", "orders_received", "orders_completed", "rolls_processed", "rolls_blank_count", "rolls_sla_breached", "gross_revenue_vnd", "net_revenue_vnd", "avg_turnaround_hours", "version"],
       analyticsRows,
-      "ON CONFLICT (lab_id, metric_date) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.lab_daily_analytics = analyticsRows.length;
@@ -1191,7 +1191,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "bkg_lab_orders",
       ["id", "order_code", "customer_id", "lab_id", "status", "fulfillment_in", "fulfillment_out", "negative_handling_policy", "total_rolls", "subtotal_vnd", "delivery_fee_vnd", "discount_vnd", "total_amount_vnd", "estimated_completion_at", "payment_expires_at", "created_at", "version"],
       labOrderRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1199,7 +1199,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "bkg_lab_order_items",
       ["id", "order_id", "service_package_id", "film_stock_id", "package_name_snapshot", "film_format", "process_type", "scan_resolution", "roll_quantity", "unit_price_snapshot_vnd", "push_pull_stops", "special_instructions"],
       labOrderItemRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1207,7 +1207,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "wfl_film_rolls",
       ["id", "order_id", "order_item_id", "lab_id", "customer_id", "roll_code", "qr_checkin_token_hash", "film_format", "process_type", "scan_resolution", "push_pull_stops", "status", "is_blank_roll", "checked_in_at", "sla_deadline_at", "completed_at"],
       wflRollRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1215,7 +1215,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "wfl_film_roll_status_logs",
       ["id", "film_roll_id", "lab_id", "from_status", "to_status", "changed_by_user_id", "note", "created_at"],
       wflLogRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1223,7 +1223,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "wfl_scan_upload_batches",
       ["id", "film_roll_id", "lab_id", "status", "expected_frame_count", "uploaded_frame_count", "s3_prefix", "confirmed_at", "version"],
       wflBatchRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1231,7 +1231,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "lab_reviews",
       ["id", "lab_id", "customer_id", "order_id", "rating", "comment", "moderation_status", "created_at", "version"],
       labReviewRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1247,7 +1247,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "arc_rolls",
       ["id", "owner_user_id", "album_id", "source_film_roll_id", "source_order_id", "source_lab_id", "film_stock_id", "roll_title", "camera_model", "lens_model", "shot_iso", "shot_date", "process_type", "scan_scanner_model", "contact_sheet_s3_key", "frame_count", "total_size_bytes", "raw_expires_at", "version"],
       arcRollRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1255,7 +1255,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "arc_frames",
       ["id", "archive_roll_id", "owner_user_id", "frame_number", "s3_key_original", "s3_key_web", "s3_key_thumb", "width_px", "height_px", "size_bytes", "sha256_checksum", "qc_status", "qc_overall_score", "exif_metadata", "is_favorite", "version"],
       arcFrameRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
 
@@ -1360,7 +1360,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "mkt_listings",
       ["id", "seller_user_id", "slug", "title", "description", "category", "brand", "model_name", "condition_grade", "technical_specs", "price_vnd", "allow_price_offer", "allow_swap", "preferred_swap_items", "province_code", "district_code", "status", "expires_at", "deleted_at", "version"],
       mktListingRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   sqlChunks.push(
@@ -1368,7 +1368,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "mkt_listing_images",
       ["id", "listing_id", "s3_key", "sort_order"],
       mktImageRows,
-      "ON CONFLICT (id) DO NOTHING"
+      "ON CONFLICT DO NOTHING"
     )
   );
   summaryCounts.mkt_listings = mktListingRows.length;
@@ -1467,10 +1467,10 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     }
   }
 
-  sqlChunks.push(...buildBatchInserts("mkt_offers", ["id", "listing_id", "buyer_user_id", "seller_user_id", "offer_type", "offered_price_vnd", "swap_offered_listing_id", "swap_item_description", "cash_topup_vnd", "status", "expires_at", "created_at", "version"], mktOfferRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("mkt_orders", ["id", "order_code", "buyer_user_id", "seller_user_id", "accepted_offer_id", "order_type", "item_total_vnd", "shipping_fee_vnd", "total_payable_vnd", "status", "inspection_deadline_at", "created_at", "version"], mktOrderRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("mkt_order_items", ["id", "market_order_id", "listing_id", "title_snapshot", "agreed_price_vnd"], mktOrderItemRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("mkt_seller_reviews", ["id", "market_order_id", "reviewer_user_id", "seller_user_id", "rating", "item_as_described", "comment", "created_at", "version"], mktReviewRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("mkt_offers", ["id", "listing_id", "buyer_user_id", "seller_user_id", "offer_type", "offered_price_vnd", "swap_offered_listing_id", "swap_item_description", "cash_topup_vnd", "status", "expires_at", "created_at", "version"], mktOfferRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("mkt_orders", ["id", "order_code", "buyer_user_id", "seller_user_id", "accepted_offer_id", "order_type", "item_total_vnd", "shipping_fee_vnd", "total_payable_vnd", "status", "inspection_deadline_at", "created_at", "version"], mktOrderRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("mkt_order_items", ["id", "market_order_id", "listing_id", "title_snapshot", "agreed_price_vnd"], mktOrderItemRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("mkt_seller_reviews", ["id", "market_order_id", "reviewer_user_id", "seller_user_id", "rating", "item_as_described", "comment", "created_at", "version"], mktReviewRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.mkt_offers = mktOfferRows.length;
   summaryCounts.mkt_orders = mktOrderRows.length;
@@ -1671,12 +1671,12 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     ]);
   }
 
-  sqlChunks.push(...buildBatchInserts("pay_transactions", ["id", "txn_code", "payer_user_id", "payment_purpose", "reference_id", "gateway_provider", "gateway_txn_no", "amount_vnd", "status", "expires_at", "paid_at", "version"], txnRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_escrow_holds", ["id", "payment_txn_id", "reference_type", "reference_id", "payer_user_id", "payee_user_id", "gross_amount_vnd", "refunded_amount_vnd", "commission_fee_vnd", "net_payout_amount_vnd", "status", "auto_release_at", "settled_at", "version"], escrowRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_wallet_ledger_entries", ["id", "journal_group_id", "wallet_id", "payment_txn_id", "entry_direction", "entry_type", "amount_vnd", "balance_after_vnd", "reference_type", "reference_id", "created_at"], ledgerRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_refund_requests", ["id", "escrow_id", "refund_reason", "refund_amount_vnd", "status", "processed_at", "version"], refundRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_payout_requests", ["id", "wallet_id", "requester_user_id", "amount_vnd", "bank_code", "bank_account_no", "bank_account_name", "status", "bank_transfer_ref", "completed_at", "version"], payoutRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_webhook_logs", ["id", "provider", "event_idempotency_key", "raw_payload", "signature_valid", "processing_status", "error_message", "received_at"], payWebhookRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_transactions", ["id", "txn_code", "payer_user_id", "payment_purpose", "reference_id", "gateway_provider", "gateway_txn_no", "amount_vnd", "status", "expires_at", "paid_at", "version"], txnRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_escrow_holds", ["id", "payment_txn_id", "reference_type", "reference_id", "payer_user_id", "payee_user_id", "gross_amount_vnd", "refunded_amount_vnd", "commission_fee_vnd", "net_payout_amount_vnd", "status", "auto_release_at", "settled_at", "version"], escrowRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_wallet_ledger_entries", ["id", "journal_group_id", "wallet_id", "payment_txn_id", "entry_direction", "entry_type", "amount_vnd", "balance_after_vnd", "reference_type", "reference_id", "created_at"], ledgerRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_refund_requests", ["id", "escrow_id", "refund_reason", "refund_amount_vnd", "status", "processed_at", "version"], refundRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_payout_requests", ["id", "wallet_id", "requester_user_id", "amount_vnd", "bank_code", "bank_account_no", "bank_account_name", "status", "bank_transfer_ref", "completed_at", "version"], payoutRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_webhook_logs", ["id", "provider", "event_idempotency_key", "raw_payload", "signature_valid", "processing_status", "error_message", "received_at"], payWebhookRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.pay_transactions = txnRows.length;
   summaryCounts.pay_escrow_holds = escrowRows.length;
@@ -1754,9 +1754,9 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       ]);
     }
   }
-  sqlChunks.push(...buildBatchInserts("dlv_tasks", ["id", "reference_type", "reference_id", "direction", "provider", "external_tracking_id", "assigned_driver_user_id", "pickup_contact_address", "dropoff_contact_address", "shipping_fee_vnd", "status", "proof_of_delivery_s3_key", "pickup_deadline_at", "created_at", "version"], dlvTaskRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("dlv_tracking_logs", ["id", "delivery_task_id", "status", "latitude", "longitude", "note", "logged_at"], dlvLogRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("dlv_webhook_logs", ["id", "provider", "webhook_event_id", "raw_payload", "processing_status", "received_at"], dlvWebhookRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("dlv_tasks", ["id", "reference_type", "reference_id", "direction", "provider", "external_tracking_id", "assigned_driver_user_id", "pickup_contact_address", "dropoff_contact_address", "shipping_fee_vnd", "status", "proof_of_delivery_s3_key", "pickup_deadline_at", "created_at", "version"], dlvTaskRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("dlv_tracking_logs", ["id", "delivery_task_id", "status", "latitude", "longitude", "note", "logged_at"], dlvLogRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("dlv_webhook_logs", ["id", "provider", "webhook_event_id", "raw_payload", "processing_status", "received_at"], dlvWebhookRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.dlv_tasks = dlvTaskRows.length;
   summaryCounts.dlv_tracking_logs = dlvLogRows.length;
@@ -1815,9 +1815,9 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       ]);
     }
   }
-  sqlChunks.push(...buildBatchInserts("msg_conversations", ["id", "context_type", "context_reference_id", "last_message_at", "version"], convRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("msg_participants", ["id", "conversation_id", "user_id", "last_read_at", "unread_count"], partRows, "ON CONFLICT (conversation_id, user_id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("msg_messages", ["id", "conversation_id", "sender_user_id", "message_type", "content", "metadata_payload", "created_at"], msgRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("msg_conversations", ["id", "context_type", "context_reference_id", "last_message_at", "version"], convRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("msg_participants", ["id", "conversation_id", "user_id", "last_read_at", "unread_count"], partRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("msg_messages", ["id", "conversation_id", "sender_user_id", "message_type", "content", "metadata_payload", "created_at"], msgRows, "ON CONFLICT DO NOTHING"));
   summaryCounts.msg_conversations = convRows.length;
   summaryCounts.msg_participants = partRows.length;
   summaryCounts.msg_messages = msgRows.length;
@@ -1840,7 +1840,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       0,
     ];
   });
-  sqlChunks.push(...buildBatchInserts("com_expert_articles", ["id", "author_expert_id", "slug", "title", "content_markdown", "category", "status", "approved_for_rag", "deleted_at", "created_at", "version"], articleRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_expert_articles", ["id", "author_expert_id", "slug", "title", "content_markdown", "category", "status", "approved_for_rag", "deleted_at", "created_at", "version"], articleRows, "ON CONFLICT DO NOTHING"));
   summaryCounts.com_expert_articles = articleRows.length;
 
   const discRows = [];
@@ -1961,12 +1961,12 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     ]);
   }
 
-  sqlChunks.push(...buildBatchInserts("com_discussion_posts", ["id", "author_user_id", "post_type", "title", "body_markdown", "attached_archive_frame_id", "accepted_answer_comment_id", "moderation_status", "deleted_at", "created_at", "version"], discRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("com_comments", ["id", "target_type", "target_id", "parent_comment_id", "author_user_id", "content", "created_at", "version"], commentRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("com_reactions", ["id", "target_type", "target_id", "user_id", "reaction_type", "created_at"], reactionRows, "ON CONFLICT (target_type, target_id, user_id, reaction_type) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("com_workshops", ["id", "organizer_user_id", "workshop_type", "title", "description", "location_address", "start_time", "end_time", "max_participants", "current_participants", "ticket_price_vnd", "status", "created_at", "version"], wsRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("com_workshop_registrations", ["id", "workshop_id", "user_id", "status", "checkin_code", "checked_in_at", "version"], wsRegRows, "ON CONFLICT (workshop_id, user_id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("com_content_reports", ["id", "reporter_user_id", "target_type", "target_id", "reason", "details", "status", "version"], reportRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_discussion_posts", ["id", "author_user_id", "post_type", "title", "body_markdown", "attached_archive_frame_id", "accepted_answer_comment_id", "moderation_status", "deleted_at", "created_at", "version"], discRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_comments", ["id", "target_type", "target_id", "parent_comment_id", "author_user_id", "content", "created_at", "version"], commentRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_reactions", ["id", "target_type", "target_id", "user_id", "reaction_type", "created_at"], reactionRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_workshops", ["id", "organizer_user_id", "workshop_type", "title", "description", "location_address", "start_time", "end_time", "max_participants", "current_participants", "ticket_price_vnd", "status", "created_at", "version"], wsRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_workshop_registrations", ["id", "workshop_id", "user_id", "status", "checkin_code", "checked_in_at", "version"], wsRegRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("com_content_reports", ["id", "reporter_user_id", "target_type", "target_id", "reason", "details", "status", "version"], reportRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.com_discussion_posts = discRows.length;
   summaryCounts.com_comments = commentRows.length;
@@ -2010,9 +2010,9 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       0,
     ]);
   }
-  sqlChunks.push(...buildBatchInserts("ntf_notifications", ["id", "recipient_user_id", "source_event_id", "notification_type", "title", "body", "action_payload", "is_read", "read_at", "created_at"], ntfRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ntf_device_tokens", ["id", "user_id", "device_token", "platform", "is_active"], tokenRows, "ON CONFLICT (device_token) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ntf_preferences", ["id", "user_id", "in_app_enabled", "email_enabled", "push_enabled", "muted_categories", "version"], prefRows, "ON CONFLICT (user_id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ntf_notifications", ["id", "recipient_user_id", "source_event_id", "notification_type", "title", "body", "action_payload", "is_read", "read_at", "created_at"], ntfRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ntf_device_tokens", ["id", "user_id", "device_token", "platform", "is_active"], tokenRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ntf_preferences", ["id", "user_id", "in_app_enabled", "email_enabled", "push_enabled", "muted_categories", "version"], prefRows, "ON CONFLICT DO NOTHING"));
   summaryCounts.ntf_notifications = ntfRows.length;
   summaryCounts.ntf_device_tokens = tokenRows.length;
   summaryCounts.ntf_preferences = prefRows.length;
@@ -2096,16 +2096,16 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     }
   }
 
-  sqlChunks.push(...buildBatchInserts("ai_knowledge_chunks", ["id", "chunk_text", "metadata", "embedding", "created_at"], knowledgeRows, "ON CONFLICT (id) DO NOTHING", 50));
-  sqlChunks.push(...buildBatchInserts("ai_lab_embeddings", ["id", "lab_id", "description", "embedding", "updated_at"], labEmbedRows, "ON CONFLICT (id) DO NOTHING", 50));
-  sqlChunks.push(...buildBatchInserts("ai_listing_embeddings", ["id", "listing_id", "features", "embedding", "updated_at"], listingEmbedRows, "ON CONFLICT (id) DO NOTHING", 100));
-  sqlChunks.push(...buildBatchInserts("ai_user_lab_interactions", ["id", "user_id", "lab_id", "interaction_type", "interaction_score", "created_at"], interactionRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_chat_sessions", ["id", "user_id", "status", "created_at", "updated_at"], chatSessionRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_chat_messages", ["id", "session_id", "sender_role", "content", "tokens_used", "created_at"], chatMsgRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_scan_qc_reports", ["id", "order_id", "scan_image_url", "qc_score", "detected_issues", "created_at"], qcRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_usage_logs", ["id", "user_id", "action", "prompt_tokens", "completion_tokens", "total_tokens", "created_at"], aiUsageRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_rbl_evaluation_runs", ["id", "model_version", "metrics", "run_date"], rblRunRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("ai_rbl_evaluation_samples", ["id", "run_id", "prompt", "expected_output", "actual_output", "is_passed", "created_at"], rblSampleRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_knowledge_chunks", ["id", "chunk_text", "metadata", "embedding", "created_at"], knowledgeRows, "ON CONFLICT DO NOTHING", 50));
+  sqlChunks.push(...buildBatchInserts("ai_lab_embeddings", ["id", "lab_id", "description", "embedding", "updated_at"], labEmbedRows, "ON CONFLICT DO NOTHING", 50));
+  sqlChunks.push(...buildBatchInserts("ai_listing_embeddings", ["id", "listing_id", "features", "embedding", "updated_at"], listingEmbedRows, "ON CONFLICT DO NOTHING", 100));
+  sqlChunks.push(...buildBatchInserts("ai_user_lab_interactions", ["id", "user_id", "lab_id", "interaction_type", "interaction_score", "created_at"], interactionRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_chat_sessions", ["id", "user_id", "status", "created_at", "updated_at"], chatSessionRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_chat_messages", ["id", "session_id", "sender_role", "content", "tokens_used", "created_at"], chatMsgRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_scan_qc_reports", ["id", "order_id", "scan_image_url", "qc_score", "detected_issues", "created_at"], qcRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_usage_logs", ["id", "user_id", "action", "prompt_tokens", "completion_tokens", "total_tokens", "created_at"], aiUsageRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_rbl_evaluation_runs", ["id", "model_version", "metrics", "run_date"], rblRunRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("ai_rbl_evaluation_samples", ["id", "run_id", "prompt", "expected_output", "actual_output", "is_passed", "created_at"], rblSampleRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.ai_knowledge_chunks = knowledgeRows.length;
   summaryCounts.ai_lab_embeddings = labEmbedRows.length;
@@ -2211,10 +2211,10 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     ]);
   }
 
-  sqlChunks.push(...buildBatchInserts("adm_disputes", ["id", "order_id", "reporter_id", "reason", "status", "resolution_notes", "created_at", "updated_at"], disputeRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("adm_dispute_evidences", ["id", "dispute_id", "uploader_id", "file_url", "description", "created_at"], evidenceRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("adm_moderation_tickets", ["id", "entity_type", "entity_id", "reported_by", "issue_type", "status", "assigned_admin_id", "created_at"], ticketRows, "ON CONFLICT (id) DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("adm_audit_logs", ["id", "admin_id", "action_type", "target_entity", "target_id", "old_values", "new_values", "ip_address", "created_at"], auditRows, "ON CONFLICT (id) DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("adm_disputes", ["id", "order_id", "reporter_id", "reason", "status", "resolution_notes", "created_at", "updated_at"], disputeRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("adm_dispute_evidences", ["id", "dispute_id", "uploader_id", "file_url", "description", "created_at"], evidenceRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("adm_moderation_tickets", ["id", "entity_type", "entity_id", "reported_by", "issue_type", "status", "assigned_admin_id", "created_at"], ticketRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("adm_audit_logs", ["id", "admin_id", "action_type", "target_entity", "target_id", "old_values", "new_values", "ip_address", "created_at"], auditRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.adm_disputes = disputeRows.length;
   summaryCounts.adm_dispute_evidences = evidenceRows.length;
