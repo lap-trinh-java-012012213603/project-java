@@ -1,4 +1,3 @@
-import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -325,31 +324,13 @@ class _ModeSwitcherCard extends ConsumerWidget {
 
   final bool isShipperMode;
 
-  Future<void> _activateShipper(BuildContext context, WidgetRef ref) async {
+  void _activateShipper(BuildContext context, WidgetRef ref) {
     final session = ref.read(authSessionProvider);
     final notifier = ref.read(authSessionProvider.notifier);
 
     if (session.isAuthenticated && session.canUseShipperMode) {
       notifier.switchMode(AppMode.shipper);
       context.go(AppRoutes.shipperAvailable);
-      return;
-    }
-
-    if (kDebugMode && !session.isAuthenticated) {
-      // shortcut: chế độ xem trước 2 shell trước khi MOB-02 nối API đăng nhập thật, xóa khi hoàn tất MOB-02
-      await notifier.setAuthenticated(
-        accessToken: 'preview-session',
-        user: const SessionUser(
-          id: 'preview-partner',
-          email: 'partner@analoghub.vn',
-          fullName: 'Đối tác Giao nhận',
-          roles: {UserRoles.customer, UserRoles.deliveryPartner},
-        ),
-      );
-      notifier.switchMode(AppMode.shipper);
-      if (context.mounted) {
-        context.go(AppRoutes.shipperAvailable);
-      }
       return;
     }
 
@@ -402,6 +383,7 @@ class _ModeSwitcherCard extends ConsumerWidget {
           ),
           const SizedBox(height: 14),
           AnalogButton(
+            key: const Key('shipper_back_to_photographer_btn'),
             label: isShipperMode
                 ? 'Chuyển sang Nhiếp ảnh gia'
                 : 'Mở chế độ Đối tác Giao nhận',
@@ -414,52 +396,6 @@ class _ModeSwitcherCard extends ConsumerWidget {
                 : () => _activateShipper(context, ref),
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// Màn hình đăng nhập khung cho MOB-01 (sẽ được thay thế hoàn chỉnh ở MOB-02).
-class LoginPlaceholderScreen extends ConsumerWidget {
-  const LoginPlaceholderScreen({super.key});
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const AnalogLogo(iconSize: 22, fontSize: 19),
-        leading: IconButton(
-          icon: const Icon(Icons.arrow_back_rounded),
-          onPressed: () => context.go(AppRoutes.explore),
-        ),
-      ),
-      body: SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                'Chào mừng trở lại AnalogHub',
-                style: AnalogTheme.editorialStyle(
-                  fontSize: 26,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Text(
-                'Đăng nhập để đặt lịch tráng phim, theo dõi đơn hàng và mở kho ảnh số của bạn.',
-                style: Theme.of(context).textTheme.bodyMedium,
-              ),
-              const SizedBox(height: 28),
-              AnalogButton(
-                label: 'Khám phá phòng Lab ngay',
-                fullWidth: true,
-                onPressed: () => context.go(AppRoutes.explore),
-              ),
-            ],
-          ),
-        ),
       ),
     );
   }

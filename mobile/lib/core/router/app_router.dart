@@ -2,10 +2,29 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../features/auth_profile/presentation/screens/address_book_screen.dart';
+import '../../features/auth_profile/presentation/screens/forgot_password_screen.dart';
+import '../../features/auth_profile/presentation/screens/login_screen.dart';
+import '../../features/auth_profile/presentation/screens/profile_screen.dart';
+import '../../features/auth_profile/presentation/screens/register_screen.dart';
+import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
+import '../../features/notifications/presentation/screens/notifications_screen.dart';
 import '../storage/auth_session.dart';
 import '../widgets/analog_badge.dart';
 import 'app_routes.dart';
 import 'app_shells.dart';
+
+const Set<String> _authOnlyGuestPaths = {
+  AppRoutes.login,
+  AppRoutes.register,
+  AppRoutes.forgotPassword,
+};
+
+const Set<String> _authenticatedOnlyPaths = {
+  AppRoutes.addresses,
+  AppRoutes.roleApplications,
+  AppRoutes.notifications,
+};
 
 /// Hàm kiểm tra RoleGuard thuần để dùng trong `GoRouter.redirect` và unit test.
 String? evaluateAppRedirect(AuthSessionState session, String location) {
@@ -21,7 +40,12 @@ String? evaluateAppRedirect(AuthSessionState session, String location) {
     }
   }
 
-  if (location == AppRoutes.login && session.isAuthenticated) {
+  if (_authenticatedOnlyPaths.contains(location) && !session.isAuthenticated) {
+    final encoded = Uri.encodeQueryComponent(location);
+    return '${AppRoutes.login}?from=$encoded';
+  }
+
+  if (_authOnlyGuestPaths.contains(location) && session.isAuthenticated) {
     return session.mode == AppMode.shipper && session.canUseShipperMode
         ? AppRoutes.shipperAvailable
         : AppRoutes.explore;
@@ -54,7 +78,30 @@ final appRouterProvider = Provider<GoRouter>((ref) {
     routes: [
       GoRoute(
         path: AppRoutes.login,
-        builder: (context, state) => const LoginPlaceholderScreen(),
+        builder: (context, state) =>
+            LoginScreen(redirectFrom: state.uri.queryParameters['from']),
+      ),
+      GoRoute(
+        path: AppRoutes.register,
+        builder: (context, state) => const RegisterScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.forgotPassword,
+        builder: (context, state) => const ForgotPasswordScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.addresses,
+        builder: (context, state) => const AddressBookScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.roleApplications,
+        builder: (context, state) => RoleApplicationScreen(
+          initialRole: state.uri.queryParameters['role'],
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.notifications,
+        builder: (context, state) => const NotificationsScreen(),
       ),
 
       // 1. Photographer 5-tab Shell
@@ -124,14 +171,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.profile,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Hồ sơ Cá nhân',
-                  description:
-                      'Quản lý đơn tráng phim, ví AnalogHub, sổ địa chỉ nhận trả phim và chuyển chế độ Đối tác Giao nhận.',
-                  icon: Icons.person_outline_rounded,
-                  badgeLabel: 'Tài khoản AnalogHub',
-                  showModeSwitcher: true,
-                ),
+                builder: (context, state) => const ProfileScreen(),
               ),
             ],
           ),

@@ -1,30 +1,110 @@
+import 'dart:convert';
+import 'dart:typed_data';
+
 import 'package:analoghub_mobile/app.dart';
+import 'package:analoghub_mobile/core/network/dio_client.dart';
+import 'package:analoghub_mobile/core/realtime/stomp_client_manager.dart';
 import 'package:analoghub_mobile/core/router/app_router.dart';
 import 'package:analoghub_mobile/core/router/app_routes.dart';
 import 'package:analoghub_mobile/core/storage/auth_session.dart';
 import 'package:analoghub_mobile/core/storage/token_storage.dart';
 import 'package:analoghub_mobile/core/widgets/widgets.dart';
+import 'package:dio/dio.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:stomp_dart_client/stomp_dart_client.dart';
 
-class _FakeTokenStorage implements TokenStorage {
+class _PreseededPartnerStorage implements TokenStorage {
+  String? _accessToken = 'partner-jwt';
+  String? _refreshToken = 'partner-refresh';
+  String? _userJson = jsonEncode({
+    'id': 'u-partner',
+    'email': 'partner@analoghub.vn',
+    'fullName': 'Nguyễn Minh Quân',
+    'phoneNumber': '0912345678',
+    'roles': ['CUSTOMER', 'DELIVERY_PARTNER'],
+  });
+
   @override
-  Future<void> clearAll() async {}
+  Future<void> clearAll() async {
+    _accessToken = null;
+    _refreshToken = null;
+    _userJson = null;
+  }
+
   @override
-  Future<String?> readAccessToken() async => null;
+  Future<String?> readAccessToken() async => _accessToken;
   @override
-  Future<String?> readRefreshToken() async => null;
+  Future<String?> readRefreshToken() async => _refreshToken;
   @override
-  Future<String?> readUserJson() async => null;
+  Future<String?> readUserJson() async => _userJson;
   @override
   Future<void> saveTokens({
     required String accessToken,
     String? refreshToken,
-  }) async {}
+  }) async {
+    _accessToken = accessToken;
+    if (refreshToken != null) _refreshToken = refreshToken;
+  }
+
   @override
-  Future<void> saveUserJson(String userJson) async {}
+  Future<void> saveUserJson(String userJson) async => _userJson = userJson;
+}
+
+class _StubAdapter implements HttpClientAdapter {
+  @override
+  Future<ResponseBody> fetch(
+    RequestOptions options,
+    Stream<Uint8List>? requestStream,
+    Future<void>? cancelFuture,
+  ) async {
+    Object data = {};
+    if (options.path == '/api/v1/users/me') {
+      data = {
+        'id': 'u-partner',
+        'email': 'partner@analoghub.vn',
+        'fullName': 'Nguyễn Minh Quân',
+        'phoneNumber': '0912345678',
+        'roles': ['CUSTOMER', 'DELIVERY_PARTNER'],
+        'stylePreferences': {
+          'favoriteFormats': ['FMT_135'],
+          'preferredColorTones': ['WARM_PASTEL'],
+        },
+        'createdAt': '2025-08-01T00:00:00Z',
+      };
+    } else if (options.path == '/api/v1/notifications') {
+      data = {
+        'unreadCount': 2,
+        'items': [],
+        'page': 0,
+        'size': 20,
+        'totalElements': 0,
+        'totalPages': 0,
+      };
+    } else if (options.path == '/api/v1/wallets/me') {
+      data = {'availableBalanceVnd': 1450000};
+    }
+    return ResponseBody.fromString(
+      jsonEncode({'success': true, 'code': 'SUCCESS', 'data': data}),
+      200,
+      headers: {
+        Headers.contentTypeHeader: [Headers.jsonContentType],
+      },
+    );
+  }
+
+  @override
+  void close({bool force = false}) {}
+}
+
+class _SilentStompClient extends StompClient {
+  _SilentStompClient({required super.config});
+  @override
+  void activate() {}
+  @override
+  void deactivate() {}
 }
 
 void main() {
@@ -38,6 +118,10 @@ void main() {
       expect(
         evaluateAppRedirect(guest, AppRoutes.shipperAvailable),
         '${AppRoutes.login}?from=%2Fshipper%2Favailable',
+      );
+      expect(
+        evaluateAppRedirect(guest, AppRoutes.addresses),
+        '${AppRoutes.login}?from=%2Fprofile%2Faddresses',
       );
     });
 
@@ -76,16 +160,30 @@ void main() {
     });
   });
 
-  group('AnalogHubApp Shells & Shared Widgets', () {
-    testWidgets('opens Photographer 5-tab shell and switches to Shipper 4-tab shell', (
+  group('AnalogHubApp Shells, Profile Shipper Switcher & Shared Widgets', () {
+    testWidgets('restores partner session and switches smoothly between Photographer 5-tab and Shipper 4-tab shells', (
       tester,
     ) async {
+      final storage = _PreseededPartnerStorage();
+      final dio = createAnalogDio(
+        baseUrl: 'http://localhost:8080',
+        tokenStorage: storage,
+        httpClientAdapter: _StubAdapter(),
+      );
+      final stomp = StompClientManager(
+        wsUrl: 'ws://localhost:8080/ws',
+        tokenStorage: storage,
+        clientBuilder: (config) => _SilentStompClient(config: config),
+      );
+
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
-            tokenStorageProvider.overrideWithValue(_FakeTokenStorage()),
+            tokenStorageProvider.overrideWithValue(storage),
+            dioProvider.overrideWithValue(dio),
+            stompClientManagerProvider.overrideWithValue(stomp),
           ],
-          child: const AnalogHubApp(autoHydrate: false),
+          child: const AnalogHubApp(autoHydrate: true),
         ),
       );
       await tester.pumpAndSettle();
@@ -97,15 +195,18 @@ void main() {
       expect(find.text('Trợ lý AI'), findsOneWidget);
       expect(find.text('Cá nhân'), findsOneWidget);
 
-      // Chuyển sang tab Cá nhân và mở chế độ Đối tác Giao nhận
+      // Vào tab Cá nhân (ProfileScreen thật khớp Stitch)
       await tester.tap(find.text('Cá nhân'));
       await tester.pumpAndSettle();
-      final openShipperBtn = find.text('Mở chế độ Đối tác Giao nhận');
-      await tester.ensureVisible(openShipperBtn);
-      await tester.pumpAndSettle();
-      expect(openShipperBtn, findsOneWidget);
 
-      await tester.tap(openShipperBtn);
+      expect(find.text('Nguyễn Minh Quân'), findsOneWidget);
+      expect(find.text('1.450.000 ₫'), findsOneWidget);
+      expect(find.text('Phim 35mm'), findsOneWidget);
+
+      final switchBtn = find.byKey(const Key('profile_switch_shipper_btn'));
+      await tester.ensureVisible(switchBtn);
+      await tester.pumpAndSettle();
+      await tester.tap(switchBtn);
       await tester.pumpAndSettle();
 
       // Kiểm tra 4 tab Shipper
@@ -114,18 +215,21 @@ void main() {
       expect(find.text('Thu nhập'), findsOneWidget);
       expect(find.text('Tài khoản'), findsOneWidget);
 
-      // Chuyển sang tab Đang giao, sau đó chuyển về Photographer từ tab Tài khoản
+      // Chuyển sang tab Đang giao rồi quay về chế độ Nhiếp ảnh gia
       await tester.tap(find.text('Đang giao'));
       await tester.pumpAndSettle();
       expect(find.text('Chuyến đang giao'), findsWidgets);
 
       await tester.tap(find.text('Tài khoản'));
       await tester.pumpAndSettle();
-      final backToPhotoBtn = find.text('Chuyển sang Nhiếp ảnh gia');
+      final backToPhotoBtn = find.byKey(
+        const Key('shipper_back_to_photographer_btn'),
+      );
       await tester.ensureVisible(backToPhotoBtn);
       await tester.pumpAndSettle();
       await tester.tap(backToPhotoBtn);
       await tester.pumpAndSettle();
+
       expect(find.text('Khám phá'), findsOneWidget);
       expect(find.text('Trợ lý AI'), findsOneWidget);
     });

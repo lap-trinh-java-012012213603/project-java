@@ -43,7 +43,7 @@ class _AnalogHubAppState extends ConsumerState<AnalogHubApp> {
           previous?.accessToken != next.accessToken &&
           next.accessToken != null &&
           next.accessToken!.isNotEmpty;
-      if (tokenChanged && next.accessToken != 'preview-session') {
+      if (tokenChanged) {
         if (previous?.isAuthenticated == true) {
           stomp.reconnectWithFreshToken();
         } else {
