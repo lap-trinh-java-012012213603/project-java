@@ -1,0 +1,435 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "51844437": {
+        "pageid": 51844437,
+        "ns": 6,
+        "title": "File:1999 Italy Spello steps.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11237443,
+            "width": 2935,
+            "height": 4403,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/1999_Italy_Spello_steps.jpg/1280px-1999_Italy_Spello_steps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/06/1999_Italy_Spello_steps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/1999_Italy_Spello_steps.jpg/1280px-1999_Italy_Spello_steps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/06/1999_Italy_Spello_steps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/1999_Italy_Spello_steps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:1999_Italy_Spello_steps.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/51844437",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-09-28 19:00:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "1999 Italy Spello steps",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Via Arco di Augusto (Spello)|Scanned with Konica Minolta Dimage Scan Dual IV|Black and white photographs of Spello",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Steps lead up a street in Spello, Umbria, Italy.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1999-09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Nhartmannphotos\" title=\"User:Nhartmannphotos\">Nicholas Hartmann</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "11242115": {
+        "pageid": 11242115,
+        "ns": 6,
+        "title": "File:AlbanyStateUniversity ComputerOperationsRoom 1981 Univac1100-80 skaliert.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 249312,
+            "width": 1500,
+            "height": 1290,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg/1280px-AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1101,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5d/AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg/1280px-AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1101,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5d/AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:AlbanyStateUniversity_ComputerOperationsRoom_1981_Univac1100-80_skaliert.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11242115",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-09-19 14:32:23",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AlbanyStateUniversity ComputerOperationsRoom 1981 Univac1100-80 skaliert",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-user|UNIVAC|Scanned with Konica Minolta Dimage Scan Dual IV",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The Sperry Univac 1100/80 Computer",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1981",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "I took this photograph of the front the Sperry Univac 1100/80 while attending Albany University pursuing my Mathematics and Applied Computer Science degree in 1981.<br>Transferred from <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Erick M. Griffin",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "42814866": {
+        "pageid": 42814866,
+        "ns": 6,
+        "title": "File:Apollo-Soyuz spectators.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 575985,
+            "width": 2136,
+            "height": 1424,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Apollo-Soyuz_spectators.jpg/1280px-Apollo-Soyuz_spectators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apollo-Soyuz_spectators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Apollo-Soyuz_spectators.jpg/1280px-Apollo-Soyuz_spectators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apollo-Soyuz_spectators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Apollo-Soyuz_spectators.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Apollo-Soyuz_spectators.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42814866",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-09-01 05:47:44",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Apollo-Soyuz spectators",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Launch of Apollo ASTP|Scanned with Konica Minolta Dimage Scan Dual IV",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Spectators at the launch of <a href=\"https://en.wikipedia.org/wiki/Apollo%E2%80%93Soyuz_Test_Project\" class=\"extiw\" title=\"w:Apollo–Soyuz Test Project\">w:Apollo–Soyuz Test Project</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1975-07-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Scan of family archives",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "George C. White",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "144615845": {
+        "pageid": 144615845,
+        "ns": 6,
+        "title": "File:Springkällan, Rättvik, Sweden 1977.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1783842,
+            "width": 3120,
+            "height": 4672,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg/1280px-Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1917,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/23/Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg/1280px-Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1917,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/23/Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Springk%C3%A4llan%2C_R%C3%A4ttvik%2C_Sweden_1977.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Springk%C3%A4llan,_R%C3%A4ttvik,_Sweden_1977.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/144615845",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-01-26 22:18:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Springkällan, Rättvik, Sweden 1977",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Scanned with Konica Minolta Dimage Scan Dual IV|Springkällan",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Human-made artesian spring since 1869 located in Rättvik, Sweden. Photo from 1977.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1977-07-01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:LypsylateX&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:LypsylateX (page does not exist)\">LypsylateX</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

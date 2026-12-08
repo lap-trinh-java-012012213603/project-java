@@ -1,0 +1,538 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "22693054": {
+        "pageid": 22693054,
+        "ns": 6,
+        "title": "File:Pentax LX, front.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 451897,
+            "width": 1643,
+            "height": 1368,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pentax_LX%2C_front.jpg/1280px-Pentax_LX%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1066,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pentax_LX%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Pentax_LX%2C_front.jpg/1280px-Pentax_LX%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1066,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pentax_LX%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Pentax_LX%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pentax_LX,_front.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22693054",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-14 19:58:21",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pentax LX, front",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Pentax LX|Flickr images reviewed by FlickreviewR|Cameras and lenses on white background",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p><i><b>Das Flaggschiff der Pentax-Cameras</b></i>\n</p><p>Die Pentax LX ist das Kernstück eines professionellen Systems, welches auch höchsten\nAnsprüchen gerecht wird. Klare, übersichtliche Bedienungselemente an einem griffgerechten Gehäuse ohne überflüssige technische Spielereien, dafür aber robust.\n</p><p>Das Cameragehäuse ist an den kritischen Punkten gegen Feuchtigkeit und Staub durch spezielle Dichtungen geschützt. Die elektronische und mechanische Ausstattung ist einer Proficamera würdig. Der Verschlußzeitenbereich: Bei automatischer Betriebsart geht der Zeitenbereich von 1/2000 s bis über 2 Minuten, manuell von 1/2000 s bis 4 s und rein mechanisch - ohne Batterien - sind immer noch Zeiten von 1/2000 s bis 1/75 möglich.\n</p><p>Im Sucher kontrollieren Sie die Betriebsarten «auto, manuell und Blitz». Das IDM-System mißt die Belichtung von der Filmoberfläche, bzw. dem Verschlußvorhang. Mit systemkonformen Blitzgeräten wird die Blitzdauer ebenfalls über das gleiche System gesteuert. Eine nach erfolgter Aufnahme blinkende Leuchtdiode meldet korrekte Belichtung.\n</p><p>Die Vielseitigkeit der LX wird durch 8 austauschbare Sucher unterstrichen. Sie wechseln den Sucher entsprechend der Aufnahmesituation und sind bereit. Zum System gehört selbstverständlich so wichtiges Zubehör wie: Motor-Drive, Winder, Datenrückwände usw. Noch ein Vorzug der Pentax LX: Mit Hilfe des Zweiwegzählwerks können Sie mühelos exakt Doppelbelichtungen durchführen, auch über Aufnahmen, die schon viele Schaltschritte zurückliegen.<i></i>\n</p>\n(Aus dem Prospekt)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-05-28 17:48",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/alf_sigaro/521992855/\">Pentax LX</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14302756@N00\">Alfred</a> from Germany",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "138859374": {
+        "pageid": 138859374,
+        "ns": 6,
+        "title": "File:Pentax LX Early Model Shutter Button Lock.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13079456,
+            "width": 5340,
+            "height": 4005,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pentax_LX_Early_Model_Shutter_Button_Lock.jpg/1280px-Pentax_LX_Early_Model_Shutter_Button_Lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pentax_LX_Early_Model_Shutter_Button_Lock.jpg/3840px-Pentax_LX_Early_Model_Shutter_Button_Lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pentax_LX_Early_Model_Shutter_Button_Lock.jpg/1280px-Pentax_LX_Early_Model_Shutter_Button_Lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pentax_LX_Early_Model_Shutter_Button_Lock.jpg/3840px-Pentax_LX_Early_Model_Shutter_Button_Lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Pentax_LX_Early_Model_Shutter_Button_Lock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pentax_LX_Early_Model_Shutter_Button_Lock.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/138859374",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-10-13 20:56:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pentax LX Early Model Shutter Button Lock",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Pentax LX|Self-published work|Photographic film cameras",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The top controls on an early-model Pentax LX 35mm film camera, showing the original design of the shutter release button lock mechanism (center), pictured in the unlocked position. The switch would be turned toward the shutter speed dial to 'lock' the button, preventing accidental presses. The lock mechanism was, at some point, redesigned for the late-model LX. There is no official distinction between the early and late models, so the slight differences in appearance were noted by third-party users.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bellabellab\" class=\"mw-redirect\" title=\"User:Bellabellab\">Bella M Broome</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "4099700": {
+        "pageid": 4099700,
+        "ns": 6,
+        "title": "File:Pentax LX camera.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 146713,
+            "width": 800,
+            "height": 546,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pentax_LX_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 874,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pentax_LX_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 874
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pentax_LX_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pentax_LX_camera.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/4099700",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-05-24 03:51:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pentax LX camera",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Pentax K10D|Pentax LX|License migration redundant|Self-published work|SMC Pentax-M 50mm F1.7|Cameras and lenses on white background",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/wiki:Pentax_LX\" class=\"extiw\" title=\"en:wiki:Pentax LX\">Pentax LX</a> <a href=\"https://en.wikipedia.org/wiki/wiki:135_film\" class=\"extiw\" title=\"en:wiki:135 film\">135 film</a> SLR camera with an SMC Pentax-M 50 mm 1:1.7 lens",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-05-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Jimby_99&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Jimby 99 (page does not exist)\">Jimby 99</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "150641547": {
+        "pageid": 150641547,
+        "ns": 6,
+        "title": "File:Pentax LX logo.svg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 912,
+            "width": 220,
+            "height": 100,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pentax_LX_logo.svg/1280px-Pentax_LX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 582,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pentax_LX_logo.svg/3840px-Pentax_LX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pentax_LX_logo.svg/1280px-Pentax_LX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 582,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pentax_LX_logo.svg/3840px-Pentax_LX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pentax_LX_logo.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pentax_LX_logo.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150641547",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-22 22:11:54",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pentax LX logo",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Pentax LX|PD textlogo|Self-published work|SVG text logos",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Logo for Pentax LX, a SLR camera",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-07-22",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mliu92\" title=\"User:Mliu92\">Mliu92</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "130592084": {
+        "pageid": 130592084,
+        "ns": 6,
+        "title": "File:Pentax LX strap fasteners and Accessory Grip B.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15426375,
+            "width": 6011,
+            "height": 4508,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg/1280px-Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg/3840px-Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg/1280px-Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg/3840px-Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Pentax_LX_strap_fasteners_and_Accessory_Grip_B.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/130592084",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-04-10 16:21:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Pentax LX strap fasteners and Accessory Grip B",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Pentax|Pentax LX|Self-published work|Camera accessories",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The detachable strap fasteners and Accessory Grip B for the <a href=\"https://en.wikipedia.org/wiki/Pentax_LX\" class=\"extiw\" title=\"w:Pentax LX\">Pentax LX</a> camera body. The fasteners and grip can be mounted to accessory lugs on the front of the body. Despite the operating manual referring to them as \"strap fasteners\", they are commonly (incorrectly) called \"strap lugs\". The Accessory Grip B is one of two alternative righthanded grips, with its counterpart, Accessory Grip A, being made out of wood to be whittled down to suit the photographer's individual needs.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-04-10 10:49:44",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bellabellab\" class=\"mw-redirect\" title=\"User:Bellabellab\">Bella M Broome</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

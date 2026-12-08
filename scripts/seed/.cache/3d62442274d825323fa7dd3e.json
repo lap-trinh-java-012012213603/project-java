@@ -1,0 +1,1480 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 15,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "30331766": {
+        "pageid": 30331766,
+        "ns": 6,
+        "title": "File:Darkroom (panoramic view).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5831205,
+            "width": 8849,
+            "height": 3568,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Darkroom_%28panoramic_view%29.jpg/1280px-Darkroom_%28panoramic_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 403,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Darkroom_%28panoramic_view%29.jpg/3840px-Darkroom_%28panoramic_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Darkroom_%28panoramic_view%29.jpg/1280px-Darkroom_%28panoramic_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 403,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Darkroom_%28panoramic_view%29.jpg/3840px-Darkroom_%28panoramic_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Darkroom_%28panoramic_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_(panoramic_view).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30331766",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-12-25 23:16:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom (panoramic view)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D300|Darkrooms|Flickr images reviewed by FlickreviewR|Files uploaded from Flickr by Jacopo Werther|Beseler Enlargers|Grain focuser",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "darkroom pan",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-11-20 17:55",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/photosbytravis/4120454633/\">darkroom   pan</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12499078@N08\">Travis Mortz</a> from Roseville, us",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "6384704": {
+        "pageid": 6384704,
+        "ns": 6,
+        "title": "File:EnlargingANegativeC1950.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 84724,
+            "width": 635,
+            "height": 800,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1000,
+            "thumbheight": 1260,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1260
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EnlargingANegativeC1950.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6384704",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-03-31 21:20:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EnlargingANegativeC1950",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1950s fashion|Photographic papers|Flickr images reviewed by FlickreviewR|Omega Enlargers|Photographs by Don O'Brien|Standing men in Ohio|Files from Don O'Brien Flickr stream|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Enlarging a B/W Negative, 1950 or 1951. \n</p>\n<dl><dd>Using my Omega D2 enlarger in 1950 or 1951, I had a variety of devices to dodge and burn on almost every negative. After the exposure it took 2-3 minutes to see the result after processing through developer, short stop, and hypo trays. Most of my enlargements were 8x10.</dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1950",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/dok1/3280853433/\">Flickr photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Flickr photographer <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/dok1/\">dok1 / Don O'Brien</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "127485543": {
+        "pageid": 127485543,
+        "ns": 6,
+        "title": "File:Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 937006,
+            "width": 2317,
+            "height": 2911,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1280px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1256,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1280px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1256,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127485543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-07 06:49:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFord Bowers printing photographs in Dow Photographic Laboratory</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US|Media contributed by PA Digital|Media contributed by the Digital Public Library of America|Enlargers|Artworks without Wikidata item|Media contributed by Science History Institute|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "Dow Chemical Company",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nGeneral view of senior photo technician Ford Bowers printing photographs in the Dow Chemical Company's Photographic Laboratory. Established in the 1930's, the Photo Lab took pictures for employee publications like The Brine Well and Dow Diamond, as well as for newspaper and magazine releases sent out by Dow's Editorial Service and Advertising Department. Bowers is using an Auto-Focus enlarger. An 11 by 14 inch contact printer is visible in the foreground.</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1947-Jan-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was contributed to Wikimedia Commons by <a href=\"https://en.wikipedia.org/wiki/en:Science_History_Institute\" class=\"extiw\" title=\"w:en:Science History Institute\"><span title=\"library, museum, and archive in Philadelphia, United States\">Science History Institute</span></a> as part of a cooperation project. The donation was facilitated by the <a href=\"https://en.wikipedia.org/wiki/Digital_Public_Library_of_America\" class=\"extiw\" title=\"w:Digital Public Library of America\">Digital Public Library of America</a>, via its partner <a href=\"https://www.wikidata.org/wiki/Q83878501\" class=\"extiw\" title=\"d:Q83878501\"><span title=\"regional digital library in the United States, and service hub for DPLA\">PA Digital</span></a>.<span style=\"text-align:left\">\n<ul><li><a rel=\"nofollow\" class=\"external text\" href=\"https://digital.sciencehistory.org/works/jq085k35k\">Record in source catalog</a></li>\n<li>DPLA identifier: <a rel=\"nofollow\" class=\"external text\" href=\"https://dp.la/item/e3bd18f48093cf13c394dda1fd42c2b6\">e3bd18f48093cf13c394dda1fd42c2b6</a></li>\n<li>Science History Institute identifier: padig:SHI-jq085k35k</li></ul>\n</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image might not be in the public domain outside of the United States; this especially applies in the countries and areas that do not apply the <a href=\"https://en.wikipedia.org/wiki/rule_of_the_shorter_term\" class=\"extiw\" title=\"w:rule of the shorter term\">rule of the shorter term</a> for US works, such as Canada, Mainland China (not Hong Kong or Macao), Germany, Mexico, and Switzerland. The creator and year of publication are essential information and must be provided. See <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Public_domain\" class=\"extiw\" title=\"w:Wikipedia:Public domain\">Wikipedia:Public domain</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Copyrights\" class=\"extiw\" title=\"w:Wikipedia:Copyrights\">Wikipedia:Copyrights</a> for more details.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "39882970": {
+        "pageid": 39882970,
+        "ns": 6,
+        "title": "File:MCTC Darkroom (243824167).jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2252388,
+            "width": 3375,
+            "height": 2185,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/MCTC_Darkroom_%28243824167%29.jpg/1280px-MCTC_Darkroom_%28243824167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 647,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MCTC_Darkroom_%28243824167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/MCTC_Darkroom_%28243824167%29.jpg/1280px-MCTC_Darkroom_%28243824167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 647,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MCTC_Darkroom_%28243824167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/MCTC_Darkroom_%28243824167%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:MCTC_Darkroom_(243824167).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/39882970",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-04-30 19:19:54",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "MCTC Darkroom (243824167)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Darkrooms|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|United States photographs taken on 2006-05-03|Minneapolis Community and Technical College|Photographs by Tony Webster|Beseler Enlargers|Flickr images missing SDC published in|May 2006 in Minneapolis",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "44.972130",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-93.282551",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "MCTC Darkroom",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-05-03 13:35",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/diversey/243824167/\">MCTC Darkroom</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/87296837@N00\">Tony Webster</a> from Portland, Oregon, United States",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "95508982": {
+        "pageid": 95508982,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera2829unse).pdf",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 66119036,
+            "width": 708,
+            "height": 997,
+            "pagecount": 634,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Photo-era_%28IA_photoera2829unse%29.pdf/page1-500px-Photo-era_%28IA_photoera2829unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1408,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Photo-era_%28IA_photoera2829unse%29.pdf/page1-500px-Photo-era_%28IA_photoera2829unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1408
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Photo-era_%28IA_photoera2829unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera2829unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95508982",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:49:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 28|Photo-Era, vol. 29|Carl H. Claudy",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera2829unse\" class=\"extiw\" title=\"iarchive:photoera2829unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera2829unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera2829unse/photoera2829unse.pdf\">https://archive.org/download/photoera2829unse/photoera2829unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95508989": {
+        "pageid": 95508989,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera30unse).pdf",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 34583066,
+            "width": 727,
+            "height": 995,
+            "pagecount": 344,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Photo-era_%28IA_photoera30unse%29.pdf/page1-500px-Photo-era_%28IA_photoera30unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1369,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Photo-era_%28IA_photoera30unse%29.pdf/page1-500px-Photo-era_%28IA_photoera30unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1369
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Photo-era_%28IA_photoera30unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera30unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95508989",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:50:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 30",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera30unse\" class=\"extiw\" title=\"iarchive:photoera30unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera30unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera30unse/photoera30unse.pdf\">https://archive.org/download/photoera30unse/photoera30unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509059": {
+        "pageid": 95509059,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera35unse).pdf",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 34359548,
+            "width": 1114,
+            "height": 1537,
+            "pagecount": 358,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Photo-era_%28IA_photoera35unse%29.pdf/page1-960px-Photo-era_%28IA_photoera35unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1380,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Photo-era_%28IA_photoera35unse%29.pdf/page1-960px-Photo-era_%28IA_photoera35unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1380
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Photo-era_%28IA_photoera35unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera35unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509059",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:53:48",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 35",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera35unse\" class=\"extiw\" title=\"iarchive:photoera35unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera35unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera35unse/photoera35unse.pdf\">https://archive.org/download/photoera35unse/photoera35unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509095": {
+        "pageid": 95509095,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera37unse).pdf",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 34252505,
+            "width": 987,
+            "height": 1435,
+            "pagecount": 350,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Photo-era_%28IA_photoera37unse%29.pdf/page1-960px-Photo-era_%28IA_photoera37unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1454,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Photo-era_%28IA_photoera37unse%29.pdf/page1-960px-Photo-era_%28IA_photoera37unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1454
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Photo-era_%28IA_photoera37unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera37unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509095",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:55:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 37",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera37unse\" class=\"extiw\" title=\"iarchive:photoera37unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera37unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera37unse/photoera37unse.pdf\">https://archive.org/download/photoera37unse/photoera37unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509158": {
+        "pageid": 95509158,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera41unse).pdf",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 42157092,
+            "width": 1010,
+            "height": 1460,
+            "pagecount": 386,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Photo-era_%28IA_photoera41unse%29.pdf/page1-960px-Photo-era_%28IA_photoera41unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1446,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Photo-era_%28IA_photoera41unse%29.pdf/page1-960px-Photo-era_%28IA_photoera41unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1446
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Photo-era_%28IA_photoera41unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera41unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509158",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:59:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 41",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera41unse\" class=\"extiw\" title=\"iarchive:photoera41unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera41unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera41unse/photoera41unse.pdf\">https://archive.org/download/photoera41unse/photoera41unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509196": {
+        "pageid": 95509196,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera42unse).pdf",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39348913,
+            "width": 727,
+            "height": 1062,
+            "pagecount": 384,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Photo-era_%28IA_photoera42unse%29.pdf/page1-500px-Photo-era_%28IA_photoera42unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1461,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Photo-era_%28IA_photoera42unse%29.pdf/page1-500px-Photo-era_%28IA_photoera42unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1461
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Photo-era_%28IA_photoera42unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera42unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509196",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 00:59:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 42",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera42unse\" class=\"extiw\" title=\"iarchive:photoera42unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera42unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera42unse/photoera42unse.pdf\">https://archive.org/download/photoera42unse/photoera42unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509218": {
+        "pageid": 95509218,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera43unse).pdf",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39429253,
+            "width": 712,
+            "height": 1054,
+            "pagecount": 372,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Photo-era_%28IA_photoera43unse%29.pdf/page1-500px-Photo-era_%28IA_photoera43unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1480,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Photo-era_%28IA_photoera43unse%29.pdf/page1-500px-Photo-era_%28IA_photoera43unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1480
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Photo-era_%28IA_photoera43unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera43unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509218",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 01:01:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 43",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera43unse\" class=\"extiw\" title=\"iarchive:photoera43unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera43unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera43unse/photoera43unse.pdf\">https://archive.org/download/photoera43unse/photoera43unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509227": {
+        "pageid": 95509227,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera44unse).pdf",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 38379146,
+            "width": 735,
+            "height": 1068,
+            "pagecount": 360,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Photo-era_%28IA_photoera44unse%29.pdf/page1-500px-Photo-era_%28IA_photoera44unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1453,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Photo-era_%28IA_photoera44unse%29.pdf/page1-500px-Photo-era_%28IA_photoera44unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1453
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Photo-era_%28IA_photoera44unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera44unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509227",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 01:01:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 44",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera44unse\" class=\"extiw\" title=\"iarchive:photoera44unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera44unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera44unse/photoera44unse.pdf\">https://archive.org/download/photoera44unse/photoera44unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509357": {
+        "pageid": 95509357,
+        "ns": 6,
+        "title": "File:Photo-era (IA photoera51unse).pdf",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39455329,
+            "width": 708,
+            "height": 1064,
+            "pagecount": 394,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Photo-era_%28IA_photoera51unse%29.pdf/page1-500px-Photo-era_%28IA_photoera51unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1503,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Photo-era_%28IA_photoera51unse%29.pdf/page1-500px-Photo-era_%28IA_photoera51unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1503
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Photo-era_%28IA_photoera51unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photo-era_(IA_photoera51unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509357",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 01:08:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhoto-era</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published in Boston|Books from the United States PDF files|Photo-Era, vol. 51",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>\"The American journal of photography; an illustrated monthly of photography &amp; allied arts.\"</dd>\n<dd>Subtitle varies</dd>\n<dd>Some numbers issued in \"Édition de luxe\"; v.12, no.1 deluxe edition issued with original photographs</dd>\n<dd>Imprint varies</dd>\n<dd>Library has both regular and deluxe edition of v.12, no.1</dd>\n<dd>Library's Special Collections copies of some issues include original paper covers and advertisements</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photoera51unse\" class=\"extiw\" title=\"iarchive:photoera51unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photoera51unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photoera51unse/photoera51unse.pdf\">https://archive.org/download/photoera51unse/photoera51unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "74681612": {
+        "pageid": 74681612,
+        "ns": 6,
+        "title": "File:Provost Alberta museum 2017 (38055488335).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2604375,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Provost_Alberta_museum_2017_%2838055488335%29.jpg/1280px-Provost_Alberta_museum_2017_%2838055488335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 750,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Provost_Alberta_museum_2017_%2838055488335%29.jpg/3840px-Provost_Alberta_museum_2017_%2838055488335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Provost_Alberta_museum_2017_%2838055488335%29.jpg/1280px-Provost_Alberta_museum_2017_%2838055488335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 750,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Provost_Alberta_museum_2017_%2838055488335%29.jpg/3840px-Provost_Alberta_museum_2017_%2838055488335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Provost_Alberta_museum_2017_%2838055488335%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Provost_Alberta_museum_2017_(38055488335).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/74681612",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-11-26 14:49:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Provost Alberta museum 2017 (38055488335)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Darkroom equipment|Photographic papers|Darkrooms|Enlargers|Safelights|Photo-lab timers|Flickr images reviewed by FlickreviewR 2|November 2017 in Alberta|Paterson tank|Photographs by Jason Woodhead|Provost & District Museum|Agfa photographic chemicals|Kodak photographic chemicals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Provost Alberta museum 2017",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-11-19 12:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/woodhead/38055488335/\">Provost Alberta museum 2017</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/80365963@N00\">Jason Woodhead</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "194552644": {
+        "pageid": 194552644,
+        "ns": 6,
+        "title": "File:TM 11-405 Photographic Darkroom Equipment Processing Equipment PH-406, 1943 (IA TM11-405).pdf",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8235376,
+            "width": 1004,
+            "height": 1562,
+            "pagecount": 40,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406%2C_1943_%28IA_TM11-405%29.pdf/page1-960px-TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406%2C_1943_%28IA_TM11-405%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1000,
+            "thumbheight": 1556,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406%2C_1943_%28IA_TM11-405%29.pdf/page1-960px-TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406%2C_1943_%28IA_TM11-405%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1000,
+              "height": 1556
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406%2C_1943_%28IA_TM11-405%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:TM_11-405_Photographic_Darkroom_Equipment_Processing_Equipment_PH-406,_1943_(IA_TM11-405).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/194552644",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-06-25 20:45:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nTM 11-405 Photographic Darkroom Equipment Processing Equipment PH-406, 1943</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Government|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|PD-USGov missing SDC copyright status|Documents created by United States Department of War",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nUnited States. War Department</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>TM 11-405 Photographic Darkroom Equipment Processing Equipment PH-406, 1943-05-12<div><br></div></dd></dl>\n<p>Section I. Description. Paragraph \nPurpose 1\nComponents 2 \nPrinter 3 \nCondensing lenses 4 \nAutomatic timer 5 \nSafelight 6 \nFoot switch 7 \nTimer 8 \nTrays 9 \nPaper board 10 \nCut filin tank 11 \nRoll film tank 12 \nSiphon 13 \nPower cords 14 \nAccessories 15 \nII. Employment. \nPreliminary instructions 16 \nUnpacking and preparation for use 17 \nElectrical connections 18 \nNegative developing solutions 19 \nDeveloping cut film 20 \nDeveloping roll film 21 \nRinsing, fixing, and washing 22 \nPositive developing solutions 23 \nProcessing of prints 24 \nDismounting and packing equipment 25 \nIII. Functioning of parts. \nProjection printer 26 \nAutomatic timer 27 \nSafelight 28 \nFoot switch 29 \nTrays 30 \nPaper board 31 \nSection III. Functioning of parts — Continued. paragraph \nCut film tank 32 \nRoll film tank 33 \nSiphon 34 \nPower cords 35 \nAccessories 36 \nIV. Maintenance. \nCleaning lenses 37 \nReplacing lamps 38 \nLubrication 39 \nPrecautions 40 \nV. Supplementary data. \nList of replaceable parts 41 \nManufacturers and then addresses 42 \n</p>\n<div>Digitized by Google.</div>\n<dl><dd>\"May 12, 1943.\"</dd>\n<dd>Cover title</dd>\n<dd>\"Changes no. 1\" issued October 14, 1948; 16 pages -- laid in</dd></dl>\n<br>Subjects: WWII; World War, 1939-1945; United States. Army; World War II; United States. -- Army -- Handbooks, Manuals, Etc; Technical Manual; Photography -- Processing -- Equipment and supplies -- Handbooks, manuals, etc.; Field Manual; Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/TM11-405\" class=\"extiw\" title=\"iarchive:TM11-405\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> TM11-405</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/TM11-405/TM11-405.pdf\">https://archive.org/download/TM11-405/TM11-405.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      }
+    }
+  }
+}

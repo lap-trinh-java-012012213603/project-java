@@ -1,0 +1,422 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "93012095": {
+        "pageid": 93012095,
+        "ns": 6,
+        "title": "File:Bob-merica001 - Flickr - rpavich.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6596172,
+            "width": 3303,
+            "height": 2538,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bob-merica001_-_Flickr_-_rpavich.jpg/1280px-Bob-merica001_-_Flickr_-_rpavich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 984,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bob-merica001_-_Flickr_-_rpavich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Bob-merica001_-_Flickr_-_rpavich.jpg/1280px-Bob-merica001_-_Flickr_-_rpavich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 984,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bob-merica001_-_Flickr_-_rpavich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Bob-merica001_-_Flickr_-_rpavich.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Bob-merica001_-_Flickr_-_rpavich.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93012095",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-10 07:16:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Bob-merica001 - Flickr - rpavich",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Unidentified men|Photographs taken on 2017-08-13|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Oly Trip 35 with Lomo 400 film.\nDeveloped in Jobo CPE-2 with Kodak C-41 chems.\n</p><p><br>\n</p>\nPrinted at room temp using Kodak RA-4 chems in a roller base and Jobo tube.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 13 August 2017, 05:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/rpavich/36538429155/\">bob-merica001</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/68474098@N07\">rpavich</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "21232520": {
+        "pageid": 21232520,
+        "ns": 6,
+        "title": "File:Jobo CPE 2.JPG",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4975798,
+            "width": 3594,
+            "height": 2226,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jobo_CPE_2.JPG/1280px-Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 793,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jobo_CPE_2.JPG/1280px-Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 793,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jobo_CPE_2.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21232520",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-09-10 15:45:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jobo CPE 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Photography accessories|Jobo|Images uploaded by Jacopo188|Film and Print Processors",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "JOBO CPE2 Process system",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-06-23 14:37:48",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jacopo188\" title=\"User:Jacopo188\">Jacopo188</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "92662580": {
+        "pageid": 92662580,
+        "ns": 6,
+        "title": "File:Kanoheyagi ateyvyadeyagi uyoiyu geei ale nayagi atiwisetiyi gvnigee igvnehi = The evil of intoxicating liquor, and the remedy (IA b30387735).pdf",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1256141,
+            "width": 672,
+            "height": 1233,
+            "pagecount": 28,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor%2C_and_the_remedy_%28IA_b30387735%29.pdf/page1-500px-Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor%2C_and_the_remedy_%28IA_b30387735%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 2349,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor%2C_and_the_remedy_%28IA_b30387735%29.pdf/page1-500px-Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor%2C_and_the_remedy_%28IA_b30387735%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2349
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor%2C_and_the_remedy_%28IA_b30387735%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kanoheyagi_ateyvyadeyagi_uyoiyu_geei_ale_nayagi_atiwisetiyi_gvnigee_igvnehi_%3D_The_evil_of_intoxicating_liquor,_and_the_remedy_(IA_b30387735).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/92662580",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-28 03:48:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nKanoheyagi ateyvyadeyagi uyoiyu geei ale nayagi atiwisetiyi gvnigee igvnehi = The evil of intoxicating liquor, and the remedy</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Books from New York (state)|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Medical Heritage Library|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nLowrey, George, approximately 1770-1852</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>24 pages, 4 unnumbered pages ; 13 cm (16mo)</dd>\n<dd>T.p. (including imprint) in Cherokee and English. Text in Cherokee</dd>\n<dd>Final 2 unnumbered leaves: lyrics of temperance songs</dd>\n<dd>By George Lowrey. Translation by Samuel A. Worcester, Elias Boudinot, and Stephen Foreman.--cf. Sotheby's (N.Y.) catalogue of sale 7356 (Frank T. Seibert collection), 28 Oct. 1999, lot 1007</dd>\n<dd>First ed. published 1838</dd></dl>\n<br>Subjects: Temperance; Drinking of alcoholic beverages; Cherokee Indians; Alcoholism; Alcohol; Temperance -- Songs and music; Alcohol; Alcoholism; Cherokee Indians; Drinking of alcoholic beverages; Temperance; Oklahoma; Indian Territory</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/b30387735\" class=\"extiw\" title=\"iarchive:b30387735\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> b30387735</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/b30387735/b30387735.pdf\">https://archive.org/download/b30387735/b30387735.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/publicdomain/mark/1.0/\">PDM</a> This work is available under the Creative Commons, Public Domain Mark",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "91922394": {
+        "pageid": 91922394,
+        "ns": 6,
+        "title": "File:Srpske narodne pjesme (IA srpskenarodnepje00kara 0).pdf",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39353016,
+            "width": 795,
+            "height": 1252,
+            "pagecount": 674,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Srpske_narodne_pjesme_%28IA_srpskenarodnepje00kara_0%29.pdf/page1-500px-Srpske_narodne_pjesme_%28IA_srpskenarodnepje00kara_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 2016,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Srpske_narodne_pjesme_%28IA_srpskenarodnepje00kara_0%29.pdf/page1-500px-Srpske_narodne_pjesme_%28IA_srpskenarodnepje00kara_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2016
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Srpske_narodne_pjesme_%28IA_srpskenarodnepje00kara_0%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Srpske_narodne_pjesme_(IA_srpskenarodnepje00kara_0).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/91922394",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-05 12:13:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nSrpske narodne pjesme</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA books of at least 500 pages|Non-English books in the Library of Congress|Books by Vuk Karadžić|Serbian-language books",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nKaradžić, Vuk Stefanović, 1787-1864</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>-- knj. 2. U kojoj su pjesme junačke najstarije\n</p>\n<br>Subjects: Epic poetry, Serbian; Folk songs, Serbian; genealogy</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/srpskenarodnepje00kara_0\" class=\"extiw\" title=\"iarchive:srpskenarodnepje00kara 0\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> srpskenarodnepje00kara_0</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/srpskenarodnepje00kara_0/srpskenarodnepje00kara_0.pdf\">https://archive.org/download/srpskenarodnepje00kara_0/srpskenarodnepje00kara_0.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      }
+    }
+  }
+}

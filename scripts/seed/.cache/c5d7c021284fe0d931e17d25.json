@@ -1,0 +1,106 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "94448048": {
+        "pageid": 94448048,
+        "ns": 6,
+        "title": "File:Asahi Pentax Digital Spotmeter, against color chart (Pcs34560).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3795473,
+            "width": 3168,
+            "height": 4752,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg/1280px-Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/54/Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg/1280px-Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/54/Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Asahi_Pentax_Digital_Spotmeter%2C_against_color_chart_%28Pcs34560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Asahi_Pentax_Digital_Spotmeter,_against_color_chart_(Pcs34560).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94448048",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-02-25 14:35:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Asahi Pentax Digital Spotmeter, against color chart (Pcs34560)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 500D|PD-user|Color charts|PD files transferred from Japanese Wikipedia|Photographs by User:Pcs34560 from ja.wikipedia|Pentax light meters",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Asahi Pentax Digital Spotmeter",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span><br>(originally uploaded to jawp as <a href=\"https://ja.wikipedia.org/wiki/File:Pcs34560_IMG_2748.JPG\" class=\"extiw\" title=\"ja:File:Pcs34560 IMG 2748.JPG\">ja:File:Pcs34560_IMG_2748.JPG</a>)",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"https://ja.wikipedia.org/wiki/User:Pcs34560\" class=\"extiw\" title=\"ja:User:Pcs34560\">pcs34560</a> from jawp\n</p>\n<div style=\"display:table;width:auto;vertical-align:middle;direction:ltr;float:left;line-height:22px;height:24px;font-size:.96em;margin:0px;padding:2px 4px 2px 6px;color:inherit;background:var(--background-color-neutral-subtle,#f8f9fa);border:1px solid var(--border-color-base,#a2a9b1);border-collapse:separate;border-spacing:0px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Applets-screenshooter.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/40px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"22\" height=\"22\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Applets-screenshooter.svg/60px-Applets-screenshooter.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></a></span> This <a href=\"https://en.wikipedia.org/wiki/photo\" class=\"extiw\" title=\"w:photo\">photo</a> was taken with Canon EOS 500D</div>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

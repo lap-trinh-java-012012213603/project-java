@@ -1,0 +1,458 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "66343643": {
+        "pageid": 66343643,
+        "ns": 6,
+        "title": "File:20180211 Orion, Hauptsterne (02259).jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3957262,
+            "width": 2817,
+            "height": 4225,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20180211_Orion%2C_Hauptsterne_%2802259%29.jpg/1280px-20180211_Orion%2C_Hauptsterne_%2802259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/25/20180211_Orion%2C_Hauptsterne_%2802259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/20180211_Orion%2C_Hauptsterne_%2802259%29.jpg/1280px-20180211_Orion%2C_Hauptsterne_%2802259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/25/20180211_Orion%2C_Hauptsterne_%2802259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/20180211_Orion%2C_Hauptsterne_%2802259%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:20180211_Orion,_Hauptsterne_(02259).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/66343643",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-02-11 21:52:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "20180211 Orion, Hauptsterne (02259)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony ILCE-7M2|Orion (constellation)|Images with annotations|Images with 10+ annotations|Winter 2017-2018 in Kreis Coesfeld|2018 photographs of Coesfeld|Files by User:Watzmann|Taken with Zeiss Planar T* 50mm f1.7 CY",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Constellation of Orion taken with a Carl Zeiss Planar T* f/1.7 50mm for Contax/Yashica.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-02-11 21:05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Photo taken by <a href=\"//commons.wikimedia.org/wiki/User:Watzmann\" title=\"User:Watzmann\">Watzmann</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Günter Seggebäing, Coesfeld",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:Watzmann\" title=\"User:Watzmann\">Günter Seggebäing</a>, <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/3.0/legalcode\">CC BY-SA 3.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "1418804": {
+        "pageid": 1418804,
+        "ns": 6,
+        "title": "File:CARL ZEISS PLANAR.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 60925,
+            "width": 800,
+            "height": 510,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/3/31/CARL_ZEISS_PLANAR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 816,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/31/CARL_ZEISS_PLANAR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 816
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/CARL_ZEISS_PLANAR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:CARL_ZEISS_PLANAR.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1418804",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-11-30 15:35:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "CARL ZEISS PLANAR",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|Carl Zeiss Planar lenses|C/Y mount lenses",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Carl Zeiss  T*  Planar 50mm  F/1.4 lens for CONTAX SLR",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-11-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "My own work( FOR <a href=\"https://zh.wikipedia.org/wiki/%E4%BF%9D%E7%BD%97%C2%B7%E5%84%92%E9%81%93%E5%A4%AB\" class=\"extiw\" title=\"zh:保罗·儒道夫\">zh:保罗·儒道夫</a> Paul Rudolf article)",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "User:Gisling",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GFDL",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "35999952": {
+        "pageid": 35999952,
+        "ns": 6,
+        "title": "File:WLM14ES - Claustro de la Catedral de Nuestra Señora de la Asunción (Santander) - Santi R. Muela.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13048424,
+            "width": 3765,
+            "height": 5647,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg/1280px-WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/7/7a/WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg/1280px-WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/7a/WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_%28Santander%29_-_Santi_R._Muela.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:WLM14ES_-_Claustro_de_la_Catedral_de_Nuestra_Se%C3%B1ora_de_la_Asunci%C3%B3n_(Santander)_-_Santi_R._Muela.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35999952",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-10-09 06:59:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "WLM14ES - Claustro de la Catedral de Nuestra Señora de la Asunción (Santander) - Santi R. Muela",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony ILCE-7|Cultural heritage monuments in Spain with known IDs|Images from Wiki Loves Monuments 2014|Images from Wiki Loves Monuments 2014 in Spain|Files with coordinates missing SDC location of creation|All media supported by Wikimedia España in 2014|Flickr images reviewed by FlickreviewR 2|Spain photographs taken on 2014-04-14|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Cultural heritage monuments in Spain missing SDC location of creation|Cultural heritage monuments in Spain missing SDC depicts|Cloister of the Cathedral of Santander|Images from Wiki Loves Monuments 2014 in Spain uploaded from Flickr|Taken with Zeiss Planar T* 50mm f1.4 CY",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "43.460644",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-3.807288",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Sony Alpha a7 (ILCE-7) + Carl Zeiss Planar T* 50mm f1.4 C/Y (Contax/Yashica)\n@ 50mm f? 1/60s ISO-200\n<style data-mw-deduplicate=\"TemplateStyles:r1301398669\">.mw-parser-output .bic-box{background-color:#F2E8CC;border:1px solid #A9782B;color:#202122}.mw-parser-output .bic-box a{color:#6B5FB5}@media screen{html.skin-theme-clientpref-night .mw-parser-output .bic-box{background-color:#2F2A1F;border-color:#B88A3B;color:#F8F9FA}html.skin-theme-clientpref-night .mw-parser-output .bic-box a{color:#AEBBFF}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .bic-box{background-color:#2F2A1F;border-color:#B88A3B;color:#F8F9FA}html.skin-theme-clientpref-os .mw-parser-output .bic-box a{color:#AEBBFF}}</style>\n</p>\n<table cellspacing=\"4\" class=\"bic-box\" style=\"width:100%; text-align:left; margin:1px;\">\n<tbody><tr>\n<td style=\"width:32px; height:32px;\"><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Icone_chateau_fort.svg/40px-Icone_chateau_fort.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"30\" height=\"30\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Icone_chateau_fort.svg/60px-Icone_chateau_fort.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"400\" data-file-height=\"400\"></span></span>\n</td>\n<td style=\"font-size:1rem; padding:1pt; line-height:1.5;\"><p style=\"margin:0; line-height:inherit;\"><span lang=\"en\" class=\"description en\">This is a photo of a <a href=\"https://en.wikipedia.org/wiki/Monument_(Spain)\" class=\"extiw\" title=\"en:Monument (Spain)\">monument</a> listed in the Spanish heritage register of <b><a href=\"https://en.wikipedia.org/wiki/Bien_de_Inter%C3%A9s_Cultural\" class=\"extiw\" title=\"en:Bien de Interés Cultural\">Bienes de Interés Cultural</a></b> under the reference </span><span style=\"white-space:nowrap;\"><a class=\"external text\" href=\"https://tools.wmflabs.org/heritage/api/api.php?action=search&amp;srcountry=es&amp;format=html&amp;srid=RI-51-0000854&amp;userlang=en\">RI-51-0000854</a>.</span></p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-04-14 17:26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/smuela/14051057149/\">Claustro de la Catedral de Nuestra Señora de la Asunción (Santander)</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/104540642@N02\">Santi Rodríguez Muela</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "30428676": {
+        "pageid": 30428676,
+        "ns": 6,
+        "title": "File:Zeiss Ikon ZM 35 mm rangefinder camera with Planar T* 50mm F2 lens and silver Abrahamsson soft release.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4156660,
+            "width": 3134,
+            "height": 2507,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg/1280px-Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1024,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg/1280px-Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1024,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T%2A_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zeiss_Ikon_ZM_35_mm_rangefinder_camera_with_Planar_T*_50mm_F2_lens_and_silver_Abrahamsson_soft_release.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30428676",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-01-01 15:02:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zeiss Ikon ZM 35 mm rangefinder camera with Planar T* 50mm F2 lens and silver Abrahamsson soft release",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-FX30|Flickr images reviewed by FlickreviewR|Files uploaded from Flickr by Jacopo Werther|Carl Zeiss Planar lenses|Zeiss Ikon ZM|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Zeiss Ikon with Planar T* 50mm f/2 and silver Abrahamsson soft release.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-11-13 17:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/scottwallick/3039068286/\">Zeiss Ikon ZM with Planar T* 2/50</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/98657650@N00\">Scott Wallick</a> from New York, United States",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

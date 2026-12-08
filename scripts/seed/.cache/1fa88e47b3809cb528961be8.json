@@ -1,0 +1,103 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "95511822": {
+        "pageid": 95511822,
+        "ns": 6,
+        "title": "File:The Photographic times (IA photographictime4791unse).pdf",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6209440,
+            "width": 1304,
+            "height": 1937,
+            "pagecount": 76,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_Photographic_times_%28IA_photographictime4791unse%29.pdf/page1-960px-The_Photographic_times_%28IA_photographictime4791unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1188,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_Photographic_times_%28IA_photographictime4791unse%29.pdf/page1-1280px-The_Photographic_times_%28IA_photographictime4791unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_Photographic_times_%28IA_photographictime4791unse%29.pdf/page1-960px-The_Photographic_times_%28IA_photographictime4791unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1188,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/The_Photographic_times_%28IA_photographictime4791unse%29.pdf/page1-1280px-The_Photographic_times_%28IA_photographictime4791unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/The_Photographic_times_%28IA_photographictime4791unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Photographic_times_(IA_photographictime4791unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95511822",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 02:43:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nThe Photographic times</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|The Photographic Times, 1915",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>11 v. : 24 cm</dd>\n<dd>Title from cover</dd></dl>\n<br>Subjects: Photography -- Periodicals; Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photographictime4791unse\" class=\"extiw\" title=\"iarchive:photographictime4791unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photographictime4791unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photographictime4791unse/photographictime4791unse.pdf\">https://archive.org/download/photographictime4791unse/photographictime4791unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      }
+    }
+  }
+}

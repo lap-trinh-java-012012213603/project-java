@@ -9,6 +9,10 @@ import '../../features/auth_profile/presentation/screens/profile_screen.dart';
 import '../../features/auth_profile/presentation/screens/register_screen.dart';
 import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
 import '../../features/notifications/presentation/screens/notifications_screen.dart';
+import '../../features/orders_wallet/models/orders_wallet_models.dart';
+import '../../features/orders_wallet/presentation/screens/lab_order_detail_screen.dart';
+import '../../features/orders_wallet/presentation/screens/market_order_detail_screen.dart';
+import '../../features/orders_wallet/presentation/screens/orders_wallet_screen.dart';
 import '../storage/auth_session.dart';
 import '../widgets/analog_badge.dart';
 import 'app_routes.dart';
@@ -40,7 +44,12 @@ String? evaluateAppRedirect(AuthSessionState session, String location) {
     }
   }
 
-  if (_authenticatedOnlyPaths.contains(location) && !session.isAuthenticated) {
+  final isOrdersRoute =
+      location == AppRoutes.ordersWallet ||
+      location.startsWith('${AppRoutes.ordersWallet}/');
+
+  if ((_authenticatedOnlyPaths.contains(location) || isOrdersRoute) &&
+      !session.isAuthenticated) {
     final encoded = Uri.encodeQueryComponent(location);
     return '${AppRoutes.login}?from=$encoded';
   }
@@ -102,6 +111,26 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.notifications,
         builder: (context, state) => const NotificationsScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.ordersWallet,
+        builder: (context, state) => OrdersWalletScreen(
+          initialTab: OrdersWalletTab.fromQuery(
+            state.uri.queryParameters['tab'],
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.labOrderDetail,
+        builder: (context, state) => LabOrderDetailScreen(
+          orderId: state.pathParameters['orderId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.marketOrderDetail,
+        builder: (context, state) => MarketOrderDetailScreen(
+          orderId: state.pathParameters['orderId']!,
+        ),
       ),
 
       // 1. Photographer 5-tab Shell

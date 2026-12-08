@@ -1,0 +1,457 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "16774180": {
+        "pageid": 16774180,
+        "ns": 6,
+        "title": "File:Basel mittleri brugg.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13011090,
+            "width": 5760,
+            "height": 4283,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Basel_mittleri_brugg.jpg/1280px-Basel_mittleri_brugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 952,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Basel_mittleri_brugg.jpg/3840px-Basel_mittleri_brugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Basel_mittleri_brugg.jpg/1280px-Basel_mittleri_brugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 952,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Basel_mittleri_brugg.jpg/3840px-Basel_mittleri_brugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Basel_mittleri_brugg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Basel_mittleri_brugg.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16774180",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-09-30 13:58:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Basel mittleri brugg",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Images from Wiki Loves Monuments 2011|Images from Wiki Loves Monuments 2011 in Switzerland|Selected for WLM 2011 CH|Bridges in Switzerland at night|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Mittlere Brücke (Basel)|Taken with Speed Graphic",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Basel mittlere Brücke. Camera: Graflex Speed Graphic 4x5\". Lens: Wollensak 135mm f/4.7. Film: Fuji Velvia 50. Exposure: 8 minutes at f/22. Scanner: Epson 4990.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-09-29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Robsn&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Robsn (page does not exist)\">Robsn</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "30290258": {
+        "pageid": 30290258,
+        "ns": 6,
+        "title": "File:Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 255932,
+            "width": 1200,
+            "height": 1600,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1707,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/6/67/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1707
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30290258",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-12-22 15:38:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony DSC-T900|Clarence Sinclair Bull|Speed Graphic cameras|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Photographs by Doug Kline|Debbie Reynolds Auction Breaks Up Historic Hollywood Collection",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "34.070971",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-118.403378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Clarence_Bull\" class=\"extiw\" title=\"en:Clarence Bull\">Clarence Sinclair Bull</a>'s complete working 4x5 <a href=\"https://en.wikipedia.org/wiki/Graflex\" class=\"extiw\" title=\"en:Graflex\">Graflex</a> \"<a href=\"https://en.wikipedia.org/wiki/Speed_Graphic\" class=\"extiw\" title=\"en:Speed Graphic\">Speed Graphic</a>\" camera and accessories at the Debbie Reynolds Auction Breaks Up Historic Hollywood Collection (The Paley Center for Media in Beverly Hills, Los Angeles, CA, USA).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-06-16 15:02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/popculturegeek/5851593551/\">Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/26728047@N05\">Doug Kline</a> from Los Angeles, CA, USA",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "30290320": {
+        "pageid": 30290320,
+        "ns": 6,
+        "title": "File:Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories (2).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 240659,
+            "width": 1600,
+            "height": 1200,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg/1280px-Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg/1280px-Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Debbie_Reynolds_Auction_-_Clarence_Sinclair_Bull%27s_complete_working_4x5_Graflex_%22Speed_Graphic%22_camera_and_accessories_(2).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30290320",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-12-22 15:43:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories (2)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony DSC-T900|Clarence Sinclair Bull|Speed Graphic cameras|Flickr images reviewed by FlickreviewR|Files with coordinates missing SDC location of creation|Photographs by Doug Kline|Graflex flashes|Debbie Reynolds Auction Breaks Up Historic Hollywood Collection",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "34.070971",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-118.403378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Clarence_Sinclair_Bull\" class=\"extiw\" title=\"en:Clarence Sinclair Bull\">Clarence Sinclair Bull</a>'s complete working 4x5 <a href=\"https://en.wikipedia.org/wiki/Graflex\" class=\"extiw\" title=\"en:Graflex\">Graflex</a> \"<a href=\"https://en.wikipedia.org/wiki/Speed_Graphic\" class=\"extiw\" title=\"en:Speed Graphic\">Speed Graphic</a>\" camera and accessories at the Debbie Reynolds Auction Breaks Up Historic Hollywood Collection (The Paley Center for Media in Beverly Hills, Los Angeles, CA, USA).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-06-16 15:02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/popculturegeek/5852144006/in/photostream/\">Debbie Reynolds Auction - Clarence Sinclair Bull's complete working 4x5 Graflex \"Speed Graphic\" camera and accessories</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/26728047@N05\">Doug Kline</a> from Los Angeles, CA, USA",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "75849853": {
+        "pageid": 75849853,
+        "ns": 6,
+        "title": "File:Girl with an late model of speed graphic.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 292085,
+            "width": 889,
+            "height": 1236,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Girl_with_an_late_model_of_speed_graphic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1780,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/4/46/Girl_with_an_late_model_of_speed_graphic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1780
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Girl_with_an_late_model_of_speed_graphic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Girl_with_an_late_model_of_speed_graphic.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/75849853",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-01-14 16:31:59",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Girl with an late model of speed graphic",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Speed Graphic cameras|Field cameras|Self-published work|Women with cameras looking at viewer",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "The picture shows a later model of 4x5<i> Pacemaker Crown Graphics camera with top mounted rangefinder (later model, after 1955) with Schneider Symmar-S 210mm f/5.6 lens on modified lens-board.</i>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-12-30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Paclab&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Paclab (page does not exist)\">Paclab</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

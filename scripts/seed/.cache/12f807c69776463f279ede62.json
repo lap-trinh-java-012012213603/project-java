@@ -1,0 +1,399 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "149578370": {
+        "pageid": 149578370,
+        "ns": 6,
+        "title": "File:A general fluorescent light-up probe for staining and quantifying protein.pdf",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1003669,
+            "width": 1085,
+            "height": 1575,
+            "pagecount": 8,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf/page1-960px-A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1858,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf/page1-960px-A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1858
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_general_fluorescent_light-up_probe_for_staining_and_quantifying_protein.pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149578370",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-21 09:00:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "A general fluorescent light-up probe for staining and quantifying protein",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files from PubMed Central uploaded by DaxBot|Files from Royal Society Open Science uploaded by DaxBot|Uploaded by DaxBot needing category review|Research articles|PDF files from the United Kingdom|Royal Society Open Science Journal Volume 6 Issue 8|English-language PDF files",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Zou, Jiawei; Chen, Gangyi; Du, Feng; Yuan, Yi; Huang, Xin; Dong, Juan; Xie, Kexin; Cui, Xin; Tang, Zhuo (2019). <a rel=\"nofollow\" class=\"external text\" href=\"https://royalsocietypublishing.org/doi/10.1098/rsos.190580\">\"A general fluorescent light-up probe for staining and quantifying protein\"</a>. <i>Royal Society Open Science</i>. <b>6</b> (8): 190580. <a href=\"https://en.wikipedia.org/wiki/Doi_(identifier)\" class=\"extiw\" title=\"en:Doi (identifier)\">doi</a>:<a href=\"//doi.org/10.1098/rsos.190580\" class=\"extiw\" title=\"doi:10.1098/rsos.190580\">10.1098/rsos.190580</a>. <a href=\"https://en.wikipedia.org/wiki/ISSN_(identifier)\" class=\"extiw\" title=\"en:ISSN (identifier)\">ISSN</a> <a href=\"https://www.worldcat.org/issn/2054-5703\" class=\"extiw\" title=\"issn:2054-5703\">2054-5703</a>. <a href=\"https://en.wikipedia.org/wiki/PMC_(identifier)\" class=\"extiw\" title=\"en:PMC (identifier)\">PMC</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6731743\">6731743</a>. <a href=\"https://en.wikipedia.org/wiki/PMID_(identifier)\" class=\"extiw\" title=\"en:PMID (identifier)\">PMID</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://pubmed.ncbi.nlm.nih.gov/31598246\">31598246</a>. (<a rel=\"nofollow\" class=\"external text\" href=\"https://crossmark.crossref.org/dialog/?doi=10.1098/rsos.190580&amp;domain=pdf\">Check for updates</a>)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-08-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://doi.org/10.1098/rsos.190580\">https://doi.org/10.1098/rsos.190580</a> via PubMed Central FTP",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Zou, Jiawei; Chen, Gangyi; Du, Feng; Yuan, Yi; Huang, Xin; Dong, Juan; Xie, Kexin; Cui, Xin; Tang, Zhuo",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "198221454": {
+        "pageid": 198221454,
+        "ns": 6,
+        "title": "File:Sargasso (IA sargasso1942earl).pdf",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15039371,
+            "width": 1291,
+            "height": 1793,
+            "pagecount": 184,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sargasso_%28IA_sargasso1942earl%29.pdf/page1-1280px-Sargasso_%28IA_sargasso1942earl%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1778,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sargasso_%28IA_sargasso1942earl%29.pdf/page1-1280px-Sargasso_%28IA_sargasso1942earl%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1778
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Sargasso_%28IA_sargasso1942earl%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sargasso_(IA_sargasso1942earl).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/198221454",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-26 18:12:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nSargasso</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US|Scans from the Internet Archive/unverified|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|PD-US missing SDC copyright status|Books from the Allen County Public Library",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nEarlham College</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>None published in 1907, 1908, 1910. The June 20, 1911 issue of the Earlhamite substituted for the 1911 edition</dd>\n<dd>The issues for 1912, 1913, 1918, 1919 and 1921 have title Senior Annual</dd>\n<dd>Vol. for 1906: 21 x 28 cm</dd>\n<dd>CLICK ON WEB ADDRESS TO REACH SELECTED VOLUMES</dd>\n<dd>16</dd></dl>\n<br>Subjects: Earlham College; College yearbooks</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/sargasso1942earl\" class=\"extiw\" title=\"iarchive:sargasso1942earl\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> sargasso1942earl</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/sargasso1942earl/sargasso1942earl.pdf\">https://archive.org/download/sargasso1942earl/sargasso1942earl.pdf</a></dd></dl>\n<ul><li>IA contributor: Allen County Public Library Genealogy Center</li>\n<li>IA digitizing sponsor: E-Yearbook.com</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95540584": {
+        "pageid": 95540584,
+        "ns": 6,
+        "title": "File:The Queen's birthday book (IA queensbirthdaybo00unse).pdf",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 18508338,
+            "width": 920,
+            "height": 1179,
+            "pagecount": 326,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Queen%27s_birthday_book_%28IA_queensbirthdaybo00unse%29.pdf/page1-500px-The_Queen%27s_birthday_book_%28IA_queensbirthdaybo00unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1640,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/The_Queen%27s_birthday_book_%28IA_queensbirthdaybo00unse%29.pdf/page1-500px-The_Queen%27s_birthday_book_%28IA_queensbirthdaybo00unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1640
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/The_Queen%27s_birthday_book_%28IA_queensbirthdaybo00unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Queen%27s_birthday_book_(IA_queensbirthdaybo00unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95540584",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 20:26:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nThe Queen's birthday book</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books published in London|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|PD-US missing SDC copyright status|Books of days",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>1 v. (unpaged) : 22 cm</dd>\n<dd>Includes 13 portraits of Queen Victoria and her family with handwritten signatures at bottom</dd></dl>\n<br>Subjects: Victoria, Queen of Great Britain, 1819-1901 -- Family -- Portraits; Quotations, English</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/queensbirthdaybo00unse\" class=\"extiw\" title=\"iarchive:queensbirthdaybo00unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> queensbirthdaybo00unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/queensbirthdaybo00unse/queensbirthdaybo00unse.pdf\">https://archive.org/download/queensbirthdaybo00unse/queensbirthdaybo00unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "200884701": {
+        "pageid": 200884701,
+        "ns": 6,
+        "title": "File:The foundation of Christian religion, ... 1645 (IA bim early-english-books-1641-1700 the-foundation-of-christ perkins-william 1645).pdf",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14578405,
+            "width": 725,
+            "height": 1025,
+            "pagecount": 46,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_foundation_of_Christian_religion%2C_..._1645_%28IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645%29.pdf/page1-500px-The_foundation_of_Christian_religion%2C_..._1645_%28IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1810,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_foundation_of_Christian_religion%2C_..._1645_%28IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645%29.pdf/page1-500px-The_foundation_of_Christian_religion%2C_..._1645_%28IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1810
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/The_foundation_of_Christian_religion%2C_..._1645_%28IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_foundation_of_Christian_religion,_..._1645_(IA_bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/200884701",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-10-03 08:00:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nThe foundation of Christian religion, ...  1645</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Scans from the Internet Archive/unverified|PD-old-100-1996|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|PD-old missing SDC copyright status|Early English Books, 1645",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nPerkins, William.</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>The foundation of Christian religion, ... 1645..<br>Digitized from <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/sim_raw_scan_IA40312818-12/page/n85\">IA40312818-12</a>.<br>Previous issue: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/bim_early-english-books-1641-1700_a-true-and-exact-account_percival-thomas_1697\">bim_early-english-books-1641-1700_a-true-and-exact-account_percival-thomas_1697</a>.<br>Next issue: <a rel=\"nofollow\" class=\"external text\" href=\"https://archive.org/details/bim_early-english-books-1641-1700_the-purchasers-pattern-_phillippes-henry_1654\">bim_early-english-books-1641-1700_the-purchasers-pattern-_phillippes-henry_1654</a>.\n</p>\n<br>Subjects: Books; microfilm</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645\" class=\"extiw\" title=\"iarchive:bim early-english-books-1641-1700 the-foundation-of-christ perkins-william 1645\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645/bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645.pdf\">https://archive.org/download/bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645/bim_early-english-books-1641-1700_the-foundation-of-christ_perkins-william_1645.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      }
+    }
+  }
+}

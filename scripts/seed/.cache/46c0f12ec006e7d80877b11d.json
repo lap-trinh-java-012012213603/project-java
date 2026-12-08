@@ -1,0 +1,564 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "137877226": {
+        "pageid": 137877226,
+        "ns": 6,
+        "title": "File:Epson V850 scanner open 20230920.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4354387,
+            "width": 4280,
+            "height": 3628,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Epson_V850_scanner_open_20230920.jpg/1280px-Epson_V850_scanner_open_20230920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1085,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Epson_V850_scanner_open_20230920.jpg/3840px-Epson_V850_scanner_open_20230920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Epson_V850_scanner_open_20230920.jpg/1280px-Epson_V850_scanner_open_20230920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1085,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Epson_V850_scanner_open_20230920.jpg/3840px-Epson_V850_scanner_open_20230920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Epson_V850_scanner_open_20230920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Epson_V850_scanner_open_20230920.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/137877226",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-20 19:28:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Epson V850 scanner open 20230920",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony ILCE-7M3|Epson scanners|Photographs taken on 2023-09-20",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Epson Perfection V850 Pro flatbed scanner.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-09-20 15:16:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Zunter\" title=\"User:Zunter\">Santeri Viinamäki</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Santeri Viinamäki",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "127086863": {
+        "pageid": 127086863,
+        "ns": 6,
+        "title": "File:Equus ferus caballus, Tierpark Hellabrunn, 1977 (01).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2388357,
+            "width": 2645,
+            "height": 2205,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg/1280px-Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1067,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg/1280px-Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1067,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Equus_ferus_caballus%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Equus_ferus_caballus,_Tierpark_Hellabrunn,_1977_(01).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127086863",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-12-28 01:08:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Equus ferus caballus, Tierpark Hellabrunn, 1977 (01)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Kodak Instamatic|Self-published work|Images by Bahnfrend|June 1977 in Munich|1977 in Tierpark Hellabrunn|Equus caballus in Tierpark Hellabrunn|Scanned with Epson Perfection V800",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A pair of <a href=\"https://en.wikipedia.org/wiki/pony\" class=\"extiw\" title=\"w:pony\">ponies</a> pulling a cart giving rides to children inside <a href=\"https://en.wikipedia.org/wiki/Hellabrunn_Zoo\" class=\"extiw\" title=\"w:Hellabrunn Zoo\">Hellabrunn Zoo</a> in Munich, Germany. The author was a 10 year old visitor to Munich from Western Australia at the time he created this image, and invites anyone knowledgeable enough about the then layout of the Zoo to geolocate it. Taken with a Kodak Instamatic 155 X, and scanned with an Epson Perfection V850 Pro owned by <a href=\"https://meta.wikimedia.org/wiki/Wikimedia_Australia\" class=\"extiw\" title=\"meta:Wikimedia Australia\">Wikimedia Australia</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1977-06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bahnfrend\" title=\"User:Bahnfrend\">Bahnfrend</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "127498756": {
+        "pageid": 127498756,
+        "ns": 6,
+        "title": "File:Hallstatt - Salt mine, 1977 (01).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2972413,
+            "width": 2665,
+            "height": 2257,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg/1280px-Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1084,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg/1280px-Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1084,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hallstatt_-_Salt_mine%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Salt_mine,_1977_(01).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127498756",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-07 14:26:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Hallstatt - Salt mine, 1977 (01)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Kodak Instamatic|Self-published work|June 1977 in Austria|Images by Bahnfrend|Tourists in Upper Austria|1977 in Hallstatt|Salzwelten Hallstatt|Scanned with Epson Perfection V800",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Members of Bahnfrend's family prior to the start of a salt mine tour at <a href=\"https://en.wikipedia.org/wiki/Hallstatt\" class=\"extiw\" title=\"w:Hallstatt\">Hallstatt</a>, Austria. The colourful clothing they are wearing had been supplied by the mine to protect its visitors and their street clothing during the tour. Taken with a Kodak Instamatic 155 X, and scanned with an Epson Perfection V850 Pro owned by <a href=\"https://meta.wikimedia.org/wiki/Wikimedia_Australia\" class=\"extiw\" title=\"meta:Wikimedia Australia\">Wikimedia Australia</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "circa June 1977<div style=\"display: none;\">date QS:P,+1977-06-00T00:00:00Z/10,P1480,Q5727902</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bahnfrend\" title=\"User:Bahnfrend\">Bahnfrend</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "127086859": {
+        "pageid": 127086859,
+        "ns": 6,
+        "title": "File:Panthera leo, Tierpark Hellabrunn, 1977 (01).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2691033,
+            "width": 2608,
+            "height": 2086,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg/1280px-Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1024,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/31/Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg/1280px-Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1024,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/31/Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Panthera_leo%2C_Tierpark_Hellabrunn%2C_1977_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Panthera_leo,_Tierpark_Hellabrunn,_1977_(01).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127086859",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-12-28 01:08:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Panthera leo, Tierpark Hellabrunn, 1977 (01)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Kodak Instamatic|Self-published work|Images by Bahnfrend|June 1977 in Munich|1977 in Tierpark Hellabrunn|Panthera leo in Tierpark Hellabrunn|Scanned with Epson Perfection V800",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A <a href=\"https://en.wikipedia.org/wiki/Lion\" class=\"extiw\" title=\"w:Lion\">Lion</a>, inside the then lion cage at <a href=\"https://en.wikipedia.org/wiki/Hellabrunn_Zoo\" class=\"extiw\" title=\"w:Hellabrunn Zoo\">Hellabrunn Zoo</a> in Munich, Germany. The author was a 10 year old visitor to Munich from Western Australia at the time he created this image, and invites anyone knowledgeable enough about the then layout of the Zoo to geolocate it. Taken with a Kodak Instamatic 155 X, and scanned with an Epson Perfection V850 Pro owned by <a href=\"https://meta.wikimedia.org/wiki/Wikimedia_Australia\" class=\"extiw\" title=\"meta:Wikimedia Australia\">Wikimedia Australia</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1977-06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Bahnfrend\" title=\"User:Bahnfrend\">Bahnfrend</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "63680655": {
+        "pageid": 63680655,
+        "ns": 6,
+        "title": "File:Scanner Epson Perfection V800 Photo - V850 Pro.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1304752,
+            "width": 3902,
+            "height": 2897,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg/1280px-Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 950,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg/3840px-Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg/1280px-Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 950,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg/3840px-Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Scanner_Epson_Perfection_V800_Photo_-_V850_Pro.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/63680655",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-10-28 16:01:05",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Scanner Epson Perfection V800 Photo - V850 Pro",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Instruction manuals|Epson scanners|Files with coordinates missing SDC location of creation (48° N, 9° E)|Equipment of Wikimedia Deutschland",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "48.855744",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "9.099378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "WMDE Scanner Beschreibung",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-10-28 14:31:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:RudolfSimon\" title=\"User:RudolfSimon\">RudolfSimon</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

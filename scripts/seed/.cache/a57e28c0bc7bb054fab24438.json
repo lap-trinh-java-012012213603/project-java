@@ -1,0 +1,552 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "2738422": {
+        "pageid": 2738422,
+        "ns": 6,
+        "title": "File:Canon EOS-3.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 115786,
+            "width": 1024,
+            "height": 685,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Canon_EOS-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 856,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Canon_EOS-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 856
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Canon_EOS-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_EOS-3.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2738422",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-09-13 09:44:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon EOS-3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS-1D|Canon EOS-3|Flickr images reviewed by trusted users|Files from pointnshoot Flickr stream",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "35mm film single lens reflex",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-10-28 15:50",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/18244673@N00/281730258/\">Canon EOS 3</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/18244673@N00\">Elliot</a> from Castro Valley, California, USA",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "5821830": {
+        "pageid": 5821830,
+        "ns": 6,
+        "title": "File:Canon EOS 400D.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 855498,
+            "width": 1600,
+            "height": 1477,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Canon_EOS_400D.jpg/1280px-Canon_EOS_400D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1182,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Canon_EOS_400D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Canon_EOS_400D.jpg/1280px-Canon_EOS_400D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1182,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Canon_EOS_400D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Canon_EOS_400D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_400D.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/5821830",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-10-13 16:06:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon EOS 400D",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 50D|Location not applicable|Canon EOS 400D|Self-published work|Featured pictures on Wikipedia, English|Pictures by Der Wolf im Wald|Featured pictures on Wikipedia, German|Featured pictures on Wikipedia, Persian|Cameras and lenses on white background|Featured pictures on Wikipedia by Der Wolf im Wald|Featured pictures by Der Wolf im Wald|Pages migrated from html CENTER tag|Front views of cameras|Featured pictures on de-Wikipedia by Der Wolf im Wald|Featured pictures on en-Wikipedia by Der Wolf im Wald|Featured pictures on fa-Wikipedia by Der Wolf im Wald",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|valued",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "front of the <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_400D\" class=\"extiw\" title=\"en:Canon EOS 400D\">Canon EOS 400D</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-01-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Thomas Wolf (<a href=\"//commons.wikimedia.org/wiki/User:Der_Wolf_im_Wald\" title=\"User:Der Wolf im Wald\">Der Wolf im Wald</a>)",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"clear:both; border: 2px solid #bababa; margin: 0.2em -0.2em 0.2em 0.2em; padding: 0.2em 0.9em 0.2em 1em; color:inherit; background-color: var(--background-color-neutral-subtle,#f8f9fa;\">\n<table cellspacing=\"0\" cellpadding=\"0\">\n<tbody><tr>\n<td valign=\"top\" width=\"90%\">\n<div style=\"font-size:95%\">Diese Fotografie wurde von Thomas Wolf angefertigt und hier unter der <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.de\">Creative Commons-Lizenz „Namensnennung - Weitergabe unter gleichen Bedingungen 3.0 Unported“ <small>(CC BY-SA 3.0)</small></a> bereitgestellt. Sie kann also weiterverwendet werden, solange die Lizenzbestimmungen eingehalten werden. Dafür muss insbesondere der Urheber wie folgt beim Bild genannt und verlinkt werden: <b>Thomas Wolf, <span class=\"plainlinks noprint\"><a rel=\"nofollow\" class=\"external text\" href=\"http://www.foto-tw.de\">www.foto-tw.de</a> / <a class=\"external text\" href=\"https://commons.wikimedia.org/wiki/Hauptseite\">Wikimedia Commons</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.de\">CC BY-SA 3.0</a></span></b>\n<p>Diese Urheber- und Lizenzangaben können z.B. direkt am Bild, auf einer Bildbeschreibungsseite oder in einem gesonderten Bildquellenverzeichnis gemacht werden, müssen in jedem Fall aber eindeutig zuordbar und leicht aufzufinden sein. Angaben als Mouseover reichen nicht aus. Pauschale Bildquellenangaben wie „WikiCommons“ oder „Wikipedia“ werden der Lizenz ebenfalls nicht gerecht. Jegliche Verwendungen des Bildes ohne diesen – oder einen gleichwertigen – Vermerk sind im Rahmen der Lizenz unzulässig und verletzen damit das Urheberrecht! Das gilt natürlich nicht, falls der Urheber auf anderem Wege ein Nutzungsrecht erteilt hat, wie er es z.B. über seine Fotoagentur kostenpflichtig anbietet (Lizenzen ohne Pflicht der Namensnennung). Sollte dieses Werk im Printbereich genutzt werden, bittet der Urheber um die Zusendung eines Belegexemplars (Kontaktfunktion siehe unten).\n</p>\n<b>Anfragen: <a href=\"https://de.wikipedia.org/wiki/Spezial:E-Mail/Der_Wolf_im_Wald\" class=\"extiw\" title=\"de:Spezial:E-Mail/Der Wolf im Wald\">E-Mail an den Fotografen</a></b> <small>oder <a rel=\"nofollow\" class=\"external text\" href=\"http://www.foto-tw.de/kontakt.html\">Kontakt über seine Webseite</a></small></div>\n</td>\n<td valign=\"center\" width=\"8%\">\n<div class=\"center\">\n<figure class=\"noresize\" typeof=\"mw:File\"><a href=\"http://commons.wikimedia.org/wiki/User:Der_Wolf_im_Wald\" class=\"plainlinks\" title=\"http://commons.wikimedia.org/wiki/User:Der_Wolf_im_Wald\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/120px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"75\" height=\"75\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/250px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"156\" data-file-height=\"156\"></a><figcaption></figcaption></figure>\n</div>\n</td></tr></tbody></table>\n</div>\n<div style=\"margin:.5em auto 1em;text-align:center;\" class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?url=https://commons.wikimedia.org/wiki/File:Canon_EOS_400D.jpg\"><span class=\"mw-ui-button mw-ui-progressive\">Urhebervermerk &amp; Lizenzhinweis erzeugen lassen »</span></a></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "16793091": {
+        "pageid": 16793091,
+        "ns": 6,
+        "title": "File:Canon EOS 5D Mark II with 50mm 1.4 edit1.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1551856,
+            "width": 3340,
+            "height": 2907,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg/1280px-Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1114,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/28/Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg/1280px-Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1114,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/28/Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_5D_Mark_II_with_50mm_1.4_edit1.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16793091",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-09-30 11:31:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon EOS 5D Mark II with 50mm 1.4 edit1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon EOS 5D|Canon EOS 5D Mark II|Images with opaque backgrounds|Location not applicable|Canon EF 50mm F1.4 USM|With trademark|License migration redundant|Self-published work|Featured pictures on Wikipedia, English|Featured pictures on Wikipedia, Persian|Cameras and lenses on white background|Photographs by Ktoya in India",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Canon EOS 5D Mark II camera, with Canon EF 50mm f/1.4 USM lens (fitted with a B+W 010 UV-Haze 58mm filter).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008-12-11",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Charles.lanteigne\" title=\"User:Charles.lanteigne\">Charles Lanteigne</a>; edited by <a href=\"//commons.wikimedia.org/wiki/User:Jjron\" title=\"User:Jjron\">jjron</a> (increased canvas size)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "27180821": {
+        "pageid": 27180821,
+        "ns": 6,
+        "title": "File:Canon EOS 7D 02.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3719440,
+            "width": 4338,
+            "height": 3253,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Canon_EOS_7D_02.jpg/1280px-Canon_EOS_7D_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Canon_EOS_7D_02.jpg/3840px-Canon_EOS_7D_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Canon_EOS_7D_02.jpg/1280px-Canon_EOS_7D_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Canon_EOS_7D_02.jpg/3840px-Canon_EOS_7D_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Canon_EOS_7D_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_7D_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/27180821",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-07-10 12:31:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon EOS 7D 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 600D|Canon EOS 7D|Taken with Canon EF 100mm F2.8 Macro USM|Self-published work|Files by User:Coyau|Files by User:Coyau/QI|Images supported by Wikimedia France - Photo studio|Pack Atget of Wikimedia France|Media supported by Wikimedia France|Information field template with formatting|Cameras and lenses on white background",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Canon EOS 7D",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-07-01 19:36:37",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"//commons.wikimedia.org/wiki/User:Coyau\" title=\"User:Coyau\">Coyau</a>\n</p>",
+                "source": "commons-desc-page"
+              },
+              "Attribution": {
+                "value": "Coyau / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "150793705": {
+        "pageid": 150793705,
+        "ns": 6,
+        "title": "File:Canon EOS R100, front.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4353306,
+            "width": 4000,
+            "height": 3000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Canon_EOS_R100%2C_front.jpg/1280px-Canon_EOS_R100%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Canon_EOS_R100%2C_front.jpg/3840px-Canon_EOS_R100%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Canon_EOS_R100%2C_front.jpg/1280px-Canon_EOS_R100%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Canon_EOS_R100%2C_front.jpg/3840px-Canon_EOS_R100%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Canon_EOS_R100%2C_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_EOS_R100,_front.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/150793705",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-07-30 18:27:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon EOS R100, front",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Canon EOS R100|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Front side of a Canon EOS R100 camera as it was packaged, with the cap left on. I took a picture of this new camera six days after it arrived in mail after my Tuesday purchase through Amazon for only $400, including the RF-S18-45mm F4.5-6.3 IS STM lens bundled with it. It was $200 off the typical retail price, with no cost of shipping. A neat deal.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2024-07-24 18:53:59",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:FreeMediaKid!\" class=\"mw-redirect\" title=\"User:FreeMediaKid!\">FreeMediaKid!</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

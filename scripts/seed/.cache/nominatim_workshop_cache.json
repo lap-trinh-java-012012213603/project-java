@@ -1,0 +1,459 @@
+{
+  "02 Công xã Paris, Quận 1, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.780093,
+    "lon": 106.699481,
+    "display_name": "Highlands Bưu Điện Thành Phố, 02, Công trường Công xã Paris, Khu phố 3, Phường Sài Gòn, Thành phố Hồ Chí Minh, 70000, Việt Nam",
+    "address": {
+      "amenity": "Highlands Bưu Điện Thành Phố",
+      "house_number": "02",
+      "road": "Công trường Công xã Paris",
+      "neighbourhood": "Khu phố 3",
+      "suburb": "Phường Sài Gòn",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "postcode": "70000",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "97A Phó Đức Chính, Quận 1, TP. Hồ Chí Minh, Vietnam": null,
+  "Quận 1, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.775394,
+    "lon": 106.699626,
+    "display_name": "Quận 1, Thành phố Hồ Chí Minh, Việt Nam",
+    "address": {
+      "historic": "Quận 1",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "14 Tôn Thất Đạm, Quận 1, TP. Hồ Chí Minh, Vietnam": null,
+  "57A Tháp Mười, Quận 6, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.749296,
+    "lon": 106.650728,
+    "display_name": "Chợ Bình Tây, 57A, Tháp Mười, Khu phố 5, Phường Bình Tây, Thành phố Hồ Chí Minh, 73121, Việt Nam",
+    "address": {
+      "amenity": "Chợ Bình Tây",
+      "house_number": "57A",
+      "road": "Tháp Mười",
+      "neighbourhood": "Khu phố 5",
+      "suburb": "Phường Bình Tây",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "postcode": "73121",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "02 Tôn Đức Thắng, Quận 1, TP. Hồ Chí Minh, Vietnam": null,
+  "199bis Nguyễn Văn Hưởng, TP. Thủ Đức, TP. Hồ Chí Minh, Vietnam": null,
+  "TP. Thủ Đức, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.779746,
+    "lon": 106.757413,
+    "display_name": "Ban chỉ huy Quân sự Thành phố Thủ Đức, Phường Cát Lái, Thành phố Hồ Chí Minh, 71115, Việt Nam",
+    "address": {
+      "military": "Ban chỉ huy Quân sự Thành phố Thủ Đức",
+      "suburb": "Phường Cát Lái",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "postcode": "71115",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "193/8 Nam Kỳ Khởi Nghĩa, Quận 3, TP. Hồ Chí Minh, Vietnam": null,
+  "Quận 3, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.779019,
+    "lon": 106.686951,
+    "display_name": "Quận 3, Thành phố Hồ Chí Minh, Việt Nam",
+    "address": {
+      "historic": "Quận 3",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "525/74 Huỳnh Văn Bánh, Quận Phú Nhuận, TP. Hồ Chí Minh, Vietnam": null,
+  "Quận Phú Nhuận, TP. Hồ Chí Minh, Vietnam": {
+    "lat": 10.801006,
+    "lon": 106.68,
+    "display_name": "Quận Phú Nhuận, Thành phố Hồ Chí Minh, Việt Nam",
+    "address": {
+      "historic": "Quận Phú Nhuận",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "8B Hồ Hảo Hớn, Quận 1, TP. Hồ Chí Minh, Vietnam": null,
+  "Bùi Viện, Quận 1, TP. Hồ Chí Minh, Vietnam": null,
+  "Đinh Tiên Hoàng, Quận Hoàn Kiếm, Hà Nội, Vietnam": null,
+  "Quận Hoàn Kiếm, Hà Nội, Vietnam": {
+    "lat": 21.030873,
+    "lon": 105.854051,
+    "display_name": "Quận Hoàn Kiếm, Thành phố Hà Nội, Việt Nam",
+    "address": {
+      "historic": "Quận Hoàn Kiếm",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Cầu Long Biên, Quận Long Biên, Hà Nội, Vietnam": {
+    "lat": 21.04314,
+    "lon": 105.858175,
+    "display_name": "Cầu Long Biên, Đường Long Biên – Xuân Quan, Tổ dân phố 33, Phường Bồ Đề, Thành phố Hà Nội, 11813, Việt Nam",
+    "address": {
+      "man_made": "Cầu Long Biên",
+      "road": "Đường Long Biên – Xuân Quan",
+      "neighbourhood": "Tổ dân phố 33",
+      "suburb": "Phường Bồ Đề",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "postcode": "11813",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "120 Lê Duẩn, Quận Hoàn Kiếm, Hà Nội, Vietnam": null,
+  "58 Quốc Tử Giám, Quận Đống Đa, Hà Nội, Vietnam": null,
+  "Quận Đống Đa, Hà Nội, Vietnam": {
+    "lat": 21.01451,
+    "lon": 105.823409,
+    "display_name": "Quận Đống Đa, Thành phố Hà Nội, Việt Nam",
+    "address": {
+      "historic": "Quận Đống Đa",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Thanh Niên, Quận Tây Hồ, Hà Nội, Vietnam": null,
+  "Quận Tây Hồ, Hà Nội, Vietnam": {
+    "lat": 21.06827,
+    "lon": 105.823961,
+    "display_name": "Quận Tây Hồ, Thành phố Hà Nội, Việt Nam",
+    "address": {
+      "historic": "Quận Tây Hồ",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Đường Lâm, Thị xã Sơn Tây, Hà Nội, Vietnam": null,
+  "Thị xã Sơn Tây, Hà Nội, Vietnam": {
+    "lat": 21.141637,
+    "lon": 105.507663,
+    "display_name": "Trung tâm Bồi dưỡng Chính trị thị xã Sơn Tây, Phố Đốc Ngữ, Hậu Ninh, Phường Sơn Tây, Thành phố Hà Nội, 12721, Việt Nam",
+    "address": {
+      "amenity": "Trung tâm Bồi dưỡng Chính trị thị xã Sơn Tây",
+      "road": "Phố Đốc Ngữ",
+      "neighbourhood": "Hậu Ninh",
+      "city_district": "Phường Sơn Tây",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "postcode": "12721",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "1B Lê Phụng Hiểu, Quận Hoàn Kiếm, Hà Nội, Vietnam": null,
+  "67 Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội, Vietnam": null,
+  "102A3 Ngõ 72 Nguyễn Chí Thanh, Quận Đống Đa, Hà Nội, Vietnam": null,
+  "418 Bạch Mai, Quận Hai Bà Trưng, Hà Nội, Vietnam": null,
+  "Quận Hai Bà Trưng, Hà Nội, Vietnam": {
+    "lat": 21.005453,
+    "lon": 105.860623,
+    "display_name": "Quận Hai Bà Trưng, Phường Vĩnh Hưng, Thành phố Hà Nội, 11712, Việt Nam",
+    "address": {
+      "historic": "Quận Hai Bà Trưng",
+      "city_district": "Phường Vĩnh Hưng",
+      "city": "Thành phố Hà Nội",
+      "ISO3166-2-lvl4": "VN-HN",
+      "postcode": "11712",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Chùa Cầu, TP. Hội An, Quảng Nam, Vietnam": null,
+  "TP. Hội An, Quảng Nam, Vietnam": {
+    "lat": 15.879662,
+    "lon": 108.326534,
+    "display_name": "Toà an nhân dân thành phố Hội An, Trần Hưng Đạo, An Hội, Phố cổ Hội An, Phường Hội An, Hội An, Thành phố Đà Nẵng, 51319, Việt Nam",
+    "address": {
+      "amenity": "Toà an nhân dân thành phố Hội An",
+      "road": "Trần Hưng Đạo",
+      "neighbourhood": "An Hội",
+      "quarter": "Phố cổ Hội An",
+      "suburb": "Phường Hội An",
+      "city": "Hội An",
+      "ISO3166-2-lvl4": "VN-DN",
+      "postcode": "51319",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Hoàng Sa, Quận Sơn Trà, Đà Nẵng, Vietnam": null,
+  "Quận Sơn Trà, Đà Nẵng, Vietnam": {
+    "lat": 16.103337,
+    "lon": 108.263814,
+    "display_name": "Quận Sơn Trà, Thành phố Đà Nẵng, Việt Nam",
+    "address": {
+      "historic": "Quận Sơn Trà",
+      "city": "Thành phố Đà Nẵng",
+      "ISO3166-2-lvl4": "VN-DN",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Bạch Đằng, Quận Hải Châu, Đà Nẵng, Vietnam": null,
+  "Quận Hải Châu, Đà Nẵng, Vietnam": {
+    "lat": 16.062472,
+    "lon": 108.220441,
+    "display_name": "Quận Hải Châu, Thành phố Đà Nẵng, Việt Nam",
+    "address": {
+      "historic": "Quận Hải Châu",
+      "city": "Thành phố Đà Nẵng",
+      "ISO3166-2-lvl4": "VN-DN",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "31 Nguyễn Quang Bích, Quận Hải Châu, Đà Nẵng, Vietnam": null,
+  "Đại Nội Huế, TP. Huế, Thừa Thiên Huế, Vietnam": {
+    "lat": 16.468973,
+    "lon": 107.578127,
+    "display_name": "Hoàng Thành Huế, Road 2, Đông Ba, Tổ dân phố Thành Nội, Phường Phú Xuân, Hương Thuỷ, Thành phố Huế, 54000, Việt Nam",
+    "address": {
+      "tourism": "Hoàng Thành Huế",
+      "road": "Road 2",
+      "quarter": "Đông Ba",
+      "neighbourhood": "Tổ dân phố Thành Nội",
+      "suburb": "Phường Phú Xuân",
+      "city": "Hương Thuỷ",
+      "ISO3166-2-lvl4": "VN-26",
+      "postcode": "54000",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Huyền Trân Công Chúa, TP. Huế, Thừa Thiên Huế, Vietnam": {
+    "lat": 16.443168,
+    "lon": 107.558723,
+    "display_name": "Huyền Trân Công Chúa, Tổ dân phố 16, Phường Thủy Xuân, Hương Thuỷ, Thành phố Huế, 54000, Việt Nam",
+    "address": {
+      "road": "Huyền Trân Công Chúa",
+      "quarter": "Tổ dân phố 16",
+      "suburb": "Phường Thủy Xuân",
+      "city": "Hương Thuỷ",
+      "ISO3166-2-lvl4": "VN-26",
+      "postcode": "54000",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Số 3 Kiệt 62 Phan Chu Trinh, TP. Huế, Thừa Thiên Huế, Vietnam": {
+    "lat": 16.454748,
+    "lon": 107.582303,
+    "display_name": "Kiệt 62 Phan Chu Trinh, Tổ dân phố 20, Phường Thuận Hóa, Hương Thuỷ, Thành phố Huế, 54000, Việt Nam",
+    "address": {
+      "road": "Kiệt 62 Phan Chu Trinh",
+      "neighbourhood": "Tổ dân phố 20",
+      "suburb": "Phường Thuận Hóa",
+      "city": "Hương Thuỷ",
+      "ISO3166-2-lvl4": "VN-26",
+      "postcode": "54000",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "01 Quang Trung, TP. Đà Lạt, Lâm Đồng, Vietnam": null,
+  "TP. Đà Lạt, Lâm Đồng, Vietnam": {
+    "lat": 11.908263,
+    "lon": 108.457209,
+    "display_name": "Thành phố Đà Lạt, Phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng, Việt Nam",
+    "address": {
+      "historic": "Thành phố Đà Lạt",
+      "county": "Phường Xuân Trường - Đà Lạt",
+      "state": "Tỉnh Lâm Đồng",
+      "ISO3166-2-lvl4": "VN-35",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "15 Trần Phú, TP. Đà Lạt, Lâm Đồng, Vietnam": null,
+  "Số 2 Hà Huy Tập, TP. Đà Lạt, Lâm Đồng, Vietnam": {
+    "lat": 11.908263,
+    "lon": 108.457209,
+    "display_name": "Thành phố Đà Lạt, Phường Xuân Trường - Đà Lạt, Tỉnh Lâm Đồng, Việt Nam",
+    "address": {
+      "historic": "Thành phố Đà Lạt",
+      "county": "Phường Xuân Trường - Đà Lạt",
+      "state": "Tỉnh Lâm Đồng",
+      "ISO3166-2-lvl4": "VN-35",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Hai Bà Trưng, Quận Ninh Kiều, Cần Thơ, Vietnam": null,
+  "Quận Ninh Kiều, Cần Thơ, Vietnam": {
+    "lat": 10.032148,
+    "lon": 105.766436,
+    "display_name": "Quận Ninh Kiều, Thành phố Cần Thơ, Việt Nam",
+    "address": {
+      "historic": "Quận Ninh Kiều",
+      "city": "Thành phố Cần Thơ",
+      "ISO3166-2-lvl4": "VN-CT",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "28 Trần Hưng Đạo, Quận Hồng Bàng, Hải Phòng, Vietnam": null,
+  "Quận Hồng Bàng, Hải Phòng, Vietnam": {
+    "lat": 20.902426,
+    "lon": 106.600104,
+    "display_name": "Quận Hồng Bàng, Thành phố Hải Phòng, Việt Nam",
+    "address": {
+      "historic": "Quận Hồng Bàng",
+      "city": "Thành phố Hải Phòng",
+      "ISO3166-2-lvl4": "VN-HP",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Đường 2 Tháng 4, TP. Nha Trang, Khánh Hòa, Vietnam": {
+    "lat": 12.304932,
+    "lon": 109.186025,
+    "display_name": "Đường 2 tháng 4, Phường Bắc Nha Trang, Nha Trang, Tỉnh Khánh Hòa, Việt Nam",
+    "address": {
+      "road": "Đường 2 tháng 4",
+      "suburb": "Phường Bắc Nha Trang",
+      "city": "Nha Trang",
+      "state": "Tỉnh Khánh Hòa",
+      "ISO3166-2-lvl4": "VN-34",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Hải Đăng, TP. Vũng Tàu, Bà Rịa - Vũng Tàu, Vietnam": null,
+  "TP. Vũng Tàu, Bà Rịa - Vũng Tàu, Vietnam": {
+    "lat": 10.490851,
+    "lon": 107.184284,
+    "display_name": "Trung tâm HTV Bà Rịa - Đài Phát thanh và Truyền hình TP.HCM, 564, Đường Cách Mạng Tháng Tám, Ấp Hải Lâm, Xã Long Hải, Thành phố Hồ Chí Minh, 78117, Việt Nam",
+    "address": {
+      "amenity": "Trung tâm HTV Bà Rịa - Đài Phát thanh và Truyền hình TP.HCM",
+      "house_number": "564",
+      "road": "Đường Cách Mạng Tháng Tám",
+      "neighbourhood": "Ấp Hải Lâm",
+      "town": "Xã Long Hải",
+      "city": "Thành phố Hồ Chí Minh",
+      "ISO3166-2-lvl4": "VN-SG",
+      "postcode": "78117",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Cầu Mây, Thị xã Sa Pa, Lào Cai, Vietnam": null,
+  "Thị xã Sa Pa, Lào Cai, Vietnam": {
+    "lat": 22.315388,
+    "lon": 103.839979,
+    "display_name": "Thị xã Sa Pa, Xã Tả Van, Tỉnh Lào Cai, Việt Nam",
+    "address": {
+      "historic": "Thị xã Sa Pa",
+      "county": "Xã Tả Van",
+      "state": "Tỉnh Lào Cai",
+      "ISO3166-2-lvl4": "VN-02",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Trần Quốc Nghiễn, TP. Hạ Long, Quảng Ninh, Vietnam": {
+    "lat": 20.93851,
+    "lon": 107.11254,
+    "display_name": "Đường Trần Quốc Nghiễn, Hồng Hà, Phường Hạ Long, Thành phố Quảng Ninh, 01010, Việt Nam",
+    "address": {
+      "road": "Đường Trần Quốc Nghiễn",
+      "quarter": "Hồng Hà",
+      "suburb": "Phường Hạ Long",
+      "city": "Thành phố Quảng Ninh",
+      "ISO3166-2-lvl4": "VN-13",
+      "postcode": "01010",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Nguyễn Đình Chiểu, TP. Buôn Ma Thuột, Đắk Lắk, Vietnam": {
+    "lat": 12.691621,
+    "lon": 108.047865,
+    "display_name": "Nguyễn Đình Chiểu, Tổ dân phố 7, Phường Buôn Ma Thuột, Buôn Ma Thuột, Tỉnh Đắk Lắk, 63119, Việt Nam",
+    "address": {
+      "road": "Nguyễn Đình Chiểu",
+      "suburb": "Tổ dân phố 7",
+      "city": "Buôn Ma Thuột",
+      "state": "Tỉnh Đắk Lắk",
+      "ISO3166-2-lvl4": "VN-33",
+      "postcode": "63119",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Trần Hưng Đạo, TP. Quy Nhơn, Bình Định, Vietnam": null,
+  "TP. Quy Nhơn, Bình Định, Vietnam": {
+    "lat": 13.770105,
+    "lon": 109.23242,
+    "display_name": "Ủy Ban Nhân Dân Thành Phố Quy Nhơn, 30, Nguyễn Huệ, Tổ dân phố 6, Phường Quy Nhơn, Quy Nhơn, Tỉnh Gia Lai, 55114, Việt Nam",
+    "address": {
+      "amenity": "Ủy Ban Nhân Dân Thành Phố Quy Nhơn",
+      "house_number": "30",
+      "road": "Nguyễn Huệ",
+      "quarter": "Tổ dân phố 6",
+      "suburb": "Phường Quy Nhơn",
+      "city": "Quy Nhơn",
+      "state": "Tỉnh Gia Lai",
+      "ISO3166-2-lvl4": "VN-30",
+      "postcode": "55114",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Nguyễn Trung Trực, TP. Mỹ Tho, Tiền Giang, Vietnam": null,
+  "TP. Mỹ Tho, Tiền Giang, Vietnam": {
+    "lat": 10.358256,
+    "lon": 106.359556,
+    "display_name": "Trung tâm Thể dục Thể thao thành phố Mỹ Tho, 145, Tết Mậu Thân, Mỹ Tho, Phường Đạo Thạnh, Tỉnh Đồng Tháp, 861343, Việt Nam",
+    "address": {
+      "leisure": "Trung tâm Thể dục Thể thao thành phố Mỹ Tho",
+      "house_number": "145",
+      "road": "Tết Mậu Thân",
+      "city": "Mỹ Tho",
+      "county": "Phường Đạo Thạnh",
+      "state": "Tỉnh Đồng Tháp",
+      "ISO3166-2-lvl4": "VN-45",
+      "postcode": "861343",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  },
+  "Nguyễn Đình Chiểu, TP. Phan Thiết, Bình Thuận, Vietnam": null,
+  "TP. Phan Thiết, Bình Thuận, Vietnam": {
+    "lat": 11.034787,
+    "lon": 108.063842,
+    "display_name": "Đường cao tốc Vĩnh Hảo - Phan Thiết, Phường Bình Thuận, Xã Hàm Liêm, Tỉnh Lâm Đồng, Việt Nam",
+    "address": {
+      "road": "Đường cao tốc Vĩnh Hảo - Phan Thiết",
+      "suburb": "Phường Bình Thuận",
+      "county": "Xã Hàm Liêm",
+      "state": "Tỉnh Lâm Đồng",
+      "ISO3166-2-lvl4": "VN-35",
+      "country": "Việt Nam",
+      "country_code": "vn"
+    }
+  }
+}

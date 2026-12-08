@@ -409,11 +409,15 @@ class ProfileScreen extends ConsumerWidget {
                   value: formatVnd(stats.walletBalanceVnd),
                   label: 'Ví',
                   accent: true,
+                  onTap: () =>
+                      context.push(AppRoutes.ordersWalletTabPath('wallet')),
                 ),
                 _VerticalStatDivider(),
                 _QuickStatItem(
                   value: '${stats.orderCount}',
                   label: 'Đơn hàng',
+                  onTap: () =>
+                      context.push(AppRoutes.ordersWalletTabPath('lab')),
                 ),
               ],
             ),
@@ -451,6 +455,14 @@ class ProfileScreen extends ConsumerWidget {
             clipBehavior: Clip.antiAlias,
             child: Column(
               children: [
+                _ProfileMenuItem(
+                  key: const Key('profile_orders_wallet_item'),
+                  icon: Icons.receipt_long_outlined,
+                  title: 'Đơn hàng & Ví AnalogHub',
+                  subtitle: 'Theo dõi tráng phim 6 bước, đơn Chợ 72h & ví',
+                  onTap: () => context.push(AppRoutes.ordersWallet),
+                ),
+                const Divider(height: 1),
                 _ProfileMenuItem(
                   icon: Icons.location_on_outlined,
                   title: 'Sổ địa chỉ nhận & trả phim',
@@ -621,30 +633,43 @@ class _QuickStatItem extends StatelessWidget {
     required this.value,
     required this.label,
     this.accent = false,
+    this.onTap,
   });
 
   final String value;
   final String label;
   final bool accent;
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
-    return Expanded(
-      child: Column(
-        children: [
-          Text(
-            value,
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
-            style: Theme.of(context).textTheme.titleMedium?.copyWith(
-              color: accent ? AnalogColors.terracottaCta : AnalogColors.ink,
-              fontWeight: FontWeight.w600,
-            ),
+    final content = Column(
+      children: [
+        Text(
+          value,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: Theme.of(context).textTheme.titleMedium?.copyWith(
+            color: accent ? AnalogColors.terracottaCta : AnalogColors.ink,
+            fontWeight: FontWeight.w600,
           ),
-          const SizedBox(height: 2),
-          Text(label, style: Theme.of(context).textTheme.bodySmall),
-        ],
-      ),
+        ),
+        const SizedBox(height: 2),
+        Text(label, style: Theme.of(context).textTheme.bodySmall),
+      ],
+    );
+
+    return Expanded(
+      child: onTap == null
+          ? content
+          : InkWell(
+              onTap: onTap,
+              borderRadius: BorderRadius.circular(AnalogRadii.control),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 4),
+                child: content,
+              ),
+            ),
     );
   }
 }
@@ -745,6 +770,7 @@ class _ShipperModeCard extends StatelessWidget {
 
 class _ProfileMenuItem extends StatelessWidget {
   const _ProfileMenuItem({
+    super.key,
     required this.icon,
     required this.title,
     this.subtitle,
