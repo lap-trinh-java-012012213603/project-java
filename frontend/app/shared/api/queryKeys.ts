@@ -95,4 +95,63 @@ export const queryKeys = {
     list: (params?: Record<string, unknown>) =>
       [...queryKeys.notifications.all, "list", params] as const,
   },
+
+  // 8. Cổng vận hành Film Lab Owner
+  labPortal: {
+    all: ["lab-portal"] as const,
+    kpis: (labId?: string) => [...queryKeys.labPortal.all, "kpis", labId] as const,
+    kanban: (labId?: string) => [...queryKeys.labPortal.all, "kanban", labId] as const,
+    orders: (labId?: string, params?: Record<string, unknown>) =>
+      [...queryKeys.labPortal.all, "orders", labId, params] as const,
+    packages: (labId?: string) => [...queryKeys.labPortal.all, "packages", labId] as const,
+    analytics: (labId?: string, range?: string) =>
+      [...queryKeys.labPortal.all, "analytics", labId, range] as const,
+    scanQc: (rollId: string) => [...queryKeys.labPortal.all, "scan-qc", rollId] as const,
+  },
+
+  // 9. Cổng Chuyên gia (Expert Studio)
+  expert: {
+    all: ["expert"] as const,
+    myArticles: (params?: Record<string, unknown>) =>
+      [...queryKeys.expert.all, "my-articles", params] as const,
+    myWorkshops: (params?: Record<string, unknown>) =>
+      [...queryKeys.expert.all, "my-workshops", params] as const,
+  },
+
+  // 10. Cổng Đối tác Giao nhận (Delivery Partner PWA)
+  delivery: {
+    all: ["delivery"] as const,
+    available: (params?: Record<string, unknown>) =>
+      [...queryKeys.delivery.all, "available", params] as const,
+    task: (taskId: string) => [...queryKeys.delivery.all, "task", taskId] as const,
+    activeTasks: () => [...queryKeys.delivery.all, "active"] as const,
+    earnings: () => [...queryKeys.delivery.all, "earnings"] as const,
+  },
+
+  // 11. Cổng Quản trị Hệ sinh thái (Admin Backoffice)
+  admin: {
+    all: ["admin"] as const,
+    summary: () => [...queryKeys.admin.all, "summary"] as const,
+    roleApplications: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "role-applications", params] as const,
+    pendingLabs: (status?: string) => [...queryKeys.admin.all, "labs", status] as const,
+    disputes: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "disputes", params] as const,
+    dispute: (id: string) => [...queryKeys.admin.all, "dispute", id] as const,
+    moderationTickets: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "moderation-tickets", params] as const,
+    reconcile: () => [...queryKeys.admin.all, "ledger-reconcile"] as const,
+    ledger: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "ledger", params] as const,
+    payouts: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "payouts", params] as const,
+    users: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "users", params] as const,
+    serviceCategories: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "service-categories", params] as const,
+    feeRules: (scope?: string) => [...queryKeys.admin.all, "fee-rules", scope] as const,
+    publicSettings: () => [...queryKeys.admin.all, "public-settings"] as const,
+    auditLogs: (params?: Record<string, unknown>) =>
+      [...queryKeys.admin.all, "audit-logs", params] as const,
+  },
 };
