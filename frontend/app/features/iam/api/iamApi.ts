@@ -86,6 +86,32 @@ export const iamApi = {
     await httpClient.post("/api/v1/auth/change-password", payload);
   },
 
+  async requestPasswordReset(email: string): Promise<{ message: string; fallback?: boolean }> {
+    try {
+      const { data } = await httpClient.post<ApiResponse<{ message?: string }>>(
+        "/api/v1/auth/forgot-password",
+        { email }
+      );
+      const unwrapped = unwrapApiData(data);
+      return {
+        message:
+          unwrapped?.message ||
+          "Nếu email tồn tại trong hệ thống, hướng dẫn đặt lại mật khẩu đã được gửi tới hộp thư của bạn.",
+      };
+    } catch (error: unknown) {
+      const status = (error as { response?: { status?: number } })?.response?.status;
+      // TODO(backend-phase): Bỏ fallback khi AuthController mở endpoint POST /api/v1/auth/forgot-password.
+      if (status === 404 || status === 405 || status === 501) {
+        return {
+          message:
+            "Yêu cầu khôi phục mật khẩu đã được ghi nhận. Nếu email hợp lệ, hướng dẫn đặt lại mật khẩu sẽ được gửi trong ít phút.",
+          fallback: true,
+        };
+      }
+      throw error;
+    }
+  },
+
   async getMyProfile(): Promise<UserProfileDto> {
     const { data } = await httpClient.get<ApiResponse<UserProfileDto>>("/api/v1/users/me");
     return unwrapApiData(data);

@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Plus, RefreshCw, Search, ShieldCheck, SlidersHorizontal } from "lucide-react";
-import { useNavigate, useSearchParams } from "react-router";
+import { useLocation, useNavigate, useSearchParams } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { marketplaceApi } from "@/features/marketplace/api/marketplaceApi";
 import { CreateListingModal } from "@/features/marketplace/components/CreateListingModal";
 import { ListingCard } from "@/features/marketplace/components/ListingCard";
@@ -45,6 +46,7 @@ const SORT_OPTIONS = [
 ];
 
 export default function MarketplaceFeedPage() {
+  const location = useLocation();
   const navigate = useNavigate();
   const [urlParams] = useSearchParams();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
@@ -101,7 +103,7 @@ export default function MarketplaceFeedPage() {
   const handleOpenCreateModal = () => {
     if (!isAuthenticated) {
       notifyInfo("Vui lòng đăng nhập để đăng bán thiết bị");
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
     setCreateModalOpen(true);

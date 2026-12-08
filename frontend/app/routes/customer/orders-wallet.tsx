@@ -14,7 +14,7 @@ import {
   Star,
   Wallet,
 } from "lucide-react";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { bookingApi } from "@/features/booking/api/bookingApi";
 import { filmlabApi } from "@/features/filmlab/api/filmlabApi";
 import {
@@ -31,6 +31,7 @@ import type {
 } from "@/features/payment/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
@@ -114,6 +115,7 @@ const MARKET_DISPUTE_REASONS: DisputeReasonCode[] = [
 ];
 
 export default function OrdersAndWalletPage() {
+  const location = useLocation();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
@@ -449,7 +451,7 @@ export default function OrdersAndWalletPage() {
         </div>
 
         {!isAuthenticated && (
-          <Link to="/auth/login">
+          <Link to={buildLoginRedirectUrl(location.pathname, location.search)}>
             <Button variant="primary" size="sm">
               Đăng nhập để xem đơn thật
             </Button>
@@ -815,7 +817,7 @@ export default function OrdersAndWalletPage() {
                 onClick={() => {
                   if (!isAuthenticated) {
                     notifyInfo("Vui lòng đăng nhập để rút tiền về ngân hàng");
-                    navigate("/auth/login");
+                    navigate(buildLoginRedirectUrl(location.pathname, location.search));
                     return;
                   }
                   setPayoutOpen(true);

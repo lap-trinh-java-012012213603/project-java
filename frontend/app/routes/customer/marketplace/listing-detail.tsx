@@ -15,7 +15,8 @@ import {
   Trash2,
   X,
 } from "lucide-react";
-import { Link, useNavigate, useParams } from "react-router";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 import { marketplaceApi } from "@/features/marketplace/api/marketplaceApi";
@@ -49,6 +50,7 @@ import { formatLocationArea } from "@/shared/utils/vnLocations";
 
 export default function ListingDetailPage() {
   const { slugOrId = "" } = useParams();
+  const location = useLocation();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const { user, isAuthenticated } = useAuthStore();
@@ -152,7 +154,7 @@ export default function ListingDetailPage() {
   const handleRequireAuthAction = (callback: () => void) => {
     if (!isAuthenticated && !listing?.isDemo) {
       notifyInfo("Vui lòng đăng nhập để thực hiện giao dịch an toàn");
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
     callback();

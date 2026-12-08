@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, CheckCircle2, MessageSquare, Send, ThumbsUp } from "lucide-react";
-import { Link, useNavigate, useParams } from "react-router";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { communityApi } from "@/features/community/api/communityApi";
 import {
   CURATED_COMMENTS_BY_TARGET,
@@ -21,6 +22,7 @@ import { formatDateVi } from "@/shared/utils/formatters";
 
 export default function CommunityDiscussionDetailPage() {
   const { id = "" } = useParams();
+  const location = useLocation();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const { user, isAuthenticated } = useAuthStore();
@@ -226,7 +228,7 @@ export default function CommunityDiscussionDetailPage() {
             if (!replyText.trim()) return;
             if (!isAuthenticated && !post.isDemo) {
               notifyInfo("Vui lòng đăng nhập để tham gia thảo luận");
-              navigate("/auth/login");
+              navigate(buildLoginRedirectUrl(location.pathname, location.search));
               return;
             }
             createCommentMutation.mutate();
