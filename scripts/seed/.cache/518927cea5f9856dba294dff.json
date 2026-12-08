@@ -1,0 +1,459 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "68324731": {
+        "pageid": 68324731,
+        "ns": 6,
+        "title": "File:Agfaphoto APX 400 (new emulsion) 135 film box.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3117817,
+            "width": 3503,
+            "height": 2336,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_box.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324731",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:52:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfaphoto APX 400 (new emulsion) 135 film box",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|AgfaPhoto APX 400 (new emulsion)|Photos by User:El Grafo (studio)|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Backside of a box of Agfaphoto APX 400 Black and White film. This is fresh stock of the \"new\" emulsion, expiring in November 2021, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017712. It is made in the EU, probably by <i>Harman technology Ltd.</i> (Ilford) in the UK. The Agfaphoto brand is owned by <i>Agfa-Gevaert GmbH</i>, licensed to <i>AgfaPhoto Holding GmbH</i> and then sub-licensed to <i>Lupus Imaging &amp; Media GmbH</i>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68324653": {
+        "pageid": 68324653,
+        "ns": 6,
+        "title": "File:Agfaphoto APX 400 (new emulsion) 135 film cartridge 01.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3641901,
+            "width": 2581,
+            "height": 3871,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1200,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1200,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_cartridge_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324653",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:49:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfaphoto APX 400 (new emulsion) 135 film cartridge 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|AgfaPhoto APX 400 (new emulsion)|135 film cartridges|Photos by User:El Grafo (studio)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A roll of Agfaphoto APX 400 Black and White film. This is fresh stock of the \"new\" emulsion, expiring in November 2021, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017712. It is made in the EU, probably by <i>Harman technology Ltd.</i> (Ilford) in the UK. The Agfaphoto brand is owned by <i>Agfa-Gevaert GmbH</i>, licensed to <i>AgfaPhoto Holding GmbH</i> and then sub-licensed to <i>Lupus Imaging &amp; Media GmbH</i>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68324658": {
+        "pageid": 68324658,
+        "ns": 6,
+        "title": "File:Agfaphoto APX 400 (new emulsion) 135 film cartridge 02.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3431000,
+            "width": 2979,
+            "height": 4468,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1200,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1200,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_cartridge_02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324658",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:50:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfaphoto APX 400 (new emulsion) 135 film cartridge 02",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|AgfaPhoto APX 400 (new emulsion)|135 film cartridges|Photos by User:El Grafo (studio)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A roll of Agfaphoto APX 400 Black and White film. This is fresh stock of the \"new\" emulsion, expiring in November 2021, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017712. It is made in the EU, probably by <i>Harman technology Ltd.</i> (Ilford) in the UK. The Agfaphoto brand is owned by <i>Agfa-Gevaert GmbH</i>, licensed to <i>AgfaPhoto Holding GmbH</i> and then sub-licensed to <i>Lupus Imaging &amp; Media GmbH</i>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68324720": {
+        "pageid": 68324720,
+        "ns": 6,
+        "title": "File:Agfaphoto APX 400 (new emulsion) 135 film cartridge 05.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3799722,
+            "width": 2759,
+            "height": 4138,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1200,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1200,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Agfaphoto_APX_400_%28new_emulsion%29_135_film_cartridge_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_cartridge_05.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324720",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:52:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfaphoto APX 400 (new emulsion) 135 film cartridge 05",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|AgfaPhoto APX 400 (new emulsion)|135 film cartridges|Photos by User:El Grafo (studio)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A roll of Agfaphoto APX 400 Black and White film. This is fresh stock of the \"new\" emulsion, expiring in November 2021, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017712. It is made in the EU, probably by <i>Harman technology Ltd.</i> (Ilford) in the UK. The Agfaphoto brand is owned by <i>Agfa-Gevaert GmbH</i>, licensed to <i>AgfaPhoto Holding GmbH</i> and then sub-licensed to <i>Lupus Imaging &amp; Media GmbH</i>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

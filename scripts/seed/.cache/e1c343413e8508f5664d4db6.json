@@ -1,0 +1,802 @@
+{
+  "result_count": 73,
+  "page_count": 15,
+  "page_size": 5,
+  "page": 1,
+  "results": [
+    {
+      "id": "4a494f09-529a-4de2-a3bb-4e24f67950ef",
+      "title": "1958 Sears: Pacemaker 4x5 Speed Graphic, Crown Graphic, Strobimite",
+      "indexed_on": "2020-04-16T20:42:25.315721Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/5880096253",
+      "url": "https://live.staticflickr.com/5031/5880096253_1573ea843b_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1958",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "4x5",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "catalog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "crowngraphic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "electronic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "flash",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "graflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "list",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mail",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "order",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "pacemaker",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "price",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "prices",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sears",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "speedgraphic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "strobimite",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "business",
+          "accuracy": 0.92758,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "newspaper",
+          "accuracy": 0.91101,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.96936,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "print",
+          "accuracy": 0.94434,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "text",
+          "accuracy": 0.91148,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"1958 Sears: Pacemaker 4x5 Speed Graphic, Crown Graphic, Strobimite\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 738,
+      "thumbnail": "https://api.openverse.org/v1/images/4a494f09-529a-4de2-a3bb-4e24f67950ef/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/4a494f09-529a-4de2-a3bb-4e24f67950ef/",
+      "related_url": "https://api.openverse.org/v1/images/4a494f09-529a-4de2-a3bb-4e24f67950ef/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "cc9bdaea-9990-4c8f-a4f9-ada95754dd83",
+      "title": "1958 Sears: Tower Press Camera Outfit, Gralflex Accessories, Polaroid Backs",
+      "indexed_on": "2020-04-16T20:30:22.417187Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/5876184089",
+      "url": "https://live.staticflickr.com/5275/5876184089_860b3b176f_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1958",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "adaptaroll",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "back",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "catalog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "graflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "grafmatic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "holder",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "list",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mail",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "order",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "outfilt",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "pack",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "polaroid",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "press",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "price",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "prices",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sears",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tower",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "antique",
+          "accuracy": 0.93373,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "classic",
+          "accuracy": 0.91198,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "lens",
+          "accuracy": 0.98029,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "old",
+          "accuracy": 0.93755,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.97031,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "print",
+          "accuracy": 0.97299,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "retro",
+          "accuracy": 0.97778,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "technology",
+          "accuracy": 0.95092,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "vintage",
+          "accuracy": 0.94725,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"1958 Sears: Tower Press Camera Outfit, Gralflex Accessories, Polaroid Backs\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 738,
+      "thumbnail": "https://api.openverse.org/v1/images/cc9bdaea-9990-4c8f-a4f9-ada95754dd83/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/cc9bdaea-9990-4c8f-a4f9-ada95754dd83/",
+      "related_url": "https://api.openverse.org/v1/images/cc9bdaea-9990-4c8f-a4f9-ada95754dd83/related/",
+      "unstable__sensitivity": [
+        "sensitive_text"
+      ]
+    },
+    {
+      "id": "88897060-d48b-4bac-a775-cd8d72f9eeaf",
+      "title": "Speed Graphic/G12",
+      "indexed_on": "2016-11-17T20:37:07.977789Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/26745132@N00/8546163188",
+      "url": "https://live.staticflickr.com/8365/8546163188_6962a93d15_b.jpg",
+      "creator": "xddorox",
+      "creator_url": "https://www.flickr.com/photos/26745132@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "120",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "4x5",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "canon",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "diy",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "g12",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "graflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "montreal",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analog",
+          "accuracy": 0.99446,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "analogue",
+          "accuracy": 0.99897,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "aperture",
+          "accuracy": 0.99967,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "iso",
+          "accuracy": 0.99037,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "lens",
+          "accuracy": 0.99999,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "monochrome",
+          "accuracy": 0.9882,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "movie",
+          "accuracy": 0.99523,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "nonprofessional",
+          "accuracy": 0.98281,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "nostalgia",
+          "accuracy": 0.98892,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "optics",
+          "accuracy": 0.98368,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paparazzi",
+          "accuracy": 0.98594,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "photograph",
+          "accuracy": 0.99467,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "rangefinder",
+          "accuracy": 0.99962,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "retro",
+          "accuracy": 0.99442,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "shutter",
+          "accuracy": 0.99954,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "sparkle",
+          "accuracy": 0.98952,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "telephoto",
+          "accuracy": 0.99239,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "tripod",
+          "accuracy": 0.98802,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "viewfinder",
+          "accuracy": 0.99841,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "zoom",
+          "accuracy": 0.99932,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Speed Graphic/G12\" by xddorox is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 758,
+      "thumbnail": "https://api.openverse.org/v1/images/88897060-d48b-4bac-a775-cd8d72f9eeaf/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/88897060-d48b-4bac-a775-cd8d72f9eeaf/",
+      "related_url": "https://api.openverse.org/v1/images/88897060-d48b-4bac-a775-cd8d72f9eeaf/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "785de53f-179a-4d00-899f-e464bd761579",
+      "title": "The New Super Speed Graphic 1960",
+      "indexed_on": "2016-11-16T23:18:10.478885Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/5366327897",
+      "url": "https://live.staticflickr.com/5204/5366327897_1b681c5aa2_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1960",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "gfaflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photo",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sixties",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "superspeedgraphic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "business",
+          "accuracy": 0.92576,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "coverage",
+          "accuracy": 0.90661,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "journalism",
+          "accuracy": 0.94861,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "journalist",
+          "accuracy": 0.92942,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "newspaper",
+          "accuracy": 0.95163,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.9608,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "print",
+          "accuracy": 0.95917,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "retro",
+          "accuracy": 0.94406,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "technology",
+          "accuracy": 0.90524,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "text",
+          "accuracy": 0.92262,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"The New Super Speed Graphic 1960\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "description"
+      ],
+      "mature": false,
+      "height": 745,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/785de53f-179a-4d00-899f-e464bd761579/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/785de53f-179a-4d00-899f-e464bd761579/",
+      "related_url": "https://api.openverse.org/v1/images/785de53f-179a-4d00-899f-e464bd761579/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "5fb46fe8-f552-4c14-b0a8-2887d06631ad",
+      "title": "Pre Anniversary Graflex Speed Graphic",
+      "indexed_on": "2020-03-30T07:07:20.716278Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/44435370@N05/21076625132",
+      "url": "https://live.staticflickr.com/587/21076625132_ef59d016ce_b.jpg",
+      "creator": "nikleitz2009",
+      "creator_url": "https://www.flickr.com/photos/44435370@N05",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "165cm",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "4x5",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "doublex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ektachrome",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "flashbulb",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "graflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "graphic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "icashutter",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "largeformat",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "oldfilm",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "preanniversary",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "speed",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "speedgraphic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "zeissjena",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "zeissjena165cm",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Pre Anniversary Graflex Speed Graphic\" by nikleitz2009 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 966,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/5fb46fe8-f552-4c14-b0a8-2887d06631ad/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/5fb46fe8-f552-4c14-b0a8-2887d06631ad/",
+      "related_url": "https://api.openverse.org/v1/images/5fb46fe8-f552-4c14-b0a8-2887d06631ad/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}

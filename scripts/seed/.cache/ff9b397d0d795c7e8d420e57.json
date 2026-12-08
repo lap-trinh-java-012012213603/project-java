@@ -1,0 +1,3234 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 30,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "64482565": {
+        "pageid": 64482565,
+        "ns": 6,
+        "title": "File:+Фото збільшувачі.jpg",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14238238,
+            "width": 3680,
+            "height": 5520,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg/1280px-%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/a/af/%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg/1280px-%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/a/af/%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%2B%D0%A4%D0%BE%D1%82%D0%BE_%D0%B7%D0%B1%D1%96%D0%BB%D1%8C%D1%88%D1%83%D0%B2%D0%B0%D1%87%D1%96.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64482565",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-30 21:21:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "+Фото збільшувачі",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Laboratories|Enlargers|Self-published work|General category images from Wiki Science Competition 2017|Images from Wiki Science Competition 2017 in Ukraine|Uploaded via Campaign:espc-ua",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Photographs in the laboratory",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-11-23 15:28:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Aniskov\" title=\"User:Aniskov\">Aniskov</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "99438740": {
+        "pageid": 99438740,
+        "ns": 6,
+        "title": "File:-84wiki.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7090184,
+            "width": 6551,
+            "height": 8188,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/-84wiki.jpg/1280px--84wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1600,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/-84wiki.jpg/3840px--84wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/-84wiki.jpg/1280px--84wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1600,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/-84wiki.jpg/3840px--84wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/-84wiki.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:-84wiki.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/99438740",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-31 08:42:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "-84wiki",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Film equipment|Enlargers|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "필름 확대기",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-01-16 10:34:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Park_taeho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Park taeho (page does not exist)\">Park taeho</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "134658198": {
+        "pageid": 134658198,
+        "ns": 6,
+        "title": "File:A. V. Shirk in his darkroom - DPLA - 41c9197b5ae0f8e296954580f0f4fd5a.jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 322000,
+            "width": 1656,
+            "height": 1048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg/1280px-A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 810,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/b7/A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg/1280px-A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 810,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/b7/A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A._V._Shirk_in_his_darkroom_-_DPLA_-_41c9197b5ae0f8e296954580f0f4fd5a.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/134658198",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-20 01:22:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nA. V. Shirk in his darkroom</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US|Files with no machine-readable author|Media contributed by the Ohio Digital Network|Media contributed by the Digital Public Library of America|Enlargers|Developing tank|Artworks without Wikidata item|Media contributed by Columbus Metropolitan Library|Institution templates with redirected Wikidata link|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nSelf portrait of A. V. Shirk in his darkroom with his enlarger and other photographic equipment. Albin Vineyard Shirk, commonly known as “A.V.” was born on April 8, 1938. He grew up in Ohio and graduated from Worthington High School, later attending The Ohio State University in the late 1950s. AV worked at the Columbus Dispatch in the Classified Advertising Department, but in 1960 he got a job with WOSU and did music programming and also started producing his own radio shows until 1964. He recorded many of the folk music and protest music concerts performed in the University area. Most of these were held at the Sacred Mushroom coffee house, owned by Miles and Joan Gibbons or at Larry's bar. Both venues were located on North High Street across from the OSU campus. He then went into commercial photography, and worked at a variety of jobs, eventually relocating to Tucson, Arizona in 1976. He returned to Columbus in 1996.</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1974<div style=\"display: none;\">date QS:P571,+1974-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was contributed to Wikimedia Commons by <a href=\"https://en.wikipedia.org/wiki/en:Columbus_Metropolitan_Library\" class=\"extiw\" title=\"w:en:Columbus Metropolitan Library\"><span title=\"library system in Ohio, US\">Columbus Metropolitan Library</span></a> as part of a cooperation project. The donation was facilitated by the <a href=\"https://en.wikipedia.org/wiki/Digital_Public_Library_of_America\" class=\"extiw\" title=\"w:Digital Public Library of America\">Digital Public Library of America</a>, via its partner <a href=\"https://www.wikidata.org/wiki/Q83878495\" class=\"extiw\" title=\"d:Q83878495\"><span title=\"regional digital library in the United States, and service hub for DPLA\">Ohio Digital Network</span></a>.<span style=\"text-align:left\">\n<ul><li><a rel=\"nofollow\" class=\"external text\" href=\"http://digital-collections.columbuslibrary.org/cdm/ref/collection/memory/id/75812\">Record in source catalog</a></li>\n<li>DPLA identifier: <a rel=\"nofollow\" class=\"external text\" href=\"https://dp.la/item/41c9197b5ae0f8e296954580f0f4fd5a\">41c9197b5ae0f8e296954580f0f4fd5a</a></li></ul>\n</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image might not be in the public domain outside of the United States; this especially applies in the countries and areas that do not apply the <a href=\"https://en.wikipedia.org/wiki/rule_of_the_shorter_term\" class=\"extiw\" title=\"w:rule of the shorter term\">rule of the shorter term</a> for US works, such as Canada, Mainland China (not Hong Kong or Macao), Germany, Mexico, and Switzerland. The creator and year of publication are essential information and must be provided. See <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Public_domain\" class=\"extiw\" title=\"w:Wikipedia:Public domain\">Wikipedia:Public domain</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Copyrights\" class=\"extiw\" title=\"w:Wikipedia:Copyrights\">Wikipedia:Copyrights</a> for more details.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "134658201": {
+        "pageid": 134658201,
+        "ns": 6,
+        "title": "File:A. V. Shirk in his darkroom - DPLA - 50f2f2f48e643cb2c99d9bd64fce8ca3.jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 322808,
+            "width": 1664,
+            "height": 1048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg/1280px-A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 806,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bb/A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg/1280px-A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 806,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bb/A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A._V._Shirk_in_his_darkroom_-_DPLA_-_50f2f2f48e643cb2c99d9bd64fce8ca3.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/134658201",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-07-20 01:22:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nA. V. Shirk in his darkroom</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US|Files with no machine-readable author|Media contributed by the Ohio Digital Network|Media contributed by the Digital Public Library of America|Enlargers|Developing tank|Artworks without Wikidata item|Media contributed by Columbus Metropolitan Library|Institution templates with redirected Wikidata link|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nSelf portrait of A. V. Shirk in his darkroom with his enlarger and other photographic equipment. Albin Vineyard Shirk, commonly known as “A.V.” was born on April 8, 1938. He grew up in Ohio and graduated from Worthington High School, later attending The Ohio State University in the late 1950s. AV worked at the Columbus Dispatch in the Classified Advertising Department, but in 1960 he got a job with WOSU and did music programming and also started producing his own radio shows until 1964. He recorded many of the folk music and protest music concerts performed in the University area. Most of these were held at the Sacred Mushroom coffee house, owned by Miles and Joan Gibbons or at Larry's bar. Both venues were located on North High Street across from the OSU campus. He then went into commercial photography, and worked at a variety of jobs, eventually relocating to Tucson, Arizona in 1976. He returned to Columbus in 1996.</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1974<div style=\"display: none;\">date QS:P571,+1974-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was contributed to Wikimedia Commons by <a href=\"https://en.wikipedia.org/wiki/en:Columbus_Metropolitan_Library\" class=\"extiw\" title=\"w:en:Columbus Metropolitan Library\"><span title=\"library system in Ohio, US\">Columbus Metropolitan Library</span></a> as part of a cooperation project. The donation was facilitated by the <a href=\"https://en.wikipedia.org/wiki/Digital_Public_Library_of_America\" class=\"extiw\" title=\"w:Digital Public Library of America\">Digital Public Library of America</a>, via its partner <a href=\"https://www.wikidata.org/wiki/Q83878495\" class=\"extiw\" title=\"d:Q83878495\"><span title=\"regional digital library in the United States, and service hub for DPLA\">Ohio Digital Network</span></a>.<span style=\"text-align:left\">\n<ul><li><a rel=\"nofollow\" class=\"external text\" href=\"http://digital-collections.columbuslibrary.org/cdm/ref/collection/memory/id/75811\">Record in source catalog</a></li>\n<li>DPLA identifier: <a rel=\"nofollow\" class=\"external text\" href=\"https://dp.la/item/50f2f2f48e643cb2c99d9bd64fce8ca3\">50f2f2f48e643cb2c99d9bd64fce8ca3</a></li></ul>\n</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image might not be in the public domain outside of the United States; this especially applies in the countries and areas that do not apply the <a href=\"https://en.wikipedia.org/wiki/rule_of_the_shorter_term\" class=\"extiw\" title=\"w:rule of the shorter term\">rule of the shorter term</a> for US works, such as Canada, Mainland China (not Hong Kong or Macao), Germany, Mexico, and Switzerland. The creator and year of publication are essential information and must be provided. See <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Public_domain\" class=\"extiw\" title=\"w:Wikipedia:Public domain\">Wikipedia:Public domain</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Copyrights\" class=\"extiw\" title=\"w:Wikipedia:Copyrights\">Wikipedia:Copyrights</a> for more details.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "121259259": {
+        "pageid": 121259259,
+        "ns": 6,
+        "title": "File:Aparatos fotográficos expuestos en el \"Centro Português de Fotografia\". Oporto, Portugal.jpg",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7458595,
+            "width": 8000,
+            "height": 6000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg/1280px-Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg/3840px-Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg/1280px-Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg/3840px-Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto%2C_Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Aparatos_fotogr%C3%A1ficos_expuestos_en_el_%22Centro_Portugu%C3%AAs_de_Fotografia%22._Oporto,_Portugal.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/121259259",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-07-30 11:57:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Aparatos fotográficos expuestos en el \"Centro Português de Fotografia\". Oporto, Portugal",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Large format cameras|Centro Português de Fotografia|Enlargers|Self-published work|July 2022 in Porto",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Dos cámaras fotográficas de madera (a la izquierda y derecha); dos ampliadoras de madera; y otros aparatos fotográficos expuestos en el Centro Portugués de Fotografía.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-07-19 14:22:33",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:CARLOS_TEIXIDOR_CADENAS\" title=\"User:CARLOS TEIXIDOR CADENAS\">CARLOS TEIXIDOR CADENAS</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "187262368": {
+        "pageid": 187262368,
+        "ns": 6,
+        "title": "File:Ca 1970 Italian Durst M600 photographic enlarger for printing from film negatives.jpg",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2092530,
+            "width": 2856,
+            "height": 3684,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg/1280px-Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1651,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg/1280px-Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1651,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ca_1970_Italian_Durst_M600_photographic_enlarger_for_printing_from_film_negatives.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/187262368",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-28 07:03:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ca 1970 Italian Durst M600 photographic enlarger for printing from film negatives",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Products of Italy|Self-published work|Photographs by R. Henrik Nilsson|Durst M600",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Durst M600 photographic enlarger for printing from film negatives, Italy, produced at some point between 1966 and 1972. Serial number 15472395. Ca 63*50*40 cm, 10 kg.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-03-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:R._Henrik_Nilsson\" title=\"User:R. Henrik Nilsson\">R. Henrik Nilsson</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "187229636": {
+        "pageid": 187229636,
+        "ns": 6,
+        "title": "File:Ca 1980 Monami darkroom enlarging easel.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1257136,
+            "width": 3196,
+            "height": 2860,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg/1280px-Ca_1980_Monami_darkroom_enlarging_easel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1145,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg/1280px-Ca_1980_Monami_darkroom_enlarging_easel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1145,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ca_1980_Monami_darkroom_enlarging_easel.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/187229636",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-27 18:30:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ca 1980 Monami darkroom enlarging easel",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Photographs by R. Henrik Nilsson|Easel masks",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Monami photographic enlarging easel, c. 1980, used for masking photographic paper during darkroom printing. Approx. 38*33*3 cm, approx. 2 kg.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-03-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:R._Henrik_Nilsson\" title=\"User:R. Henrik Nilsson\">R. Henrik Nilsson</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "77691931": {
+        "pageid": 77691931,
+        "ns": 6,
+        "title": "File:Darkroom enlarger-ml.svg",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 41172,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Darkroom_enlarger-ml.svg/1280px-Darkroom_enlarger-ml.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Darkroom_enlarger-ml.svg/3840px-Darkroom_enlarger-ml.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Darkroom_enlarger-ml.svg/1280px-Darkroom_enlarger-ml.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Darkroom_enlarger-ml.svg/3840px-Darkroom_enlarger-ml.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Darkroom_enlarger-ml.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger-ml.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77691931",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-31 15:16:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger-ml",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Enlargers|Malayalam-language SVG diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Darkroom enlarger",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-03-31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"mw-default-size\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Darkroom_enlarger.svg/960px-Darkroom_enlarger.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"703\" height=\"544\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Darkroom_enlarger.svg/1920px-Darkroom_enlarger.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"703\" data-file-height=\"544\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "translated into malayalam by <a href=\"//commons.wikimedia.org/wiki/User:Sai_K_shanmugam\" title=\"User:Sai K shanmugam\">user:Sai_K_shanmugam</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "76995319": {
+        "pageid": 76995319,
+        "ns": 6,
+        "title": "File:Darkroom enlarger as.svg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 40858,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Darkroom_enlarger_as.svg/1280px-Darkroom_enlarger_as.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Darkroom_enlarger_as.svg/3840px-Darkroom_enlarger_as.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Darkroom_enlarger_as.svg/1280px-Darkroom_enlarger_as.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Darkroom_enlarger_as.svg/3840px-Darkroom_enlarger_as.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Darkroom_enlarger_as.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_as.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/76995319",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-01 15:15:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger as",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Creations from STC19 in as|Assamese-language SVG diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Enlarger: darkroom equipment to print photographs labelled in Assamese",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "২০১৯-০৩-০১",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Derivative from <a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger_en.svg\" title=\"File:Darkroom enlarger en.svg\">Darkroom enlarger en.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a> and <a href=\"//commons.wikimedia.org/wiki/User:Ggia\" title=\"User:Ggia\">Ggia</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Translated in Assamese by <a href=\"//commons.wikimedia.org/wiki/User:%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A7%8D%E0%A6%AF_%E0%A6%A6%E0%A6%A4%E0%A7%8D%E0%A6%A4\" title=\"User:দিব্য দত্ত\">দিব্য দত্ত</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "76822018": {
+        "pageid": 76822018,
+        "ns": 6,
+        "title": "File:Darkroom enlarger bn.svg",
+        "index": 21,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 40873,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darkroom_enlarger_bn.svg/1280px-Darkroom_enlarger_bn.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darkroom_enlarger_bn.svg/3840px-Darkroom_enlarger_bn.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darkroom_enlarger_bn.svg/1280px-Darkroom_enlarger_bn.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Darkroom_enlarger_bn.svg/3840px-Darkroom_enlarger_bn.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Darkroom_enlarger_bn.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_bn.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/76822018",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-02-24 18:03:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger bn",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Creations from STC19 in bn|Bengali-language SVG diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Enlarger: darkroom equipment to print photographs <i>(labelled in Bengali)</i>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-02-24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Derivative from <a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a> by <a href=\"//commons.wikimedia.org/wiki/User:Ggia\" title=\"User:Ggia\">Ggia</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Translated into Bengali by <a href=\"//commons.wikimedia.org/wiki/User:Sumita_Roy_Dutta\" title=\"User:Sumita Roy Dutta\">Sumita Roy Dutta</a> (<a href=\"//commons.wikimedia.org/wiki/User_talk:Sumita_Roy_Dutta\" title=\"User talk:Sumita Roy Dutta\">talk</a><span style=\"white-space:nowrap\"> <span style=\"font-weight:bold;\">·</span></span> <a href=\"//commons.wikimedia.org/wiki/Special:Contributions/Sumita_Roy_Dutta\" title=\"Special:Contributions/Sumita Roy Dutta\">contribs</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "10510238": {
+        "pageid": 10510238,
+        "ns": 6,
+        "title": "File:Darkroom enlarger el.svg",
+        "index": 25,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 840948,
+            "width": 775,
+            "height": 633,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Darkroom_enlarger_el.svg/1280px-Darkroom_enlarger_el.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1045,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Darkroom_enlarger_el.svg/3840px-Darkroom_enlarger_el.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Darkroom_enlarger_el.svg/1280px-Darkroom_enlarger_el.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1045,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Darkroom_enlarger_el.svg/3840px-Darkroom_enlarger_el.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Darkroom_enlarger_el.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_el.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10510238",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-06-01 15:03:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger el",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with annotations|Enlargers|Self-published work|Path text SVG|SVG retouched pictures|Created with Inkscape-undef|Valid SVG created with Inkscape:Diagrams|Uploaded with derivativeFX",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "enlarger: darkroom equipment to print photographs (greek language).",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-05-31 21:26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Own work based on: <a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a>\n</p>\n<ul><li>derivative work: <a href=\"//commons.wikimedia.org/wiki/User:Ggia\" title=\"User:Ggia\">Ggia</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "77352547": {
+        "pageid": 77352547,
+        "ns": 6,
+        "title": "File:Darkroom enlarger en-mr.svg",
+        "index": 23,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 41229,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Darkroom_enlarger_en-mr.svg/1280px-Darkroom_enlarger_en-mr.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Darkroom_enlarger_en-mr.svg/3840px-Darkroom_enlarger_en-mr.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Darkroom_enlarger_en-mr.svg/1280px-Darkroom_enlarger_en-mr.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Darkroom_enlarger_en-mr.svg/3840px-Darkroom_enlarger_en-mr.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Darkroom_enlarger_en-mr.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_en-mr.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77352547",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-15 11:03:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger en-mr",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Creations from STC19 in mr|Marathi-language SVG diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "enlarger: darkroom equipment to print photographs",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-03-15",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger_en.svg\" title=\"File:Darkroom enlarger en.svg\">File:Darkroom enlarger en.svg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Translated in Marathi by <a href=\"//commons.wikimedia.org/wiki/User:Pujashivankar\" title=\"User:Pujashivankar\">User:Pujashivankar</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "10516453": {
+        "pageid": 10516453,
+        "ns": 6,
+        "title": "File:Darkroom enlarger en.svg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 40583,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Darkroom_enlarger_en.svg/1280px-Darkroom_enlarger_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Darkroom_enlarger_en.svg/3840px-Darkroom_enlarger_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Darkroom_enlarger_en.svg/1280px-Darkroom_enlarger_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Darkroom_enlarger_en.svg/3840px-Darkroom_enlarger_en.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Darkroom_enlarger_en.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_en.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/10516453",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-06-01 15:23:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger en",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Self-published work|SVG retouched pictures|Created with Inkscape-undef|Translation possible - SVG|Valid SVG created with Inkscape:Diagrams|Files for STC19IN (S1)|Uploaded with derivativeFX",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "enlarger: darkroom equipment to print photographs",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-06-01 15:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Own work based on: <a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "95017906": {
+        "pageid": 95017906,
+        "ns": 6,
+        "title": "File:Darkroom enlarger es.svg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 43102,
+            "width": 729,
+            "height": 623,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Darkroom_enlarger_es.svg/1280px-Darkroom_enlarger_es.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Darkroom_enlarger_es.svg/3840px-Darkroom_enlarger_es.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Darkroom_enlarger_es.svg/1280px-Darkroom_enlarger_es.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Darkroom_enlarger_es.svg/3840px-Darkroom_enlarger_es.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Darkroom_enlarger_es.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_es.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95017906",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-13 10:07:22",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger es",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "enlarger: darkroom equipment to print photographs",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Commons. <a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger_en.svg\" title=\"File:Darkroom enlarger en.svg\">File:Darkroom enlarger en.svg</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<ul><li><a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger.svg\" title=\"File:Darkroom enlarger.svg\">Darkroom enlarger.svg</a>: <a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a></li>\n<li>de la traducción <a href=\"//commons.wikimedia.org/w/index.php?title=User:Lorito987&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Lorito987 (page does not exist)\">Lorito987 </a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "77581887": {
+        "pageid": 77581887,
+        "ns": 6,
+        "title": "File:Darkroom enlarger pa.svg",
+        "index": 20,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 42377,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Darkroom_enlarger_pa.svg/1280px-Darkroom_enlarger_pa.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Darkroom_enlarger_pa.svg/3840px-Darkroom_enlarger_pa.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Darkroom_enlarger_pa.svg/1280px-Darkroom_enlarger_pa.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Darkroom_enlarger_pa.svg/3840px-Darkroom_enlarger_pa.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Darkroom_enlarger_pa.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_pa.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/77581887",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-03-26 16:35:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger pa",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Creations from STC19 in pa|SVG Translation Workshop Karnal 2019",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "enlarger: darkroom equipment to print photographs",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-03-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/File:Darkroom_enlarger_en.svg\" title=\"File:Darkroom enlarger en.svg\">File:Darkroom enlarger en.svg</a> by <a href=\"//commons.wikimedia.org/w/index.php?title=User:Darkroom_enlarger.svg:_%E3%81%8D%E3%81%9F%E3%81%97&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Darkroom enlarger.svg: きたし (page does not exist)\">user:Darkroom enlarger.svg: きたし</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "translation into punjabi by <a href=\"//commons.wikimedia.org/wiki/User:Prachika_hans\" title=\"User:Prachika hans\">user:Prachika hans</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "76791174": {
+        "pageid": 76791174,
+        "ns": 6,
+        "title": "File:Darkroom enlarger te.svg",
+        "index": 19,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 41430,
+            "width": 683,
+            "height": 584,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Darkroom_enlarger_te.svg/1280px-Darkroom_enlarger_te.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1094,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Darkroom_enlarger_te.svg/3840px-Darkroom_enlarger_te.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Darkroom_enlarger_te.svg/1280px-Darkroom_enlarger_te.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1094,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Darkroom_enlarger_te.svg/3840px-Darkroom_enlarger_te.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Darkroom_enlarger_te.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Darkroom_enlarger_te.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/76791174",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-02-23 10:01:50",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Darkroom enlarger te",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Enlargers|Creations from STC19 in te|Telugu-language SVG diagrams|SVGs by Mekala Harika",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Enlarger darkroom equipment to print photographs",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2019-02-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/File:Velocity_stack_detail.svg\" title=\"File:Velocity stack detail.svg\">File:Velocity stack detail.svg</a> by <a href=\"//commons.wikimedia.org/wiki/User:Ggia\" title=\"User:Ggia\">User:Ggia</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Translated into Telugu by <a href=\"//commons.wikimedia.org/wiki/User:Mekala_Harika\" title=\"User:Mekala Harika\">User:Mekala Harika</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "35304016": {
+        "pageid": 35304016,
+        "ns": 6,
+        "title": "File:Durst-fotolab-enlarger hg.jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1540698,
+            "width": 3407,
+            "height": 7003,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Durst-fotolab-enlarger_hg.jpg/1280px-Durst-fotolab-enlarger_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 2631,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Durst-fotolab-enlarger_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Durst-fotolab-enlarger_hg.jpg/1280px-Durst-fotolab-enlarger_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2631,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Durst-fotolab-enlarger_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Durst-fotolab-enlarger_hg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Durst-fotolab-enlarger_hg.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/35304016",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-09-11 20:45:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Durst-fotolab-enlarger hg",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D800|Durst Laborator 138",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Enlarger, manufactured by DURST in the mid 1980th",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-03-23 02:18:40",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Hannes Grobe/AWI",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "39736227": {
+        "pageid": 39736227,
+        "ns": 6,
+        "title": "File:Durst Enlargers M601.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5136746,
+            "width": 2952,
+            "height": 4142,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Durst_Enlargers_M601.jpg/1280px-Durst_Enlargers_M601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1796,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Durst_Enlargers_M601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Durst_Enlargers_M601.jpg/1280px-Durst_Enlargers_M601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1796,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Durst_Enlargers_M601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Durst_Enlargers_M601.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Durst_Enlargers_M601.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/39736227",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-01-22 10:46:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Durst Enlargers M601",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Uploaded with Commonist|Files by User:Pierre André Leclercq|Challenges by PIERRE ANDRE LECLERCQ/2015|Corrected by Jacek Halicki|Photo Printing Filters|Durst M601|Pierre André Leclercq's photography equipment",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "valued",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Durst\" class=\"extiw\" title=\"w:Durst\">Durst</a> M 601 <a href=\"https://en.wikipedia.org/wiki/photographic_enlarger\" class=\"extiw\" title=\"w:photographic enlarger\">w:photographic enlarger</a> and kit filters",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-04-22 15:05:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:PIERRE_ANDRE_LECLERCQ\" class=\"mw-redirect\" title=\"User:PIERRE ANDRE LECLERCQ\"> PIERRE ANDRE LECLERCQ</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "8918942": {
+        "pageid": 8918942,
+        "ns": 6,
+        "title": "File:Durst F60 Enlarger-a-RJP.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 280806,
+            "width": 1086,
+            "height": 1530,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Durst_F60_Enlarger-a-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1803,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Durst_F60_Enlarger-a-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1803
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Durst_F60_Enlarger-a-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Durst_F60_Enlarger-a-RJP.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/8918942",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-01-05 20:41:08",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Durst F60 Enlarger-a-RJP",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|Durst F60",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Durst F60 photographic enlarger. Made in Italy.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-01-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rickjpelleg\" title=\"User:Rickjpelleg\">Rickjpelleg</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "8918972": {
+        "pageid": 8918972,
+        "ns": 6,
+        "title": "File:Durst F60 Enlarger-b-RJP.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 378658,
+            "width": 1200,
+            "height": 1600,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Durst_F60_Enlarger-b-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1707,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Durst_F60_Enlarger-b-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1707
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Durst_F60_Enlarger-b-RJP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Durst_F60_Enlarger-b-RJP.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/8918972",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-01-05 20:45:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Durst F60 Enlarger-b-RJP",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration redundant|Self-published work|Durst F60",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Durst F60 photographic enlarger. Made in Italy.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-01-05",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rickjpelleg\" title=\"User:Rickjpelleg\">Rickjpelleg</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "64792069": {
+        "pageid": 64792069,
+        "ns": 6,
+        "title": "File:Enlarger, photographic (AM 639812).jpg",
+        "index": 28,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 654245,
+            "width": 1594,
+            "height": 1625,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Enlarger%2C_photographic_%28AM_639812%29.jpg/1280px-Enlarger%2C_photographic_%28AM_639812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1305,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Enlarger%2C_photographic_%28AM_639812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Enlarger%2C_photographic_%28AM_639812%29.jpg/1280px-Enlarger%2C_photographic_%28AM_639812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1305,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Enlarger%2C_photographic_%28AM_639812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Enlarger%2C_photographic_%28AM_639812%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Enlarger,_photographic_(AM_639812).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/64792069",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-12-13 17:33:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nEnlarger, photographic</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Artworks with known accession number|Unknown date|Template Unknown (author)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nUnknown author<span style=\"display: none;\">Unknown author</span></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Zeiss enlarger (NB various pieces)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/639812\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-639812\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/62747\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "83344054": {
+        "pageid": 83344054,
+        "ns": 6,
+        "title": "File:Enlarger, photographic (AM 650293-2).jpg",
+        "index": 29,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1335123,
+            "width": 1000,
+            "height": 2207,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Enlarger%2C_photographic_%28AM_650293-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 2825,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Enlarger%2C_photographic_%28AM_650293-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2825
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Enlarger%2C_photographic_%28AM_650293-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Enlarger,_photographic_(AM_650293-2).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83344054",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-10-24 21:53:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nEnlarger, photographic</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Artworks with known accession number|Unknown date|Template Unknown (author)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nUnknown author<span style=\"display: none;\">Unknown author</span></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Photograqphic enlarger",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/650293\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-650293\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/65291\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "83344053": {
+        "pageid": 83344053,
+        "ns": 6,
+        "title": "File:Enlarger, photographic (AM 650293-3).jpg",
+        "index": 30,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 778400,
+            "width": 1704,
+            "height": 2272,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Enlarger%2C_photographic_%28AM_650293-3%29.jpg/1280px-Enlarger%2C_photographic_%28AM_650293-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1707,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Enlarger%2C_photographic_%28AM_650293-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Enlarger%2C_photographic_%28AM_650293-3%29.jpg/1280px-Enlarger%2C_photographic_%28AM_650293-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1707,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Enlarger%2C_photographic_%28AM_650293-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Enlarger%2C_photographic_%28AM_650293-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Enlarger,_photographic_(AM_650293-3).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/83344053",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-11-10 23:30:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nEnlarger, photographic</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Artworks with known accession number|Unknown date|Template Unknown (author)|Collections of Auckland Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nUnknown author<span style=\"display: none;\">Unknown author</span></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Photograqphic enlarger",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/650293\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-650293\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/101350\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "2159393": {
+        "pageid": 2159393,
+        "ns": 6,
+        "title": "File:Enlarger height and printing size.svg",
+        "index": 26,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9532,
+            "width": 744,
+            "height": 1052,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enlarger_height_and_printing_size.svg/1280px-Enlarger_height_and_printing_size.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1810,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enlarger_height_and_printing_size.svg/3840px-Enlarger_height_and_printing_size.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enlarger_height_and_printing_size.svg/1280px-Enlarger_height_and_printing_size.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1810,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enlarger_height_and_printing_size.svg/3840px-Enlarger_height_and_printing_size.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Enlarger_height_and_printing_size.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Enlarger_height_and_printing_size.svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/2159393",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-05-26 14:50:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Enlarger height and printing size",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Self-published work|Created with Inkscape-undef|Valid SVG created with Inkscape:Diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "relation of enlarger height and printing size",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-03-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:%E3%81%8D%E3%81%9F%E3%81%97\" title=\"User:きたし\">きたし</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "6384704": {
+        "pageid": 6384704,
+        "ns": 6,
+        "title": "File:EnlargingANegativeC1950.jpg",
+        "index": 27,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 84724,
+            "width": 635,
+            "height": 800,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1613,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1613
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/EnlargingANegativeC1950.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:EnlargingANegativeC1950.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/6384704",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-03-31 21:20:37",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "EnlargingANegativeC1950",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1950s fashion|Photographic papers|Flickr images reviewed by FlickreviewR|Omega Enlargers|Photographs by Don O'Brien|Standing men in Ohio|Files from Don O'Brien Flickr stream|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Enlarging a B/W Negative, 1950 or 1951. \n</p>\n<dl><dd>Using my Omega D2 enlarger in 1950 or 1951, I had a variety of devices to dodge and burn on almost every negative. After the exposure it took 2-3 minutes to see the result after processing through developer, short stop, and hypo trays. Most of my enlargements were 8x10.</dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1950",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/dok1/3280853433/\">Flickr photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Flickr photographer <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/dok1/\">dok1 / Don O'Brien</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "127485543": {
+        "pageid": 127485543,
+        "ns": 6,
+        "title": "File:Ford Bowers printing photographs in Dow Photographic Laboratory - DPLA - e3bd18f48093cf13c394dda1fd42c2b6.jpg",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 937006,
+            "width": 2317,
+            "height": 2911,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1280px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1608,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg/1280px-Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1608,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ford_Bowers_printing_photographs_in_Dow_Photographic_Laboratory_-_DPLA_-_e3bd18f48093cf13c394dda1fd42c2b6.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127485543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-07 06:49:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFord Bowers printing photographs in Dow Photographic Laboratory</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US|Media contributed by PA Digital|Media contributed by the Digital Public Library of America|Enlargers|Artworks without Wikidata item|Media contributed by Science History Institute|People in darkrooms",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "Dow Chemical Company",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nGeneral view of senior photo technician Ford Bowers printing photographs in the Dow Chemical Company's Photographic Laboratory. Established in the 1930's, the Photo Lab took pictures for employee publications like The Brine Well and Dow Diamond, as well as for newspaper and magazine releases sent out by Dow's Editorial Service and Advertising Department. Bowers is using an Auto-Focus enlarger. An 11 by 14 inch contact printer is visible in the foreground.</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1947-Jan-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was contributed to Wikimedia Commons by <a href=\"https://en.wikipedia.org/wiki/en:Science_History_Institute\" class=\"extiw\" title=\"w:en:Science History Institute\"><span title=\"library, museum, and archive in Philadelphia, United States\">Science History Institute</span></a> as part of a cooperation project. The donation was facilitated by the <a href=\"https://en.wikipedia.org/wiki/Digital_Public_Library_of_America\" class=\"extiw\" title=\"w:Digital Public Library of America\">Digital Public Library of America</a>, via its partner <a href=\"https://www.wikidata.org/wiki/Q83878501\" class=\"extiw\" title=\"d:Q83878501\"><span title=\"regional digital library in the United States, and service hub for DPLA\">PA Digital</span></a>.<span style=\"text-align:left\">\n<ul><li><a rel=\"nofollow\" class=\"external text\" href=\"https://digital.sciencehistory.org/works/jq085k35k\">Record in source catalog</a></li>\n<li>DPLA identifier: <a rel=\"nofollow\" class=\"external text\" href=\"https://dp.la/item/e3bd18f48093cf13c394dda1fd42c2b6\">e3bd18f48093cf13c394dda1fd42c2b6</a></li>\n<li>Science History Institute identifier: padig:SHI-jq085k35k</li></ul>\n</span>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image might not be in the public domain outside of the United States; this especially applies in the countries and areas that do not apply the <a href=\"https://en.wikipedia.org/wiki/rule_of_the_shorter_term\" class=\"extiw\" title=\"w:rule of the shorter term\">rule of the shorter term</a> for US works, such as Canada, Mainland China (not Hong Kong or Macao), Germany, Mexico, and Switzerland. The creator and year of publication are essential information and must be provided. See <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Public_domain\" class=\"extiw\" title=\"w:Wikipedia:Public domain\">Wikipedia:Public domain</a> and <a href=\"https://en.wikipedia.org/wiki/Wikipedia:Copyrights\" class=\"extiw\" title=\"w:Wikipedia:Copyrights\">Wikipedia:Copyrights</a> for more details.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "41221001": {
+        "pageid": 41221001,
+        "ns": 6,
+        "title": "File:J. LANCASTER , Photographic Enlarger, 1905 (17543043643).jpg",
+        "index": 22,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1407734,
+            "width": 2592,
+            "height": 1936,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg/1280px-J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 956,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg/1920px-J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg/1280px-J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 956,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg/1920px-J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/J._LANCASTER_%2C_Photographic_Enlarger%2C_1905_%2817543043643%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:J._LANCASTER_,_Photographic_Enlarger,_1905_(17543043643).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41221001",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-27 03:57:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "J. LANCASTER , Photographic Enlarger, 1905 (17543043643)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photography equipment|Enlargers|Flickr images reviewed by FlickreviewR",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "J. LANCASTER , Photographic Enlarger, 1905",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-05-27 16:17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/132420193@N06/17543043643/\">J. LANCASTER , Photographic Enlarger, 1905</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/132420193@N06\">Luis Cozeto</a> from Portugal",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "41221052": {
+        "pageid": 41221052,
+        "ns": 6,
+        "title": "File:J. Lancaster, Photographic Enlarger, 1905 (18136668966).jpg",
+        "index": 24,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1435526,
+            "width": 2592,
+            "height": 1936,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg/1280px-J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 956,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg/1920px-J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg/1280px-J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 956,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg/1920px-J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/J._Lancaster%2C_Photographic_Enlarger%2C_1905_%2818136668966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:J._Lancaster,_Photographic_Enlarger,_1905_(18136668966).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/41221052",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-06-27 04:03:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "J. Lancaster, Photographic Enlarger, 1905 (18136668966)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photography equipment|Enlargers|Flickr images reviewed by FlickreviewR",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "J. Lancaster , Photographic  Enlarger, 1905",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-05-27 16:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/132420193@N06/18136668966/\">J. Lancaster , Photographic  Enlarger, 1905</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/132420193@N06\">Luis Cozeto</a> from Portugal",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "18800556": {
+        "pageid": 18800556,
+        "ns": 6,
+        "title": "File:Фотоувеличитель Нева-4.jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 97796,
+            "width": 664,
+            "height": 1071,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%D0%A4%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B5%D0%B2%D0%B0-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 2065,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%D0%A4%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B5%D0%B2%D0%B0-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2065
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/%D0%A4%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B5%D0%B2%D0%B0-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B5%D0%B2%D0%B0-4.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/18800556",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-03-23 10:13:04",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Фотоувеличитель Нева-4",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Enlargers|Self-published work|1983 productions|Improper earthing|Photography equipment of the Soviet Union",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Универсальный (60х90 и 24х36 мм) фотоувеличитель \"Нева-4\". СССР, 1983 год.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-03-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "16322778": {
+        "pageid": 16322778,
+        "ns": 6,
+        "title": "File:Юность фотоувеличитель.jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 665770,
+            "width": 2558,
+            "height": 3411,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg/1280px-%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1707,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg/1280px-%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1707,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BD%D0%BE%D1%81%D1%82%D1%8C_%D1%84%D0%BE%D1%82%D0%BE%D1%83%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D1%8C.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16322778",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-09-03 20:24:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Юность фотоувеличитель",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Fujifilm FinePix S2000HD|Self-published work|1977 productions|Photo Printing Filters|Improper earthing|Easel masks|Photography equipment of the Soviet Union|Yunost Enlargers",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Фотоувеличитель \"Юность\", СССР, 1977 год.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-08-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Andshel\" title=\"User:Andshel\">Andshel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

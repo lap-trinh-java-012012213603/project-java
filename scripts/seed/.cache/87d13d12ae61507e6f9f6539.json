@@ -1,0 +1,1610 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 15,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "60495970": {
+        "pageid": 60495970,
+        "ns": 6,
+        "title": "File:291 – Picasso-Braque Exhibition MET DP146914.jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1886012,
+            "width": 1949,
+            "height": 1556,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg/1280px-291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1022,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/7/7c/291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg/1280px-291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1022,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/7/7c/291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:291_%E2%80%93_Picasso-Braque_Exhibition_MET_DP146914.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/60495970",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-29 16:16:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n291 – Picasso-Braque Exhibition</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Gallery 291|Department of Photographs, Metropolitan Museum of Art|Artworks without Wikidata item|Artworks with known accession number|Images from Metropolitan Museum of Art|GWToolset Batch Upload|Alfred Stieglitz Collection",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Alfred_Stieglitz\" class=\"extiw\" title=\"w:en:Alfred Stieglitz\"><span title=\"American photographer (1864–1946)\">Alfred Stieglitz</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dt>Photograph; Photographs</dt></dl></div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1915<div style=\"display: none;\">date QS:P571,+1915-00-00T00:00:00Z/9</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was donated to Wikimedia Commons as part of a project by the <a href=\"//commons.wikimedia.org/wiki/Commons:Met\" title=\"Commons:Met\">Metropolitan Museum of Art</a>. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://metmuseum.org/about-the-met/policies-and-documents/image-resources\">Image and Data Resources Open Access Policy</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table style=\"width:100%; clear:both; text-align:center; margin:0.5em auto; background-color:var(--background-color-neutral-subtle, #f8f9fa); border: 2px solid var(--border-color-subtle, #c8ccd1); padding: 0; border-spacing: 8px; color:var(--color-base, #202122);\" dir=\"ltr\" class=\"layouttemplate licensetpl\" lang=\"en\">\n<tbody><tr>\n<td style=\"width:90px;\" rowspan=\"2\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"Creative Commons\"><img alt=\"Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/40px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Cc.logo.circle.svg/60px-Cc.logo.circle.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span> <span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"CC-Zero\"><img alt=\"CC-Zero\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/40px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"28\" height=\"28\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cc-zero.svg/60px-Cc-zero.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span>\n</td>\n<td>This file is made available under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"https://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"extiw\" title=\"ccorg:publicdomain/zero/1.0/deed.en\">CC0 1.0 Universal Public Domain Dedication</a>.\n</td></tr>\n<tr style=\"text-align:left;\">\n<td>The person who associated a work with this deed has dedicated the work to the <a href=\"https://en.wikipedia.org/wiki/en:public_domain\" class=\"extiw\" title=\"w:en:public domain\">public domain</a> by waiving all of their rights to the work worldwide under copyright law, including all related and neighboring rights, to the extent allowed by law. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.\n<p><span class=\"licensetpl_link\" style=\"display:none;\">http://creativecommons.org/publicdomain/zero/1.0/deed.en</span><span class=\"licensetpl_short\" style=\"display:none;\">CC0</span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Zero, Public Domain Dedication</span><span class=\"licensetpl_link_req\" style=\"display:none;\">false</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">false</span>\n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "50105478": {
+        "pageid": 50105478,
+        "ns": 6,
+        "title": "File:Art Gallery, New York Metropolitan Fair (NYPL b11708071-G91F217 011F).tiff",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15371544,
+            "width": 2972,
+            "height": 1724,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff/lossy-page1-1280px-Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 743,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff/lossy-page1-1920px-Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff/lossy-page1-1280px-Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 743,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff/lossy-page1-1920px-Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Art_Gallery%2C_New_York_Metropolitan_Fair_%28NYPL_b11708071-G91F217_011F%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Art_Gallery,_New_York_Metropolitan_Fair_(NYPL_b11708071-G91F217_011F).tiff",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50105478",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-07-12 19:02:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Art Gallery, New York Metropolitan Fair (NYPL b11708071-G91F217 011F)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Author died more than 70 years ago public domain images|Images uploaded by Fæ|PD-scan (PD-old-70)|Images from the New York Public Library|Robert N. Dennis collection of stereoscopic views|CC-PD-Mark|Media needing category review as of 12 July 2016|NYPL The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection|NYPL Stereoscopic views of the Metropolitan Sanitary Fair and other exhibitions, New York City|Fair exhibitions",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "* Hand-colored photoprints.\n<ul><li>Includes two hand-colored views.</li>\n<li>Includes views by Anthony, Bierstadt Brothers, G.G. Rockwood and other photographers and publishers.</li>\n<li>Robert Dennis Collection of Stereoscopic Views.</li>\n<li>Title devised by cataloger.</li>\n<li>Views of the Metropolitan Fair, showing dispalys of art, arms and trophies, \"fire department,\" \"New Jersey Department,\" seamanship room, revolutionary relics, machinery, burglar alarms, and a view of the Tiffany sword valued at $45,000.00 given to Grant; views of the American Insitute Exhibition Industrial Fair showing building and interiors with machinery.</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://digitalcollections.nypl.org/items/510d47e1-ec02-a3d9-e040-e00a18064a99\">https://digitalcollections.nypl.org/items/510d47e1-ec02-a3d9-e040-e00a18064a99</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Scan by NYPL",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image is available from the <a href=\"//commons.wikimedia.org/wiki/New_York_Public_Library\" title=\"New York Public Library\">New York Public Library</a>'s Digital Library under the digital ID 72b48fc0-c559-012f-f082-58d385a7bc34: <a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org/nypldigital/id?72b48fc0-c559-012f-f082-58d385a7bc34\">digitalgallery.nypl.org</a> → <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalcollections.nypl.org/search/index?keywords=72b48fc0-c559-012f-f082-58d385a7bc34\">digitalcollections.nypl.org</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "94863489": {
+        "pageid": 94863489,
+        "ns": 6,
+        "title": "File:British art fifty years ago - spring exhibition, 1905, Whitechapel Art Gallery (IA britishartfiftyy00whit).pdf",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6006829,
+            "width": 604,
+            "height": 1081,
+            "pagecount": 80,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/British_art_fifty_years_ago_-_spring_exhibition%2C_1905%2C_Whitechapel_Art_Gallery_%28IA_britishartfiftyy00whit%29.pdf/page1-500px-British_art_fifty_years_ago_-_spring_exhibition%2C_1905%2C_Whitechapel_Art_Gallery_%28IA_britishartfiftyy00whit%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 2291,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/British_art_fifty_years_ago_-_spring_exhibition%2C_1905%2C_Whitechapel_Art_Gallery_%28IA_britishartfiftyy00whit%29.pdf/page1-500px-British_art_fifty_years_ago_-_spring_exhibition%2C_1905%2C_Whitechapel_Art_Gallery_%28IA_britishartfiftyy00whit%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2291
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/British_art_fifty_years_ago_-_spring_exhibition%2C_1905%2C_Whitechapel_Art_Gallery_%28IA_britishartfiftyy00whit%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:British_art_fifty_years_ago_-_spring_exhibition,_1905,_Whitechapel_Art_Gallery_(IA_britishartfiftyy00whit).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94863489",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-08 13:45:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nBritish art fifty years ago : spring exhibition, 1905, Whitechapel Art Gallery</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Watercolours in the Victoria and Albert Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nWhitechapel Art Gallery</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>Caption title</dd>\n<dd>Cover title: Spring exhibition, 1905</dd>\n<dd>Exhibition held from Mar. 23-May 3, 1905</dd></dl>\n<br>Subjects:</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/britishartfiftyy00whit\" class=\"extiw\" title=\"iarchive:britishartfiftyy00whit\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> britishartfiftyy00whit</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/britishartfiftyy00whit/britishartfiftyy00whit.pdf\">https://archive.org/download/britishartfiftyy00whit/britishartfiftyy00whit.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "71688278": {
+        "pageid": 71688278,
+        "ns": 6,
+        "title": "File:Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9316-18.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9847827,
+            "width": 6275,
+            "height": 3542,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg/1280px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 723,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg/3840px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg/1280px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 723,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg/3840px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9316-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/71688278",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-08-21 15:00:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9316-18",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Dietmar Rabich/Featured pictures of Germany|Buildings in Germany photographed in 2018|Gecko (building)|Taken with Canon EOS 5D Mark IV|Taken with Sigma 20mm F1.4 DG HSM Art|Dülmener Sommer|Photographs with aspect ratio of 16:9|Featured pictures of buildings in Germany|Clouds in Germany in August 2018|Self-published work|Photographs by Dietmar Rabich/Long exposure|Photographs by Dietmar Rabich/Tone-mapped HDR images|Commons featured widescreen desktop backgrounds|Events at Wiesmann Sports Cars|Featured pictures of Dülmen|Photographs by Dietmar Rabich/Dülmen|Photographs by Dietmar Rabich/Featured pictures|Photographs by Dietmar Rabich/Quality images|Information field template with formatting|Photographs by Dietmar Rabich/Quality images of buildings|Colorful lighting|F-number f/8|Photographs by Dietmar Rabich/Quality images of events|2018 events in Kreis Coesfeld|Buildings with addresses|Lens focal length 20 mm|Exposure time 4 sec|Changes of XRay's photographs of the recent weeks|Images by XRay (flat list)|Featured pictures with long exposure|Uploaded with LrMediaWiki|ISO speed rating 50|Dülmen photographs taken on 2018-08-15|Summer 2018 in Dülmen|Dusk in Kreis Coesfeld|Afterglow in North Rhine-Westphalia|Buildings during blue hour in North Rhine-Westphalia|Illuminated buildings in Dülmen|Gray clouds in North Rhine-Westphalia|Clouds in North Rhine-Westphalia in 2018|Featured pictures of clouds|Long exposure photography in architecture|Photographs by Dietmar Rabich/Contre-jour photography|Photographs by Dietmar Rabich/Featured pictures on Wikimedia Commons|Quality night photography in Dülmen|Tone-mapped HDR images of Dülmen-Mitte|Blue hour in Dülmen-Mitte|Long exposure photographs of Dülmen|Clouds and blue sky in Dülmen-Mitte|Photographs by Dietmar Rabich/Industrial photography|Photographs by Dietmar Rabich/Available light photography/Blue hour|Photographs by Dietmar Rabich/Quality images of North Rhine-Westphalia|Photographs by Dietmar Rabich/Year/2018|Events at night|Clouds at dusk|Contre-jour photography of North Rhine-Westphalia|Structures in Germany at dusk|Tone-mapped HDR images of buildings in North Rhine-Westphalia|Featured pictures of twilights|Featured night photography in Germany",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured|potd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.844386",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "7.291494",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Preparations for the open-air concert of the <a href=\"https://en.wikipedia.org/wiki/D%C3%BClmen\" class=\"extiw\" title=\"en:Dülmen\">Dülmen</a> Summer at <a href=\"https://en.wikipedia.org/wiki/Wiesmann_GmbH\" class=\"extiw\" title=\"en:Wiesmann GmbH\">Wiesmann Sports Cars</a>, Dülmen, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\" class=\"extiw\" title=\"en:North Rhine-Westphalia\">North Rhine-Westphalia</a>, Germany",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 15 August 2018, 21:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"layouttemplate navigation-not-searchable\" style=\"margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;border:1px solid var(--background-color-disabled,#eeeeee)\" data-nosnippet=\"\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"14\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/60px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></span></span>\n</td>\n<td>Dieser Text und viele andere auch sind ebenso in deutscher Sprache verfügbar. Um diese sehen zu können, wähle bitte auf dieser Webseite die Spracheinstellung „Deutsch“.\n</td></tr></tbody></table><div style=\"clear:both;border:1px solid var(--background-color-disabled,#eeeeee);margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;font-size:90%;\" class=\"searchaux\" data-nosnippet=\"\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:HSSection_sign.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/120px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/250px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"156\" data-file-height=\"156\"></a><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Cc_by-sa_(1).svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/120px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/250px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"120\" data-file-height=\"42\"></a><figcaption></figcaption></figure><div><b>I. Licence</b></div>\n<div style=\"margin-top:0.5em;\">This photograph is protected by copyright law. However, it may be used for free by anyone, provided it is used in accordance with the license <b>Creative Commons License <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">“Attribution-ShareAlike 4.0 International”</a></b> (CC BY-SA 4.0). These include, among other things, the naming of the author and the license, as well as the setting of a link to the license text or its complete imprint. The attribution should be done as follows:</div>\n<div style=\"margin-top:0.5em; text-align:center;\"><i><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a> / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a> / <span class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg\" href=\"https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg\">“Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9316-18”</a></span> / <span class=\"plainlinks noprint\"><a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a></span></i></div>\n<div style=\"margin-top:0.5em;\">Please read the text of the license carefully before using the photograph. If you do not agree with the conditions of the license or if you do not understand these conditions, please refrain from using the photo. If you have any questions regarding the license or the reuse of the image, please contact me before using it. If you do not comply with the terms of the license, you do not acquire any right to use the image. If you need another license to use, please contact the author <b>before</b> using.</div>\n<div style=\"margin-top:0.5em;\">For informations about the licence see section <a class=\"mw-selflink-fragment\" href=\"#ImgLic\">Licensing</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">human-readable summary</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">full licence text</a> at Creative Commons. In addition to the above, a link to the source - so this page with the descriptions and license terms - is appreciated. More information or examples of use can be found at <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">re-use (with example file)</a>. The <a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg\">Attribution Generator</a> is helpful in licensing matters.</div>\n<div style=\"margin:0.5em auto 1em;text-align:center;\" class=\"plainlinks\"><span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9316-18.jpg\"><span class=\"submit ui-button ui-widget ui-state-default ui-corner-all ui-button-text-icon-secondary ui-button-blue\" role=\"button\"><span class=\"ui-button-text\">Generate License <b>Attribution</b></span><span class=\"ui-button-icon-secondary ui-icon ui-icon-extlink\"> </span></span></a></span></div>\n<div style=\"margin-top:0.5em;\">As an alternative to the Creative Commons License <i>CC BY-SA 4.0</i>, the <i><a href=\"https://en.wikipedia.org/wiki/Free_Art_License\" class=\"extiw\" title=\"en:Free Art License\">Free Art License</a></i> (<a rel=\"nofollow\" class=\"external text\" href=\"http://artlibre.org/licence/lal/en/\">from version 1.3</a>) may also be used.</div>\n<div style=\"margin-top:0.75em;\"><b>II. Fairness</b></div>\n<div style=\"margin-top:0.5em;\">From printed materials and other tangible products that use that work, the user is asked to send a copy to the author as thank you. However, this is not a condition for the use of the photo, but a voluntary service. The mailing address can be requested via the contact options.</div>\n<div style=\"margin-top:0.5em;\">Please note that the author had quite considerable effort to draw up this file. Thus, it is only fair to comply with the conditions of <a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free licenses</a> listed here. In the case of violation of the license conditions, the rights granted hereunder will expire automatically.</div>\n<div style=\"margin-top:0.75em; clear: both;\"><b>III. Disclaimer</b></div>\n<div style=\"margin-top:0.5em;\">Please note that the rights granted under the license apply exclusively to the photograph itself, but not to the rights of third parties — such as copyrights or property rights in the object depicted or the personal rights of any individuals who may be depicted. (See <a href=\"//commons.wikimedia.org/wiki/Commons:L\" class=\"mw-redirect\" title=\"Commons:L\">licences</a> and <a href=\"//commons.wikimedia.org/wiki/Commons:SOSUMI\" class=\"mw-redirect\" title=\"Commons:SOSUMI\">non-copyright restrictions</a>.) I do not grant any warranty that the subsequent use of the photograph is legally possible concerning the object or person shown in the photograph. You are responsible to check and respect these rights in the publication in the respective medium or country.</div>\n<div style=\"margin-top:0.5em;\">The author is not responsible for the accuracy of the information contained herein (description, title, etc.). Likewise, the author assumes no liability for further use. Please note the <a href=\"//commons.wikimedia.org/wiki/Commons:General_disclaimer\" title=\"Commons:General disclaimer\">general disclaimer</a> and please read <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">reusing content outside Wikimedia</a> too.</div>\n<div style=\"margin-top:0.75em;\"><b>IV. Contact</b></div>\n<div style=\"margin-top:0.5em;\"><b><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:UserIconMail.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/40px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/60px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"700\" data-file-height=\"700\"></a></span> <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/XRay\" title=\"Special:EmailUser/XRay\">E-mail to the author</a></b> or the <a href=\"//commons.wikimedia.org/wiki/User_talk:XRay\" title=\"User talk:XRay\">author's talk page</a> <small>or the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.rabich.de/\">author's website</a></small></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<b><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a></b>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "71803301": {
+        "pageid": 71803301,
+        "ns": 6,
+        "title": "File:Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9701-3.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13795520,
+            "width": 6389,
+            "height": 3594,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg/1280px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 720,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg/3840px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg/1280px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 720,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg/3840px-D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/D%C3%BClmen%2C_D%C3%BClmener_Sommer%2C_Open-Air-Konzert_--_2018_--_9701-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/71803301",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-15 13:44:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9701-3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Dietmar Rabich/Featured pictures of Germany|Buildings in Germany photographed in 2018|Gecko (building)|Dülmener Sommer|ISO speed rating 400|Photographs with aspect ratio of 16:9|Featured pictures of buildings in Germany|Automobiles in Germany photographed in 2018|Self-published work|Photographs by Dietmar Rabich/Long exposure|Photographs by Dietmar Rabich/Tone-mapped HDR images|Commons featured widescreen desktop backgrounds|Events at Wiesmann Sports Cars|Featured pictures of Dülmen|Photographs by Dietmar Rabich/Dülmen|Photographs by Dietmar Rabich/Featured pictures|Photographs by Dietmar Rabich/Quality images|Information field template with formatting|Photographs by Dietmar Rabich/Quality images of buildings|Colorful lighting|Photographs by Dietmar Rabich/Quality images of events|2018 events in Kreis Coesfeld|Buildings with addresses|F-number f/10|Changes of XRay's photographs of the recent weeks|Images by XRay (flat list)|Featured pictures with long exposure|Uploaded with LrMediaWiki|Dülmen photographs taken on 2018-08-17|Summer 2018 in Dülmen|Dusk in Kreis Coesfeld|Buildings during blue hour in North Rhine-Westphalia|Dark skies in Kreis Coesfeld|Automobiles in Kreis Coesfeld at night|Illuminated buildings in Dülmen|1 automobile in North Rhine-Westphalia|Long exposure photography in architecture|Exposure time 3.2 sec|Photographs by Dietmar Rabich/Featured pictures on Wikimedia Commons|Interior lighting in Kreis Coesfeld|Quality night photography in Dülmen|Automobiles in Dülmen-Mitte|Tone-mapped HDR images of Dülmen-Mitte|Blue hour in Dülmen-Mitte|Long exposure photographs of Dülmen|Photographs by Dietmar Rabich/Industrial photography|Photographs by Dietmar Rabich/Available light photography/Blue hour|Lens focal length 27 mm|Photographs by Dietmar Rabich/Quality images of North Rhine-Westphalia|Taken with Canon EOS 5D Mark IV and Canon EF 24-105mm F4L IS II USM|Photographs by Dietmar Rabich/Year/2018|Events at night|Night sky of Kreis Coesfeld|Structures in Germany at dusk|Tone-mapped HDR images of buildings in North Rhine-Westphalia|Featured pictures of twilights|Featured night photography in Germany",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured|potd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "51.844386",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "7.291494",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Preparations for the open-air concert of the <a href=\"https://en.wikipedia.org/wiki/D%C3%BClmen\" class=\"extiw\" title=\"en:Dülmen\">Dülmen</a> Summer at <a href=\"https://en.wikipedia.org/wiki/Wiesmann_GmbH\" class=\"extiw\" title=\"en:Wiesmann GmbH\">Wiesmann Sports Cars</a>, Dülmen, <a href=\"https://en.wikipedia.org/wiki/North_Rhine-Westphalia\" class=\"extiw\" title=\"en:North Rhine-Westphalia\">North Rhine-Westphalia</a>, Germany",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 17 August 2018, 21:28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q34788025\" class=\"extiw\" title=\"d:Q34788025\"><span title=\"German photographer and mathematician\">Dietmar Rabich</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"layouttemplate navigation-not-searchable\" style=\"margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;border:1px solid var(--background-color-disabled,#eeeeee)\" data-nosnippet=\"\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"14\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/60px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1000\" data-file-height=\"600\"></span></span>\n</td>\n<td>Dieser Text und viele andere auch sind ebenso in deutscher Sprache verfügbar. Um diese sehen zu können, wähle bitte auf dieser Webseite die Spracheinstellung „Deutsch“.\n</td></tr></tbody></table><div style=\"clear:both;border:1px solid var(--background-color-disabled,#eeeeee);margin:.25em;padding:.25em .5em;background-color:var(--background-color-base,#ffffff);color:inherit;font-size:90%;\" class=\"searchaux\" data-nosnippet=\"\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:HSSection_sign.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/120px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"100\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/HSSection_sign.svg/250px-HSSection_sign.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"156\" data-file-height=\"156\"></a><figcaption></figcaption></figure><figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Cc_by-sa_(1).svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/120px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"100\" height=\"35\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Cc_by-sa_%281%29.svg/250px-Cc_by-sa_%281%29.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"120\" data-file-height=\"42\"></a><figcaption></figcaption></figure><div><b>I. Licence</b></div>\n<div style=\"margin-top:0.5em;\">This photograph is protected by copyright law. However, it may be used for free by anyone, provided it is used in accordance with the license <b>Creative Commons License <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed\">“Attribution-ShareAlike 4.0 International”</a></b> (CC BY-SA 4.0). These include, among other things, the naming of the author and the license, as well as the setting of a link to the license text or its complete imprint. The attribution should be done as follows:</div>\n<div style=\"margin-top:0.5em; text-align:center;\"><i><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a> / <a href=\"//commons.wikimedia.org/wiki/Main_Page\" title=\"Main Page\">Wikimedia Commons</a> / <span class=\"plainlinks noprint\"><a class=\"external text\" data-mw-original-href=\"//commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg\" href=\"https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg\">“Dülmen, Dülmener Sommer, Open-Air-Konzert -- 2018 -- 9701-3”</a></span> / <span class=\"plainlinks noprint\"><a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a></span></i></div>\n<div style=\"margin-top:0.5em;\">Please read the text of the license carefully before using the photograph. If you do not agree with the conditions of the license or if you do not understand these conditions, please refrain from using the photo. If you have any questions regarding the license or the reuse of the image, please contact me before using it. If you do not comply with the terms of the license, you do not acquire any right to use the image. If you need another license to use, please contact the author <b>before</b> using.</div>\n<div style=\"margin-top:0.5em;\">For informations about the licence see section <a class=\"mw-selflink-fragment\" href=\"#ImgLic\">Licensing</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/deed.en\">human-readable summary</a> or as <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">full licence text</a> at Creative Commons. In addition to the above, a link to the source - so this page with the descriptions and license terms - is appreciated. More information or examples of use can be found at <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">re-use (with example file)</a>. The <a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg\">Attribution Generator</a> is helpful in licensing matters.</div>\n<div style=\"margin:0.5em auto 1em;text-align:center;\" class=\"plainlinks\"><span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://lizenzhinweisgenerator.de/?lang=en&amp;url=https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_D%C3%BClmener_Sommer,_Open-Air-Konzert_--_2018_--_9701-3.jpg\"><span class=\"submit ui-button ui-widget ui-state-default ui-corner-all ui-button-text-icon-secondary ui-button-blue\" role=\"button\"><span class=\"ui-button-text\">Generate License <b>Attribution</b></span><span class=\"ui-button-icon-secondary ui-icon ui-icon-extlink\"> </span></span></a></span></div>\n<div style=\"margin-top:0.5em;\">As an alternative to the Creative Commons License <i>CC BY-SA 4.0</i>, the <i><a href=\"https://en.wikipedia.org/wiki/Free_Art_License\" class=\"extiw\" title=\"en:Free Art License\">Free Art License</a></i> (<a rel=\"nofollow\" class=\"external text\" href=\"http://artlibre.org/licence/lal/en/\">from version 1.3</a>) may also be used.</div>\n<div style=\"margin-top:0.75em;\"><b>II. Fairness</b></div>\n<div style=\"margin-top:0.5em;\">From printed materials and other tangible products that use that work, the user is asked to send a copy to the author as thank you. However, this is not a condition for the use of the photo, but a voluntary service. The mailing address can be requested via the contact options.</div>\n<div style=\"margin-top:0.5em;\">Please note that the author had quite considerable effort to draw up this file. Thus, it is only fair to comply with the conditions of <a href=\"https://en.wikipedia.org/wiki/Free_license\" class=\"extiw\" title=\"en:Free license\">free licenses</a> listed here. In the case of violation of the license conditions, the rights granted hereunder will expire automatically.</div>\n<div style=\"margin-top:0.75em; clear: both;\"><b>III. Disclaimer</b></div>\n<div style=\"margin-top:0.5em;\">Please note that the rights granted under the license apply exclusively to the photograph itself, but not to the rights of third parties — such as copyrights or property rights in the object depicted or the personal rights of any individuals who may be depicted. (See <a href=\"//commons.wikimedia.org/wiki/Commons:L\" class=\"mw-redirect\" title=\"Commons:L\">licences</a> and <a href=\"//commons.wikimedia.org/wiki/Commons:SOSUMI\" class=\"mw-redirect\" title=\"Commons:SOSUMI\">non-copyright restrictions</a>.) I do not grant any warranty that the subsequent use of the photograph is legally possible concerning the object or person shown in the photograph. You are responsible to check and respect these rights in the publication in the respective medium or country.</div>\n<div style=\"margin-top:0.5em;\">The author is not responsible for the accuracy of the information contained herein (description, title, etc.). Likewise, the author assumes no liability for further use. Please note the <a href=\"//commons.wikimedia.org/wiki/Commons:General_disclaimer\" title=\"Commons:General disclaimer\">general disclaimer</a> and please read <a href=\"//commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia\" title=\"Commons:Reusing content outside Wikimedia\">reusing content outside Wikimedia</a> too.</div>\n<div style=\"margin-top:0.75em;\"><b>IV. Contact</b></div>\n<div style=\"margin-top:0.5em;\"><b><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:UserIconMail.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/40px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/UserIconMail.svg/60px-UserIconMail.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"700\" data-file-height=\"700\"></a></span> <a href=\"//commons.wikimedia.org/wiki/Special:EmailUser/XRay\" title=\"Special:EmailUser/XRay\">E-mail to the author</a></b> or the <a href=\"//commons.wikimedia.org/wiki/User_talk:XRay\" title=\"User talk:XRay\">author's talk page</a> <small>or the <a rel=\"nofollow\" class=\"external text\" href=\"http://www.rabich.de/\">author's website</a></small></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<b><a href=\"//commons.wikimedia.org/wiki/User:XRay\" title=\"User:XRay\">Dietmar Rabich</a></b>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "36364660": {
+        "pageid": 36364660,
+        "ns": 6,
+        "title": "File:Exhibition '100 Years of medical Photography', 1955. Wellcome M0014260.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2242073,
+            "width": 4488,
+            "height": 2460,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg/1280px-Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 702,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg/3840px-Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg/1280px-Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 702,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg/3840px-Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Exhibition_%27100_Years_of_medical_Photography%27%2C_1955._Wellcome_M0014260.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Exhibition_%27100_Years_of_medical_Photography%27,_1955._Wellcome_M0014260.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/36364660",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-10-24 15:01:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nExhibition '100 Years of medical Photography', 1955.</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Images uploaded by Fæ|Artworks without Wikidata item|Medical photography|Files from Wellcome Images|Historical illustrations of the human brain|Woodcut illustrations in the Wellcome Collection|Lithographs of skeletons in the Wellcome Collection",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>Book Illustration.\nScreen shows two main exhibits:\n1. The old methods of reproduction methods.\n2. The new photographic methods.\n1 includes the followings:\na. The Nuremburg skeleton from one of the earliest printed books. 1493. Woodcut.\nb. Reproduction from an illuminated manuscript.\nc. Skeleton from the Fabrica of Vesalius.\nd. The 3rd plate from the Tabulae of Albinus.\ne. Etchings showing the foetus in utero.\nf. Lithograph by the elder Say for Richard Bright: Cases, 1833. Hydrosephalic of James Cardinal drawn by George Scharf.\nh. Lithograph by Percy Highley, 1892, for Gordon brodie:\nDissection illustrated.\nf, g and h might be useful for pathological exhibition.\n2 includes illustrations of:\na. Spinal curvature from Sayre 1877.\nb. Diseases of the bone.\nc. A zinc edged line block showing mother and foetus in utero.\nd. Grain photogravure showing radiographs of hand.\ne. Photolithograph showing skull and hand with samllpox lesions (in colour).\nf. Photograph of the brain in flexichrome process (combination of the work of artist and photographer, (Kodak, 1932).\nExhibit showing the reproduction of a complete book by photographic methods (offset photolithography). The exhibit includes a book reproduced by this method.\n</p>\n<p>Wellcome Images</p>\nKeywords: medical photography exhibition</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomeimages.org/indexplus/obf_images/b1/04/c667b46bb5c9f28639bf67aa0699.jpg\">https://wellcomeimages.org/indexplus/obf_images/b1/04/c667b46bb5c9f28639bf67aa0699.jpg</a>\n</p>\n<ul><li>Gallery: <a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomeimages.org/indexplus/image/M0014260.html\">https://wellcomeimages.org/indexplus/image/M0014260.html</a></li>\n<li>Wellcome Collection gallery (2018-03-29): <a rel=\"nofollow\" class=\"external free\" href=\"https://wellcomecollection.org/works/xvb5thx3\">https://wellcomecollection.org/works/xvb5thx3</a> <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/4.0/\">CC-BY-4.0</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "95021424": {
+        "pageid": 95021424,
+        "ns": 6,
+        "title": "File:Exhibition of prints (Claghorn collection) under the auspices of the Pennsylvania academy of the fine arts (IA exhibitionofprin00clar 1).pdf",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1954509,
+            "width": 841,
+            "height": 1308,
+            "pagecount": 44,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Exhibition_of_prints_%28Claghorn_collection%29_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_%28IA_exhibitionofprin00clar_1%29.pdf/page1-500px-Exhibition_of_prints_%28Claghorn_collection%29_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_%28IA_exhibitionofprin00clar_1%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1991,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Exhibition_of_prints_%28Claghorn_collection%29_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_%28IA_exhibitionofprin00clar_1%29.pdf/page1-500px-Exhibition_of_prints_%28Claghorn_collection%29_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_%28IA_exhibitionofprin00clar_1%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1991
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Exhibition_of_prints_%28Claghorn_collection%29_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_%28IA_exhibitionofprin00clar_1%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Exhibition_of_prints_(Claghorn_collection)_under_the_auspices_of_the_Pennsylvania_academy_of_the_fine_arts_(IA_exhibitionofprin00clar_1).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95021424",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-13 12:46:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nExhibition of prints (Claghorn collection) under the auspices of the Pennsylvania academy of the fine arts</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books about prints",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nClark, William J., 1840-1889</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>38 p. ; 30cm\n</p>\n<br>Subjects: Engraving -- Private collections -- Claghorn</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/exhibitionofprin00clar_1\" class=\"extiw\" title=\"iarchive:exhibitionofprin00clar 1\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> exhibitionofprin00clar_1</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/exhibitionofprin00clar_1/exhibitionofprin00clar_1.pdf\">https://archive.org/download/exhibitionofprin00clar_1/exhibitionofprin00clar_1.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "196924895": {
+        "pageid": 196924895,
+        "ns": 6,
+        "title": "File:Fifth annual print exhibition - Springfield Camera Club - Rude's Gallery, May 22=27 (IA fifthannualprint00spri).pdf",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5288148,
+            "width": 1002,
+            "height": 837,
+            "pagecount": 68,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery%2C_May_22%3D27_%28IA_fifthannualprint00spri%29.pdf/page1-960px-Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery%2C_May_22%3D27_%28IA_fifthannualprint00spri%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1069,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery%2C_May_22%3D27_%28IA_fifthannualprint00spri%29.pdf/page1-960px-Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery%2C_May_22%3D27_%28IA_fifthannualprint00spri%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1069
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery%2C_May_22%3D27_%28IA_fifthannualprint00spri%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Fifth_annual_print_exhibition_-_Springfield_Camera_Club_-_Rude%27s_Gallery,_May_22%3D27_(IA_fifthannualprint00spri).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/196924895",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-08-06 19:59:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFifth annual print exhibition : Springfield Camera Club : Rude's Gallery, May 22=27</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-old-70-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|PD-old missing SDC copyright status|Books scanned by Boston Public Library",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nSpringfield Camera Club (Springfield, Mass.), issuing body</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>1 volume : 20 x 15 cm</dd>\n<dd>\"Souvenir Catalogue, 1893.\"--head of title</dd>\n<dd>Place of event: Rude's Gallery, Springfield, Massachusetts</dd>\n<dd>Date of event: 18930522-18930527</dd></dl>\n<br>Subjects: Springfield Camera Club (Springfield, Mass.) -- Exhibitions; Photography -- Massachusetts -- Springfield -- 19th century -- Exhibitions</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/fifthannualprint00spri\" class=\"extiw\" title=\"iarchive:fifthannualprint00spri\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> fifthannualprint00spri</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/fifthannualprint00spri/fifthannualprint00spri.pdf\">https://archive.org/download/fifthannualprint00spri/fifthannualprint00spri.pdf</a></dd></dl>\n<ul><li>IA contributor: Boston Public Library</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "68108607": {
+        "pageid": 68108607,
+        "ns": 6,
+        "title": "File:German and Viennese photography, March, 1906 (and) Detail- Picasso-Braque exhibition, January, 1915 LCCN90710615.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2189101,
+            "width": 3292,
+            "height": 4096,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg/1280px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1593,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/2c/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg/1280px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1593,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/2c/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:German_and_Viennese_photography,_March,_1906_(and)_Detail-_Picasso-Braque_exhibition,_January,_1915_LCCN90710615.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68108607",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-06 18:04:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "German and Viennese photography, March, 1906 (and) Detail- Picasso-Braque exhibition, January, 1915 LCCN90710615",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "History of Germany|Images from the Library of Congress|January 1915|March 1906|Georges Braque|PD-old-70-expired|Images uploaded by Fæ|CC-PD-Mark|Miscellaneous Items in High Demand, PPOC, Library of Congress|Photographs by Alfred Stieglitz|Camera Work, 1916|Exhibitions of Pablo Picasso",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Title:</i> German and Viennese photography, March, 1906 [and] Detail: Picasso--Braque exhibition, January, 1915\n<i>Abstract/medium:</i> 2 photomechanical prints : halftone.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1916",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p>Library of Congress\n</p>\n<ul><li><i>Catalog:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://lccn.loc.gov/90710615\">https://lccn.loc.gov/90710615</a></li>\n<li><i>Image download:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://cdn.loc.gov/service/pnp/cph/3c00000/3c00000/3c00100/3c00178v.jpg\">https://cdn.loc.gov/service/pnp/cph/3c00000/3c00000/3c00100/3c00178v.jpg</a></li>\n<li><i>Original url:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/90710615/\">https://www.loc.gov/pictures/item/90710615/</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Stieglitz, Alfred, 1864-1946, photographer; Picasso, Pablo, 1881-1973, artist; Braque, Georges, 1882-1963, artist",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/cph.3c00178\">cph.3c00178</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68108616": {
+        "pageid": 68108616,
+        "ns": 6,
+        "title": "File:German and Viennese photography, March, 1906 (and) Detail- Picasso-Braque exhibition, January, 1915 LCCN90710615.tif",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 13486052,
+            "width": 3292,
+            "height": 4096,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif/lossy-page1-1280px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1593,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif/lossy-page1-1920px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif/lossy-page1-1280px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1593,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif/lossy-page1-1920px-German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/German_and_Viennese_photography%2C_March%2C_1906_%28and%29_Detail-_Picasso-Braque_exhibition%2C_January%2C_1915_LCCN90710615.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:German_and_Viennese_photography,_March,_1906_(and)_Detail-_Picasso-Braque_exhibition,_January,_1915_LCCN90710615.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68108616",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-07 10:40:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "German and Viennese photography, March, 1906 (and) Detail- Picasso-Braque exhibition, January, 1915 LCCN90710615",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images from the Library of Congress|PD-old-70-expired|Images uploaded by Fæ|CC-PD-Mark|LC TIF images with categorized JPGs|Miscellaneous Items in High Demand, PPOC, Library of Congress|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Title:</i> German and Viennese photography, March, 1906 [and] Detail: Picasso--Braque exhibition, January, 1915\n<i>Abstract/medium:</i> 2 photomechanical prints : halftone.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1916",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p>Library of Congress\n</p>\n<ul><li><i>Catalog:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://lccn.loc.gov/90710615\">https://lccn.loc.gov/90710615</a></li>\n<li><i>Image download:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://cdn.loc.gov/master/pnp/cph/3c00000/3c00000/3c00100/3c00178u.tif\">https://cdn.loc.gov/master/pnp/cph/3c00000/3c00000/3c00100/3c00178u.tif</a></li>\n<li><i>Original url:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://www.loc.gov/pictures/item/90710615/\">https://www.loc.gov/pictures/item/90710615/</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Stieglitz, Alfred, 1864-1946, photographer; Picasso, Pablo, 1881-1973, artist; Braque, Georges, 1882-1963, artist",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/cph.3c00178\">cph.3c00178</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "52734": {
+        "pageid": 52734,
+        "ns": 6,
+        "title": "File:Lange-MigrantMother02.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5835684,
+            "width": 6205,
+            "height": 8066,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/1280px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1664,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/3840px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/1280px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1664,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Lange-MigrantMother02.jpg/3840px-Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lange-MigrantMother02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/52734",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-06-30 00:21:03",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n<div style=\"font-weight:bold;display:inline-block;\"><div style=\"display:inline-block\" dir=\"ltr\" lang=\"en\"><i>Migrant mother, Nipomo, California <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"https://www.wikidata.org/wiki/Q3332083#P1476\" title=\"Edit this at Wikidata\"><img alt=\"Edit this at Wikidata\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span></i></div></div><div style=\"display: none;\">label QS:Len,\"Migrant Mother\"</div><div style=\"display: none;\">label QS:Lar,\"الأُمُّ المُهاجرة\"</div></div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images from the Library of Congress|Migrant Mother by Dorothea Lange|The Family of Man (Steichen exhibition)|Featured pictures on Wikipedia, English|PD US FSA/OWI|Featured pictures on Wikipedia, German|Photographs with Wikidata item|Featured pictures on Wikipedia, Croatian|Featured pictures on Wikipedia, Persian|Featured pictures on Wikipedia, Spanish|Featured pictures on Wikipedia, Tamil|Featured pictures on Wikipedia, Turkish|Featured pictures on Wikipedia, Vietnamese|Featured pictures on Wikipedia, Bengali|Featured pictures of women|Featured photographs in the public domain|Featured historical portrait photographs|Artworks digital representation of 2D work|Artworks with digital representation of different depicts|Artworks digital representation of both 2D and 3D work|Featured pictures from the Library of Congress|Featured analogue photographs|PD-old-60|Featured pictures on Wikipedia, Arabic|Photographs with Wikidata item missing medium|Picture of week on the Malay Wikipedia|Files with Assessments template missing SDC Commons valued image assessment|Pictures of the Year/2008 (finalist)|Featured pictures of history of California",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "featured|valued|poty|potd",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Dorothea_Lange\" class=\"extiw\" title=\"w:en:Dorothea Lange\"><span title=\"American photojournalist (1895-1965)\">Dorothea Lange</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Portrait shows <a href=\"https://en.wikipedia.org/wiki/Florence_Owens_Thompson\" class=\"extiw\" title=\"w:Florence Owens Thompson\">Florence Thompson</a> with several of her children in a photograph known as \"Migrant Mother\".  The Library of Congress caption reads: \"Destitute pea pickers in California. Mother of seven children. Age thirty-two. <a href=\"https://en.wikipedia.org/wiki/Nipomo,_California\" class=\"extiw\" title=\"w:Nipomo, California\">Nipomo, California</a>.\"  In the 1930s, the FSA employed several photographers to document the effects of the Great Depression on the population of America. Many of the photographs can also be seen as propaganda images to support the U.S. government's policy distributing support to the worst affected, poorer areas of the country. Lange's image of a supposed migrant pea picker, Florence Owens Thompson, and her family has become an icon of resilience in the face of adversity. However, it is not universally accepted that Florence Thompson was a migrant pea picker. In the book Photographing Farmworkers in California (Stanford University Press, 2004), author Richard Steven Street asserts that some scholars believe Lange's description of the print was \"either vague or demonstrably inaccurate\" and that Thompson was not a farmworker, but a Dust Bowl migrant. Nevertheless, if she was a \"Dust Bowl migrant\", she would have left a farm as most potential Dust Bowl migrants typically did and then began her life as such. Thus any potential inaccuracy is virtually irrelevant. The child to the viewer's right was Thompson's daughter, Katherine (later Katherine McIntosh), 4 years old (Leonard, Tom, <a rel=\"nofollow\" class=\"external text\" href=\"https://www.telegraph.co.uk/news/worldnews/northamerica/usa/3551264/Woman-whose-plight-defined-Great-Depression-warns-tragedy-will-happen-again.html\">\"Woman whose plight defined Great Depression warns tragedy will happen again \"</a>, article, <i>The Daily Telegraph</i>, December 4, 2008)\nLange took this photograph with a <a href=\"https://en.wikipedia.org/wiki/Graflex\" class=\"extiw\" title=\"w:Graflex\">Graflex camera</a> on <a href=\"https://en.wikipedia.org/wiki/large_format\" class=\"extiw\" title=\"w:large format\">large format</a> (4\"x5\") negative film.<sup id=\"cite_ref-1\" class=\"reference\"><a href=\"#cite_note-1\"><span class=\"cite-bracket\">[</span>1<span class=\"cite-bracket\">]</span></a></sup>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "6 March 1936",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/fsa.8b29516\">fsa.8b29516</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<b>Rights Advisory</b>: No known restrictions on publication.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "202160626": {
+        "pageid": 202160626,
+        "ns": 6,
+        "title": "File:POP Expanded exhibition catalog.pdf",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 107191770,
+            "width": 1239,
+            "height": 1752,
+            "pagecount": 25,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/POP_Expanded_exhibition_catalog.pdf/page1-960px-POP_Expanded_exhibition_catalog.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1810,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/POP_Expanded_exhibition_catalog.pdf/page1-960px-POP_Expanded_exhibition_catalog.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1810
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/POP_Expanded_exhibition_catalog.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:POP_Expanded_exhibition_catalog.pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/202160626",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-10-23 18:10:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "POP Expanded exhibition catalog",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|PDF documents by Honys Torres|POP Expanded Vevey 2026|POP Expanded Vevey 2026 (Honys Torres)|Exhibition catalogs of HT Kunstprojekt",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Official exhibition catalog of \"POP Expanded\", presented at Fresa y Chocolate Gallery in Vevey, Switzerland, from 10 to 24 October 2026. Organized by HT Kunstprojekt. The exhibition featured works by Dayamí Hayek, Fer Sucre, Fico Love, Honys Torres, Linda Phillips. T, Messe Bidias, Quentin Bossard, Rosi Weiss, Stéphane Nanga and Yann Couëdel. This publication documents the exhibition, participating artists, exhibited artworks, and related curatorial activities. Design collaboration by Luna Ribes Designs.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-10-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Htkunstprojekt\" title=\"User:Htkunstprojekt\">Htkunstprojekt</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "95509626": {
+        "pageid": 95509626,
+        "ns": 6,
+        "title": "File:Photographic exhibition, 1905-6 - December 9th to January 7th, Whitechapel Art Gallery (IA photographicexhi00whit).pdf",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4421926,
+            "width": 643,
+            "height": 1114,
+            "pagecount": 64,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Photographic_exhibition%2C_1905-6_-_December_9th_to_January_7th%2C_Whitechapel_Art_Gallery_%28IA_photographicexhi00whit%29.pdf/page1-500px-Photographic_exhibition%2C_1905-6_-_December_9th_to_January_7th%2C_Whitechapel_Art_Gallery_%28IA_photographicexhi00whit%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 2218,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Photographic_exhibition%2C_1905-6_-_December_9th_to_January_7th%2C_Whitechapel_Art_Gallery_%28IA_photographicexhi00whit%29.pdf/page1-500px-Photographic_exhibition%2C_1905-6_-_December_9th_to_January_7th%2C_Whitechapel_Art_Gallery_%28IA_photographicexhi00whit%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 2218
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Photographic_exhibition%2C_1905-6_-_December_9th_to_January_7th%2C_Whitechapel_Art_Gallery_%28IA_photographicexhi00whit%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photographic_exhibition,_1905-6_-_December_9th_to_January_7th,_Whitechapel_Art_Gallery_(IA_photographicexhi00whit).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/95509626",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-27 01:22:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhotographic exhibition, 1905-6 : December 9th to January 7th, Whitechapel Art Gallery</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Whitechapel Gallery|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books published by the Autotype Company",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nWhitechapel Art Gallery</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>Cover title\n</p>\n<br>Subjects:</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photographicexhi00whit\" class=\"extiw\" title=\"iarchive:photographicexhi00whit\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photographicexhi00whit</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photographicexhi00whit/photographicexhi00whit.pdf\">https://archive.org/download/photographicexhi00whit/photographicexhi00whit.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "50105457": {
+        "pageid": 50105457,
+        "ns": 6,
+        "title": "File:Picture Gallery, Metropolitan Fair, N.Y., 1864 (NYPL b11708071-G91F217 010F).tiff",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15371544,
+            "width": 2972,
+            "height": 1724,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff/lossy-page1-1280px-Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 743,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff/lossy-page1-1920px-Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff/lossy-page1-1280px-Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 743,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff/lossy-page1-1920px-Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Picture_Gallery%2C_Metropolitan_Fair%2C_N.Y.%2C_1864_%28NYPL_b11708071-G91F217_010F%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Picture_Gallery,_Metropolitan_Fair,_N.Y.,_1864_(NYPL_b11708071-G91F217_010F).tiff",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50105457",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-07-12 19:00:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Picture Gallery, Metropolitan Fair, N.Y., 1864 (NYPL b11708071-G91F217 010F)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Author died more than 70 years ago public domain images|Images uploaded by Fæ|PD-scan (PD-old-70)|Images from the New York Public Library|Robert N. Dennis collection of stereoscopic views|CC-PD-Mark|Media needing category review as of 12 July 2016|NYPL The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection|NYPL Stereoscopic views of the Metropolitan Sanitary Fair and other exhibitions, New York City|Fair exhibitions",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "* Hand-colored photoprints.\n<ul><li>Includes two hand-colored views.</li>\n<li>Includes views by Anthony, Bierstadt Brothers, G.G. Rockwood and other photographers and publishers.</li>\n<li>Robert Dennis Collection of Stereoscopic Views.</li>\n<li>Title devised by cataloger.</li>\n<li>Views of the Metropolitan Fair, showing dispalys of art, arms and trophies, \"fire department,\" \"New Jersey Department,\" seamanship room, revolutionary relics, machinery, burglar alarms, and a view of the Tiffany sword valued at $45,000.00 given to Grant; views of the American Insitute Exhibition Industrial Fair showing building and interiors with machinery.</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://digitalcollections.nypl.org/items/510d47e1-ec00-a3d9-e040-e00a18064a99\">https://digitalcollections.nypl.org/items/510d47e1-ec00-a3d9-e040-e00a18064a99</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Scan by NYPL",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image is available from the <a href=\"//commons.wikimedia.org/wiki/New_York_Public_Library\" title=\"New York Public Library\">New York Public Library</a>'s Digital Library under the digital ID 723a4830-c559-012f-d0a6-58d385a7bc34: <a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org/nypldigital/id?723a4830-c559-012f-d0a6-58d385a7bc34\">digitalgallery.nypl.org</a> → <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalcollections.nypl.org/search/index?keywords=723a4830-c559-012f-d0a6-58d385a7bc34\">digitalcollections.nypl.org</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "50105379": {
+        "pageid": 50105379,
+        "ns": 6,
+        "title": "File:The Art Gallery. Bust of Union (NYPL b11708071-G91F217 008F).tiff",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15371544,
+            "width": 2972,
+            "height": 1724,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff/lossy-page1-1280px-The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 743,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff/lossy-page1-1920px-The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff/lossy-page1-1280px-The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 743,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff/lossy-page1-1920px-The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/The_Art_Gallery._Bust_of_Union_%28NYPL_b11708071-G91F217_008F%29.tiff?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Art_Gallery._Bust_of_Union_(NYPL_b11708071-G91F217_008F).tiff",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/50105379",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-07-12 18:56:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Art Gallery. Bust of Union (NYPL b11708071-G91F217 008F)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Stereo cards|Author died more than 70 years ago public domain images|Images uploaded by Fæ|PD-scan (PD-old-70)|Images from the New York Public Library|Robert N. Dennis collection of stereoscopic views|CC-PD-Mark|Media needing category review as of 12 July 2016|NYPL The Miriam and Ira D. Wallach Division of Art, Prints and Photographs: Photography Collection|PD-old missing SDC copyright status|Fair exhibitions",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "* Hand-colored photoprints.\n<ul><li>Includes two hand-colored views.</li>\n<li>Includes views by Anthony, Bierstadt Brothers, G.G. Rockwood and other photographers and publishers.</li>\n<li>Robert Dennis Collection of Stereoscopic Views.</li>\n<li>Title devised by cataloger.</li>\n<li>Views of the Metropolitan Fair, showing dispalys of art, arms and trophies, \"fire department,\" \"New Jersey Department,\" seamanship room, revolutionary relics, machinery, burglar alarms, and a view of the Tiffany sword valued at $45,000.00 given to Grant; views of the American Insitute Exhibition Industrial Fair showing building and interiors with machinery.</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://digitalcollections.nypl.org/items/510d47e1-ebfc-a3d9-e040-e00a18064a99\">https://digitalcollections.nypl.org/items/510d47e1-ebfc-a3d9-e040-e00a18064a99</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Scan by NYPL",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image is available from the <a href=\"//commons.wikimedia.org/wiki/New_York_Public_Library\" title=\"New York Public Library\">New York Public Library</a>'s Digital Library under the digital ID 715e2e10-c559-012f-01b5-58d385a7bc34: <a rel=\"nofollow\" class=\"external text\" href=\"http://digitalgallery.nypl.org/nypldigital/id?715e2e10-c559-012f-01b5-58d385a7bc34\">digitalgallery.nypl.org</a> → <a rel=\"nofollow\" class=\"external text\" href=\"https://digitalcollections.nypl.org/search/index?keywords=715e2e10-c559-012f-01b5-58d385a7bc34\">digitalcollections.nypl.org</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      }
+    }
+  }
+}

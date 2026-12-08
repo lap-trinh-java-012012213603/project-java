@@ -1,0 +1,579 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "1284644": {
+        "pageid": 1284644,
+        "ns": 6,
+        "title": "File:Autostrada Sudecka.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1858588,
+            "width": 2586,
+            "height": 1830,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Autostrada_Sudecka.jpg/1280px-Autostrada_Sudecka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 906,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Autostrada_Sudecka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Autostrada_Sudecka.jpg/1280px-Autostrada_Sudecka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 906,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Autostrada_Sudecka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Autostrada_Sudecka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Autostrada_Sudecka.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1284644",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-10-17 07:42:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Autostrada Sudecka",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Góry Bystrzyckie|Roads in Poland|Self-published work|Photos scanned with film scanners",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Road no. 389 (called \"Sudetes Highway\") near Spalona Pass in Bystrzyckie Mountains, Poland.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-06-24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>, Minolta Dynax 505 SI Super 35 mm film camera, digitized a film scanner",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Marcin \"dome\" Dąbrowski",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "I, the copyright holder of this work, hereby publish it under the following license:",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "1529174": {
+        "pageid": 1529174,
+        "ns": 6,
+        "title": "File:Ochota Magdalenska.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2490397,
+            "width": 2728,
+            "height": 1830,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ochota_Magdalenska.jpg/1280px-Ochota_Magdalenska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 859,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ochota_Magdalenska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Ochota_Magdalenska.jpg/1280px-Ochota_Magdalenska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 859,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ochota_Magdalenska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Ochota_Magdalenska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ochota_Magdalenska.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1529174",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-01-05 19:12:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ochota Magdalenska",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Góry Stołowe|Self-published work|Photos scanned with film scanners",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A view point on top of a rock formation called <i>Ochota Magdaleńska</i> (German name: <i>Magdalenens Lust</i>) in Góry Stołowe, Poland.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-07-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "own work, Minolta Dynax 505 SI Super 35 mm film camera, digitized by a film scanner",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Marcin \"dome\" Dąbrowski",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "CC-BY-SA-2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "1529107": {
+        "pageid": 1529107,
+        "ns": 6,
+        "title": "File:Radkow - bids eye.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1644734,
+            "width": 2586,
+            "height": 1830,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Radkow_-_bids_eye.jpg/1280px-Radkow_-_bids_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 906,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Radkow_-_bids_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Radkow_-_bids_eye.jpg/1280px-Radkow_-_bids_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 906,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Radkow_-_bids_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Radkow_-_bids_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Radkow_-_bids_eye.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1529107",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-01-05 18:52:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Radkow - bids eye",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Radków|Self-published work|Aerial photographs of Lower Silesian Voivodeship|Photos scanned with film scanners",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Radków, Poland – bird's eye view from rocks above the town",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-07-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "own work, Minolta Dynax 505 SI Super 35 mm film camera, digitized by a film scanner",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Marcin \"dome\" Dąbrowski",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "CC-BY-SA-2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "1528997": {
+        "pageid": 1528997,
+        "ns": 6,
+        "title": "File:Radkow rynek.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3677630,
+            "width": 2274,
+            "height": 1755,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Radkow_rynek.jpg/1280px-Radkow_rynek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 988,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/60/Radkow_rynek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Radkow_rynek.jpg/1280px-Radkow_rynek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 988,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Radkow_rynek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Radkow_rynek.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Radkow_rynek.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/1528997",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-06-13 13:57:14",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Radkow rynek",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Town hall in Radków|Self-published work|Photos scanned with film scanners|Market Square in Radków|Corrected by Jacek Halicki",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Radków, Poland – the townhall and marketplace",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-07-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "own work, Minolta Dynax 505 SI Super 35 mm film camera, digitized by a film scanner",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Marcin \"dome\" Dąbrowski",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "CC-BY-SA-2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.5",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.5",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.5",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.5",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "177600993": {
+        "pageid": 177600993,
+        "ns": 6,
+        "title": "File:Вітряк із села Вільшана film 3.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7440051,
+            "width": 6868,
+            "height": 4572,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg/1280px-%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 852,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg/3840px-%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg/1280px-%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 852,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg/3840px-%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D1%82%D1%80%D1%8F%D0%BA_%D1%96%D0%B7_%D1%81%D0%B5%D0%BB%D0%B0_%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_film_3.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/177600993",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-10-30 17:36:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Вітряк із села Вільшана film 3",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Cultural heritage monuments in Ukraine with known IDs|Uploaded via Campaign:wlm-ua|Files with coordinates missing SDC location of creation|Images from Wiki Loves Monuments missing SDC inception|Images from Wiki Loves Monuments missing SDC creator|Images from Wiki Loves Monuments missing SDC depicts|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments missing SDC source of file|Cultural heritage monuments in Ukraine missing SDC location of creation|Cultural heritage monuments in Ukraine missing SDC depicts|Images from Wiki Loves Monuments 2025|Images from Wiki Loves Monuments 2025 in Ukraine|Windmill from Vilshana (Pyrohiv museum)|Wiki Loves Monuments in Ukraine 2025 - Film|Wiki Loves Monuments in Ukraine 2025 - Exterior|Wiki Loves Monuments in Ukraine 2025 - Quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.355680",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "30.512916",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Вітряк із села <a href=\"https://uk.wikipedia.org/wiki/%D0%92%D1%96%D0%BB%D1%8C%D1%88%D0%B0%D0%BD%D0%B0_(%D0%94%D0%B2%D0%BE%D1%80%D1%96%D1%87%D0%B0%D0%BD%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)\" class=\"extiw\" title=\"uk:Вільшана (Дворічанський район)\">Вільшана</a> Дворічанського району Харківської області, <a href=\"https://uk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%97%D0%B2\" class=\"extiw\" title=\"uk:Київ\">Київ</a>, <a href=\"https://uk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%BE%D0%B3%D1%96%D0%B2_(%D0%9A%D0%B8%D1%97%D0%B2)\" class=\"extiw\" title=\"uk:Пирогів (Київ)\">Пирогів</a>\n<p>Camera: Minolta Dynax 5\nLens: Sony 35mm f/1.4 G\nFilm: UFO image 200 expired\nScanner: Reflecta RPS 10M\n</p>\nDate: 2023",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-11-10",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Hrybiuk&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Hrybiuk (page does not exist)\">Hrybiuk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

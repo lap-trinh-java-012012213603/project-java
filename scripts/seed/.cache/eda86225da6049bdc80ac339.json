@@ -1,0 +1,384 @@
+{
+  "result_count": 4,
+  "page_count": 1,
+  "page_size": 20,
+  "page": 1,
+  "results": [
+    {
+      "id": "f5299a3c-348c-49e6-a345-75da4e28f025",
+      "title": "2010/365/77 That Old Semi Instant Gratification",
+      "indexed_on": "2016-11-16T20:31:08.100007Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/37996646802@N01/4444002903",
+      "url": "https://live.staticflickr.com/4011/4444002903_192684474c_b.jpg",
+      "creator": "cogdogblog",
+      "creator_url": "https://www.flickr.com/photos/37996646802@N01",
+      "license": "cc0",
+      "license_version": "1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "2010365",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camerapolaroid",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fiveku",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "granny",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analog",
+          "accuracy": 0.96584,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "analogue",
+          "accuracy": 0.99316,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "aperture",
+          "accuracy": 0.94677,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "equipment",
+          "accuracy": 0.95554,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "lens",
+          "accuracy": 0.99265,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "rangefinder",
+          "accuracy": 0.94185,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "technology",
+          "accuracy": 0.9775,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "zoom",
+          "accuracy": 0.98198,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"2010/365/77 That Old Semi Instant Gratification\" by cogdogblog is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 681,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/f5299a3c-348c-49e6-a345-75da4e28f025/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/f5299a3c-348c-49e6-a345-75da4e28f025/",
+      "related_url": "https://api.openverse.org/v1/images/f5299a3c-348c-49e6-a345-75da4e28f025/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "9569bf50-7329-4411-9d55-6a98a83413da",
+      "title": "Thrift Store Cameras",
+      "indexed_on": "2020-04-10T18:23:23.379852Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/25955895@N03/7434410748",
+      "url": "https://live.staticflickr.com/8145/7434410748_6f7a0a4225_b.jpg",
+      "creator": "Phillip Pessar",
+      "creator_url": "https://www.flickr.com/photos/25955895@N03",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "600",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "cameraporn",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "expired",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "find",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "instant",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "miami",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "onestep",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "polaroid",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "store",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "thrift",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Thrift Store Cameras\" by Phillip Pessar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 841,
+      "thumbnail": "https://api.openverse.org/v1/images/9569bf50-7329-4411-9d55-6a98a83413da/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/9569bf50-7329-4411-9d55-6a98a83413da/",
+      "related_url": "https://api.openverse.org/v1/images/9569bf50-7329-4411-9d55-6a98a83413da/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "a12926a4-0e43-47b8-abb9-ef33c46bea76",
+      "title": "quatro e trinta e nove.",
+      "indexed_on": "2020-04-03T01:27:25.778896Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/34145798@N00/12980576703",
+      "url": "https://live.staticflickr.com/7321/12980576703_d2c1ffffaf_b.jpg",
+      "creator": "dfactory",
+      "creator_url": "https://www.flickr.com/photos/34145798@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "analog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analu00f3gico",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "filme",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "kodak400",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "loja",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "market",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mercado",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "pentaxsuperme",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "store",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "supermarket",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "business",
+          "accuracy": 0.94533,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "commerce",
+          "accuracy": 0.97991,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "market",
+          "accuracy": 0.96873,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "shelf",
+          "accuracy": 0.91647,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "stock",
+          "accuracy": 0.95959,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "wholesale",
+          "accuracy": 0.90094,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"quatro e trinta e nove.\" by dfactory is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 687,
+      "thumbnail": "https://api.openverse.org/v1/images/a12926a4-0e43-47b8-abb9-ef33c46bea76/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/a12926a4-0e43-47b8-abb9-ef33c46bea76/",
+      "related_url": "https://api.openverse.org/v1/images/a12926a4-0e43-47b8-abb9-ef33c46bea76/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "11b267f5-bc61-455c-b9b9-b222170ef473",
+      "title": "Shelf At The Thrift Store",
+      "indexed_on": "2018-11-08T17:31:32.467511Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/25955895@N03/5927451496",
+      "url": "https://live.staticflickr.com/6127/5927451496_de73bbab35_b.jpg",
+      "creator": "Phillip Pessar",
+      "creator_url": "https://www.flickr.com/photos/25955895@N03",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "600",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "expired",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "found",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "miami",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photo",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "polaroid",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Shelf At The Thrift Store\" by Phillip Pessar is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 853,
+      "thumbnail": "https://api.openverse.org/v1/images/11b267f5-bc61-455c-b9b9-b222170ef473/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/11b267f5-bc61-455c-b9b9-b222170ef473/",
+      "related_url": "https://api.openverse.org/v1/images/11b267f5-bc61-455c-b9b9-b222170ef473/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}

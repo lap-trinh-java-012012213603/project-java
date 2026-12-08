@@ -1,0 +1,440 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "138016379": {
+        "pageid": 138016379,
+        "ns": 6,
+        "title": "File:KodakTMax400.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6704211,
+            "width": 5943,
+            "height": 3867,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/KodakTMax400.jpg/960px-KodakTMax400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 521,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/KodakTMax400.jpg/1920px-KodakTMax400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/KodakTMax400.jpg/960px-KodakTMax400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 521,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/KodakTMax400.jpg/1920px-KodakTMax400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/KodakTMax400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:KodakTMax400.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/138016379",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-23 20:38:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "KodakTMax400",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kodak|Kodak T-MAX films|Self-published work|Kodak black-and-white negative films|Kodak products|Kodak films|Photographs taken on Kodak T-MAX 400 films",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "T-Max 400 is a black and white photographic film produced by Kodak",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-03-28 10:24:57",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Meshari_Alawfi\" class=\"mw-redirect\" title=\"User:Meshari Alawfi\">Meshari Alawfi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "82337041": {
+        "pageid": 82337041,
+        "ns": 6,
+        "title": "File:Kodak T-Max 400 - DXO PhotoLab.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11664592,
+            "width": 6240,
+            "height": 4160,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kodak_T-Max_400_-_DXO_PhotoLab.jpg/960px-Kodak_T-Max_400_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kodak_T-Max_400_-_DXO_PhotoLab.jpg/1920px-Kodak_T-Max_400_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kodak_T-Max_400_-_DXO_PhotoLab.jpg/960px-Kodak_T-Max_400_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Kodak_T-Max_400_-_DXO_PhotoLab.jpg/1920px-Kodak_T-Max_400_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Kodak_T-Max_400_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_T-Max_400_-_DXO_PhotoLab.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/82337041",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-09-19 19:15:03",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak T-Max 400 - DXO PhotoLab",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Broadstairs 2017 1 DxO PhotoLab FilmPack black and white film emulation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This image is one of a number of the same photograph created from one particular otherwise non-processed <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW image</a> rendered in <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 2 Elite</a> through a 'Black &amp; white' tool range designed to digitally emulate different film stocks. This particular black &amp; white film stock emulation is in the file title.<br><br><b>Mobile device view</b> (Sep 2019): Wikimedia makes it difficult to immediately view photo groups related to this image. To see its most relevant allied photos, click  on <a href=\"//commons.wikimedia.org/wiki/Category:DxO_PhotoLab_FilmPack_black_and_white_film_emulation\" title=\"Category:DxO PhotoLab FilmPack black and white film emulation\">FilmPack black and white emulation</a>, <a href=\"//commons.wikimedia.org/wiki/Category:Digitally_manipulated_photographs\" title=\"Category:Digitally manipulated photographs\">Digitally manipulated photographs</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Images_digitally_modified_by_Acabashi\" title=\"Category:Images digitally modified by Acabashi\">Digitally modified</a> images. You can add a beta click-through 'categories' button to the very bottom of photo-pages you view by going to settings... three-bar icon top left.<br><b>Desktop view</b> (Sep 2019): Wikimedia makes it difficult to immediately view the helpful category links where you can find images related to this one in a variety of ways; for these go to the very bottom of the page.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-08-17 17:58:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "111143207": {
+        "pageid": 111143207,
+        "ns": 6,
+        "title": "File:Zeiss Ikon Nettar - Kodak T-MAX 400 - July 2021 Kaivokatu.tif",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 119443662,
+            "width": 5518,
+            "height": 5411,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif/lossless-page1-960px-Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 784,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif/lossless-page1-1920px-Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif/lossless-page1-960px-Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 784,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif/lossless-page1-1920px-Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zeiss_Ikon_Nettar_-_Kodak_T-MAX_400_-_July_2021_Kaivokatu.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/111143207",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-10-17 12:37:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zeiss Ikon Nettar - Kodak T-MAX 400 - July 2021 Kaivokatu",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kaivokatu|Urban landscapes|Self-published work|21st-century black and white photographs of Finland|July 2021 in Helsinki|Black and white photographs of Kluuvi",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kaivokatu, Helsinki. July 2021.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2021-07-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Tero_Koistinen\" title=\"User:Tero Koistinen\">Tero Koistinen</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "49731134": {
+        "pageid": 49731134,
+        "ns": 6,
+        "title": "File:Zorb Football Kodak T-Max.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3984360,
+            "width": 3089,
+            "height": 2048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zorb_Football_Kodak_T-Max.jpg/960px-Zorb_Football_Kodak_T-Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 530,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zorb_Football_Kodak_T-Max.jpg/1920px-Zorb_Football_Kodak_T-Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zorb_Football_Kodak_T-Max.jpg/960px-Zorb_Football_Kodak_T-Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 530,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Zorb_Football_Kodak_T-Max.jpg/1920px-Zorb_Football_Kodak_T-Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Zorb_Football_Kodak_T-Max.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zorb_Football_Kodak_T-Max.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/49731134",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-06-26 15:20:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zorb Football Kodak T-Max",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Bubble football|License migration redundant|Self-published work|Uploaded with en.wp upload wizard|Photographs taken on Kodak T-MAX 400 films",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "a picture of people playing zorb football",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-06-24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p>Minolta Maxxum 7000, AF-50 lens, Kodak T-Max 400 film, Scanned with Noritsu-Koki EZ controller<br>\n</p>\n<b>Previously published:</b> Google plus page. <a rel=\"nofollow\" class=\"external free\" href=\"https://plus.google.com/+KelvinQikaiWang/posts\">https://plus.google.com/+KelvinQikaiWang/posts</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Kilo-echo-lima-victor-india-november&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Kilo-echo-lima-victor-india-november (page does not exist)\">Kilo-echo-lima-victor-india-november</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

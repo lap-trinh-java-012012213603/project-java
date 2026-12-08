@@ -1,0 +1,542 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "80530496": {
+        "pageid": 80530496,
+        "ns": 6,
+        "title": "File:Canon A1 with FD 50mm f 1.4.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 306235,
+            "width": 1024,
+            "height": 685,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Canon_A1_with_FD_50mm_f_1.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 856,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Canon_A1_with_FD_50mm_f_1.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 856
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Canon_A1_with_FD_50mm_f_1.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_A1_with_FD_50mm_f_1.4.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/80530496",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-07-19 08:14:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon A1 with FD 50mm f 1.4",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Canon A-1|Flickr images reviewed by FlickreviewR 2|Reflected photographers in camera lenses|Canon FDn 50mm F1.4|Files from pointnshoot Flickr stream",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Canon A1 35mm film single lens reflex camera with FD 50mm f/1.4 lens.  This camera is still functional after all these years.  I have used and abused this camera and it still WORKS!  It also suffers from the dreaded Canon Squeal.\nIntroduced in 1978.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-10-27 17:47:36",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/pointnshoot/281049981/\">https://www.flickr.com/photos/pointnshoot/281049981/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "pointnshoot",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "45877831": {
+        "pageid": 45877831,
+        "ns": 6,
+        "title": "File:Canon FD 50mm 1-1.4 (15672942764).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7450000,
+            "width": 5047,
+            "height": 3351,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Canon_FD_50mm_1-1.4_%2815672942764%29.jpg/1280px-Canon_FD_50mm_1-1.4_%2815672942764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 850,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Canon_FD_50mm_1-1.4_%2815672942764%29.jpg/3840px-Canon_FD_50mm_1-1.4_%2815672942764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Canon_FD_50mm_1-1.4_%2815672942764%29.jpg/1280px-Canon_FD_50mm_1-1.4_%2815672942764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 850,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Canon_FD_50mm_1-1.4_%2815672942764%29.jpg/3840px-Canon_FD_50mm_1-1.4_%2815672942764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Canon_FD_50mm_1-1.4_%2815672942764%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_FD_50mm_1-1.4_(15672942764).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45877831",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-12-25 21:42:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon FD 50mm 1-1.4 (15672942764)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|Files uploaded by INeverCry|Canon FD 50mm f/1.4",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Januar 2015\n</p><p>Canon EOS 60D\nEF-S 17-85mm f/4-5.6 IS USM\n</p><p>Creative Commons Licence BY 2.0\n<a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/2.0/\">creativecommons.org/licenses/by/2.0/</a>\n</p><p>Quellenangabe / Credit:\n</p>\nMaja Dumat - CC BY 2.0",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-01-09 21:32",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/blumenbiene/15672942764/\">Canon FD 50mm 1:1.4</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/47439717@N05\">Maja Dumat</a> from Deutschland (Germany)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "45877826": {
+        "pageid": 45877826,
+        "ns": 6,
+        "title": "File:Canon FD 50mm 1-1.4 (16248381946).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6187140,
+            "width": 4815,
+            "height": 3140,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canon_FD_50mm_1-1.4_%2816248381946%29.jpg/1280px-Canon_FD_50mm_1-1.4_%2816248381946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 835,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canon_FD_50mm_1-1.4_%2816248381946%29.jpg/3840px-Canon_FD_50mm_1-1.4_%2816248381946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canon_FD_50mm_1-1.4_%2816248381946%29.jpg/1280px-Canon_FD_50mm_1-1.4_%2816248381946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 835,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Canon_FD_50mm_1-1.4_%2816248381946%29.jpg/3840px-Canon_FD_50mm_1-1.4_%2816248381946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Canon_FD_50mm_1-1.4_%2816248381946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_FD_50mm_1-1.4_(16248381946).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45877826",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-12-25 21:42:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon FD 50mm 1-1.4 (16248381946)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|Files uploaded by INeverCry|Canon FD 50mm f/1.4",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Januar 2015\n</p><p>Canon EOS 60D\nEF-S 17-85mm f/4-5.6 IS USM\n</p><p>Creative Commons Licence BY 2.0\n<a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by/2.0/\">creativecommons.org/licenses/by/2.0/</a>\n</p><p>Quellenangabe / Credit:\n</p>\nMaja Dumat - CC BY 2.0",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-01-09 21:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/blumenbiene/16248381946/\">Canon FD 50mm 1:1.4</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/47439717@N05\">Maja Dumat</a> from Deutschland (Germany)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "48615264": {
+        "pageid": 48615264,
+        "ns": 6,
+        "title": "File:Canon FD 50mm f-1.4 S.S.C. Lens (5778074077).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 928662,
+            "width": 1700,
+            "height": 1700,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg/1280px-Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1280,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/9/98/Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg/1280px-Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1280,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/98/Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Canon_FD_50mm_f-1.4_S.S.C._Lens_%285778074077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_FD_50mm_f-1.4_S.S.C._Lens_(5778074077).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48615264",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-05-07 09:41:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon FD 50mm f-1.4 S.S.C. Lens (5778074077)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by FlickreviewR|Canon FD 50mm f/1.4",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Canon Lens FD 50mm 1:1.4 S.S.C. \n</p><p>The rear lenscap (attached to the lens) is probably not made by Canon.  (Underneath the lens is a modern Canon EOS rear lenscap.)\n</p><p>Taken with a Canon T2i/550D and Canon 100mm f/2.8 Macro lens at f/6.3.  52 1/5-second exposures at ISO100 in a focus stack (DoF stack) were combined with Zerene Stacker in DMAP mode.  The exposures were spaced by pressing the \"&gt;\" button on the EOS utility live-view screen.  \n</p>\nThis is a 50% crop of the original image.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-05-22 20:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/s58y/5778074077/\">Canon FD 50mm f/1.4 S.S.C. Lens</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/45032885@N04\">s58y</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "39264692": {
+        "pageid": 39264692,
+        "ns": 6,
+        "title": "File:Canon FD lens DenisBarthel 2015 10.JPG",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2659305,
+            "width": 2653,
+            "height": 2591,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Canon_FD_lens_DenisBarthel_2015_10.JPG/1280px-Canon_FD_lens_DenisBarthel_2015_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1250,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Canon_FD_lens_DenisBarthel_2015_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Canon_FD_lens_DenisBarthel_2015_10.JPG/1280px-Canon_FD_lens_DenisBarthel_2015_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1250,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Canon_FD_lens_DenisBarthel_2015_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Canon_FD_lens_DenisBarthel_2015_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Canon_FD_lens_DenisBarthel_2015_10.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/39264692",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-03-28 18:21:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Canon FD lens DenisBarthel 2015 10",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Sony ILCE-7|Self-published work|Files by Denis Barthel/Quality Images|Canon FD 50mm f/1.8|Files by Denis Barthel/Photographical equipment",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Canon FD 50mm f/1.8",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-03-09 16:58:16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Denis_Barthel\" title=\"User:Denis Barthel\">Denis Barthel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

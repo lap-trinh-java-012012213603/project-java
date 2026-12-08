@@ -1,0 +1,94 @@
+{
+  "result_count": 1,
+  "page_count": 1,
+  "page_size": 5,
+  "page": 1,
+  "results": [
+    {
+      "id": "86cc6700-1432-4e6e-808a-71df7f3e8af2",
+      "title": "Fish Tacos - mid fry",
+      "indexed_on": "2018-12-21T12:34:40.573425Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/31599292@N00/6169627132",
+      "url": "https://live.staticflickr.com/6178/6169627132_c68373f81c_b.jpg",
+      "creator": "JamesCohen",
+      "creator_url": "https://www.flickr.com/photos/31599292@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "cod",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "contax",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "contaxg2",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "deepfry",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fishtacos",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "lodgepan",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "meatthermometer",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "parchmentpaper",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "portra400",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tla200",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Fish Tacos - mid fry\" by JamesCohen is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 664,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/86cc6700-1432-4e6e-808a-71df7f3e8af2/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/86cc6700-1432-4e6e-808a-71df7f3e8af2/",
+      "related_url": "https://api.openverse.org/v1/images/86cc6700-1432-4e6e-808a-71df7f3e8af2/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}
