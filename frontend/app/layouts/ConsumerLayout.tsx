@@ -1,14 +1,18 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
+  BookOpen,
+  Building2,
   ChevronDown,
   Film,
   Images,
   LogOut,
   Menu,
   MessageCircle,
+  ShieldCheck,
   ShoppingBag,
   Sparkles,
+  Truck,
   User,
   Wallet,
   X,
@@ -17,9 +21,10 @@ import { Link, NavLink, Outlet, useLocation, useNavigate } from "react-router";
 import { iamApi, mapProfileToAuthUser, resolveAvatarUrl } from "@/features/iam/api/iamApi";
 import { NotificationBellPopover } from "@/features/notification/components/NotificationBellPopover";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { AnalogLogo } from "@/shared/components/ui/AnalogLogo";
 import { Button } from "@/shared/components/ui/Button";
-import { useAuthStore } from "@/shared/stores/useAuthStore";
+import { useAuthStore, type RoleCode } from "@/shared/stores/useAuthStore";
 import { useBookingDraftStore } from "@/shared/stores/useBookingDraftStore";
 import { cn } from "@/shared/utils/cn";
 
@@ -30,8 +35,45 @@ const NAV_ITEMS = [
   { to: "/community", label: "Cộng đồng" },
 ];
 
+const PORTAL_SWITCHER_ITEMS: Array<{
+  role: RoleCode;
+  to: string;
+  label: string;
+  description: string;
+  icon: React.ComponentType<{ className?: string }>;
+}> = [
+  {
+    role: "LAB_OWNER",
+    to: "/lab-portal",
+    label: "Cổng Phòng Lab",
+    description: "Kanban buồng tối & trả ảnh",
+    icon: Building2,
+  },
+  {
+    role: "ADMIN",
+    to: "/admin",
+    label: "Quản trị hệ thống",
+    description: "Duyệt hồ sơ & đối soát",
+    icon: ShieldCheck,
+  },
+  {
+    role: "EXPERT",
+    to: "/expert",
+    label: "Góc Chuyên gia",
+    description: "Cẩm nang & Workshop",
+    icon: BookOpen,
+  },
+  {
+    role: "DELIVERY_PARTNER",
+    to: "/delivery",
+    label: "Cổng Giao nhận",
+    description: "Chuyến lấy & trả phim",
+    icon: Truck,
+  },
+];
+
 export default function ConsumerLayout() {
-  const { user, isAuthenticated, refreshToken, updateUser, logout } = useAuthStore();
+  const { user, isAuthenticated, refreshToken, hasRole, updateUser, logout } = useAuthStore();
   const bookingItems = useBookingDraftStore((s) => s.items);
   const totalDraftRolls = bookingItems.reduce((sum, item) => sum + item.rollQuantity, 0);
 
@@ -54,13 +96,16 @@ export default function ConsumerLayout() {
   useEffect(() => {
     if (!profileQuery.data) return;
     const synced = mapProfileToAuthUser(profileQuery.data);
+    const currentRolesKey = (user?.roles || []).join(",");
+    const syncedRolesKey = (synced.roles || []).join(",");
     if (
       synced.avatarUrl !== user?.avatarUrl ||
-      synced.fullName !== user?.fullName
+      synced.fullName !== user?.fullName ||
+      syncedRolesKey !== currentRolesKey
     ) {
       updateUser(synced);
     }
-  }, [profileQuery.data, user?.avatarUrl, user?.fullName, updateUser]);
+  }, [profileQuery.data, user?.avatarUrl, user?.fullName, user?.roles, updateUser]);
 
   const avatarSrc = resolveAvatarUrl(user?.avatarUrl);
 
@@ -99,6 +144,15 @@ export default function ConsumerLayout() {
       navigate("/");
     }
   };
+
+  const loginUrl = buildLoginRedirectUrl(location.pathname, location.search);
+  const registerUrl =
+    location.pathname && !location.pathname.startsWith("/auth/") && location.pathname !== "/"
+      ? `/auth/register?redirect=${encodeURIComponent(`${location.pathname}${location.search}`)}`
+      : "/auth/register";
+  const availablePortals = isAuthenticated
+    ? PORTAL_SWITCHER_ITEMS.filter((portal) => hasRole(portal.role))
+    : [];
 
   const initials =
     user?.fullName
@@ -237,6 +291,36 @@ export default function ConsumerLayout() {
                       <Film className="w-4 h-4" />
                       <span>Đặt lịch tráng scan</span>
                     </Link>
+                    {availablePortals.length > 0 && (
+                      <>
+                        <div className="my-1 border-t border-border" />
+                        <div className="px-4 pt-1.5 pb-1">
+                          <p className="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                            Chuyển cổng làm việc
+                          </p>
+                        </div>
+                        {availablePortals.map((portal) => {
+                          const PortalIcon = portal.icon;
+                          return (
+                            <Link
+                              key={portal.to}
+                              to={portal.to}
+                              className="flex items-start gap-2.5 px-4 py-2 text-sm text-ink hover:bg-terracotta-subtle/60 transition-colors"
+                            >
+                              <PortalIcon className="w-4 h-4 mt-0.5 text-terracotta-cta shrink-0" />
+                              <span className="min-w-0">
+                                <span className="block font-medium leading-snug">
+                                  {portal.label}
+                                </span>
+                                <span className="block text-[11px] text-ink-muted truncate">
+                                  {portal.description}
+                                </span>
+                              </span>
+                            </Link>
+                          );
+                        })}
+                      </>
+                    )}
                     <div className="my-1 border-t border-border" />
                     <button
                       type="button"
@@ -251,12 +335,12 @@ export default function ConsumerLayout() {
               </div>
             ) : (
               <div className="hidden sm:flex items-center gap-2">
-                <Link to="/auth/login">
+                <Link to={loginUrl}>
                   <Button variant="ghost" size="sm">
                     Đăng nhập
                   </Button>
                 </Link>
-                <Link to="/auth/register">
+                <Link to={registerUrl}>
                   <Button variant="primary" size="sm">
                     Bắt đầu ngay
                   </Button>
@@ -299,14 +383,34 @@ export default function ConsumerLayout() {
               <Sparkles className="w-4 h-4" />
               <span>Trợ lý Nhiếp ảnh AI</span>
             </Link>
+            {availablePortals.length > 0 && (
+              <div className="pt-2 mt-2 border-t border-border space-y-1">
+                <p className="px-3.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                  Chuyển cổng làm việc
+                </p>
+                {availablePortals.map((portal) => {
+                  const PortalIcon = portal.icon;
+                  return (
+                    <Link
+                      key={portal.to}
+                      to={portal.to}
+                      className="flex items-center gap-2.5 px-3.5 py-2.5 rounded-lg text-sm font-medium text-ink hover:bg-terracotta-subtle/60"
+                    >
+                      <PortalIcon className="w-4 h-4 text-terracotta-cta shrink-0" />
+                      <span>{portal.label}</span>
+                    </Link>
+                  );
+                })}
+              </div>
+            )}
             {!isAuthenticated && (
               <div className="pt-2 flex items-center gap-2">
-                <Link to="/auth/login" className="flex-1">
+                <Link to={loginUrl} className="flex-1">
                   <Button variant="outline" className="w-full" size="sm">
                     Đăng nhập
                   </Button>
                 </Link>
-                <Link to="/auth/register" className="flex-1">
+                <Link to={registerUrl} className="flex-1">
                   <Button variant="primary" className="w-full" size="sm">
                     Đăng ký
                   </Button>

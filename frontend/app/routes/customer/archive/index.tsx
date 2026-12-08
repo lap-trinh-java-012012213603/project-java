@@ -12,7 +12,7 @@ import {
   Trash2,
   Users,
 } from "lucide-react";
-import { Link } from "react-router";
+import { Link, useLocation } from "react-router";
 import { archiveApi } from "@/features/archive/api/archiveApi";
 import { RollCard } from "@/features/archive/components/RollCard";
 import {
@@ -21,6 +21,7 @@ import {
 } from "@/features/archive/data/curatedArchiveFallback";
 import type { ArchiveAlbum, ArchiveRoll } from "@/features/archive/types";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
@@ -55,6 +56,7 @@ function getVisibilityLabel(visibility?: string | null): string {
 }
 
 export default function ArchiveOverviewPage() {
+  const location = useLocation();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
   const queryClient = useQueryClient();
 
@@ -282,7 +284,7 @@ export default function ArchiveOverviewPage() {
 
           <div className="flex items-center gap-2 shrink-0">
             {!isAuthenticated ? (
-              <Link to="/auth/login">
+              <Link to={buildLoginRedirectUrl(location.pathname, location.search)}>
                 <Button size="sm" variant="primary">
                   Đăng nhập
                 </Button>

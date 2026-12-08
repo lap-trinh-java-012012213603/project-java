@@ -13,7 +13,8 @@ import {
   Sparkles,
   Users,
 } from "lucide-react";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { archiveApi } from "@/features/archive/api/archiveApi";
 import { CURATED_ARCHIVE_ROLLS, formatFrameNumber } from "@/features/archive/data/curatedArchiveFallback";
 import { communityApi } from "@/features/community/api/communityApi";
@@ -56,6 +57,7 @@ const ARTICLE_CATEGORIES = [
 ];
 
 export default function CommunityHubPage() {
+  const location = useLocation();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const { user, isAuthenticated } = useAuthStore();
@@ -214,7 +216,7 @@ export default function CommunityHubPage() {
   const handleOpenNewDiscussion = () => {
     if (!isAuthenticated) {
       notifyInfo("Vui lòng đăng nhập để đặt câu hỏi hoặc khoe ảnh");
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
     setNewPostOpen(true);
@@ -592,7 +594,7 @@ export default function CommunityHubPage() {
                       onClick={() => {
                         if (!isAuthenticated && !ws.isDemo) {
                           notifyInfo("Vui lòng đăng nhập để giữ chỗ tham gia Workshop");
-                          navigate("/auth/login");
+                          navigate(buildLoginRedirectUrl(location.pathname, location.search));
                           return;
                         }
                         registerWorkshopMutation.mutate(ws);

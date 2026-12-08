@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, Bookmark, BookOpen, Heart, MessageSquare, Send } from "lucide-react";
-import { Link, useNavigate, useParams } from "react-router";
+import { Link, useLocation, useNavigate, useParams } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { communityApi } from "@/features/community/api/communityApi";
 import { CURATED_COMMENTS_BY_TARGET } from "@/features/community/data/curatedCommunityFallback";
 import { parseApiError } from "@/shared/api/handleApiError";
@@ -18,6 +19,7 @@ import { formatArticleCategoryLabel, formatDateVi } from "@/shared/utils/formatt
 
 export default function CommunityArticleDetailPage() {
   const { slugOrId = "" } = useParams();
+  const location = useLocation();
   const navigate = useNavigate();
   const queryClient = useQueryClient();
   const { isAuthenticated, user } = useAuthStore();
@@ -159,7 +161,7 @@ export default function CommunityArticleDetailPage() {
   const handleToggle = (type: "LIKE" | "BOOKMARK", nextState: boolean) => {
     if (!isAuthenticated && !article.isDemo) {
       notifyInfo("Vui lòng đăng nhập để thả tim hoặc lưu bài viết");
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
     reactionMutation.mutate({ reactionType: type, active: nextState });
@@ -246,7 +248,7 @@ export default function CommunityArticleDetailPage() {
             e.preventDefault();
             if (!commentText.trim()) return;
             if (!isAuthenticated && !article.isDemo) {
-              navigate("/auth/login");
+              navigate(buildLoginRedirectUrl(location.pathname, location.search));
               return;
             }
             createCommentMutation.mutate();

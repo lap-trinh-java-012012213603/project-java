@@ -9,7 +9,7 @@ import {
   Send,
   Sparkles,
 } from "lucide-react";
-import { Link, useSearchParams } from "react-router";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { marketplaceApi } from "@/features/marketplace/api/marketplaceApi";
 import type { RespondOfferInput } from "@/features/marketplace/types";
 import { messagingApi } from "@/features/messaging/api/messagingApi";
@@ -26,6 +26,7 @@ import type {
 } from "@/features/messaging/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { useStompTopic } from "@/shared/hooks/useStompTopic";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
@@ -45,6 +46,7 @@ import {
 type InboxFilter = "ALL" | "MARKET" | "LAB" | "UNREAD";
 
 export default function MessagesPage() {
+  const location = useLocation();
   const [searchParams, setSearchParams] = useSearchParams();
   const queryClient = useQueryClient();
   const { user, isAuthenticated } = useAuthStore();
@@ -343,7 +345,7 @@ export default function MessagesPage() {
           </span>
           {!isAuthenticated && (
             <Link
-              to="/auth/login"
+              to={buildLoginRedirectUrl(location.pathname, location.search)}
               className="font-semibold text-terracotta-cta hover:underline shrink-0"
             >
               Đăng nhập ngay →

@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useMutation } from "@tanstack/react-query";
-import { Eye, EyeOff, Lock, Mail, Phone, User } from "lucide-react";
+import { AlertCircle, Eye, EyeOff, Lock, Mail, Phone, User } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { z } from "zod";
@@ -26,24 +26,33 @@ const VN_PHONE_REGEX = /^(0|\+84)(3|5|7|8|9)[0-9]{8}$/;
 const STRONG_PASSWORD_REGEX =
   /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&_#-])[A-Za-z\d@$!%*?&_#-]{8,72}$/;
 
-const registerSchema = z.object({
-  fullName: z
-    .string()
-    .trim()
-    .min(2, "Họ và tên cần tối thiểu 2 ký tự")
-    .max(120, "Họ và tên tối đa 120 ký tự"),
-  phoneNumber: z
-    .string()
-    .trim()
-    .regex(VN_PHONE_REGEX, "Số điện thoại di động Việt Nam không hợp lệ"),
-  email: z.string().trim().email("Email chưa đúng định dạng"),
-  password: z
-    .string()
-    .regex(
-      STRONG_PASSWORD_REGEX,
-      "Mật khẩu cần tối thiểu 8 ký tự gồm chữ hoa, chữ thường, số và ký tự đặc biệt (@$!%*?&_#-)"
-    ),
-});
+const registerSchema = z
+  .object({
+    fullName: z
+      .string()
+      .trim()
+      .min(2, "Họ và tên cần tối thiểu 2 ký tự")
+      .max(120, "Họ và tên tối đa 120 ký tự"),
+    phoneNumber: z
+      .string()
+      .trim()
+      .regex(VN_PHONE_REGEX, "Số điện thoại di động Việt Nam không hợp lệ"),
+    email: z.string().trim().email("Email chưa đúng định dạng"),
+    password: z
+      .string()
+      .regex(
+        STRONG_PASSWORD_REGEX,
+        "Mật khẩu cần tối thiểu 8 ký tự gồm chữ hoa, chữ thường, số và ký tự đặc biệt (@$!%*?&_#-)"
+      ),
+    confirmPassword: z.string().min(1, "Vui lòng nhập lại mật khẩu để xác nhận"),
+    acceptTerms: z.boolean().refine((checked) => checked === true, {
+      message: "Bạn cần đồng ý với Điều khoản sử dụng và Chính sách bảo mật",
+    }),
+  })
+  .refine((data) => data.password === data.confirmPassword, {
+    message: "Mật khẩu xác nhận không khớp",
+    path: ["confirmPassword"],
+  });
 
 type RegisterFormValues = z.infer<typeof registerSchema>;
 
@@ -64,6 +73,7 @@ export default function RegisterPage() {
   const setAuth = useAuthStore((s) => s.setAuth);
 
   const [showPassword, setShowPassword] = useState(false);
+  const [showConfirmPassword, setShowConfirmPassword] = useState(false);
   const [favoriteFormats, setFavoriteFormats] = useState<string[]>(["FMT_135"]);
   const [preferredColorTones, setPreferredColorTones] = useState<string[]>(["WARM_PASTEL"]);
   const [formError, setFormError] = useState<string | null>(null);
@@ -81,13 +91,18 @@ export default function RegisterPage() {
       phoneNumber: "",
       email: "",
       password: "",
+      confirmPassword: "",
+      acceptTerms: false,
     },
   });
 
   const registerMutation = useMutation({
     mutationFn: (values: RegisterFormValues) =>
       iamApi.register({
-        ...values,
+        fullName: values.fullName,
+        phoneNumber: values.phoneNumber,
+        email: values.email,
+        password: values.password,
         stylePreferences: {
           favoriteFormats,
           preferredColorTones,
@@ -197,6 +212,27 @@ export default function RegisterPage() {
           {...register("password")}
         />
 
+        <Input
+          label="Xác nhận mật khẩu"
+          type={showConfirmPassword ? "text" : "password"}
+          autoComplete="new-password"
+          required
+          leftIcon={<Lock className="w-4 h-4" />}
+          rightIcon={
+            <button
+              type="button"
+              aria-label="Hiện hoặc ẩn mật khẩu xác nhận"
+              onClick={() => setShowConfirmPassword((prev) => !prev)}
+              className="hover:text-ink cursor-pointer"
+            >
+              {showConfirmPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+            </button>
+          }
+          placeholder="Nhập lại mật khẩu của bạn"
+          error={errors.confirmPassword?.message}
+          {...register("confirmPassword")}
+        />
+
         {/* Chọn nhanh gu chụp phim tùy chọn */}
         <div className="p-4 rounded-[var(--radius-card)] bg-surface border border-border space-y-3">
           <p className="text-xs font-medium text-ink">Gu chụp phim bạn thích (Tùy chọn)</p>
@@ -238,6 +274,36 @@ export default function RegisterPage() {
               );
             })}
           </div>
+        </div>
+
+        {/* Đồng ý Điều khoản sử dụng & Chính sách bảo mật */}
+        <div className="space-y-1.5">
+          <label className="flex items-start gap-2.5 text-xs text-ink-secondary cursor-pointer select-none leading-relaxed">
+            <input
+              type="checkbox"
+              className="mt-0.5 h-4 w-4 rounded border-border-strong accent-terracotta-cta cursor-pointer shrink-0"
+              aria-invalid={errors.acceptTerms ? true : undefined}
+              {...register("acceptTerms")}
+            />
+            <span>
+              Tôi đã đọc và đồng ý với{" "}
+              <span className="font-medium text-ink underline decoration-border-strong underline-offset-2">
+                Điều khoản sử dụng
+              </span>{" "}
+              và{" "}
+              <span className="font-medium text-ink underline decoration-border-strong underline-offset-2">
+                Chính sách bảo mật
+              </span>{" "}
+              của AnalogHub.
+              <span className="text-brick-text ml-1">*</span>
+            </span>
+          </label>
+          {errors.acceptTerms?.message && (
+            <p className="flex items-center text-xs text-brick-text gap-1">
+              <AlertCircle className="w-3.5 h-3.5 shrink-0" />
+              <span>{errors.acceptTerms.message}</span>
+            </p>
+          )}
         </div>
 
         <Button

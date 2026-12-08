@@ -1,7 +1,8 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { CheckCircle2, MapPin, Plus, ShieldCheck, Truck, Wallet } from "lucide-react";
-import { Link, useNavigate } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { bookingApi } from "@/features/booking/api/bookingApi";
 import type { CreateCheckoutRequest } from "@/features/booking/types";
 import { iamApi } from "@/features/iam/api/iamApi";
@@ -42,6 +43,7 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
   onClose,
   listing,
 }) => {
+  const location = useLocation();
   const navigate = useNavigate();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
   const queryClient = useQueryClient();
@@ -180,7 +182,7 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
 
     if (!isAuthenticated) {
       onClose();
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
 

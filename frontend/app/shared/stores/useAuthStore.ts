@@ -2,7 +2,19 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { ssrSafeLocalStorage } from "../utils/storage";
 
-export type UserRole = "CUSTOMER" | "EXPERT" | "LAB_OWNER" | (string & {});
+export type RoleCode =
+  | "CUSTOMER"
+  | "EXPERT"
+  | "LAB_OWNER"
+  | "DELIVERY_PARTNER"
+  | "ADMIN"
+  | (string & {});
+
+export type UserRole = RoleCode;
+
+function normalizeRoleCode(role: string): string {
+  return role.trim().toUpperCase().replace(/^ROLE_/, "");
+}
 
 export interface UserStylePreferences {
   favoriteFormats?: string[];
@@ -70,11 +82,11 @@ export const useAuthStore = create<AuthState>()(
         })),
 
       hasRole: (role) => {
-        const userRoles = get().user?.roles || [];
+        const userRoles = (get().user?.roles || []).map(normalizeRoleCode);
         if (Array.isArray(role)) {
-          return role.some((r) => userRoles.includes(r));
+          return role.some((r) => userRoles.includes(normalizeRoleCode(r)));
         }
-        return userRoles.includes(role);
+        return userRoles.includes(normalizeRoleCode(role));
       },
 
       logout: () =>
