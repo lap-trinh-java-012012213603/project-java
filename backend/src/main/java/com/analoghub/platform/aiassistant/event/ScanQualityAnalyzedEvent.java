@@ -1,5 +1,6 @@
 package com.analoghub.platform.aiassistant.event;
 
+import com.analoghub.platform.common.event.ScanQualityReport;
 import lombok.Builder;
 
 import java.time.Instant;
@@ -18,5 +19,5 @@ public record ScanQualityAnalyzedEvent(
         String overallQcStatus,
         boolean systematicScannerScratchDetected,
         Instant analyzedAt
-) {
+) implements ScanQualityReport {
 }
