@@ -12,6 +12,7 @@ export default [
     route("labs/:slugOrId", "routes/customer/lab-detail.tsx"),
     route("bookings/new", "routes/customer/booking-wizard.tsx"),
     route("orders/payment-callback", "routes/customer/payment-callback.tsx"),
+    route("orders/:orderId", "routes/customer/order-detail.tsx"),
     route("payment/vnpay-return", "routes/customer/payment-callback.tsx", { id: "vnpay-return-alias" }),
     route("archive", "routes/customer/archive/index.tsx"),
     route("archive/rolls/:rollId", "routes/customer/archive/roll-detail.tsx"),

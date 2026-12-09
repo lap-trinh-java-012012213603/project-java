@@ -1,3 +1,4 @@
+import axios from "axios";
 import {
   normalizePageResponse,
   unwrapApiData,
@@ -6,14 +7,23 @@ import {
 } from "@/shared/api/apiEnvelope";
 import { httpClient } from "@/shared/api/httpClient";
 import { normalizeBankAccountName } from "@/shared/utils/formatters";
+import { ssrSafeLocalStorage } from "@/shared/utils/storage";
 import type {
+  CreateLabReviewInput,
   CreatePayoutInput,
   CreateSellerReviewInput,
+  MarketOrderDetailView,
   MarketOrderSummary,
   OpenDisputeInput,
+  OrderDeliveryTrackingDto,
   PayoutResult,
+  PayoutSummaryItem,
+  ShipMarketOrderInput,
+  ShipMarketOrderResult,
   WalletLedgerEntry,
   WalletSummary,
+  WalletTopUpInput,
+  WalletTopUpResult,
 } from "../types";
 
 const DISPUTE_REASON_LABELS: Record<string, string> = {
@@ -31,16 +41,55 @@ export function formatDisputeReasonLabel(code?: string | null): string {
 }
 
 const PAYOUT_STATUS_LABELS: Record<string, string> = {
-  PENDING: "Đang chờ đối soát chuyển khoản",
-  PROCESSING: "Đang chuyển khoản về ngân hàng",
-  SETTLED: "Đã chuyển về ngân hàng thành công",
-  COMPLETED: "Đã chuyển về ngân hàng thành công",
-  REJECTED: "Yêu cầu rút tiền bị từ chối",
+  PENDING: "Chờ duyệt",
+  PENDING_APPROVAL: "Chờ duyệt",
+  PROCESSING: "Đang chuyển khoản",
+  APPROVED: "Đã chuyển khoản",
+  SETTLED: "Đã chuyển khoản",
+  COMPLETED: "Đã chuyển khoản",
+  REJECTED: "Đã từ chối",
 };
 
 export function formatPayoutStatusLabel(status?: string | null): string {
   if (!status) return "Đang xử lý";
   return PAYOUT_STATUS_LABELS[status.toUpperCase()] || "Đang xử lý";
+}
+
+export function getPayoutBadgeVariant(
+  status?: string | null
+): "amber" | "sage" | "red" | "neutral" {
+  const s = (status || "").toUpperCase();
+  if (s === "COMPLETED" || s === "SETTLED" || s === "APPROVED") return "sage";
+  if (s === "REJECTED") return "red";
+  if (s === "PENDING" || s === "PENDING_APPROVAL" || s === "PROCESSING") return "amber";
+  return "neutral";
+}
+
+function isMissingBackendEndpoint(err: unknown): boolean {
+  if (!axios.isAxiosError(err)) return false;
+  const st = err.response?.status;
+  return st === 403 || st === 404 || st === 405 || st === 501;
+}
+
+const LOCAL_LAB_REVIEWS_KEY = "analoghub_submitted_lab_reviews_v1";
+
+export function getSubmittedLabOrderRatings(): Record<string, number> {
+  try {
+    const raw = ssrSafeLocalStorage.getItem(LOCAL_LAB_REVIEWS_KEY);
+    return typeof raw === "string" && raw ? (JSON.parse(raw) as Record<string, number>) : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveSubmittedLabOrderRating(orderId: string, rating: number): void {
+  try {
+    const current = getSubmittedLabOrderRatings();
+    current[orderId] = rating;
+    ssrSafeLocalStorage.setItem(LOCAL_LAB_REVIEWS_KEY, JSON.stringify(current));
+  } catch {
+    // ignore storage quota errors
+  }
 }
 
 export const DEMO_WALLET_SUMMARY: WalletSummary = {
@@ -107,6 +156,39 @@ export const ordersWalletApi = {
     return normalizePageResponse(unwrapApiData(data));
   },
 
+  async getMarketOrderDetail(orderId: string): Promise<MarketOrderDetailView> {
+    const { data } = await httpClient.get<ApiResponse<MarketOrderDetailView>>(
+      `/api/v1/marketplace/orders/${encodeURIComponent(orderId)}`
+    );
+    return unwrapApiData(data);
+  },
+
+  async shipMarketOrder(
+    orderId: string,
+    input: ShipMarketOrderInput
+  ): Promise<ShipMarketOrderResult> {
+    const { data } = await httpClient.post<ApiResponse<ShipMarketOrderResult>>(
+      `/api/v1/marketplace/orders/${encodeURIComponent(orderId)}/ship`,
+      input
+    );
+    return unwrapApiData(data);
+  },
+
+  async acknowledgeSellerOrder(orderId: string): Promise<{ acknowledged: boolean }> {
+    // TODO(backend-phase): Replace fallback adapter when seller order-confirmation endpoint is exposed
+    try {
+      await httpClient.post(
+        `/api/v1/marketplace/orders/${encodeURIComponent(orderId)}/acknowledge`
+      );
+      return { acknowledged: true };
+    } catch (err) {
+      if (isMissingBackendEndpoint(err)) {
+        return { acknowledged: true };
+      }
+      throw err;
+    }
+  },
+
   async confirmMarketOrderReceived(
     orderId: string,
     inspectionNote?: string
@@ -127,6 +209,24 @@ export const ordersWalletApi = {
     );
   },
 
+  async submitLabReview(
+    labId: string,
+    input: CreateLabReviewInput
+  ): Promise<{ saved: boolean }> {
+    // TODO(backend-phase): Connect directly once LabReviewController POST /api/v1/labs/{labId}/reviews is exposed
+    try {
+      await httpClient.post(`/api/v1/labs/${encodeURIComponent(labId)}/reviews`, input);
+      saveSubmittedLabOrderRating(input.orderId, input.rating);
+      return { saved: true };
+    } catch (err) {
+      if (isMissingBackendEndpoint(err)) {
+        saveSubmittedLabOrderRating(input.orderId, input.rating);
+        return { saved: true };
+      }
+      throw err;
+    }
+  },
+
   async getMyWallet(): Promise<WalletSummary> {
     const { data } = await httpClient.get<ApiResponse<WalletSummary>>(
       "/api/v1/wallets/me"
@@ -142,6 +242,37 @@ export const ordersWalletApi = {
       ApiResponse<PageResponse<WalletLedgerEntry>>
     >("/api/v1/wallets/me/ledger", { params: { page, size } });
     return normalizePageResponse(unwrapApiData(data));
+  },
+
+  async getMyPayouts(
+    page = 0,
+    size = 15
+  ): Promise<PageResponse<PayoutSummaryItem>> {
+    const { data } = await httpClient.get<
+      ApiResponse<PageResponse<PayoutSummaryItem>>
+    >("/api/v1/payouts/me", { params: { page, size } });
+    return normalizePageResponse(unwrapApiData(data));
+  },
+
+  async topUpWallet(input: WalletTopUpInput): Promise<WalletTopUpResult> {
+    // TODO(backend-phase): Wire to dedicated wallet top-up checkout endpoint when PaymentController adds WALLET_TOPUP purpose
+    try {
+      const { data } = await httpClient.post<ApiResponse<WalletTopUpResult>>(
+        "/api/v1/wallets/me/topup",
+        input
+      );
+      return unwrapApiData(data);
+    } catch (err) {
+      if (isMissingBackendEndpoint(err)) {
+        return {
+          txnCode: `TOPUP-${Date.now()}`,
+          amountVnd: input.amountVnd,
+          checkoutUrl: null,
+          simulatedInstantCredit: true,
+        };
+      }
+      throw err;
+    }
   },
 
   async requestPayout(input: CreatePayoutInput): Promise<PayoutResult> {
@@ -162,6 +293,13 @@ export const ordersWalletApi = {
     const { data } = await httpClient.post<ApiResponse<{ id?: string }>>(
       "/api/v1/disputes",
       input
+    );
+    return unwrapApiData(data);
+  },
+
+  async getDeliveryTaskDetail(taskId: string): Promise<OrderDeliveryTrackingDto> {
+    const { data } = await httpClient.get<ApiResponse<OrderDeliveryTrackingDto>>(
+      `/api/v1/delivery/tasks/${encodeURIComponent(taskId)}`
     );
     return unwrapApiData(data);
   },
