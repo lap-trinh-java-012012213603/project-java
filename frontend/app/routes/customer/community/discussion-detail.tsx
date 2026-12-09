@@ -1,24 +1,35 @@
 import React, { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { ArrowLeft, CheckCircle2, MessageSquare, Send, ThumbsUp } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Flag, MessageSquare, Send, ThumbsUp } from "lucide-react";
 import { Link, useLocation, useNavigate, useParams } from "react-router";
-import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { communityApi } from "@/features/community/api/communityApi";
 import {
   CURATED_COMMENTS_BY_TARGET,
   formatDiscussionTypeLabel,
 } from "@/features/community/data/curatedCommunityFallback";
+import type { ReportTargetType } from "@/features/community/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
+import { MarkdownContent } from "@/shared/components/ui/MarkdownContent";
+import { Modal } from "@/shared/components/ui/Modal";
+import { Select } from "@/shared/components/ui/Select";
 import { Skeleton } from "@/shared/components/ui/Skeleton";
 import { Textarea } from "@/shared/components/ui/Textarea";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
 import { notifyError, notifyInfo, notifySuccess } from "@/shared/stores/useToastStore";
 import { cn } from "@/shared/utils/cn";
 import { formatDateVi } from "@/shared/utils/formatters";
+
+const REPORT_REASONS = [
+  { value: "SPAM_OR_PROMOTION", label: "Quảng cáo hoặc spam không phù hợp" },
+  { value: "HARASSMENT", label: "Ngôn từ thiếu tôn trọng cộng đồng" },
+  { value: "MISINFORMATION", label: "Chia sẻ sai lệch gây hư hại thiết bị / hóa chất" },
+  { value: "PROHIBITED_CONTENT", label: "Hình ảnh hoặc nội dung vi phạm quy định" },
+];
 
 export default function CommunityDiscussionDetailPage() {
   const { id = "" } = useParams();
@@ -32,8 +43,27 @@ export default function CommunityDiscussionDetailPage() {
     null
   );
   const [demoComments, setDemoComments] = useState<
-    Array<{ id: string; authorName: string; content: string; createdAt: string; helpfulCount: number }>
+    Array<{
+      id: string;
+      authorName: string;
+      content: string;
+      createdAt: string;
+      helpfulCount: number;
+    }>
   >([]);
+
+  // Toggleable "Hữu ích" state per commentId
+  const [helpfulByMeMap, setHelpfulByMeMap] = useState<Record<string, boolean>>({});
+  const [helpfulDeltaMap, setHelpfulDeltaMap] = useState<Record<string, number>>({});
+
+  // Content report modal state
+  const [reportTarget, setReportTarget] = useState<{
+    targetType: ReportTargetType;
+    targetId: string;
+    label: string;
+  } | null>(null);
+  const [reportReason, setReportReason] = useState("SPAM_OR_PROMOTION");
+  const [reportDetails, setReportDetails] = useState("");
 
   const detailQuery = useQuery({
     queryKey: queryKeys.community.discussion(id),
@@ -60,7 +90,7 @@ export default function CommunityDiscussionDetailPage() {
     },
     onSuccess: () => {
       if (!post?.isDemo) {
-        queryClient.invalidateQueries({
+        void queryClient.invalidateQueries({
           queryKey: queryKeys.community.discussion(id),
         });
       }
@@ -72,25 +102,37 @@ export default function CommunityDiscussionDetailPage() {
   });
 
   const helpfulMutation = useMutation({
-    mutationFn: async (commentId: string) => {
-      if (post?.isDemo) return;
-      await communityApi.toggleReaction({
-        targetType: "COMMENT",
-        targetId: commentId,
-        reactionType: "HELPFUL",
-        active: true,
-      });
+    mutationFn: async ({
+      commentId,
+      nextActive,
+    }: {
+      commentId: string;
+      nextActive: boolean;
+    }) => {
+      if (!post?.isDemo) {
+        await communityApi.toggleReaction({
+          targetType: "COMMENT",
+          targetId: commentId,
+          reactionType: "HELPFUL",
+          active: nextActive,
+        });
+      }
+      return { commentId, nextActive };
     },
-    onSuccess: () => {
+    onSuccess: ({ commentId, nextActive }) => {
+      setHelpfulByMeMap((prev) => ({ ...prev, [commentId]: nextActive }));
+      setHelpfulDeltaMap((prev) => ({
+        ...prev,
+        [commentId]: (prev[commentId] || 0) + (nextActive ? 1 : -1),
+      }));
       if (post?.id && !post.isDemo) {
-        queryClient.invalidateQueries({
+        void queryClient.invalidateQueries({
           queryKey: queryKeys.community.comments("DISCUSSION_POST", post.id),
         });
       }
-      notifySuccess("Đã cảm ơn câu trả lời hữu ích");
     },
     onError: (err) => {
-      notifyError("Chưa thể gửi đánh giá hữu ích", parseApiError(err));
+      notifyError("Chưa thể cập nhật đánh giá hữu ích", parseApiError(err));
     },
   });
 
@@ -119,7 +161,7 @@ export default function CommunityDiscussionDetailPage() {
     onSuccess: () => {
       setReplyText("");
       if (post?.id && !post.isDemo) {
-        queryClient.invalidateQueries({
+        void queryClient.invalidateQueries({
           queryKey: queryKeys.community.comments("DISCUSSION_POST", post.id),
         });
       }
@@ -127,6 +169,30 @@ export default function CommunityDiscussionDetailPage() {
     },
     onError: (err) => {
       notifyError("Chưa thể gửi phản hồi", parseApiError(err));
+    },
+  });
+
+  const reportMutation = useMutation({
+    mutationFn: async () => {
+      if (!reportTarget) return;
+      if (post?.isDemo) return;
+      await communityApi.submitReport({
+        targetType: reportTarget.targetType,
+        targetId: reportTarget.targetId,
+        reasonCode: reportReason,
+        details: reportDetails.trim(),
+      });
+    },
+    onSuccess: () => {
+      setReportTarget(null);
+      setReportDetails("");
+      notifySuccess(
+        "Đã ghi nhận báo cáo vi phạm",
+        "Bộ phận kiểm duyệt sẽ rà soát nội dung vừa được báo cáo."
+      );
+    },
+    onError: (err) => {
+      notifyError("Không thể gửi báo cáo", parseApiError(err));
     },
   });
 
@@ -171,15 +237,56 @@ export default function CommunityDiscussionDetailPage() {
       ]
     : commentsQuery.data?.items || [];
 
+  const handleOpenReport = (target: {
+    targetType: ReportTargetType;
+    targetId: string;
+    label: string;
+  }) => {
+    if (!isAuthenticated && !post.isDemo) {
+      notifyInfo("Vui lòng đăng nhập để gửi báo cáo vi phạm");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
+      return;
+    }
+    setReportDetails("");
+    setReportTarget(target);
+  };
+
+  const handleToggleHelpful = (commentId: string) => {
+    if (!isAuthenticated && !post.isDemo) {
+      notifyInfo("Vui lòng đăng nhập để đánh dấu hữu ích");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
+      return;
+    }
+    const nextActive = !helpfulByMeMap[commentId];
+    helpfulMutation.mutate({ commentId, nextActive });
+  };
+
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-7">
-      <Link
-        to="/community"
-        className="inline-flex items-center gap-2 text-sm font-medium text-ink-secondary hover:text-terracotta-cta transition-colors"
-      >
-        <ArrowLeft className="w-4 h-4" />
-        <span>Quay lại Cộng đồng</span>
-      </Link>
+      <div className="flex items-center justify-between gap-3">
+        <Link
+          to="/community"
+          className="inline-flex items-center gap-2 text-sm font-medium text-ink-secondary hover:text-terracotta-cta transition-colors"
+        >
+          <ArrowLeft className="w-4 h-4" />
+          <span>Quay lại Cộng đồng</span>
+        </Link>
+
+        <button
+          type="button"
+          onClick={() =>
+            handleOpenReport({
+              targetType: "DISCUSSION_POST",
+              targetId: post.id,
+              label: post.title,
+            })
+          }
+          className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-muted hover:text-brick-text transition-colors cursor-pointer"
+        >
+          <Flag className="w-3.5 h-3.5" />
+          <span>Báo cáo vi phạm</span>
+        </button>
+      </div>
 
       <article className="rounded-[var(--radius-card)] bg-surface border border-border p-5 sm:p-7 space-y-4">
         <div className="flex flex-wrap items-center gap-2">
@@ -211,9 +318,7 @@ export default function CommunityDiscussionDetailPage() {
           </div>
         )}
 
-        <p className="text-sm sm:text-base text-ink leading-relaxed whitespace-pre-line">
-          {post.bodyMarkdown}
-        </p>
+        <MarkdownContent content={post.bodyMarkdown} />
       </article>
 
       {/* Replies & Solutions */}
@@ -237,7 +342,7 @@ export default function CommunityDiscussionDetailPage() {
         >
           <Textarea
             rows={3}
-            placeholder="Chia sẻ giải pháp hoặc kinh nghiệm thực tế của bạn..."
+            placeholder="Chia sẻ giải pháp hoặc kinh nghiệm thực tế của bạn (hỗ trợ Markdown)..."
             value={replyText}
             onChange={(e) => setReplyText(e.target.value)}
           />
@@ -257,6 +362,12 @@ export default function CommunityDiscussionDetailPage() {
         <div className="space-y-3">
           {rawComments.map((cmt) => {
             const isAccepted = acceptedId === cmt.id;
+            const isHelpfulActive = Boolean(helpfulByMeMap[cmt.id]);
+            const displayHelpfulCount = Math.max(
+              0,
+              (cmt.helpfulCount || 0) + (post.isDemo ? helpfulDeltaMap[cmt.id] || 0 : isHelpfulActive ? 1 : 0)
+            );
+
             return (
               <div
                 key={cmt.id}
@@ -278,24 +389,48 @@ export default function CommunityDiscussionDetailPage() {
                       </span>
                     )}
                   </div>
-                  {isAccepted && (
-                    <Badge variant="sage" size="sm">
-                      <CheckCircle2 className="w-3 h-3 mr-1" />
-                      Lời giải được chọn
-                    </Badge>
-                  )}
+                  <div className="flex items-center gap-2.5">
+                    {isAccepted && (
+                      <Badge variant="sage" size="sm">
+                        <CheckCircle2 className="w-3 h-3 mr-1" />
+                        Lời giải được chọn
+                      </Badge>
+                    )}
+                    <button
+                      type="button"
+                      onClick={() =>
+                        handleOpenReport({
+                          targetType: "COMMENT",
+                          targetId: cmt.id,
+                          label: `Phản hồi của ${cmt.author.fullName}`,
+                        })
+                      }
+                      className="text-xs text-ink-muted hover:text-brick-text inline-flex items-center gap-1 cursor-pointer"
+                    >
+                      <Flag className="w-3 h-3" />
+                      <span>Báo cáo</span>
+                    </button>
+                  </div>
                 </div>
 
-                <p className="text-sm text-ink leading-relaxed">{cmt.content}</p>
+                <MarkdownContent content={cmt.content} size="sm" />
 
                 <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-border/70">
                   <button
                     type="button"
-                    onClick={() => helpfulMutation.mutate(cmt.id)}
-                    className="inline-flex items-center gap-1.5 text-xs text-ink-secondary hover:text-terracotta-cta cursor-pointer"
+                    aria-pressed={isHelpfulActive}
+                    onClick={() => handleToggleHelpful(cmt.id)}
+                    className={cn(
+                      "inline-flex items-center gap-1.5 px-3 py-1 rounded-full border text-xs font-medium transition-colors cursor-pointer",
+                      isHelpfulActive
+                        ? "bg-terracotta-subtle border-terracotta/40 text-terracotta-cta"
+                        : "bg-canvas border-border text-ink-secondary hover:text-terracotta-cta"
+                    )}
                   >
-                    <ThumbsUp className="w-3.5 h-3.5" />
-                    <span>Hữu ích ({cmt.helpfulCount || 0})</span>
+                    <ThumbsUp
+                      className={cn("w-3.5 h-3.5", isHelpfulActive && "fill-current")}
+                    />
+                    <span>Hữu ích ({displayHelpfulCount})</span>
                   </button>
 
                   {isPostOwner &&
@@ -317,6 +452,49 @@ export default function CommunityDiscussionDetailPage() {
           })}
         </div>
       </section>
+
+      {/* Content Violation Report Modal */}
+      <Modal
+        isOpen={Boolean(reportTarget)}
+        onClose={() => setReportTarget(null)}
+        title="Báo cáo nội dung vi phạm"
+        description={reportTarget?.label}
+      >
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (reportDetails.trim().length < 15) {
+              notifyError("Vui lòng mô tả chi tiết tối thiểu 15 ký tự.");
+              return;
+            }
+            reportMutation.mutate();
+          }}
+          className="space-y-4"
+        >
+          <Select
+            label="Lý do báo cáo *"
+            options={REPORT_REASONS}
+            value={reportReason}
+            onChange={(e) => setReportReason(e.target.value)}
+          />
+          <Textarea
+            label="Chi tiết vi phạm (tối thiểu 15 ký tự) *"
+            required
+            rows={3}
+            placeholder="Mô tả lý do bạn báo cáo bài thảo luận hoặc bình luận này..."
+            value={reportDetails}
+            onChange={(e) => setReportDetails(e.target.value)}
+          />
+          <div className="flex justify-end gap-2">
+            <Button type="button" variant="ghost" onClick={() => setReportTarget(null)}>
+              Hủy
+            </Button>
+            <Button type="submit" variant="danger" isLoading={reportMutation.isPending}>
+              Gửi báo cáo
+            </Button>
+          </div>
+        </form>
+      </Modal>
     </div>
   );
 }

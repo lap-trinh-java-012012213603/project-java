@@ -3,8 +3,10 @@ import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   BookOpen,
   Calendar,
+  Check,
   CheckCircle2,
   Heart,
+  Image as ImageIcon,
   MapPin,
   MessageSquare,
   PenLine,
@@ -14,9 +16,11 @@ import {
   Users,
 } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router";
-import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { archiveApi } from "@/features/archive/api/archiveApi";
-import { CURATED_ARCHIVE_ROLLS, formatFrameNumber } from "@/features/archive/data/curatedArchiveFallback";
+import {
+  CURATED_ARCHIVE_ROLLS,
+  formatFrameNumber,
+} from "@/features/archive/data/curatedArchiveFallback";
 import { communityApi } from "@/features/community/api/communityApi";
 import {
   formatDiscussionTypeLabel,
@@ -29,11 +33,13 @@ import type {
 } from "@/features/community/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
 import { Input } from "@/shared/components/ui/Input";
 import { Modal } from "@/shared/components/ui/Modal";
+import { PaginationBar } from "@/shared/components/ui/PaginationBar";
 import { Select } from "@/shared/components/ui/Select";
 import { Skeleton } from "@/shared/components/ui/Skeleton";
 import { Tabs } from "@/shared/components/ui/Tabs";
@@ -67,11 +73,15 @@ export default function CommunityHubPage() {
   );
   const [articleCategory, setArticleCategory] = useState("");
   const [articleKeyword, setArticleKeyword] = useState("");
+  const [articlePage, setArticlePage] = useState(0);
 
   const [postTypeFilter, setPostTypeFilter] = useState("");
   const [unansweredOnly, setUnansweredOnly] = useState(false);
+  const [discussionPage, setDiscussionPage] = useState(0);
 
   const [freeWorkshopsOnly, setFreeWorkshopsOnly] = useState(false);
+  const [workshopPage, setWorkshopPage] = useState(0);
+
   const [ticketModalData, setTicketModalData] = useState<{
     workshop: WorkshopItem;
     registration: WorkshopRegistrationResult;
@@ -84,22 +94,22 @@ export default function CommunityHubPage() {
   const [newPostBody, setNewPostBody] = useState("");
   const [attachedFrameId, setAttachedFrameId] = useState("");
 
-  // Expert Create Article Modal state
-  const isExpert = Boolean(user?.roles?.includes("EXPERT"));
-  const [newArticleOpen, setNewArticleOpen] = useState(false);
-  const [articleTitle, setArticleTitle] = useState("");
-  const [articleCatInput, setArticleCatInput] = useState("BEGINNER_GUIDE");
-  const [articleMarkdown, setArticleMarkdown] = useState("");
+  const canAccessExpertStudio = Boolean(
+    user?.roles?.some((r) => r === "EXPERT" || r === "LAB_OWNER")
+  );
 
   const articlesQuery = useQuery({
     queryKey: queryKeys.community.articles({
       category: articleCategory,
       keyword: articleKeyword,
+      page: articlePage,
     }),
     queryFn: () =>
       communityApi.listArticles({
         category: articleCategory || undefined,
         keyword: articleKeyword.trim() || undefined,
+        page: articlePage,
+        size: 9,
       }),
     enabled: activeTab === "articles",
   });
@@ -108,19 +118,29 @@ export default function CommunityHubPage() {
     queryKey: queryKeys.community.discussions({
       postType: postTypeFilter,
       unansweredOnly,
+      page: discussionPage,
     }),
     queryFn: () =>
       communityApi.listDiscussions({
         postType: postTypeFilter || undefined,
         unansweredOnly,
+        page: discussionPage,
+        size: 10,
       }),
     enabled: activeTab === "discussions",
   });
 
   const workshopsQuery = useQuery({
-    queryKey: queryKeys.community.workshops({ freeOnly: freeWorkshopsOnly }),
+    queryKey: queryKeys.community.workshops({
+      freeOnly: freeWorkshopsOnly,
+      page: workshopPage,
+    }),
     queryFn: () =>
-      communityApi.listWorkshops({ freeOnly: freeWorkshopsOnly }),
+      communityApi.listWorkshops({
+        freeOnly: freeWorkshopsOnly,
+        page: workshopPage,
+        size: 8,
+      }),
     enabled: activeTab === "workshops",
   });
 
@@ -130,16 +150,26 @@ export default function CommunityHubPage() {
     enabled: newPostOpen && newPostType === "PHOTO_SHOWCASE" && isAuthenticated,
   });
 
-  const demoFrames = useMemo(
-    () =>
-      CURATED_ARCHIVE_ROLLS.flatMap((r) =>
-        r.frames.slice(0, 3).map((f) => ({
-          id: f.id,
-          label: `${r.rollTitle} — Khung ${formatFrameNumber(f.frameNumber)}`,
-        }))
-      ),
-    []
-  );
+  const selectableFrames = useMemo(() => {
+    const realFrames = (archiveRollsQuery.data || []).flatMap((roll) =>
+      roll.frames.map((f) => ({
+        id: f.id,
+        rollTitle: roll.rollTitle,
+        frameLabel: formatFrameNumber(f.frameNumber),
+        thumbUrl: f.thumbUrl || f.webUrl || roll.contactSheetUrl || null,
+      }))
+    );
+    if (realFrames.length > 0) return realFrames;
+
+    return CURATED_ARCHIVE_ROLLS.flatMap((r) =>
+      r.frames.slice(0, 3).map((f) => ({
+        id: f.id,
+        rollTitle: r.rollTitle,
+        frameLabel: formatFrameNumber(f.frameNumber),
+        thumbUrl: f.thumbUrl || f.webUrl || null,
+      }))
+    );
+  }, [archiveRollsQuery.data]);
 
   const registerWorkshopMutation = useMutation({
     mutationFn: async (workshop: WorkshopItem) => {
@@ -159,7 +189,7 @@ export default function CommunityHubPage() {
       return { workshop, registration };
     },
     onSuccess: (res) => {
-      queryClient.invalidateQueries({ queryKey: queryKeys.community.all });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.community.all });
       setTicketModalData(res);
       notifySuccess("Đã giữ chỗ tham gia sự kiện thành công");
     },
@@ -180,36 +210,16 @@ export default function CommunityHubPage() {
             : undefined,
       }),
     onSuccess: (created) => {
-      queryClient.invalidateQueries({ queryKey: queryKeys.community.all });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.community.all });
       setNewPostOpen(false);
       setNewPostTitle("");
       setNewPostBody("");
+      setAttachedFrameId("");
       notifySuccess("Đã đăng bài lên cộng đồng");
       navigate(`/community/discussions/${created.id}`);
     },
     onError: (err) => {
       notifyError("Không thể đăng bài viết", parseApiError(err));
-    },
-  });
-
-  const createArticleMutation = useMutation({
-    mutationFn: () =>
-      communityApi.createArticle({
-        title: articleTitle.trim(),
-        category: articleCatInput,
-        contentMarkdown: articleMarkdown.trim(),
-        publishImmediately: true,
-      }),
-    onSuccess: (created) => {
-      queryClient.invalidateQueries({ queryKey: queryKeys.community.all });
-      setNewArticleOpen(false);
-      setArticleTitle("");
-      setArticleMarkdown("");
-      notifySuccess("Đã xuất bản cẩm nang chuyên gia");
-      navigate(`/community/articles/${created.slug || created.id}`);
-    },
-    onError: (err) => {
-      notifyError("Không thể xuất bản bài viết", parseApiError(err));
     },
   });
 
@@ -240,15 +250,16 @@ export default function CommunityHubPage() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-          {isExpert && (
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setNewArticleOpen(true)}
-              leftIcon={<PenLine className="w-4 h-4" />}
-            >
-              Viết cẩm nang chuyên gia
-            </Button>
+          {canAccessExpertStudio && (
+            <Link to="/expert">
+              <Button
+                type="button"
+                variant="outline"
+                leftIcon={<PenLine className="w-4 h-4 text-terracotta-cta" />}
+              >
+                Mở Expert Studio
+              </Button>
+            </Link>
           )}
           <Button
             type="button"
@@ -280,7 +291,10 @@ export default function CommunityHubPage() {
             <Input
               placeholder="Tìm cẩm nang chụp phim..."
               value={articleKeyword}
-              onChange={(e) => setArticleKeyword(e.target.value)}
+              onChange={(e) => {
+                setArticleKeyword(e.target.value);
+                setArticlePage(0);
+              }}
               leftIcon={<Search className="w-4 h-4" />}
             />
           </div>
@@ -295,7 +309,10 @@ export default function CommunityHubPage() {
               <button
                 key={cat.value || "all"}
                 type="button"
-                onClick={() => setArticleCategory(cat.value)}
+                onClick={() => {
+                  setArticleCategory(cat.value);
+                  setArticlePage(0);
+                }}
                 className={cn(
                   "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
                   articleCategory === cat.value
@@ -321,66 +338,77 @@ export default function CommunityHubPage() {
               description="Bạn thử chọn chuyên mục khác hoặc xem tất cả cẩm nang chuyên gia nhé."
             />
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {(articlesQuery.data?.items || []).map((article) => (
-                <article
-                  key={article.id}
-                  className="group bg-canvas border border-border rounded-[var(--radius-card)] overflow-hidden flex flex-col hover:border-border-strong hover:shadow-[var(--shadow-editorial-md)] transition-all"
-                >
-                  <Link
-                    to={`/community/articles/${article.slug || article.id}`}
-                    className="aspect-[16/10] bg-surface overflow-hidden block"
+            <div className="space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                {(articlesQuery.data?.items || []).map((article) => (
+                  <article
+                    key={article.id}
+                    className="group bg-canvas border border-border rounded-[var(--radius-card)] overflow-hidden flex flex-col hover:border-border-strong hover:shadow-[var(--shadow-editorial-card)] transition-all"
                   >
-                    {article.coverImageUrl ? (
-                      <img
-                        src={article.coverImageUrl}
-                        alt={article.title}
-                        loading="lazy"
-                        className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      />
-                    ) : (
-                      <div className="w-full h-full flex items-center justify-center text-ink-muted">
-                        <BookOpen className="w-7 h-7" />
-                      </div>
-                    )}
-                  </Link>
+                    <Link
+                      to={`/community/articles/${article.slug || article.id}`}
+                      className="aspect-[16/10] bg-surface overflow-hidden block"
+                    >
+                      {article.coverImageUrl ? (
+                        <img
+                          src={article.coverImageUrl}
+                          alt={article.title}
+                          loading="lazy"
+                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                      ) : (
+                        <div className="w-full h-full flex items-center justify-center text-ink-muted">
+                          <BookOpen className="w-7 h-7" />
+                        </div>
+                      )}
+                    </Link>
 
-                  <div className="p-5 flex-1 flex flex-col justify-between gap-4">
-                    <div className="space-y-2.5">
-                      <Badge variant="terracotta" size="sm">
-                        {formatArticleCategoryLabel(article.category)}
-                      </Badge>
-                      <Link
-                        to={`/community/articles/${article.slug || article.id}`}
-                        className="block group-hover:text-terracotta-cta transition-colors"
-                      >
-                        <h2 className="font-serif text-xl font-semibold text-ink leading-snug line-clamp-2">
-                          {article.title}
-                        </h2>
-                      </Link>
-                      <p className="text-sm text-ink-secondary line-clamp-3 leading-relaxed">
-                        {article.excerpt}
-                      </p>
-                    </div>
+                    <div className="p-5 flex-1 flex flex-col justify-between gap-4">
+                      <div className="space-y-2.5">
+                        <Badge variant="terracotta" size="sm">
+                          {formatArticleCategoryLabel(article.category)}
+                        </Badge>
+                        <Link
+                          to={`/community/articles/${article.slug || article.id}`}
+                          className="block group-hover:text-terracotta-cta transition-colors"
+                        >
+                          <h2 className="font-serif text-xl font-semibold text-ink leading-snug line-clamp-2">
+                            {article.title}
+                          </h2>
+                        </Link>
+                        <p className="text-sm text-ink-secondary line-clamp-3 leading-relaxed">
+                          {article.excerpt}
+                        </p>
+                      </div>
 
-                    <div className="pt-3 border-t border-border flex items-center justify-between text-xs text-ink-muted">
-                      <span className="truncate font-medium text-ink-secondary">
-                        {article.authorExpert.fullName}
-                      </span>
-                      <div className="flex items-center gap-3 shrink-0">
-                        <span className="inline-flex items-center gap-1">
-                          <Heart className="w-3.5 h-3.5" />
-                          {article.likeCount}
+                      <div className="pt-3 border-t border-border flex items-center justify-between text-xs text-ink-muted">
+                        <span className="truncate font-medium text-ink-secondary">
+                          {article.authorExpert.fullName}
                         </span>
-                        <span className="inline-flex items-center gap-1">
-                          <MessageSquare className="w-3.5 h-3.5" />
-                          {article.commentCount}
-                        </span>
+                        <div className="flex items-center gap-3 shrink-0">
+                          <span className="inline-flex items-center gap-1">
+                            <Heart className="w-3.5 h-3.5" />
+                            {article.likeCount}
+                          </span>
+                          <span className="inline-flex items-center gap-1">
+                            <MessageSquare className="w-3.5 h-3.5" />
+                            {article.commentCount}
+                          </span>
+                        </div>
                       </div>
                     </div>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                ))}
+              </div>
+
+              <PaginationBar
+                page={articlePage}
+                totalPages={articlesQuery.data?.totalPages ?? 1}
+                totalElements={articlesQuery.data?.totalElements}
+                pageSize={9}
+                itemLabel="cẩm nang"
+                onPageChange={setArticlePage}
+              />
             </div>
           )}
         </section>
@@ -400,7 +428,10 @@ export default function CommunityHubPage() {
                 <button
                   key={opt.value || "all"}
                   type="button"
-                  onClick={() => setPostTypeFilter(opt.value)}
+                  onClick={() => {
+                    setPostTypeFilter(opt.value);
+                    setDiscussionPage(0);
+                  }}
                   className={cn(
                     "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
                     postTypeFilter === opt.value
@@ -415,7 +446,10 @@ export default function CommunityHubPage() {
 
             <button
               type="button"
-              onClick={() => setUnansweredOnly((prev) => !prev)}
+              onClick={() => {
+                setUnansweredOnly((prev) => !prev);
+                setDiscussionPage(0);
+              }}
               className={cn(
                 "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
                 unansweredOnly
@@ -440,72 +474,83 @@ export default function CommunityHubPage() {
               description="Hãy là người đầu tiên đặt câu hỏi hoặc chia sẻ ảnh chụp phim của bạn!"
             />
           ) : (
-            <div className="grid grid-cols-1 gap-4">
-              {(discussionsQuery.data?.items || []).map((post) => (
-                <article
-                  key={post.id}
-                  className="rounded-[var(--radius-card)] bg-canvas border border-border p-5 hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)] transition-all flex flex-col sm:flex-row gap-5"
-                >
-                  {post.previewImageUrl && (
-                    <Link
-                      to={`/community/discussions/${post.id}`}
-                      className="sm:w-44 aspect-[4/3] rounded-xl overflow-hidden bg-surface shrink-0"
-                    >
-                      <img
-                        src={post.previewImageUrl}
-                        alt={post.title}
-                        className="w-full h-full object-cover"
-                      />
-                    </Link>
-                  )}
-
-                  <div className="flex-1 min-w-0 flex flex-col justify-between gap-3">
-                    <div className="space-y-2">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <Badge variant="neutral" size="sm">
-                          {formatDiscussionTypeLabel(post.postType)}
-                        </Badge>
-                        {post.hasAcceptedAnswer && (
-                          <Badge variant="sage" size="sm">
-                            <CheckCircle2 className="w-3 h-3 mr-1" />
-                            Đã có lời giải
-                          </Badge>
-                        )}
-                      </div>
-
+            <div className="space-y-6">
+              <div className="grid grid-cols-1 gap-4">
+                {(discussionsQuery.data?.items || []).map((post) => (
+                  <article
+                    key={post.id}
+                    className="rounded-[var(--radius-card)] bg-canvas border border-border p-5 hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)] transition-all flex flex-col sm:flex-row gap-5"
+                  >
+                    {post.previewImageUrl && (
                       <Link
                         to={`/community/discussions/${post.id}`}
-                        className="block hover:text-terracotta-cta transition-colors"
+                        className="sm:w-44 aspect-[4/3] rounded-xl overflow-hidden bg-surface shrink-0"
                       >
-                        <h2 className="font-serif text-xl font-semibold text-ink leading-snug">
-                          {post.title}
-                        </h2>
+                        <img
+                          src={post.previewImageUrl}
+                          alt={post.title}
+                          className="w-full h-full object-cover"
+                        />
                       </Link>
+                    )}
 
-                      <p className="text-sm text-ink-secondary line-clamp-2 leading-relaxed">
-                        {post.excerpt}
-                      </p>
-                    </div>
+                    <div className="flex-1 min-w-0 flex flex-col justify-between gap-3">
+                      <div className="space-y-2">
+                        <div className="flex flex-wrap items-center gap-2">
+                          <Badge variant="neutral" size="sm">
+                            {formatDiscussionTypeLabel(post.postType)}
+                          </Badge>
+                          {post.hasAcceptedAnswer && (
+                            <Badge variant="sage" size="sm">
+                              <CheckCircle2 className="w-3 h-3 mr-1" />
+                              Đã có lời giải
+                            </Badge>
+                          )}
+                        </div>
 
-                    <div className="flex items-center justify-between text-xs text-ink-muted pt-2 border-t border-border/70">
-                      <span>
-                        {post.author.fullName}
-                        {post.createdAt ? ` · ${formatDateVi(post.createdAt)}` : ""}
-                      </span>
-                      <div className="flex items-center gap-3">
-                        <span className="inline-flex items-center gap-1">
-                          <Heart className="w-3.5 h-3.5" />
-                          {post.likeCount}
+                        <Link
+                          to={`/community/discussions/${post.id}`}
+                          className="block hover:text-terracotta-cta transition-colors"
+                        >
+                          <h2 className="font-serif text-xl font-semibold text-ink leading-snug">
+                            {post.title}
+                          </h2>
+                        </Link>
+
+                        <p className="text-sm text-ink-secondary line-clamp-2 leading-relaxed">
+                          {post.excerpt}
+                        </p>
+                      </div>
+
+                      <div className="flex items-center justify-between text-xs text-ink-muted pt-2 border-t border-border/70">
+                        <span>
+                          {post.author.fullName}
+                          {post.createdAt ? ` · ${formatDateVi(post.createdAt)}` : ""}
                         </span>
-                        <span className="inline-flex items-center gap-1">
-                          <MessageSquare className="w-3.5 h-3.5" />
-                          {post.commentCount} phản hồi
-                        </span>
+                        <div className="flex items-center gap-3">
+                          <span className="inline-flex items-center gap-1">
+                            <Heart className="w-3.5 h-3.5" />
+                            {post.likeCount}
+                          </span>
+                          <span className="inline-flex items-center gap-1">
+                            <MessageSquare className="w-3.5 h-3.5" />
+                            {post.commentCount} phản hồi
+                          </span>
+                        </div>
                       </div>
                     </div>
-                  </div>
-                </article>
-              ))}
+                  </article>
+                ))}
+              </div>
+
+              <PaginationBar
+                page={discussionPage}
+                totalPages={discussionsQuery.data?.totalPages ?? 1}
+                totalElements={discussionsQuery.data?.totalElements}
+                pageSize={10}
+                itemLabel="bài thảo luận"
+                onPageChange={setDiscussionPage}
+              />
             </div>
           )}
         </section>
@@ -520,7 +565,10 @@ export default function CommunityHubPage() {
             </p>
             <button
               type="button"
-              onClick={() => setFreeWorkshopsOnly((prev) => !prev)}
+              onClick={() => {
+                setFreeWorkshopsOnly((prev) => !prev);
+                setWorkshopPage(0);
+              }}
               className={cn(
                 "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
                 freeWorkshopsOnly
@@ -539,78 +587,91 @@ export default function CommunityHubPage() {
               ))}
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {(workshopsQuery.data?.items || []).map((ws) => (
-                <article
-                  key={ws.id}
-                  className="rounded-[var(--radius-card)] bg-surface border border-border p-5 sm:p-6 flex flex-col justify-between gap-5"
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between gap-2">
-                      <Badge variant="terracotta" size="sm">
-                        {formatWorkshopTypeLabel(ws.workshopType)}
-                      </Badge>
-                      <Badge
-                        variant={ws.ticketPriceVnd === 0 ? "sage" : "outline"}
-                        size="sm"
-                      >
-                        {formatVnd(ws.ticketPriceVnd, { freeLabel: "Miễn phí" })}
-                      </Badge>
+            <div className="space-y-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                {(workshopsQuery.data?.items || []).map((ws) => (
+                  <article
+                    key={ws.id}
+                    className="rounded-[var(--radius-card)] bg-surface border border-border p-5 sm:p-6 flex flex-col justify-between gap-5"
+                  >
+                    <div className="space-y-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <Badge variant="terracotta" size="sm">
+                          {formatWorkshopTypeLabel(ws.workshopType)}
+                        </Badge>
+                        <Badge
+                          variant={ws.ticketPriceVnd === 0 ? "sage" : "outline"}
+                          size="sm"
+                        >
+                          {formatVnd(ws.ticketPriceVnd, { freeLabel: "Miễn phí" })}
+                        </Badge>
+                      </div>
+
+                      <h2 className="font-serif text-xl sm:text-2xl font-semibold text-ink leading-snug">
+                        {ws.title}
+                      </h2>
+
+                      <p className="text-sm text-ink-secondary leading-relaxed">
+                        {ws.descriptionMarkdown}
+                      </p>
+
+                      <dl className="space-y-1.5 text-xs text-ink-secondary pt-1">
+                        <div className="flex items-center gap-2">
+                          <Calendar className="w-4 h-4 text-terracotta-cta shrink-0" />
+                          <dd>{formatDateTimeVi(ws.startTime)}</dd>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <MapPin className="w-4 h-4 text-terracotta-cta shrink-0" />
+                          <dd>{ws.locationAddress}</dd>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <Users className="w-4 h-4 text-ink-muted shrink-0" />
+                          <dd>
+                            Dẫn dắt bởi <strong>{ws.organizer.fullName}</strong> · Còn{" "}
+                            <strong>{ws.remainingSlots}</strong>/{ws.maxParticipants} chỗ
+                          </dd>
+                        </div>
+                      </dl>
                     </div>
 
-                    <h2 className="font-serif text-xl sm:text-2xl font-semibold text-ink leading-snug">
-                      {ws.title}
-                    </h2>
+                    <div className="pt-3 border-t border-border flex items-center justify-end">
+                      <Button
+                        type="button"
+                        variant="primary"
+                        disabled={ws.remainingSlots <= 0}
+                        isLoading={registerWorkshopMutation.isPending}
+                        onClick={() => {
+                          if (!isAuthenticated && !ws.isDemo) {
+                            notifyInfo("Vui lòng đăng nhập để giữ chỗ tham gia Workshop");
+                            navigate(
+                              buildLoginRedirectUrl(location.pathname, location.search)
+                            );
+                            return;
+                          }
+                          registerWorkshopMutation.mutate(ws);
+                        }}
+                      >
+                        {ws.remainingSlots <= 0 ? "Đã đủ chỗ" : "Giữ chỗ tham gia"}
+                      </Button>
+                    </div>
+                  </article>
+                ))}
+              </div>
 
-                    <p className="text-sm text-ink-secondary leading-relaxed">
-                      {ws.descriptionMarkdown}
-                    </p>
-
-                    <dl className="space-y-1.5 text-xs text-ink-secondary pt-1">
-                      <div className="flex items-center gap-2">
-                        <Calendar className="w-4 h-4 text-terracotta-cta shrink-0" />
-                        <dd>{formatDateTimeVi(ws.startTime)}</dd>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <MapPin className="w-4 h-4 text-terracotta-cta shrink-0" />
-                        <dd>{ws.locationAddress}</dd>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <Users className="w-4 h-4 text-ink-muted shrink-0" />
-                        <dd>
-                          Dẫn dắt bởi <strong>{ws.organizer.fullName}</strong> · Còn{" "}
-                          <strong>{ws.remainingSlots}</strong>/{ws.maxParticipants} chỗ
-                        </dd>
-                      </div>
-                    </dl>
-                  </div>
-
-                  <div className="pt-3 border-t border-border flex items-center justify-end">
-                    <Button
-                      type="button"
-                      variant="primary"
-                      disabled={ws.remainingSlots <= 0}
-                      isLoading={registerWorkshopMutation.isPending}
-                      onClick={() => {
-                        if (!isAuthenticated && !ws.isDemo) {
-                          notifyInfo("Vui lòng đăng nhập để giữ chỗ tham gia Workshop");
-                          navigate(buildLoginRedirectUrl(location.pathname, location.search));
-                          return;
-                        }
-                        registerWorkshopMutation.mutate(ws);
-                      }}
-                    >
-                      {ws.remainingSlots <= 0 ? "Đã đủ chỗ" : "Giữ chỗ tham gia"}
-                    </Button>
-                  </div>
-                </article>
-              ))}
+              <PaginationBar
+                page={workshopPage}
+                totalPages={workshopsQuery.data?.totalPages ?? 1}
+                totalElements={workshopsQuery.data?.totalElements}
+                pageSize={8}
+                itemLabel="sự kiện"
+                onPageChange={setWorkshopPage}
+              />
             </div>
           )}
         </section>
       )}
 
-      {/* Create Discussion / Question Modal */}
+      {/* Create Discussion / Photo Showcase Modal with Visual Thumbnail Grid */}
       <Modal
         isOpen={newPostOpen}
         onClose={() => setNewPostOpen(false)}
@@ -623,6 +684,10 @@ export default function CommunityHubPage() {
             e.preventDefault();
             if (newPostTitle.trim().length < 10 || newPostBody.trim().length < 20) {
               notifyError("Tiêu đề cần từ 10 ký tự và nội dung từ 20 ký tự trở lên.");
+              return;
+            }
+            if (newPostType === "PHOTO_SHOWCASE" && !attachedFrameId) {
+              notifyError("Vui lòng bấm chọn một khung hình từ lưới ảnh bên dưới.");
               return;
             }
             createDiscussionMutation.mutate();
@@ -649,26 +714,60 @@ export default function CommunityHubPage() {
           />
 
           {newPostType === "PHOTO_SHOWCASE" && (
-            <Select
-              label="Chọn ảnh từ Kho ảnh số (bắt buộc khi khoe ảnh)"
-              options={[
-                { value: "", label: "Chọn một khung hình từ kho..." },
-                ...((archiveRollsQuery.data || [])
-                  .flatMap((roll) =>
-                    roll.frames.map((f) => ({
-                      value: f.id,
-                      label: `${roll.rollTitle} — Khung ${formatFrameNumber(f.frameNumber)}`,
-                    }))
-                  ) || []),
-                ...(demoFrames.map((d) => ({ value: d.id, label: d.label }))),
-              ]}
-              value={attachedFrameId}
-              onChange={(e) => setAttachedFrameId(e.target.value)}
-            />
+            <div className="space-y-2">
+              <span className="block text-xs font-medium text-ink-secondary">
+                Chọn khung hình từ Kho ảnh số *
+              </span>
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 max-h-60 overflow-y-auto p-1">
+                {selectableFrames.map((frame) => {
+                  const isSelected = attachedFrameId === frame.id;
+                  return (
+                    <button
+                      key={frame.id}
+                      type="button"
+                      onClick={() => setAttachedFrameId(frame.id)}
+                      className={cn(
+                        "relative rounded-xl overflow-hidden border-2 text-left transition-all cursor-pointer group bg-surface",
+                        isSelected
+                          ? "border-terracotta-cta ring-2 ring-terracotta/25"
+                          : "border-border hover:border-border-strong"
+                      )}
+                    >
+                      <div className="aspect-[3/2] bg-pill overflow-hidden">
+                        {frame.thumbUrl ? (
+                          <img
+                            src={frame.thumbUrl}
+                            alt={`${frame.rollTitle} ${frame.frameLabel}`}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                          />
+                        ) : (
+                          <div className="w-full h-full flex items-center justify-center text-ink-muted">
+                            <ImageIcon className="w-5 h-5" />
+                          </div>
+                        )}
+                      </div>
+                      <div className="p-2 space-y-0.5 bg-canvas">
+                        <p className="text-[11px] font-semibold text-ink truncate">
+                          {frame.rollTitle}
+                        </p>
+                        <p className="text-[10px] text-ink-muted">
+                          Khung {frame.frameLabel}
+                        </p>
+                      </div>
+                      {isSelected && (
+                        <span className="absolute top-2 right-2 w-6 h-6 rounded-full bg-terracotta-cta text-white flex items-center justify-center shadow-sm">
+                          <Check className="w-3.5 h-3.5" />
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
           )}
 
           <Textarea
-            label="Nội dung chi tiết"
+            label="Nội dung chi tiết (hỗ trợ Markdown)"
             required
             rows={4}
             placeholder="Chia sẻ bối cảnh chụp, dòng máy, ống kính và câu hỏi của bạn..."
@@ -682,50 +781,6 @@ export default function CommunityHubPage() {
             </Button>
             <Button type="submit" isLoading={createDiscussionMutation.isPending}>
               Đăng bài
-            </Button>
-          </div>
-        </form>
-      </Modal>
-
-      {/* Expert Article Modal */}
-      <Modal
-        isOpen={newArticleOpen}
-        onClose={() => setNewArticleOpen(false)}
-        title="Xuất bản Cẩm nang Chuyên gia"
-        maxWidth="lg"
-      >
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            createArticleMutation.mutate();
-          }}
-          className="space-y-4"
-        >
-          <Input
-            label="Tiêu đề cẩm nang"
-            required
-            value={articleTitle}
-            onChange={(e) => setArticleTitle(e.target.value)}
-          />
-          <Select
-            label="Chuyên mục"
-            options={ARTICLE_CATEGORIES.filter((c) => Boolean(c.value))}
-            value={articleCatInput}
-            onChange={(e) => setArticleCatInput(e.target.value)}
-          />
-          <Textarea
-            label="Nội dung bài viết (Markdown)"
-            required
-            rows={6}
-            value={articleMarkdown}
-            onChange={(e) => setArticleMarkdown(e.target.value)}
-          />
-          <div className="flex justify-end gap-2">
-            <Button type="button" variant="ghost" onClick={() => setNewArticleOpen(false)}>
-              Hủy
-            </Button>
-            <Button type="submit" isLoading={createArticleMutation.isPending}>
-              Xuất bản ngay
             </Button>
           </div>
         </form>

@@ -1,3 +1,5 @@
+import axios from "axios";
+import type { PresignedImageUpload } from "@/features/marketplace/types";
 import {
   normalizePageResponse,
   unwrapApiData,
@@ -5,6 +7,7 @@ import {
   type PageResponse,
 } from "@/shared/api/apiEnvelope";
 import { httpClient } from "@/shared/api/httpClient";
+import { uploadFileToPresignedUrl } from "@/shared/utils/presignedUpload";
 import {
   CURATED_ARTICLES,
   CURATED_DISCUSSIONS,
@@ -16,13 +19,18 @@ import type {
   ArticleDetail,
   ArticleSummary,
   CommunityComment,
+  ContentReportResult,
   CreateArticleInput,
   CreateCommentInput,
   CreateDiscussionInput,
+  CreateWorkshopInput,
   DiscussionDetail,
   DiscussionSummary,
   ReactionUpdatedResult,
+  SubmitContentReportInput,
   ToggleReactionInput,
+  UpdateArticleInput,
+  WorkshopCheckInResult,
   WorkshopItem,
   WorkshopRegistrationResult,
 } from "../types";
@@ -30,19 +38,23 @@ import type {
 export const communityApi = {
   async listArticles(params?: {
     category?: string;
+    authorExpertId?: string;
     keyword?: string;
     page?: number;
     size?: number;
   }): Promise<PageResponse<ArticleSummary>> {
+    const page = params?.page ?? 0;
+    const size = params?.size ?? 9;
     try {
       const { data } = await httpClient.get<ApiResponse<PageResponse<ArticleSummary>>>(
         "/api/v1/community/articles",
         {
           params: {
             category: params?.category || undefined,
+            authorExpertId: params?.authorExpertId || undefined,
             keyword: params?.keyword || undefined,
-            page: params?.page ?? 0,
-            size: params?.size ?? 12,
+            page,
+            size,
           },
         }
       );
@@ -50,14 +62,16 @@ export const communityApi = {
       if (
         (unwrapped.items?.length ?? 0) === 0 &&
         !params?.category &&
-        !params?.keyword
+        !params?.keyword &&
+        !params?.authorExpertId
       ) {
+        const all = CURATED_ARTICLES.map(toArticleSummary);
         return {
-          items: CURATED_ARTICLES.map(toArticleSummary),
-          page: 0,
-          size: 12,
-          totalElements: CURATED_ARTICLES.length,
-          totalPages: 1,
+          items: all.slice(page * size, (page + 1) * size),
+          page,
+          size,
+          totalElements: all.length,
+          totalPages: Math.max(1, Math.ceil(all.length / size)),
         };
       }
       return unwrapped;
@@ -73,11 +87,11 @@ export const communityApi = {
         return true;
       });
       return {
-        items,
-        page: 0,
-        size: 12,
+        items: items.slice(page * size, (page + 1) * size),
+        page,
+        size,
         totalElements: items.length,
-        totalPages: 1,
+        totalPages: Math.max(1, Math.ceil(items.length / size)),
       };
     }
   },
@@ -95,11 +109,68 @@ export const communityApi = {
   },
 
   async createArticle(input: CreateArticleInput): Promise<ArticleDetail> {
+    const payload = {
+      title: input.title,
+      contentMarkdown: input.contentMarkdown,
+      category: input.category,
+      coverImageKey: input.coverImageKey ?? input.coverImageS3Key ?? undefined,
+      publishNow: input.publishNow ?? input.publishImmediately ?? true,
+    };
     const { data } = await httpClient.post<ApiResponse<ArticleDetail>>(
       "/api/v1/community/articles",
+      payload
+    );
+    return unwrapApiData(data);
+  },
+
+  async updateArticle(id: string, input: UpdateArticleInput): Promise<ArticleDetail> {
+    const { data } = await httpClient.put<ApiResponse<ArticleDetail>>(
+      `/api/v1/community/articles/${encodeURIComponent(id)}`,
       input
     );
     return unwrapApiData(data);
+  },
+
+  async deleteArticle(id: string): Promise<void> {
+    await httpClient.delete(`/api/v1/community/articles/${encodeURIComponent(id)}`);
+  },
+
+  async uploadArticleCoverToS3(
+    file: File
+  ): Promise<{ objectKey: string; previewUrl: string }> {
+    // TODO(backend-phase): Switch fallback from listing presign when dedicated /community/articles/cover/presign is exposed
+    let presigned: PresignedImageUpload;
+    try {
+      const { data } = await httpClient.post<ApiResponse<PresignedImageUpload>>(
+        "/api/v1/community/articles/cover/presign",
+        {
+          fileName: file.name,
+          contentType: file.type || "image/jpeg",
+          fileSizeBytes: file.size,
+        }
+      );
+      presigned = unwrapApiData(data);
+    } catch (err) {
+      if (axios.isAxiosError(err)) {
+        const { data } = await httpClient.post<ApiResponse<PresignedImageUpload>>(
+          "/api/v1/marketplace/listings/images/presign",
+          {
+            fileName: file.name,
+            contentType: file.type || "image/jpeg",
+            fileSizeBytes: file.size,
+          }
+        );
+        presigned = unwrapApiData(data);
+      } else {
+        throw err;
+      }
+    }
+
+    await uploadFileToPresignedUrl(presigned.uploadPutUrl, file);
+    return {
+      objectKey: presigned.objectKey,
+      previewUrl: presigned.publicPreviewUrl,
+    };
   },
 
   async listDiscussions(params?: {
@@ -109,6 +180,8 @@ export const communityApi = {
     page?: number;
     size?: number;
   }): Promise<PageResponse<DiscussionSummary>> {
+    const page = params?.page ?? 0;
+    const size = params?.size ?? 10;
     try {
       const { data } = await httpClient.get<
         ApiResponse<PageResponse<DiscussionSummary>>
@@ -117,8 +190,8 @@ export const communityApi = {
           postType: params?.postType || undefined,
           unansweredOnly: params?.unansweredOnly || false,
           sortBy: params?.sortBy || "NEWEST",
-          page: params?.page ?? 0,
-          size: params?.size ?? 20,
+          page,
+          size,
         },
       });
       const unwrapped = normalizePageResponse(unwrapApiData(data));
@@ -127,12 +200,13 @@ export const communityApi = {
         !params?.postType &&
         !params?.unansweredOnly
       ) {
+        const all = CURATED_DISCUSSIONS.map(toDiscussionSummary);
         return {
-          items: CURATED_DISCUSSIONS.map(toDiscussionSummary),
-          page: 0,
-          size: 20,
-          totalElements: CURATED_DISCUSSIONS.length,
-          totalPages: 1,
+          items: all.slice(page * size, (page + 1) * size),
+          page,
+          size,
+          totalElements: all.length,
+          totalPages: Math.max(1, Math.ceil(all.length / size)),
         };
       }
       return unwrapped;
@@ -143,11 +217,11 @@ export const communityApi = {
         return true;
       });
       return {
-        items,
-        page: 0,
-        size: 20,
+        items: items.slice(page * size, (page + 1) * size),
+        page,
+        size,
         totalElements: items.length,
-        totalPages: 1,
+        totalPages: Math.max(1, Math.ceil(items.length / size)),
       };
     }
   },
@@ -181,7 +255,11 @@ export const communityApi = {
     workshopType?: string;
     status?: string;
     freeOnly?: boolean;
+    page?: number;
+    size?: number;
   }): Promise<PageResponse<WorkshopItem>> {
+    const page = params?.page ?? 0;
+    const size = params?.size ?? 8;
     try {
       const { data } = await httpClient.get<ApiResponse<PageResponse<WorkshopItem>>>(
         "/api/v1/community/workshops",
@@ -190,8 +268,8 @@ export const communityApi = {
             workshopType: params?.workshopType || undefined,
             status: params?.status || "UPCOMING",
             freeOnly: params?.freeOnly || false,
-            page: 0,
-            size: 12,
+            page,
+            size,
           },
         }
       );
@@ -202,11 +280,11 @@ export const communityApi = {
         !params?.freeOnly
       ) {
         return {
-          items: CURATED_WORKSHOPS,
-          page: 0,
-          size: 12,
+          items: CURATED_WORKSHOPS.slice(page * size, (page + 1) * size),
+          page,
+          size,
           totalElements: CURATED_WORKSHOPS.length,
-          totalPages: 1,
+          totalPages: Math.max(1, Math.ceil(CURATED_WORKSHOPS.length / size)),
         };
       }
       return unwrapped;
@@ -219,13 +297,21 @@ export const communityApi = {
         return true;
       });
       return {
-        items,
-        page: 0,
-        size: 12,
+        items: items.slice(page * size, (page + 1) * size),
+        page,
+        size,
         totalElements: items.length,
-        totalPages: 1,
+        totalPages: Math.max(1, Math.ceil(items.length / size)),
       };
     }
+  },
+
+  async createWorkshop(input: CreateWorkshopInput): Promise<WorkshopItem> {
+    const { data } = await httpClient.post<ApiResponse<WorkshopItem>>(
+      "/api/v1/community/workshops",
+      input
+    );
+    return unwrapApiData(data);
   },
 
   async registerWorkshop(
@@ -234,6 +320,17 @@ export const communityApi = {
     const { data } = await httpClient.post<
       ApiResponse<WorkshopRegistrationResult>
     >(`/api/v1/community/workshops/${encodeURIComponent(workshopId)}/register`);
+    return unwrapApiData(data);
+  },
+
+  async checkInWorkshopParticipant(
+    workshopId: string,
+    checkinCode: string
+  ): Promise<WorkshopCheckInResult> {
+    const { data } = await httpClient.post<ApiResponse<WorkshopCheckInResult>>(
+      `/api/v1/community/workshops/${encodeURIComponent(workshopId)}/checkin`,
+      { checkinCode: checkinCode.trim() }
+    );
     return unwrapApiData(data);
   },
 
@@ -265,6 +362,21 @@ export const communityApi = {
     const { data } = await httpClient.post<ApiResponse<ReactionUpdatedResult>>(
       "/api/v1/community/reactions",
       input
+    );
+    return unwrapApiData(data);
+  },
+
+  async submitReport(
+    input: SubmitContentReportInput
+  ): Promise<ContentReportResult> {
+    const { data } = await httpClient.post<ApiResponse<ContentReportResult>>(
+      "/api/v1/community/reports",
+      {
+        targetType: input.targetType,
+        targetId: input.targetId,
+        reasonCode: input.reasonCode,
+        details: input.details.trim(),
+      }
     );
     return unwrapApiData(data);
   },
