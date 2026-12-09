@@ -9,6 +9,16 @@ export default [
   layout("layouts/DeliveryLayout.tsx", [
     route("delivery", "routes/delivery/index.tsx"),
   ]),
+  layout("layouts/AdminLayout.tsx", [
+    route("admin", "routes/admin/index.tsx"),
+    route("admin/approvals", "routes/admin/approvals.tsx"),
+    route("admin/users", "routes/admin/users.tsx"),
+    route("admin/moderation", "routes/admin/moderation.tsx"),
+    route("admin/disputes", "routes/admin/disputes.tsx"),
+    route("admin/payments", "routes/admin/payments.tsx"),
+    route("admin/config", "routes/admin/config.tsx"),
+    route("admin/audit-logs", "routes/admin/audit-logs.tsx"),
+  ]),
   layout("layouts/ConsumerLayout.tsx", [
     index("routes/home.tsx"),
     route("labs", "routes/customer/labs.tsx"),
