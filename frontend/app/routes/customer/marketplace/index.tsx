@@ -2,16 +2,17 @@ import React, { useMemo, useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Plus, RefreshCw, Search, ShieldCheck, SlidersHorizontal } from "lucide-react";
 import { useLocation, useNavigate, useSearchParams } from "react-router";
-import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { marketplaceApi } from "@/features/marketplace/api/marketplaceApi";
 import { CreateListingModal } from "@/features/marketplace/components/CreateListingModal";
 import { ListingCard } from "@/features/marketplace/components/ListingCard";
 import type { ListingSortBy } from "@/features/marketplace/types";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
 import { Input } from "@/shared/components/ui/Input";
+import { PaginationBar } from "@/shared/components/ui/PaginationBar";
 import { Select } from "@/shared/components/ui/Select";
 import { Skeleton } from "@/shared/components/ui/Skeleton";
 import { Tabs } from "@/shared/components/ui/Tabs";
@@ -45,27 +46,64 @@ const SORT_OPTIONS = [
   { value: "RELEVANCE", label: "Phù hợp nhất" },
 ];
 
+type MyListingStatusFilter = "ALL" | "ACTIVE" | "RESERVED" | "SOLD";
+
+const MY_LISTING_STATUS_CHIPS: Array<{ value: MyListingStatusFilter; label: string }> = [
+  { value: "ALL", label: "Tất cả" },
+  { value: "ACTIVE", label: "Đang bán" },
+  { value: "RESERVED", label: "Đang giữ chỗ" },
+  { value: "SOLD", label: "Đã bán" },
+];
+
+const PAGE_SIZE = 12;
+
 export default function MarketplaceFeedPage() {
   const location = useLocation();
   const navigate = useNavigate();
-  const [urlParams] = useSearchParams();
+  const [urlParams, setUrlParams] = useSearchParams();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
   const queryClient = useQueryClient();
 
-  const [feedMode, setFeedMode] = useState<"all" | "mine">("all");
-  const [searchInput, setSearchInput] = useState(() => urlParams.get("q") || "");
-  const [category, setCategory] = useState("");
-  const [brand, setBrand] = useState("");
-  const [conditionGrade, setConditionGrade] = useState("");
-  const [provinceCode, setProvinceCode] = useState("");
-  const [allowSwapOnly, setAllowSwapOnly] = useState(
-    () => urlParams.get("allowSwap") === "true"
-  );
-  const [sortBy, setSortBy] = useState<ListingSortBy>("NEWEST");
-
   const [createModalOpen, setCreateModalOpen] = useState(false);
 
-  const searchParams = useMemo(
+  const feedMode = urlParams.get("mode") === "mine" && isAuthenticated ? "mine" : "all";
+  const searchInput = urlParams.get("q") || "";
+  const category = urlParams.get("category") || "";
+  const brand = urlParams.get("brand") || "";
+  const conditionGrade = urlParams.get("condition") || "";
+  const provinceCode = urlParams.get("province") || "";
+  const allowSwapOnly = urlParams.get("allowSwap") === "true";
+  const minPriceRaw = urlParams.get("minPrice") || "";
+  const maxPriceRaw = urlParams.get("maxPrice") || "";
+  const sortBy = (urlParams.get("sortBy") as ListingSortBy) || "NEWEST";
+  const currentPage = Math.max(0, Number(urlParams.get("page") || "0") || 0);
+  const myStatusFilter =
+    (urlParams.get("myStatus") as MyListingStatusFilter) || "ALL";
+
+  const updateFilterParams = (
+    updates: Record<string, string | null | undefined>,
+    resetPage = true
+  ) => {
+    const next = new URLSearchParams(urlParams);
+    for (const [key, val] of Object.entries(updates)) {
+      if (val === undefined || val === null || val === "" || val === "false") {
+        next.delete(key);
+      } else {
+        next.set(key, val);
+      }
+    }
+    if (resetPage && !("page" in updates)) {
+      next.delete("page");
+    }
+    setUrlParams(next, { replace: true });
+  };
+
+  const minPriceVnd =
+    minPriceRaw && Number(minPriceRaw) > 0 ? Number(minPriceRaw) : undefined;
+  const maxPriceVnd =
+    maxPriceRaw && Number(maxPriceRaw) > 0 ? Number(maxPriceRaw) : undefined;
+
+  const searchQueryInput = useMemo(
     () => ({
       q: searchInput.trim() || undefined,
       category: category || undefined,
@@ -73,22 +111,35 @@ export default function MarketplaceFeedPage() {
       conditionGrades: conditionGrade ? [conditionGrade] : undefined,
       provinceCode: provinceCode || undefined,
       allowSwap: allowSwapOnly || undefined,
+      minPriceVnd,
+      maxPriceVnd,
       sortBy,
-      page: 0,
-      size: 18,
+      page: currentPage,
+      size: PAGE_SIZE,
     }),
-    [searchInput, category, brand, conditionGrade, provinceCode, allowSwapOnly, sortBy]
+    [
+      searchInput,
+      category,
+      brand,
+      conditionGrade,
+      provinceCode,
+      allowSwapOnly,
+      minPriceVnd,
+      maxPriceVnd,
+      sortBy,
+      currentPage,
+    ]
   );
 
   const listingsQuery = useQuery({
-    queryKey: queryKeys.marketplace.listings(searchParams),
-    queryFn: () => marketplaceApi.searchListings(searchParams),
+    queryKey: queryKeys.marketplace.listings(searchQueryInput),
+    queryFn: () => marketplaceApi.searchListings(searchQueryInput),
     enabled: feedMode === "all",
   });
 
   const myListingsQuery = useQuery({
-    queryKey: queryKeys.marketplace.myListings(),
-    queryFn: () => marketplaceApi.getMyListings(0, 30),
+    queryKey: [...queryKeys.marketplace.myListings(), currentPage],
+    queryFn: () => marketplaceApi.getMyListings(currentPage, PAGE_SIZE),
     enabled: isAuthenticated && feedMode === "mine",
   });
 
@@ -109,29 +160,50 @@ export default function MarketplaceFeedPage() {
     setCreateModalOpen(true);
   };
 
-  const activeItems =
+  const activeItems = useMemo(() => {
+    if (feedMode === "mine") {
+      const mapped = (myListingsQuery.data?.items || []).map((item) => ({
+        ...item,
+        listingId: item.listingId || item.id || "",
+      }));
+      if (myStatusFilter === "ALL") return mapped;
+      return mapped.filter((item) => {
+        const st = (item.status || "ACTIVE").toUpperCase();
+        if (myStatusFilter === "RESERVED") {
+          return st === "RESERVED" || st === "LOCKED" || st === "ESCROW_LOCKED";
+        }
+        return st === myStatusFilter;
+      });
+    }
+    return listingsQuery.data?.items || [];
+  }, [feedMode, myListingsQuery.data, listingsQuery.data, myStatusFilter]);
+
+  const totalElements =
     feedMode === "mine"
-      ? (myListingsQuery.data?.items || []).map((item) => ({
-          ...item,
-          listingId: item.listingId || item.id || "",
-        }))
-      : listingsQuery.data?.items || [];
+      ? myListingsQuery.data?.totalElements ?? activeItems.length
+      : listingsQuery.data?.totalElements ?? activeItems.length;
+
+  const totalPages =
+    feedMode === "mine"
+      ? myListingsQuery.data?.totalPages ?? 1
+      : listingsQuery.data?.totalPages ?? 1;
 
   const isLoading =
     feedMode === "mine" ? myListingsQuery.isLoading : listingsQuery.isLoading;
 
   const hasActiveFilters = Boolean(
-    searchInput || category || brand || conditionGrade || provinceCode || allowSwapOnly
+    searchInput ||
+      category ||
+      brand ||
+      conditionGrade ||
+      provinceCode ||
+      allowSwapOnly ||
+      minPriceRaw ||
+      maxPriceRaw
   );
 
   const resetFilters = () => {
-    setSearchInput("");
-    setCategory("");
-    setBrand("");
-    setConditionGrade("");
-    setProvinceCode("");
-    setAllowSwapOnly(false);
-    setSortBy("NEWEST");
+    setUrlParams(new URLSearchParams(), { replace: true });
   };
 
   return (
@@ -168,7 +240,9 @@ export default function MarketplaceFeedPage() {
           {isAuthenticated ? (
             <Tabs
               value={feedMode}
-              onChange={(val) => setFeedMode(val as "all" | "mine")}
+              onChange={(val) =>
+                updateFilterParams({ mode: val === "mine" ? "mine" : null })
+              }
               items={[
                 { id: "all", label: "Đang rao bán" },
                 { id: "mine", label: "Tin đăng của tôi" },
@@ -178,19 +252,44 @@ export default function MarketplaceFeedPage() {
             <div />
           )}
 
-          {feedMode === "all" && (
+          {feedMode === "all" ? (
             <div className="flex-1 lg:max-w-2xl">
               <Input
                 placeholder="Tìm máy ảnh, ống kính (có dấu hoặc không dấu: nikon fm2, may ngam thang, 50mm...)"
                 value={searchInput}
-                onChange={(e) => setSearchInput(e.target.value)}
+                onChange={(e) => updateFilterParams({ q: e.target.value })}
                 leftIcon={<Search className="w-4 h-4" />}
               />
+            </div>
+          ) : (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {MY_LISTING_STATUS_CHIPS.map((chip) => {
+                const active = myStatusFilter === chip.value;
+                return (
+                  <button
+                    key={chip.value}
+                    type="button"
+                    onClick={() =>
+                      updateFilterParams({
+                        myStatus: chip.value === "ALL" ? null : chip.value,
+                      })
+                    }
+                    className={cn(
+                      "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
+                      active
+                        ? "bg-terracotta-cta text-white border-terracotta-cta"
+                        : "bg-canvas text-ink-secondary border-border hover:text-ink"
+                    )}
+                  >
+                    {chip.label}
+                  </button>
+                );
+              })}
             </div>
           )}
         </div>
 
-        {/* Category Pills + Facet Filters */}
+        {/* Category Pills + Facet Filters + Min/Max Price */}
         {feedMode === "all" && (
           <div className="space-y-3 rounded-[var(--radius-card)] bg-surface border border-border p-4">
             <div className="flex flex-wrap items-center gap-2">
@@ -200,7 +299,7 @@ export default function MarketplaceFeedPage() {
                   <button
                     key={cat.value || "all"}
                     type="button"
-                    onClick={() => setCategory(cat.value)}
+                    onClick={() => updateFilterParams({ category: cat.value || null })}
                     className={cn(
                       "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
                       active
@@ -215,7 +314,11 @@ export default function MarketplaceFeedPage() {
 
               <button
                 type="button"
-                onClick={() => setAllowSwapOnly((prev) => !prev)}
+                onClick={() =>
+                  updateFilterParams({
+                    allowSwap: allowSwapOnly ? null : "true",
+                  })
+                }
                 className={cn(
                   "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer inline-flex items-center gap-1.5",
                   allowSwapOnly
@@ -228,29 +331,51 @@ export default function MarketplaceFeedPage() {
               </button>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-1">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-3 pt-1">
               <Input
-                placeholder="Thương hiệu (Nikon, Leica, Canon...)"
+                placeholder="Thương hiệu (Nikon, Leica...)"
                 value={brand}
-                onChange={(e) => setBrand(e.target.value)}
+                onChange={(e) => updateFilterParams({ brand: e.target.value })}
                 leftIcon={<SlidersHorizontal className="w-3.5 h-3.5" />}
               />
               <Select
                 options={CONDITION_OPTIONS}
                 value={conditionGrade}
-                onChange={(e) => setConditionGrade(e.target.value)}
+                onChange={(e) => updateFilterParams({ condition: e.target.value || null })}
                 aria-label="Lọc tình trạng máy"
               />
               <Select
                 options={provinceOptions}
                 value={provinceCode}
-                onChange={(e) => setProvinceCode(e.target.value)}
+                onChange={(e) => updateFilterParams({ province: e.target.value || null })}
                 aria-label="Lọc theo khu vực"
+              />
+              <Input
+                type="number"
+                min={0}
+                step={100000}
+                placeholder="Giá từ (₫)"
+                aria-label="Giá tối thiểu"
+                value={minPriceRaw}
+                onChange={(e) => updateFilterParams({ minPrice: e.target.value })}
+              />
+              <Input
+                type="number"
+                min={0}
+                step={100000}
+                placeholder="Đến (₫)"
+                aria-label="Giá tối đa"
+                value={maxPriceRaw}
+                onChange={(e) => updateFilterParams({ maxPrice: e.target.value })}
               />
               <Select
                 options={SORT_OPTIONS}
                 value={sortBy}
-                onChange={(e) => setSortBy(e.target.value as ListingSortBy)}
+                onChange={(e) =>
+                  updateFilterParams({
+                    sortBy: e.target.value === "NEWEST" ? null : e.target.value,
+                  })
+                }
                 aria-label="Sắp xếp kết quả"
               />
             </div>
@@ -258,8 +383,7 @@ export default function MarketplaceFeedPage() {
             {hasActiveFilters && (
               <div className="flex items-center justify-between pt-1 text-xs text-ink-secondary">
                 <span>
-                  Tìm thấy{" "}
-                  <strong className="text-ink">{activeItems.length}</strong> thiết bị phù hợp
+                  Tìm thấy <strong className="text-ink">{totalElements}</strong> thiết bị phù hợp
                 </span>
                 <button
                   type="button"
@@ -293,13 +417,13 @@ export default function MarketplaceFeedPage() {
           icon={<Search className="w-5 h-5" />}
           title={
             feedMode === "mine"
-              ? "Bạn chưa đăng thiết bị nào"
+              ? "Không có tin đăng nào trong mục này"
               : "Không tìm thấy thiết bị phù hợp"
           }
           description={
             feedMode === "mine"
               ? "Đăng tin những chiếc máy hoặc ống kính ít dùng để giao lưu cùng cộng đồng AnalogHub."
-              : "Thử rút gọn từ khóa tìm kiếm hoặc nới lỏng bộ lọc khu vực và tình trạng máy."
+              : "Thử rút gọn từ khóa tìm kiếm hoặc nới lỏng khoảng giá, khu vực và tình trạng máy."
           }
           action={
             feedMode === "mine" ? (
@@ -314,10 +438,26 @@ export default function MarketplaceFeedPage() {
           }
         />
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {activeItems.map((listing) => (
-            <ListingCard key={listing.listingId} listing={listing} />
-          ))}
+        <div className="space-y-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {activeItems.map((listing) => (
+              <ListingCard key={listing.listingId} listing={listing} />
+            ))}
+          </div>
+
+          <PaginationBar
+            page={currentPage}
+            totalPages={totalPages}
+            totalElements={totalElements}
+            pageSize={PAGE_SIZE}
+            itemLabel="thiết bị"
+            onPageChange={(nextPage) =>
+              updateFilterParams(
+                { page: nextPage > 0 ? String(nextPage) : null },
+                false
+              )
+            }
+          />
         </div>
       )}
 
@@ -335,8 +475,8 @@ export default function MarketplaceFeedPage() {
         isOpen={createModalOpen}
         onClose={() => setCreateModalOpen(false)}
         onSuccess={() => {
-          queryClient.invalidateQueries({ queryKey: queryKeys.marketplace.all });
-          setFeedMode("mine");
+          void queryClient.invalidateQueries({ queryKey: queryKeys.marketplace.all });
+          updateFilterParams({ mode: "mine" });
         }}
       />
     </div>
