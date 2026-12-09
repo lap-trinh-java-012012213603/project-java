@@ -13,8 +13,8 @@ import io.lettuce.core.codec.RedisCodec;
 import io.lettuce.core.codec.StringCodec;
 import jakarta.annotation.PreDestroy;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Value;
-import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
@@ -22,19 +22,23 @@ import java.time.Duration;
 
 /**
  * Configures a distributed Bucket4j {@link ProxyManager} backed by Redis Lettuce
- * ({@code bucket4j_jdk17-lettuce}) so {@code @RateLimit} counters are shared across multiple
- * backend instances. Falls back gracefully if Redis is unavailable during local tests/dev.
+ * ({@code bucket4j_jdk17-lettuce}) wrapped inside a non-null {@link ProxyManagerHolder}
+ * so {@code @RateLimit} counters are shared across multiple backend instances in production
+ * while falling back cleanly when Redis is unavailable in dev/test environments.
  */
 @Slf4j
 @Configuration
 public class RateLimitConfig {
 
+    public record ProxyManagerHolder(@Nullable ProxyManager<String> proxyManager) {
+    }
+
     private RedisClient redisClient;
     private StatefulRedisConnection<String, byte[]> connection;
 
     @Bean
-    @ConditionalOnProperty(name = "app.rate-limit.redis-enabled", havingValue = "true", matchIfMissing = true)
-    public ProxyManager<String> rateLimitProxyManager(
+    public ProxyManagerHolder rateLimitProxyManagerHolder(
+            @Value("${app.rate-limit.redis-enabled:true}") boolean redisEnabled,
             @Value("${spring.data.redis.host:localhost}") String host,
             @Value("${spring.data.redis.port:6379}") int port,
             @Value("${spring.data.redis.password:}") String password,
@@ -42,6 +46,9 @@ public class RateLimitConfig {
             @Value("${spring.data.redis.ssl.enabled:false}") boolean sslEnabled,
             @Value("${app.rate-limit.connect-timeout-ms:1500}") long connectTimeoutMs
     ) {
+        if (!redisEnabled) {
+            return new ProxyManagerHolder(null);
+        }
         try {
             RedisURI.Builder uriBuilder = RedisURI.builder()
                     .withHost(host)
@@ -68,16 +75,17 @@ public class RateLimitConfig {
             this.connection = conn;
 
             log.info("[RateLimitConfig] Initialized Redis LettuceBasedProxyManager at {}:{} (db={})", host, port, database);
-            return LettuceBasedProxyManager.builderFor(conn)
+            ProxyManager<String> manager = LettuceBasedProxyManager.builderFor(conn)
                     .withExpirationStrategy(
                             ExpirationAfterWriteStrategy.basedOnTimeForRefillingBucketUpToMax(Duration.ofMinutes(1))
                     )
                     .build();
+            return new ProxyManagerHolder(manager);
         } catch (Exception ex) {
             log.warn("[RateLimitConfig] Redis unavailable at {}:{} ({}). RateLimitAspect will fall back to local buckets.",
                     host, port, ex.getMessage());
             shutdownQuietly();
-            return null;
+            return new ProxyManagerHolder(null);
         }
     }
 

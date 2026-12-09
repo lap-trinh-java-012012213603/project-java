@@ -1,5 +1,6 @@
 package com.analoghub.platform.common.ratelimit;
 
+import com.analoghub.platform.common.config.RateLimitConfig.ProxyManagerHolder;
 import com.analoghub.platform.common.exception.RateLimitExceededException;
 import io.github.bucket4j.Bandwidth;
 import io.github.bucket4j.Bucket;
@@ -45,12 +46,16 @@ public class RateLimitAspect {
     private long defaultRequestsPerDay = 50L;
 
     public RateLimitAspect() {
-        this(null);
+        this((ProxyManager<String>) null);
+    }
+
+    public RateLimitAspect(@Nullable ProxyManager<String> proxyManager) {
+        this.proxyManager = proxyManager;
     }
 
     @Autowired
-    public RateLimitAspect(@Nullable ProxyManager<String> proxyManager) {
-        this.proxyManager = proxyManager;
+    public RateLimitAspect(@Nullable ProxyManagerHolder holder) {
+        this(holder != null ? holder.proxyManager() : null);
     }
 
     @Around("@annotation(rateLimit)")

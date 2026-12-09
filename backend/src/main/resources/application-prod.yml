@@ -81,7 +81,7 @@ management:
     minio:
       enabled: ${ACTUATOR_HEALTH_MINIO_ENABLED}
     backup:
-      enabled: ${ACTUATOR_HEALTH_BACKUP_ENABLED:true}
+      enabled: ${ACTUATOR_HEALTH_BACKUP_ENABLED}
     mail:
       enabled: ${ACTUATOR_HEALTH_MAIL_ENABLED}
 
