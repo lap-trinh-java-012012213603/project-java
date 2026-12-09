@@ -23,6 +23,7 @@ export default [
     route("community", "routes/customer/community/index.tsx"),
     route("community/articles/:slugOrId", "routes/customer/community/article-detail.tsx"),
     route("community/discussions/:id", "routes/customer/community/discussion-detail.tsx"),
+    route("expert", "routes/expert/studio.tsx"),
     route("orders-wallet", "routes/customer/orders-wallet.tsx"),
     route("profile", "routes/customer/profile.tsx"),
     route("*", "routes/not-found.tsx"),
