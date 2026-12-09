@@ -89,6 +89,7 @@ services:
       AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY:?STORAGE_SECRET_KEY is required in .env}
       AWS_DEFAULT_REGION: ${STORAGE_REGION:?STORAGE_REGION is required in .env}
       MINIO_BUCKET: ${STORAGE_BUCKET_NAME:?STORAGE_BUCKET_NAME is required in .env}
+      MINIO_BACKUP_BUCKET: ${BACKUP_BUCKET_NAME:-analoghub-backups}
     networks:
       - analoghub_prod_net
     entrypoint: >
@@ -96,7 +97,56 @@ services:
       until aws --endpoint-url http://minio:9000 s3api list-buckets > /dev/null 2>&1; do sleep 1; done;
       aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BUCKET} 2>/dev/null
       || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-versioning --bucket $${MINIO_BUCKET} --versioning-configuration Status=Enabled;
+      aws --endpoint-url http://minio:9000 s3api put-bucket-lifecycle-configuration --bucket $${MINIO_BUCKET} --lifecycle-configuration '{\"Rules\":[{\"ID\":\"expire-noncurrent-scan-versions-60d\",\"Status\":\"Enabled\",\"Filter\":{},\"NoncurrentVersionExpiration\":{\"NoncurrentDays\":60},\"AbortIncompleteMultipartUpload\":{\"DaysAfterInitiation\":7}},{\"ID\":\"cleanup-expired-delete-markers\",\"Status\":\"Enabled\",\"Filter\":{},\"Expiration\":{\"ExpiredObjectDeleteMarker\":true}}]}';
       aws --endpoint-url http://minio:9000 s3api put-bucket-policy --bucket $${MINIO_BUCKET} --policy '{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AllowPublicReadForPublicPrefix\",\"Effect\":\"Allow\",\"Principal\":{\"AWS\":[\"*\"]},\"Action\":[\"s3:GetObject\"],\"Resource\":[\"arn:aws:s3:::'\"$${MINIO_BUCKET}\"'/public/*\"]}]}';
+      aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BACKUP_BUCKET} 2>/dev/null
+      || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BACKUP_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-versioning --bucket $${MINIO_BACKUP_BUCKET} --versioning-configuration Status=Enabled;
+      "
+
+  backup-scheduler:
+    image: ${BACKUP_IMAGE:-postgres:16-alpine}
+    container_name: ${BACKUP_CONTAINER_NAME:-analoghub-backup-scheduler}
+    restart: always
+    depends_on:
+      postgres:
+        condition: service_healthy
+      minio-init:
+        condition: service_completed_successfully
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:?POSTGRES_DB is required in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?POSTGRES_USER is required in .env}
+      PGPASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required in .env}
+      MINIO_ENDPOINT: http://minio:9000
+      MINIO_ACCESS_KEY: ${STORAGE_ACCESS_KEY:?STORAGE_ACCESS_KEY is required in .env}
+      MINIO_SECRET_KEY: ${STORAGE_SECRET_KEY:?STORAGE_SECRET_KEY is required in .env}
+      MINIO_MEDIA_BUCKET: ${STORAGE_BUCKET_NAME:?STORAGE_BUCKET_NAME is required in .env}
+      BACKUP_BUCKET_NAME: ${BACKUP_BUCKET_NAME:-analoghub-backups}
+      BACKUP_CRON: ${BACKUP_CRON:-0 2 * * *}
+      BACKUP_RETENTION_DAYS: ${BACKUP_RETENTION_DAYS:-7}
+      BACKUP_WEEKLY_RETENTION: ${BACKUP_WEEKLY_RETENTION:-4}
+      REMOTE_BACKUP_ENDPOINT: ${REMOTE_BACKUP_ENDPOINT:-}
+      REMOTE_BACKUP_ACCESS_KEY: ${REMOTE_BACKUP_ACCESS_KEY:-}
+      REMOTE_BACKUP_SECRET_KEY: ${REMOTE_BACKUP_SECRET_KEY:-}
+      REMOTE_BACKUP_BUCKET: ${REMOTE_BACKUP_BUCKET:-analoghub-backups}
+    volumes:
+      - ./scripts/ops:/scripts/ops:ro
+      - backup_work:/tmp/analoghub-backup
+    networks:
+      - analoghub_prod_net
+    entrypoint: >
+      /bin/sh -c "
+      set -e;
+      apk add --no-cache curl bash tzdata coreutils >/dev/null 2>&1 || true;
+      if ! command -v mc >/dev/null 2>&1; then
+        curl -fsSL https://dl.min.io/client/mc/release/linux-amd64/mc -o /usr/local/bin/mc && chmod +x /usr/local/bin/mc;
+      fi;
+      echo \"$${BACKUP_CRON} /bin/bash /scripts/ops/backup-all.sh >> /proc/1/fd/1 2>&1\" > /etc/crontabs/root;
+      echo \"[backup-scheduler] Scheduled daily backup cron: $${BACKUP_CRON}\";
+      exec crond -f -l 2;
       "
 
   ollama:
@@ -202,3 +252,4 @@ volumes:
   es_data:
   minio_data:
   ollama_data:
+  backup_work:

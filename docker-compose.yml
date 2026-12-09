@@ -86,12 +86,18 @@ services:
       AWS_SECRET_ACCESS_KEY: ${STORAGE_SECRET_KEY:-minioadmin123}
       AWS_DEFAULT_REGION: ${STORAGE_REGION:-ap-southeast-1}
       MINIO_BUCKET: ${STORAGE_BUCKET_NAME:-analoghub-media}
+      MINIO_BACKUP_BUCKET: ${BACKUP_BUCKET_NAME:-analoghub-backups}
     entrypoint: >
       /bin/sh -c "
       until aws --endpoint-url http://minio:9000 s3api list-buckets > /dev/null 2>&1; do sleep 1; done;
       aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BUCKET} 2>/dev/null
       || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-versioning --bucket $${MINIO_BUCKET} --versioning-configuration Status=Enabled;
+      aws --endpoint-url http://minio:9000 s3api put-bucket-lifecycle-configuration --bucket $${MINIO_BUCKET} --lifecycle-configuration '{\"Rules\":[{\"ID\":\"expire-noncurrent-scan-versions-60d\",\"Status\":\"Enabled\",\"Filter\":{},\"NoncurrentVersionExpiration\":{\"NoncurrentDays\":60},\"AbortIncompleteMultipartUpload\":{\"DaysAfterInitiation\":7}},{\"ID\":\"cleanup-expired-delete-markers\",\"Status\":\"Enabled\",\"Filter\":{},\"Expiration\":{\"ExpiredObjectDeleteMarker\":true}}]}';
       aws --endpoint-url http://minio:9000 s3api put-bucket-policy --bucket $${MINIO_BUCKET} --policy '{\"Version\":\"2012-10-17\",\"Statement\":[{\"Sid\":\"AllowPublicReadForPublicPrefix\",\"Effect\":\"Allow\",\"Principal\":{\"AWS\":[\"*\"]},\"Action\":[\"s3:GetObject\"],\"Resource\":[\"arn:aws:s3:::'\"$${MINIO_BUCKET}\"'/public/*\"]}]}';
+      aws --endpoint-url http://minio:9000 s3api head-bucket --bucket $${MINIO_BACKUP_BUCKET} 2>/dev/null
+      || aws --endpoint-url http://minio:9000 s3api create-bucket --bucket $${MINIO_BACKUP_BUCKET};
+      aws --endpoint-url http://minio:9000 s3api put-bucket-versioning --bucket $${MINIO_BACKUP_BUCKET} --versioning-configuration Status=Enabled;
       "
 
   ollama:
