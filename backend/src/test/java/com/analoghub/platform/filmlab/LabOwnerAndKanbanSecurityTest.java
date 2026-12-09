@@ -149,7 +149,8 @@ class LabOwnerAndKanbanSecurityTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"name\":\"Saigon Analog Updated\"}"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.name").value("Saigon Analog Updated"));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.name").value("Saigon Analog Updated"));
 
         // 2. LabKanbanController for own lab -> 200 OK
         mockMvc.perform(get("/api/v1/my-labs/{labId}/rolls/kanban", lab1Id))

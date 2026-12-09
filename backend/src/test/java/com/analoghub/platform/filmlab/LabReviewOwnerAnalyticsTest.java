@@ -248,23 +248,26 @@ class LabReviewOwnerAnalyticsTest {
         // 1. GET /packages includes inactive packages
         mockMvc.perform(get("/api/v1/labs/{labId}/owner/packages", labId))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].name").value("C41 Standard"))
-                .andExpect(jsonPath("$[0].active").value(false));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data[0].name").value("C41 Standard"))
+                .andExpect(jsonPath("$.data[0].active").value(false));
 
         // 2. PUT /packages/{packageId}
         mockMvc.perform(put("/api/v1/labs/{labId}/owner/packages/{packageId}", labId, packageId)
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"name\":\"C41 Pro\",\"devFeeVnd\":50000,\"scanFeeVnd\":50000,\"estimatedHours\":18}"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.name").value("C41 Pro"))
-                .andExpect(jsonPath("$.unitPriceVnd").value(100000));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.name").value("C41 Pro"))
+                .andExpect(jsonPath("$.data.unitPriceVnd").value(100000));
 
         // 3. PATCH /packages/{packageId}/status
         mockMvc.perform(patch("/api/v1/labs/{labId}/owner/packages/{packageId}/status", labId, packageId)
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"active\":true}"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.active").value(true));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.active").value(true));
 
         // 4. GET /customers
         Instant lastOrder = Instant.now();
@@ -276,10 +279,11 @@ class LabReviewOwnerAnalyticsTest {
         ));
         mockMvc.perform(get("/api/v1/labs/{labId}/owner/customers", labId))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$[0].fullName").value("Trần Khách"))
-                .andExpect(jsonPath("$[0].totalOrders").value(4))
-                .andExpect(jsonPath("$[0].totalRolls").value(9))
-                .andExpect(jsonPath("$[0].totalSpentVnd").value(720000));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data[0].fullName").value("Trần Khách"))
+                .andExpect(jsonPath("$.data[0].totalOrders").value(4))
+                .andExpect(jsonPath("$.data[0].totalRolls").value(9))
+                .andExpect(jsonPath("$.data[0].totalSpentVnd").value(720000));
 
         // 5. GET /analytics?days=7
         LocalDate today = LocalDate.now(ZoneId.of("Asia/Ho_Chi_Minh"));
@@ -298,13 +302,14 @@ class LabReviewOwnerAnalyticsTest {
 
         mockMvc.perform(get("/api/v1/labs/{labId}/owner/analytics", labId).param("days", "7"))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.days").value(7))
-                .andExpect(jsonPath("$.maxDailyRolls").value(40))
-                .andExpect(jsonPath("$.capacityUtilizationRate").value(25.0))
-                .andExpect(jsonPath("$.slaOnTimeRate").value(100.0))
-                .andExpect(jsonPath("$.totalRollsProcessed").value(8))
-                .andExpect(jsonPath("$.totalGrossRevenueVnd").value(640000))
-                .andExpect(jsonPath("$.dailySeries.length()").value(7));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.days").value(7))
+                .andExpect(jsonPath("$.data.maxDailyRolls").value(40))
+                .andExpect(jsonPath("$.data.capacityUtilizationRate").value(25.0))
+                .andExpect(jsonPath("$.data.slaOnTimeRate").value(100.0))
+                .andExpect(jsonPath("$.data.totalRollsProcessed").value(8))
+                .andExpect(jsonPath("$.data.totalGrossRevenueVnd").value(640000))
+                .andExpect(jsonPath("$.data.dailySeries.length()").value(7));
 
         // 6. recordDailyMetrics persists updated count & revenue
         when(dailyAnalyticsRepository.findByLabIdAndMetricDate(eq(labId), any())).thenReturn(Optional.empty());

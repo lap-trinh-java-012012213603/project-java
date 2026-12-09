@@ -172,7 +172,8 @@ class DigitalArchiveSecurityMockMvcTest {
         mockMvc.perform(post("/api/v1/archive/rolls/{rollId}/contact-sheet", rollId)
                         .contentType(MediaType.APPLICATION_JSON))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.contactSheetS3Key").value(expectedKey));
+                .andExpect(jsonPath("$.success").value(true))
+                .andExpect(jsonPath("$.data.contactSheetS3Key").value(expectedKey));
 
         verify(archiveRollRepository).save(roll);
     }
