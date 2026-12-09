@@ -72,6 +72,15 @@ export interface SellerProfileSummary {
   itemAsDescribedRate: number;
 }
 
+export interface SellerReviewItem {
+  reviewId: string;
+  buyerFullName: string;
+  rating: number;
+  itemAsDescribed: boolean;
+  comment: string;
+  createdAt: string;
+}
+
 export interface ViewerOfferSummary {
   offerId: string;
   offerType: string;
@@ -100,6 +109,7 @@ export interface ListingDetail {
   status: string;
   images: ListingImage[];
   sellerProfile: SellerProfileSummary;
+  sellerReviews?: SellerReviewItem[];
   activeOfferCount: number;
   viewerActiveOffer?: ViewerOfferSummary | null;
   version?: number;
@@ -228,6 +238,13 @@ export interface OfferUpdatedResult {
 
 export type DeliveryProviderCode = "AHAMOVE" | "LALAMOVE" | "INTERNAL_DRIVER";
 
+export interface ShippingFeeEstimate {
+  estimatedFeeVnd: number;
+  distanceKm: number;
+  provider: DeliveryProviderCode;
+  isInterProvince: boolean;
+}
+
 export interface CreateMarketOrderInput {
   listingId: string;
   acceptedOfferId?: string;
@@ -250,4 +267,10 @@ export interface MarketOrderCreatedResult {
   paymentPurpose: string;
   paymentExpiresAt?: string | null;
   createdAt?: string | null;
+}
+
+export interface ReportListingInput {
+  listingId: string;
+  reasonCode: string;
+  details: string;
 }

@@ -1,24 +1,22 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
+  ArrowLeft,
   ArrowRight,
   Camera,
   Film,
+  ImagePlus,
   MessageCircle,
   Search,
   Send,
-  Sparkles,
+  X,
 } from "lucide-react";
-import { Link, useLocation, useSearchParams } from "react-router";
+import { Link, useSearchParams } from "react-router";
 import { marketplaceApi } from "@/features/marketplace/api/marketplaceApi";
 import type { RespondOfferInput } from "@/features/marketplace/types";
 import { messagingApi } from "@/features/messaging/api/messagingApi";
 import { OfferCardBubble } from "@/features/messaging/components/OfferCardBubble";
-import {
-  CURATED_CONVERSATIONS,
-  CURATED_MESSAGES_BY_CONV,
-  formatConversationContextLabel,
-} from "@/features/messaging/data/curatedMessagingFallback";
+import { formatConversationContextLabel } from "@/features/messaging/data/curatedMessagingFallback";
 import type {
   ChatMessage,
   ConversationSummary,
@@ -26,13 +24,14 @@ import type {
 } from "@/features/messaging/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
-import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
-import { useStompTopic } from "@/shared/hooks/useStompTopic";
+import { RoleGuard } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
+import { ErrorRetryState } from "@/shared/components/ui/ErrorRetryState";
 import { Input } from "@/shared/components/ui/Input";
 import { Skeleton } from "@/shared/components/ui/Skeleton";
+import { useStompTopic } from "@/shared/hooks/useStompTopic";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
 import { notifyError, notifyInfo, notifySuccess } from "@/shared/stores/useToastStore";
 import { cn } from "@/shared/utils/cn";
@@ -45,8 +44,7 @@ import {
 
 type InboxFilter = "ALL" | "MARKET" | "LAB" | "UNREAD";
 
-export default function MessagesPage() {
-  const location = useLocation();
+function MessagesWorkspace() {
   const [searchParams, setSearchParams] = useSearchParams();
   const queryClient = useQueryClient();
   const { user, isAuthenticated } = useAuthStore();
@@ -54,9 +52,6 @@ export default function MessagesPage() {
   const [inboxFilter, setInboxFilter] = useState<InboxFilter>("ALL");
   const [searchTerm, setSearchTerm] = useState("");
   const [composerText, setComposerText] = useState("");
-  const [localDemoMessages, setLocalDemoMessages] = useState<
-    Record<string, ChatMessage[]>
-  >(CURATED_MESSAGES_BY_CONV);
   const [realtimeExtraMessages, setRealtimeExtraMessages] = useState<
     Record<string, ChatMessage[]>
   >({});
@@ -64,22 +59,46 @@ export default function MessagesPage() {
     Record<string, { status: string; amount?: number }>
   >({});
 
+  // Mobile Master-Detail state: on < md, default to showing conversation list unless URL specifies ?conversation=
+  const requestedConvId =
+    searchParams.get("conversation") || searchParams.get("conversationId") || "";
+  const [mobileDetailOpen, setMobileDetailOpen] = useState(() =>
+    Boolean(requestedConvId)
+  );
+
+  // Pending image attachment state
+  const [pendingImageFile, setPendingImageFile] = useState<File | null>(null);
+  const [pendingImagePreviewUrl, setPendingImagePreviewUrl] = useState<string | null>(
+    null
+  );
+  const [isUploadingImage, setIsUploadingImage] = useState(false);
+
+  const fileInputRef = useRef<HTMLInputElement>(null);
   const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (requestedConvId) {
+      setMobileDetailOpen(true);
+    }
+  }, [requestedConvId]);
+
+  useEffect(() => {
+    return () => {
+      if (pendingImagePreviewUrl) {
+        URL.revokeObjectURL(pendingImagePreviewUrl);
+      }
+    };
+  }, [pendingImagePreviewUrl]);
 
   const conversationsQuery = useQuery({
     queryKey: queryKeys.messaging.conversations({ scope: "all" }),
     queryFn: () => messagingApi.getMyConversations({ page: 0, size: 30 }),
     enabled: isAuthenticated,
-    retry: 1,
   });
 
-  const realConversations = conversationsQuery.data?.pageData?.items || [];
-  const isDemoMode = !isAuthenticated || Boolean(conversationsQuery.isError);
-  const allConversations: ConversationSummary[] = isDemoMode
-    ? CURATED_CONVERSATIONS
-    : realConversations;
+  const allConversations: ConversationSummary[] =
+    conversationsQuery.data?.pageData?.items || [];
 
-  const requestedConvId = searchParams.get("conversation");
   const selectedConvId =
     requestedConvId && allConversations.some((c) => c.conversationId === requestedConvId)
       ? requestedConvId
@@ -113,11 +132,9 @@ export default function MessagesPage() {
     queryKey: queryKeys.messaging.messages(selectedConvId),
     queryFn: () =>
       messagingApi.getConversationMessages(selectedConvId, { limit: 40 }),
-    enabled: Boolean(selectedConvId) && !isDemoMode,
-    retry: 1,
+    enabled: Boolean(selectedConvId) && isAuthenticated,
   });
 
-  // Load contextual listing header details when conversation is tied to a C2C camera listing
   const contextListingQuery = useQuery({
     queryKey: queryKeys.marketplace.listing(
       activeConversation?.contextReferenceId || ""
@@ -129,25 +146,26 @@ export default function MessagesPage() {
         activeConversation.contextType === "MARKET_LISTING" &&
         activeConversation.contextReferenceId
     ),
-    retry: 1,
   });
 
-  // Auto mark conversation read when opening unread thread
   useEffect(() => {
-    if (!activeConversation || isDemoMode || activeConversation.myUnreadCount <= 0) {
+    if (!activeConversation || activeConversation.myUnreadCount <= 0) {
       return;
     }
     void messagingApi
       .markConversationAsRead(activeConversation.conversationId)
       .then(() => {
-        queryClient.invalidateQueries({ queryKey: queryKeys.messaging.all });
+        void queryClient.invalidateQueries({ queryKey: queryKeys.messaging.all });
       })
       .catch(() => {
-        // Bỏ qua lỗi mạng nhẹ khi đánh dấu đã đọc
+        // ignore transient network errors on read receipts
       });
-  }, [activeConversation?.conversationId, activeConversation?.myUnreadCount, isDemoMode, queryClient]);
+  }, [
+    activeConversation?.conversationId,
+    activeConversation?.myUnreadCount,
+    queryClient,
+  ]);
 
-  // Subscribe to real-time personal STOMP message queue
   useStompTopic<StompChatEvent>(
     "/user/queue/messages",
     (event) => {
@@ -177,17 +195,15 @@ export default function MessagesPage() {
         };
       });
 
-      queryClient.invalidateQueries({
+      void queryClient.invalidateQueries({
         queryKey: queryKeys.messaging.conversations({ scope: "all" }),
       });
     },
-    isAuthenticated && !isDemoMode
+    isAuthenticated
   );
 
   const displayedMessages = useMemo(() => {
-    const base = isDemoMode
-      ? localDemoMessages[selectedConvId] || []
-      : messagesQuery.data?.items || [];
+    const base = messagesQuery.data?.items || [];
     const extras = realtimeExtraMessages[selectedConvId] || [];
 
     const byId = new Map<string, ChatMessage>();
@@ -220,8 +236,6 @@ export default function MessagesPage() {
           new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime()
       );
   }, [
-    isDemoMode,
-    localDemoMessages,
     messagesQuery.data?.items,
     realtimeExtraMessages,
     selectedConvId,
@@ -242,19 +256,6 @@ export default function MessagesPage() {
       offerId: string;
       input: RespondOfferInput;
     }) => {
-      if (isDemoMode || activeConversation?.isDemo) {
-        const demoStatusMap = {
-          ACCEPT: "ACCEPTED",
-          REJECT: "REJECTED",
-          COUNTER: "COUNTERED",
-          CANCEL: "CANCELLED",
-        };
-        return {
-          offerId,
-          status: demoStatusMap[input.action],
-          amount: input.counterAmountVnd,
-        };
-      }
       const res = await marketplaceApi.respondToOffer(offerId, input);
       return {
         offerId: res.offerId,
@@ -267,8 +268,8 @@ export default function MessagesPage() {
         ...prev,
         [offerId]: { status, amount },
       }));
-      if (!isDemoMode && selectedConvId) {
-        queryClient.invalidateQueries({
+      if (selectedConvId) {
+        void queryClient.invalidateQueries({
           queryKey: queryKeys.messaging.messages(selectedConvId),
         });
       }
@@ -279,25 +280,85 @@ export default function MessagesPage() {
     },
   });
 
-  const handleSendMessage = (e: React.FormEvent) => {
+  const handleSelectConversation = (conversationId: string) => {
+    setSearchParams({ conversation: conversationId }, { replace: true });
+    setMobileDetailOpen(true);
+  };
+
+  const handleBackToMobileList = () => {
+    setMobileDetailOpen(false);
+    setSearchParams({}, { replace: true });
+  };
+
+  const handlePickImage = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    if (!file.type.startsWith("image/")) {
+      notifyError("Vui lòng chọn tệp định dạng hình ảnh (JPG, PNG, WEBP).");
+      return;
+    }
+    if (pendingImagePreviewUrl) {
+      URL.revokeObjectURL(pendingImagePreviewUrl);
+    }
+    setPendingImageFile(file);
+    setPendingImagePreviewUrl(URL.createObjectURL(file));
+    e.target.value = "";
+  };
+
+  const clearPendingImage = () => {
+    if (pendingImagePreviewUrl) {
+      URL.revokeObjectURL(pendingImagePreviewUrl);
+    }
+    setPendingImageFile(null);
+    setPendingImagePreviewUrl(null);
+  };
+
+  const handleSendMessage = async (e: React.FormEvent) => {
     e.preventDefault();
     const trimmed = composerText.trim();
-    if (!trimmed || !selectedConvId) return;
+    if ((!trimmed && !pendingImageFile) || !selectedConvId) return;
 
-    if (isDemoMode || activeConversation?.isDemo) {
-      const demoMsg: ChatMessage = {
-        messageId: `demo-local-${Date.now()}`,
-        conversationId: selectedConvId,
-        senderUserId: user?.id || "current-viewer-demo",
-        messageType: "TEXT",
-        content: trimmed,
-        createdAt: new Date().toISOString(),
-      };
-      setLocalDemoMessages((prev) => ({
-        ...prev,
-        [selectedConvId]: [...(prev[selectedConvId] || []), demoMsg],
-      }));
-      setComposerText("");
+    if (pendingImageFile) {
+      setIsUploadingImage(true);
+      try {
+        const uploaded = await messagingApi.uploadChatImageToS3(
+          selectedConvId,
+          pendingImageFile
+        );
+        const { clientMessageId, published } =
+          messagingApi.sendRealtimeImageMessage(
+            selectedConvId,
+            uploaded.imageUrl,
+            uploaded.objectKey,
+            trimmed || undefined
+          );
+
+        const optimisticImg: ChatMessage = {
+          messageId: clientMessageId,
+          conversationId: selectedConvId,
+          senderUserId: user?.id || "",
+          messageType: "IMAGE",
+          content: trimmed || uploaded.imageUrl,
+          metadataPayload: {
+            imageUrl: uploaded.imageUrl,
+            objectKey: uploaded.objectKey,
+          },
+          createdAt: new Date().toISOString(),
+          pending: !published,
+        };
+
+        setRealtimeExtraMessages((prev) => ({
+          ...prev,
+          [selectedConvId]: [...(prev[selectedConvId] || []), optimisticImg],
+        }));
+
+        clearPendingImage();
+        setComposerText("");
+      } catch (err) {
+        notifyError("Không thể tải ảnh lên cuộc trò chuyện", parseApiError(err));
+      } finally {
+        setIsUploadingImage(false);
+      }
       return;
     }
 
@@ -331,33 +392,32 @@ export default function MessagesPage() {
     setComposerText("");
   };
 
-  const currentViewerId = user?.id || "current-viewer-demo";
+  const currentViewerId = user?.id || "";
+
+  if (conversationsQuery.isError) {
+    return (
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        <ErrorRetryState
+          title="Không thể tải hộp thư tin nhắn"
+          description="Kết nối đến máy chủ hội thoại đang tạm gián đoạn. Vui lòng thử tải lại."
+          isRetrying={conversationsQuery.isFetching}
+          onRetry={() => void conversationsQuery.refetch()}
+        />
+      </div>
+    );
+  }
 
   return (
     <div className="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8 sm:py-6">
-      {isDemoMode && (
-        <div className="mb-3 mx-4 sm:mx-0 rounded-xl bg-surface border border-border px-4 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-          <span className="inline-flex items-center gap-2 text-ink-secondary">
-            <Sparkles className="w-4 h-4 text-terracotta-cta shrink-0" />
-            {!isAuthenticated
-              ? "Đang xem hội thoại mẫu — Đăng nhập để nhắn tin trực tiếp với người bán và phòng lab."
-              : "Không thể kết nối hộp thư — đang hiển thị hội thoại mẫu."}
-          </span>
-          {!isAuthenticated && (
-            <Link
-              to={buildLoginRedirectUrl(location.pathname, location.search)}
-              className="font-semibold text-terracotta-cta hover:underline shrink-0"
-            >
-              Đăng nhập ngay →
-            </Link>
-          )}
-        </div>
-      )}
-
-      {/* Bright Editorial 2-Column Chat Workspace */}
+      {/* Responsive Master-Detail Chat Workspace */}
       <div className="bg-[#FFFFFF] border-y sm:border border-border sm:rounded-[var(--radius-card)] overflow-hidden grid grid-cols-1 md:grid-cols-12 h-[calc(100vh-8.5rem)] min-h-[540px] shadow-[var(--shadow-editorial-sm)]">
-        {/* Left Sidebar (#FAFAFA): Conversation Inbox */}
-        <aside className="md:col-span-4 lg:col-span-4 bg-[#FAFAFA] border-b md:border-b-0 md:border-r border-border flex flex-col min-h-0">
+        {/* Left Master Pane (#FAFAFA): Conversation Inbox */}
+        <aside
+          className={cn(
+            "md:col-span-4 lg:col-span-4 bg-[#FAFAFA] md:border-r border-border flex-col min-h-0",
+            mobileDetailOpen ? "hidden md:flex" : "flex"
+          )}
+        >
           <div className="p-4 border-b border-border space-y-3">
             <div className="flex items-center justify-between gap-2">
               <h1 className="font-serif text-xl font-semibold text-ink">Hội thoại</h1>
@@ -400,7 +460,7 @@ export default function MessagesPage() {
           </div>
 
           <div className="flex-1 overflow-y-auto divide-y divide-border/70">
-            {conversationsQuery.isLoading && !isDemoMode ? (
+            {conversationsQuery.isLoading ? (
               <div className="p-4 space-y-3">
                 {[1, 2, 3].map((idx) => (
                   <Skeleton key={idx} className="h-16 w-full" />
@@ -423,12 +483,12 @@ export default function MessagesPage() {
                   <button
                     key={conv.conversationId}
                     type="button"
-                    onClick={() =>
-                      setSearchParams({ conversation: conv.conversationId })
-                    }
+                    onClick={() => handleSelectConversation(conv.conversationId)}
                     className={cn(
                       "w-full text-left p-4 transition-colors flex items-start gap-3 cursor-pointer",
-                      isSelected ? "bg-[#FFFFFF] border-l-2 border-l-terracotta-cta" : "hover:bg-canvas/70"
+                      isSelected
+                        ? "bg-[#FFFFFF] border-l-2 border-l-terracotta-cta"
+                        : "hover:bg-canvas/70"
                     )}
                   >
                     {conv.counterparty.avatarUrl ? (
@@ -465,9 +525,11 @@ export default function MessagesPage() {
                       </div>
 
                       <p className="text-xs text-ink-secondary truncate">
-                        {conv.lastMessagePreview?.content ||
-                          conv.contextTitle ||
-                          "Mở để xem tin nhắn"}
+                        {conv.lastMessagePreview?.messageType === "IMAGE"
+                          ? "Đã gửi một hình ảnh"
+                          : conv.lastMessagePreview?.content ||
+                            conv.contextTitle ||
+                            "Mở để xem tin nhắn"}
                       </p>
                     </div>
                   </button>
@@ -477,8 +539,13 @@ export default function MessagesPage() {
           </div>
         </aside>
 
-        {/* Right Pane (#FFFFFF): Active Conversation & Context Header */}
-        <section className="md:col-span-8 lg:col-span-8 bg-[#FFFFFF] flex flex-col min-h-0">
+        {/* Right Detail Pane (#FFFFFF): Active Conversation & Context Header */}
+        <section
+          className={cn(
+            "md:col-span-8 lg:col-span-8 bg-[#FFFFFF] flex-col min-h-0",
+            mobileDetailOpen ? "flex" : "hidden md:flex"
+          )}
+        >
           {!activeConversation ? (
             <div className="flex-1 flex items-center justify-center p-8">
               <EmptyState
@@ -490,16 +557,28 @@ export default function MessagesPage() {
             </div>
           ) : (
             <>
-              {/* Top Header */}
-              <div className="px-5 py-3.5 border-b border-border flex items-center justify-between gap-3">
-                <div className="min-w-0">
-                  <p className="font-serif text-lg font-semibold text-ink truncate">
-                    {activeConversation.counterparty.fullName}
-                  </p>
-                  <p className="text-xs text-ink-muted">
-                    {formatConversationContextLabel(activeConversation.contextType)}
-                  </p>
+              {/* Top Header (No duplicate context label!) */}
+              <div className="px-4 sm:px-5 py-3.5 border-b border-border flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2.5 min-w-0">
+                  <button
+                    type="button"
+                    onClick={handleBackToMobileList}
+                    className="md:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-pill border border-border text-xs font-medium text-ink hover:text-terracotta-cta shrink-0 cursor-pointer"
+                  >
+                    <ArrowLeft className="w-3.5 h-3.5" />
+                    <span>Hội thoại</span>
+                  </button>
+
+                  <div className="min-w-0">
+                    <p className="font-serif text-base sm:text-lg font-semibold text-ink truncate">
+                      {activeConversation.counterparty.fullName}
+                    </p>
+                    <p className="text-[11px] text-ink-muted truncate">
+                      Hoạt động {formatRelativeTimeVi(activeConversation.lastMessageAt)}
+                    </p>
+                  </div>
                 </div>
+
                 <Badge variant="neutral" size="sm">
                   {formatConversationContextLabel(activeConversation.contextType)}
                 </Badge>
@@ -508,16 +587,16 @@ export default function MessagesPage() {
               {/* Sticky Product / Order Context Bar */}
               {activeConversation.contextType === "MARKET_LISTING" ? (
                 contextListingQuery.data ? (
-                  <div className="px-5 py-3 bg-surface border-b border-border flex items-center justify-between gap-3">
+                  <div className="px-4 sm:px-5 py-3 bg-surface border-b border-border flex items-center justify-between gap-3">
                     <div className="flex items-center gap-3 min-w-0">
                       {contextListingQuery.data.images[0]?.imageUrl ? (
                         <img
                           src={contextListingQuery.data.images[0].imageUrl}
                           alt={contextListingQuery.data.title}
-                          className="w-12 h-12 rounded-xl object-cover border border-border shrink-0"
+                          className="w-11 h-11 rounded-xl object-cover border border-border shrink-0"
                         />
                       ) : (
-                        <div className="w-12 h-12 rounded-xl bg-canvas border border-border flex items-center justify-center text-ink-muted shrink-0">
+                        <div className="w-11 h-11 rounded-xl bg-canvas border border-border flex items-center justify-center text-ink-muted shrink-0">
                           <Camera className="w-5 h-5" />
                         </div>
                       )}
@@ -530,7 +609,7 @@ export default function MessagesPage() {
                             {formatVnd(contextListingQuery.data.priceVnd)}
                           </span>
                           <span className="text-ink-muted">·</span>
-                          <span className="text-ink-secondary">
+                          <span className="text-ink-secondary truncate">
                             {formatConditionGradeLabel(
                               contextListingQuery.data.conditionGrade
                             )}
@@ -548,7 +627,7 @@ export default function MessagesPage() {
                     </Link>
                   </div>
                 ) : activeConversation.contextTitle ? (
-                  <div className="px-5 py-2.5 bg-surface border-b border-border flex items-center gap-2 text-xs text-ink-secondary">
+                  <div className="px-4 sm:px-5 py-2.5 bg-surface border-b border-border flex items-center gap-2 text-xs text-ink-secondary">
                     <Camera className="w-4 h-4 text-terracotta-cta shrink-0" />
                     <span className="truncate font-medium text-ink">
                       {activeConversation.contextTitle}
@@ -556,7 +635,7 @@ export default function MessagesPage() {
                   </div>
                 ) : null
               ) : (
-                <div className="px-5 py-2.5 bg-surface border-b border-border flex items-center justify-between gap-3 text-xs text-ink-secondary">
+                <div className="px-4 sm:px-5 py-2.5 bg-surface border-b border-border flex items-center justify-between gap-3 text-xs text-ink-secondary">
                   <span className="inline-flex items-center gap-2 truncate">
                     <Film className="w-4 h-4 text-terracotta-cta shrink-0" />
                     <span className="truncate font-medium text-ink">
@@ -575,7 +654,7 @@ export default function MessagesPage() {
 
               {/* Message Feed */}
               <div className="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 bg-[#FFFFFF]">
-                {messagesQuery.isLoading && !isDemoMode ? (
+                {messagesQuery.isLoading ? (
                   <div className="space-y-3">
                     <Skeleton className="h-14 w-2/3" />
                     <Skeleton className="h-14 w-1/2 ml-auto" />
@@ -603,6 +682,43 @@ export default function MessagesPage() {
                         <div key={msg.messageId} className="flex justify-center">
                           <span className="px-3.5 py-1.5 rounded-full bg-surface border border-border text-xs text-ink-secondary">
                             {msg.content}
+                          </span>
+                        </div>
+                      );
+                    }
+
+                    if (msg.messageType === "IMAGE") {
+                      const imgUrl =
+                        typeof msg.metadataPayload?.imageUrl === "string"
+                          ? msg.metadataPayload.imageUrl
+                          : msg.content;
+                      const hasCaption =
+                        msg.content && msg.content !== imgUrl ? msg.content : null;
+
+                      return (
+                        <div
+                          key={msg.messageId}
+                          className={cn(
+                            "flex flex-col gap-1 max-w-[78%] sm:max-w-[65%]",
+                            isOwn ? "ml-auto items-end" : "mr-auto items-start"
+                          )}
+                        >
+                          <div className="rounded-2xl overflow-hidden border border-border bg-surface shadow-[var(--shadow-editorial-sm)]">
+                            <img
+                              src={imgUrl}
+                              alt="Ảnh đính kèm trong hội thoại"
+                              className="max-h-72 w-auto object-cover block"
+                            />
+                            {hasCaption && (
+                              <p className="px-3.5 py-2 text-xs sm:text-sm text-ink border-t border-border">
+                                {hasCaption}
+                              </p>
+                            )}
+                          </div>
+                          <span className="text-[11px] text-ink-muted px-1">
+                            {msg.pending
+                              ? "Đang tải ảnh..."
+                              : formatDateTimeVi(msg.createdAt)}
                           </span>
                         </div>
                       );
@@ -638,14 +754,59 @@ export default function MessagesPage() {
                 <div ref={messagesEndRef} />
               </div>
 
+              {/* Image Preview Strip before sending */}
+              {pendingImageFile && pendingImagePreviewUrl && (
+                <div className="px-4 py-2.5 border-t border-border bg-surface flex items-center justify-between gap-3">
+                  <div className="flex items-center gap-2.5 min-w-0">
+                    <img
+                      src={pendingImagePreviewUrl}
+                      alt={pendingImageFile.name}
+                      className="w-12 h-12 rounded-xl object-cover border border-border shrink-0"
+                    />
+                    <div className="min-w-0">
+                      <p className="text-xs font-medium text-ink truncate">
+                        {pendingImageFile.name}
+                      </p>
+                      <p className="text-[11px] text-ink-muted">
+                        Sẵn sàng tải lên trực tiếp &amp; gửi
+                      </p>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    aria-label="Xóa ảnh đính kèm"
+                    onClick={clearPendingImage}
+                    className="p-1.5 rounded-full text-ink-muted hover:text-ink hover:bg-pill cursor-pointer"
+                  >
+                    <X className="w-4 h-4" />
+                  </button>
+                </div>
+              )}
+
               {/* Message Composer */}
               <form
-                onSubmit={handleSendMessage}
-                className="p-3.5 sm:p-4 border-t border-border bg-[#FAFAFA] flex items-center gap-2.5"
+                onSubmit={(e) => void handleSendMessage(e)}
+                className="p-3 sm:p-4 border-t border-border bg-[#FAFAFA] flex items-center gap-2"
               >
                 <input
+                  ref={fileInputRef}
+                  type="file"
+                  accept="image/*"
+                  onChange={handlePickImage}
+                  className="hidden"
+                />
+                <button
+                  type="button"
+                  aria-label="Đính kèm ảnh"
+                  onClick={() => fileInputRef.current?.click()}
+                  className="w-10 h-10 rounded-full bg-canvas border border-border-strong flex items-center justify-center text-ink-secondary hover:text-terracotta-cta hover:border-terracotta transition-colors shrink-0 cursor-pointer"
+                >
+                  <ImagePlus className="w-4 h-4" />
+                </button>
+
+                <input
                   type="text"
-                  placeholder="Nhập tin nhắn trao đổi với người bán hoặc tiệm..."
+                  placeholder="Nhập tin nhắn trao đổi..."
                   value={composerText}
                   onChange={(e) => setComposerText(e.target.value)}
                   className="flex-1 h-10 px-4 rounded-full bg-[#FFFFFF] border border-border-strong text-sm text-ink placeholder-ink-muted focus:outline-none focus:border-terracotta focus:ring-1 focus:ring-terracotta"
@@ -654,7 +815,8 @@ export default function MessagesPage() {
                   type="submit"
                   variant="primary"
                   size="md"
-                  disabled={!composerText.trim()}
+                  isLoading={isUploadingImage}
+                  disabled={!composerText.trim() && !pendingImageFile}
                   rightIcon={<Send className="w-4 h-4" />}
                 >
                   Gửi
@@ -665,5 +827,13 @@ export default function MessagesPage() {
         </section>
       </div>
     </div>
+  );
+}
+
+export default function MessagesPage() {
+  return (
+    <RoleGuard>
+      <MessagesWorkspace />
+    </RoleGuard>
   );
 }

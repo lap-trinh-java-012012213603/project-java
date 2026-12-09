@@ -1,23 +1,23 @@
-import React, { useEffect, useMemo, useState } from "react";
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { CheckCircle2, MapPin, Plus, ShieldCheck, Truck, Wallet } from "lucide-react";
+import React, { useCallback, useEffect, useState } from "react";
+import { useMutation, useQuery } from "@tanstack/react-query";
+import { AlertCircle, CheckCircle2, ShieldCheck, Truck, Wallet } from "lucide-react";
 import { Link, useLocation, useNavigate } from "react-router";
-import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { bookingApi } from "@/features/booking/api/bookingApi";
 import type { CreateCheckoutRequest } from "@/features/booking/types";
-import { iamApi } from "@/features/iam/api/iamApi";
+import { InlineAddressPicker } from "@/features/iam/components/InlineAddressPicker";
+import type { UserAddressDto } from "@/features/iam/types";
+import { ordersWalletApi } from "@/features/payment/api/ordersWalletApi";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
-import { Input } from "@/shared/components/ui/Input";
 import { Modal } from "@/shared/components/ui/Modal";
 import { Select } from "@/shared/components/ui/Select";
 import { Textarea } from "@/shared/components/ui/Textarea";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
-import { notifyError, notifyInfo, notifySuccess } from "@/shared/stores/useToastStore";
+import { notifyInfo, notifySuccess } from "@/shared/stores/useToastStore";
 import { formatVnd } from "@/shared/utils/formatters";
-import { formatLocationArea, VN_PROVINCES } from "@/shared/utils/vnLocations";
 import { marketplaceApi } from "../api/marketplaceApi";
 import { formatDeliveryProviderLabel } from "../data/curatedMarketplaceFallback";
 import type {
@@ -46,7 +46,6 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
   const location = useLocation();
   const navigate = useNavigate();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
-  const queryClient = useQueryClient();
 
   const acceptedOffer =
     listing.viewerActiveOffer?.status?.toUpperCase() === "ACCEPTED"
@@ -59,6 +58,9 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
       : listing.priceVnd;
 
   const [selectedAddressId, setSelectedAddressId] = useState("");
+  const [selectedAddressProvince, setSelectedAddressProvince] = useState<string>(
+    listing.provinceCode || "79"
+  );
   const [deliveryProvider, setDeliveryProvider] =
     useState<DeliveryProviderCode>("LALAMOVE");
   const [gatewayProvider, setGatewayProvider] = useState<"VNPAY" | "INTERNAL_WALLET">(
@@ -68,68 +70,49 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [createdOrder, setCreatedOrder] = useState<MarketOrderCreatedResult | null>(null);
 
-  // Quick address form if user has none saved
-  const [showNewAddressForm, setShowNewAddressForm] = useState(false);
-  const [recipientName, setRecipientName] = useState("");
-  const [recipientPhone, setRecipientPhone] = useState("");
-  const [fullAddress, setFullAddress] = useState("");
-  const [addrProvince, setAddrProvince] = useState("79");
-  const [addrDistrict, setAddrDistrict] = useState("760");
-  const [addrWard, setAddrWard] = useState("26734");
-
-  const addressesQuery = useQuery({
-    queryKey: queryKeys.iam.addresses(),
-    queryFn: iamApi.getMyAddresses,
-    enabled: isOpen && isAuthenticated && !listing.isDemo,
-  });
-
-  const addresses = addressesQuery.data || [];
-
   useEffect(() => {
     if (!isOpen) return;
     setErrorMsg(null);
     setCreatedOrder(null);
-    setShowNewAddressForm(false);
   }, [isOpen]);
 
-  useEffect(() => {
-    if (addresses.length > 0 && !addresses.some((a) => a.id === selectedAddressId)) {
-      const def = addresses.find((a) => a.isDefault) || addresses[0];
-      setSelectedAddressId(def.id);
-    }
-  }, [addresses, selectedAddressId]);
+  const handleSelectAddress = useCallback(
+    (addressId: string, address?: UserAddressDto) => {
+      setSelectedAddressId(addressId);
+      if (address?.provinceCode) {
+        setSelectedAddressProvince(address.provinceCode);
+      }
+    },
+    []
+  );
 
-  const districtOptions = useMemo(() => {
-    const prov = VN_PROVINCES.find((p) => p.code === addrProvince);
-    return prov?.districts || [];
-  }, [addrProvince]);
-
-  const wardOptions = useMemo(() => {
-    const dist = districtOptions.find((d) => d.code === addrDistrict);
-    return dist?.wards || [];
-  }, [districtOptions, addrDistrict]);
-
-  const createAddressMutation = useMutation({
-    mutationFn: () =>
-      iamApi.createAddress({
-        recipientName: recipientName.trim(),
-        recipientPhone: recipientPhone.trim(),
-        fullAddress: fullAddress.trim(),
-        provinceCode: addrProvince,
-        districtCode: addrDistrict,
-        wardCode: addrWard,
-        isDefault: addresses.length === 0,
+  const shippingEstimateQuery = useQuery({
+    queryKey: [
+      ...queryKeys.marketplace.all,
+      "shipping-estimate",
+      listing.provinceCode,
+      selectedAddressProvince,
+      deliveryProvider,
+    ],
+    queryFn: () =>
+      marketplaceApi.estimateShippingFee({
+        sellerProvinceCode: listing.provinceCode,
+        buyerProvinceCode: selectedAddressProvince,
+        provider: deliveryProvider,
       }),
-    onSuccess: (addr) => {
-      queryClient.invalidateQueries({ queryKey: queryKeys.iam.addresses() });
-      setSelectedAddressId(addr.id);
-      setShowNewAddressForm(false);
-      notifySuccess("Đã thêm địa chỉ nhận hàng");
-    },
-    onError: (err) => {
-      setErrorMsg(parseApiError(err));
-    },
+    enabled: isOpen,
   });
+
+  const walletQuery = useQuery({
+    queryKey: queryKeys.wallet.summary(),
+    queryFn: ordersWalletApi.getMyWallet,
+    enabled: isOpen && isAuthenticated && !listing.isDemo,
+  });
+
+  const estimatedShippingFeeVnd = shippingEstimateQuery.data?.estimatedFeeVnd ?? 35000;
+  const estimatedTotalPayableVnd = effectiveItemPrice + estimatedShippingFeeVnd;
+  const walletBalanceVnd = walletQuery.data?.availableBalanceVnd ?? 0;
+  const isWalletSufficient = walletBalanceVnd >= estimatedTotalPayableVnd;
 
   const checkoutMutation = useMutation({
     mutationFn: async () => {
@@ -142,7 +125,9 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
       });
 
       const checkoutPayload: CreateCheckoutRequest = {
-        paymentPurpose: (order.paymentPurpose as CreateCheckoutRequest["paymentPurpose"]) || "MARKETPLACE_ORDER",
+        paymentPurpose:
+          (order.paymentPurpose as CreateCheckoutRequest["paymentPurpose"]) ||
+          "MARKETPLACE_ORDER",
         referenceId: order.id,
         referenceCode: order.orderCode,
         payeeUserId: order.sellerUserId,
@@ -188,6 +173,13 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
 
     if (!selectedAddressId) {
       setErrorMsg("Vui lòng chọn hoặc thêm địa chỉ nhận máy.");
+      return;
+    }
+
+    if (gatewayProvider === "INTERNAL_WALLET" && walletQuery.data && !isWalletSufficient) {
+      setErrorMsg(
+        "Số dư Ví AnalogHub chưa đủ để thanh toán đơn này. Hãy chuyển sang cổng VNPay hoặc nạp thêm ví."
+      );
       return;
     }
 
@@ -244,121 +236,14 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
             </div>
           </div>
 
-          {/* Price summary */}
-          <div className="rounded-xl bg-surface border border-border p-3.5 flex items-center justify-between gap-3">
-            <div>
-              <p className="text-xs text-ink-muted">
-                {acceptedOffer ? "Giá đã chốt theo thỏa thuận" : "Giá niêm yết thiết bị"}
-              </p>
-              <p className="text-xl font-semibold text-terracotta-cta">
-                {formatVnd(effectiveItemPrice)}
-              </p>
-            </div>
-            {acceptedOffer && <Badge variant="sage">Áp dụng giá đã đồng ý</Badge>}
-          </div>
-
-          {/* Address picker */}
+          {/* Inline Address Picker */}
           {!listing.isDemo && (
-            <div className="space-y-2.5">
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-medium text-ink-secondary inline-flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5" />
-                  Địa chỉ nhận thiết bị *
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setShowNewAddressForm((v) => !v)}
-                  className="text-xs font-medium text-terracotta-cta hover:underline inline-flex items-center gap-1 cursor-pointer"
-                >
-                  <Plus className="w-3.5 h-3.5" />
-                  <span>{showNewAddressForm ? "Đóng form" : "Thêm địa chỉ mới"}</span>
-                </button>
-              </div>
-
-              {addresses.length > 0 ? (
-                <Select
-                  options={addresses.map((addr) => ({
-                    value: addr.id,
-                    label: `${addr.recipientName} (${addr.recipientPhone}) — ${addr.fullAddress}, ${formatLocationArea(addr.provinceCode, addr.districtCode, addr.wardCode)}`,
-                  }))}
-                  value={selectedAddressId}
-                  onChange={(e) => setSelectedAddressId(e.target.value)}
-                />
-              ) : !showNewAddressForm ? (
-                <p className="text-xs text-ink-muted bg-surface border border-border rounded-xl p-3">
-                  Bạn chưa có địa chỉ giao hàng nào. Hãy bấm &quot;Thêm địa chỉ mới&quot; bên trên.
-                </p>
-              ) : null}
-
-              {showNewAddressForm && (
-                <div className="rounded-xl bg-surface border border-border p-3.5 space-y-3">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                    <Input
-                      label="Người nhận"
-                      placeholder="Nguyễn Văn A"
-                      value={recipientName}
-                      onChange={(e) => setRecipientName(e.target.value)}
-                    />
-                    <Input
-                      label="Số điện thoại"
-                      placeholder="0901234567"
-                      value={recipientPhone}
-                      onChange={(e) => setRecipientPhone(e.target.value)}
-                    />
-                  </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-                    <Select
-                      label="Tỉnh / TP"
-                      options={VN_PROVINCES.map((p) => ({ value: p.code, label: p.name }))}
-                      value={addrProvince}
-                      onChange={(e) => {
-                        const nextProv = e.target.value;
-                        setAddrProvince(nextProv);
-                        const p = VN_PROVINCES.find((item) => item.code === nextProv);
-                        const firstDist = p?.districts[0];
-                        setAddrDistrict(firstDist?.code || "");
-                        setAddrWard(firstDist?.wards[0]?.code || "");
-                      }}
-                    />
-                    <Select
-                      label="Quận / Huyện"
-                      options={districtOptions.map((d) => ({ value: d.code, label: d.name }))}
-                      value={addrDistrict}
-                      onChange={(e) => {
-                        const nextDist = e.target.value;
-                        setAddrDistrict(nextDist);
-                        const d = districtOptions.find((item) => item.code === nextDist);
-                        setAddrWard(d?.wards[0]?.code || "");
-                      }}
-                    />
-                    <Select
-                      label="Phường / Xã"
-                      options={wardOptions.map((w) => ({ value: w.code, label: w.name }))}
-                      value={addrWard}
-                      onChange={(e) => setAddrWard(e.target.value)}
-                    />
-                  </div>
-                  <Input
-                    label="Số nhà, tên đường"
-                    placeholder="123 Lê Lợi"
-                    value={fullAddress}
-                    onChange={(e) => setFullAddress(e.target.value)}
-                  />
-                  <div className="flex justify-end">
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant="secondary"
-                      isLoading={createAddressMutation.isPending}
-                      onClick={() => createAddressMutation.mutate()}
-                      disabled={!recipientName.trim() || !recipientPhone.trim() || !fullAddress.trim()}
-                    >
-                      Lưu địa chỉ này
-                    </Button>
-                  </div>
-                </div>
-              )}
-            </div>
+            <InlineAddressPicker
+              label="Địa chỉ nhận thiết bị"
+              selectedAddressId={selectedAddressId}
+              onSelectAddress={handleSelectAddress}
+              enabled={isOpen && !listing.isDemo}
+            />
           )}
 
           {/* Delivery & Payment */}
@@ -382,6 +267,77 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
             />
           </div>
 
+          {/* Transparent Escrow & Shipping Fee Breakdown BEFORE confirming */}
+          <div className="rounded-xl bg-surface border border-border p-4 space-y-2.5 text-sm">
+            <div className="flex items-center justify-between text-ink-secondary">
+              <span>
+                {acceptedOffer ? "Giá thiết bị (theo thỏa thuận)" : "Giá thiết bị"}
+              </span>
+              <div className="inline-flex items-center gap-2">
+                {acceptedOffer && (
+                  <Badge variant="sage" size="sm">
+                    Giá đã chốt
+                  </Badge>
+                )}
+                <span className="font-medium text-ink">
+                  {formatVnd(effectiveItemPrice)}
+                </span>
+              </div>
+            </div>
+
+            <div className="flex items-center justify-between text-ink-secondary">
+              <span className="inline-flex items-center gap-1.5">
+                <Truck className="w-3.5 h-3.5 text-terracotta-cta" />
+                Phí vận chuyển ({formatDeliveryProviderLabel(deliveryProvider)})
+              </span>
+              <span className="font-medium text-ink">
+                {formatVnd(estimatedShippingFeeVnd)}
+              </span>
+            </div>
+
+            <div className="pt-2.5 border-t border-border flex items-center justify-between">
+              <span className="font-semibold text-ink">Tổng thanh toán</span>
+              <span className="text-lg font-semibold text-terracotta-cta">
+                {formatVnd(estimatedTotalPayableVnd)}
+              </span>
+            </div>
+
+            {isAuthenticated && !listing.isDemo && (
+              <div className="pt-2.5 border-t border-border flex items-center justify-between text-xs">
+                <span className="inline-flex items-center gap-1.5 text-ink-secondary">
+                  <Wallet className="w-3.5 h-3.5 text-terracotta-cta" />
+                  Số dư Ví AnalogHub hiện có:{" "}
+                  <strong className="text-ink">
+                    {walletQuery.isLoading
+                      ? "Đang kiểm tra..."
+                      : formatVnd(walletBalanceVnd)}
+                  </strong>
+                </span>
+                {walletQuery.data && (
+                  <span
+                    className={
+                      isWalletSufficient
+                        ? "font-medium text-sage-text inline-flex items-center gap-1"
+                        : "font-medium text-amber-text inline-flex items-center gap-1"
+                    }
+                  >
+                    {isWalletSufficient ? (
+                      <>
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        Đủ thanh toán
+                      </>
+                    ) : (
+                      <>
+                        <AlertCircle className="w-3.5 h-3.5" />
+                        Thiếu {formatVnd(estimatedTotalPayableVnd - walletBalanceVnd)}
+                      </>
+                    )}
+                  </span>
+                )}
+              </div>
+            )}
+          </div>
+
           <Textarea
             label="Lời nhắn cho người bán khi đóng gói (tùy chọn)"
             rows={2}
@@ -390,18 +346,7 @@ export const BuyNowEscrowModal: React.FC<BuyNowEscrowModalProps> = ({
             onChange={(e) => setBuyerNote(e.target.value)}
           />
 
-          <div className="flex items-center justify-between pt-2 border-t border-border text-xs text-ink-muted">
-            <span className="inline-flex items-center gap-1.5">
-              {gatewayProvider === "INTERNAL_WALLET" ? (
-                <Wallet className="w-4 h-4" />
-              ) : (
-                <Truck className="w-4 h-4" />
-              )}
-              Phí vận chuyển ước tính sẽ hiển thị rõ trước khi trừ tiền
-            </span>
-          </div>
-
-          <div className="flex items-center justify-end gap-2.5">
+          <div className="flex items-center justify-end gap-2.5 pt-1">
             <Button type="button" variant="ghost" onClick={onClose}>
               Hủy
             </Button>
