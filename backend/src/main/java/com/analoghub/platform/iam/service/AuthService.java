@@ -3,6 +3,7 @@ package com.analoghub.platform.iam.service;
 import com.analoghub.platform.common.exception.AuthException;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
+import com.analoghub.platform.common.security.LabMembershipLookup;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.domain.Role;
 import com.analoghub.platform.iam.domain.User;
@@ -29,8 +30,9 @@ import com.analoghub.platform.security.AuthenticatedUser;
 import com.analoghub.platform.security.JwtTokenProvider;
 import com.analoghub.platform.security.SecurityContextUtils;
 import com.analoghub.platform.security.TokenBlacklistRedis;
-import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -44,6 +46,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
@@ -61,7 +64,6 @@ import java.util.UUID;
  */
 @Slf4j
 @Service
-@RequiredArgsConstructor
 public class AuthService {
 
     public static final String LOGIN_ATTEMPTS_KEY_PREFIX = "auth:login_attempts:";
@@ -81,6 +83,65 @@ public class AuthService {
     private final GoogleIdTokenVerifier googleIdTokenVerifier;
     private final ApplicationEventPublisher eventPublisher;
     private final StorageService storageService;
+    private final @Nullable LabMembershipLookup labMembershipLookup;
+
+    public AuthService(
+            UserRepository userRepository,
+            RoleRepository roleRepository,
+            UserRoleRepository userRoleRepository,
+            RefreshTokenFamilyService refreshTokenFamilyService,
+            JwtTokenProvider jwtTokenProvider,
+            TokenBlacklistRedis tokenBlacklistRedis,
+            PasswordEncoder passwordEncoder,
+            StringRedisTemplate stringRedisTemplate,
+            GoogleIdTokenVerifier googleIdTokenVerifier,
+            ApplicationEventPublisher eventPublisher,
+            StorageService storageService
+    ) {
+        this(
+                userRepository,
+                roleRepository,
+                userRoleRepository,
+                refreshTokenFamilyService,
+                jwtTokenProvider,
+                tokenBlacklistRedis,
+                passwordEncoder,
+                stringRedisTemplate,
+                googleIdTokenVerifier,
+                eventPublisher,
+                storageService,
+                null
+        );
+    }
+
+    @Autowired
+    public AuthService(
+            UserRepository userRepository,
+            RoleRepository roleRepository,
+            UserRoleRepository userRoleRepository,
+            RefreshTokenFamilyService refreshTokenFamilyService,
+            JwtTokenProvider jwtTokenProvider,
+            TokenBlacklistRedis tokenBlacklistRedis,
+            PasswordEncoder passwordEncoder,
+            StringRedisTemplate stringRedisTemplate,
+            GoogleIdTokenVerifier googleIdTokenVerifier,
+            ApplicationEventPublisher eventPublisher,
+            StorageService storageService,
+            @Nullable LabMembershipLookup labMembershipLookup
+    ) {
+        this.userRepository = userRepository;
+        this.roleRepository = roleRepository;
+        this.userRoleRepository = userRoleRepository;
+        this.refreshTokenFamilyService = refreshTokenFamilyService;
+        this.jwtTokenProvider = jwtTokenProvider;
+        this.tokenBlacklistRedis = tokenBlacklistRedis;
+        this.passwordEncoder = passwordEncoder;
+        this.stringRedisTemplate = stringRedisTemplate;
+        this.googleIdTokenVerifier = googleIdTokenVerifier;
+        this.eventPublisher = eventPublisher;
+        this.storageService = storageService;
+        this.labMembershipLookup = labMembershipLookup;
+    }
 
     /**
      * API 4.1: Registers a new local user account, assigns default {@code CUSTOMER} role,
@@ -124,7 +185,8 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), userAgent);
-        String accessToken = issueJwtAccessToken(user.getId(), roles);
+        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
+        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
 
         eventPublisher.publishEvent(new UserRegisteredEvent(
                 user.getId(),
@@ -133,7 +195,7 @@ public class AuthService {
                 Instant.now()
         ));
 
-        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, null, null);
+        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, null, null);
     }
 
     /**
@@ -168,9 +230,10 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), deviceInfo);
-        String accessToken = issueJwtAccessToken(user.getId(), roles);
+        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
+        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
 
-        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, null, null);
+        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, null, null);
     }
 
     /**
@@ -228,9 +291,10 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), deviceInfo);
-        String accessToken = issueJwtAccessToken(user.getId(), roles);
+        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
+        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
 
-        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, isNewUser, googleUser.pictureUrl());
+        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, isNewUser, googleUser.pictureUrl());
     }
 
     /**
@@ -258,7 +322,8 @@ public class AuthService {
         }
 
         Set<RoleCode> roles = resolveUserRoles(userId);
-        String accessToken = issueJwtAccessToken(userId, roles);
+        List<UUID> labIds = resolveUserLabIds(userId);
+        String accessToken = issueJwtAccessToken(userId, roles, labIds);
 
         return AuthTokenResponse.builder()
                 .accessToken(accessToken)
@@ -377,9 +442,76 @@ public class AuthService {
         return new LinkedHashSet<>(roles);
     }
 
-    private String issueJwtAccessToken(UUID userId, Set<RoleCode> roles) {
+    private List<LabMembershipLookup.LabMembershipSummary> resolveUserLabMemberships(UUID userId) {
+        if (labMembershipLookup == null || userId == null) {
+            return List.of();
+        }
+        try {
+            List<LabMembershipLookup.LabMembershipSummary> memberships =
+                    labMembershipLookup.findLabMembershipsByMemberUserId(userId);
+            return memberships != null ? memberships : List.of();
+        } catch (Exception ex) {
+            log.warn("[AuthService] Failed to resolve lab memberships for userId={}: {}", userId, ex.getMessage());
+            return List.of();
+        }
+    }
+
+    private List<UUID> resolveUserLabIds(UUID userId) {
+        if (labMembershipLookup == null || userId == null) {
+            return List.of();
+        }
+        try {
+            List<UUID> labIds = labMembershipLookup.findLabIdsByMemberUserId(userId);
+            if (labIds == null || labIds.isEmpty()) {
+                return List.of();
+            }
+            return labIds.stream().filter(Objects::nonNull).distinct().toList();
+        } catch (Exception ex) {
+            log.warn("[AuthService] Failed to resolve labIds for userId={}: {}", userId, ex.getMessage());
+            return List.of();
+        }
+    }
+
+    private static List<UUID> extractLabIds(List<LabMembershipLookup.LabMembershipSummary> memberships) {
+        if (memberships == null || memberships.isEmpty()) {
+            return List.of();
+        }
+        return memberships.stream()
+                .filter(Objects::nonNull)
+                .map(LabMembershipLookup.LabMembershipSummary::labId)
+                .filter(Objects::nonNull)
+                .distinct()
+                .toList();
+    }
+
+    private static List<Map<String, Object>> toLabMembershipMaps(
+            List<LabMembershipLookup.LabMembershipSummary> memberships
+    ) {
+        if (memberships == null || memberships.isEmpty()) {
+            return List.of();
+        }
+        return memberships.stream()
+                .filter(m -> m != null && m.labId() != null)
+                .map(m -> {
+                    Map<String, Object> item = new LinkedHashMap<>();
+                    item.put("labId", m.labId());
+                    if (m.labName() != null) {
+                        item.put("labName", m.labName());
+                    }
+                    if (m.labSlug() != null) {
+                        item.put("labSlug", m.labSlug());
+                    }
+                    if (m.memberRole() != null) {
+                        item.put("memberRole", m.memberRole());
+                    }
+                    return item;
+                })
+                .toList();
+    }
+
+    private String issueJwtAccessToken(UUID userId, Set<RoleCode> roles, List<UUID> labIds) {
         List<String> roleNames = roles.stream().map(RoleCode::name).toList();
-        return jwtTokenProvider.generateAccessToken(userId, roleNames, List.of());
+        return jwtTokenProvider.generateAccessToken(userId, roleNames, labIds != null ? labIds : List.of());
     }
 
     private long resolveAccessExpiresInSeconds() {
@@ -390,6 +522,7 @@ public class AuthService {
     private AuthTokenResponse buildAuthTokenResponse(
             User user,
             Set<RoleCode> roles,
+            List<LabMembershipLookup.LabMembershipSummary> labMemberships,
             String accessToken,
             RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh,
             Boolean isNewUser,
@@ -404,7 +537,7 @@ public class AuthService {
                 .accountStatus(user.getAccountStatus())
                 .authProvider(user.getAuthProvider())
                 .roles(roles)
-                .labMemberships(List.of())
+                .labMemberships(toLabMembershipMaps(labMemberships))
                 .stylePreferences(StylePreferencesDto.fromMap(user.getStylePreferences()))
                 .createdAt(user.getCreatedAt())
                 .build();

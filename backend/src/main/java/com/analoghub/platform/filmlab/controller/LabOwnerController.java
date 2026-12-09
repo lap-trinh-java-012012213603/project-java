@@ -22,7 +22,7 @@ public class LabOwnerController {
     private final LabOwnerManagementService labOwnerManagementService;
 
     @PutMapping("/profile")
-    @PreAuthorize("@labTenantGuard.isLabOwner(authentication, #labId)")
+    @PreAuthorize("@securityExpressions.isLabOwner(#labId)")
     public ResponseEntity<Lab> updateLabProfile(
             @PathVariable UUID labId,
             @RequestBody UpdateLabProfileRequest request) {
@@ -31,7 +31,7 @@ public class LabOwnerController {
     }
 
     @PostMapping("/packages")
-    @PreAuthorize("@labTenantGuard.isLabOwner(authentication, #labId)")
+    @PreAuthorize("@securityExpressions.isLabOwner(#labId)")
     public ResponseEntity<ServicePackage> addServicePackage(
             @PathVariable UUID labId,
             @RequestBody ServicePackageRequest request) {
@@ -40,7 +40,7 @@ public class LabOwnerController {
     }
 
     @PutMapping("/capacity-rules")
-    @PreAuthorize("@labTenantGuard.isLabOwner(authentication, #labId)")
+    @PreAuthorize("@securityExpressions.isLabOwner(#labId)")
     public ResponseEntity<LabCapacityRule> updateCapacityRule(
             @PathVariable UUID labId,
             @RequestBody UpdateCapacityRuleRequest request) {

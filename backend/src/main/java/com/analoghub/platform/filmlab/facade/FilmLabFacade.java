@@ -1,12 +1,14 @@
 package com.analoghub.platform.filmlab.facade;
 
+import com.analoghub.platform.common.security.LabMembershipLookup;
+
 import java.math.BigDecimal;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
 
-public interface FilmLabFacade {
+public interface FilmLabFacade extends LabMembershipLookup {
     void reserveCapacity(UUID labId, String processType, int rollCount);
     void releaseCapacity(UUID labId, String processType, int rollCount);
     int getEstimatedTurnaroundHours(UUID labId, String processType);
@@ -56,5 +58,15 @@ public interface FilmLabFacade {
 
     default void recordOrderMetrics(UUID labId, int completedRolls, BigDecimal orderRevenueVnd) {
         // Default no-op; được ghi đè ở tầng triển khai khi cần ghi nhận metrics đơn hàng
+    }
+
+    @Override
+    default List<UUID> findLabIdsByMemberUserId(UUID userId) {
+        return List.of();
+    }
+
+    @Override
+    default List<LabMembershipSummary> findLabMembershipsByMemberUserId(UUID userId) {
+        return List.of();
     }
 }
