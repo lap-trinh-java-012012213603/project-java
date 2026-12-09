@@ -5,13 +5,15 @@ import com.analoghub.platform.booking.repository.LabOrderItemRepository;
 import com.analoghub.platform.booking.repository.LabOrderRepository;
 import com.analoghub.platform.delivery.event.FilmBagDeliveredToLabEvent;
 import com.analoghub.platform.delivery.event.FilmBagPickedUpEvent;
+import com.analoghub.platform.filmlab.facade.FilmLabFacade;
 import com.analoghub.platform.labworkflow.event.BlankRollDetectedEvent;
 import com.analoghub.platform.labworkflow.event.FilmRollStatusChangedEvent;
 import com.analoghub.platform.labworkflow.facade.LabWorkflowFacade;
 import com.analoghub.platform.payment.event.PaymentSucceededEvent;
 import com.analoghub.platform.payment.facade.PaymentFacade;
-import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.event.EventListener;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
@@ -21,13 +23,37 @@ import java.util.List;
 
 @Slf4j
 @Component
-@RequiredArgsConstructor
 public class BookingPaymentAndDeliveryListener {
 
     private final LabOrderRepository labOrderRepository;
     private final LabOrderItemRepository labOrderItemRepository;
     private final LabWorkflowFacade labWorkflowFacade;
     private final PaymentFacade paymentFacade;
+    private final @Nullable FilmLabFacade filmLabFacade;
+
+    public BookingPaymentAndDeliveryListener(
+            LabOrderRepository labOrderRepository,
+            LabOrderItemRepository labOrderItemRepository,
+            LabWorkflowFacade labWorkflowFacade,
+            PaymentFacade paymentFacade
+    ) {
+        this(labOrderRepository, labOrderItemRepository, labWorkflowFacade, paymentFacade, null);
+    }
+
+    @Autowired
+    public BookingPaymentAndDeliveryListener(
+            LabOrderRepository labOrderRepository,
+            LabOrderItemRepository labOrderItemRepository,
+            LabWorkflowFacade labWorkflowFacade,
+            PaymentFacade paymentFacade,
+            @Nullable FilmLabFacade filmLabFacade
+    ) {
+        this.labOrderRepository = labOrderRepository;
+        this.labOrderItemRepository = labOrderItemRepository;
+        this.labWorkflowFacade = labWorkflowFacade;
+        this.paymentFacade = paymentFacade;
+        this.filmLabFacade = filmLabFacade;
+    }
 
     @EventListener
     @Transactional
@@ -55,6 +81,13 @@ public class BookingPaymentAndDeliveryListener {
                     .toList();
 
             labWorkflowFacade.initializeRollsForOrder(order.getId(), order.getLabId(), order.getCustomerId(), specs);
+            if (filmLabFacade != null) {
+                try {
+                    filmLabFacade.recordOrderMetrics(order.getLabId(), order.getTotalRolls(), order.getTotalAmountVnd());
+                } catch (Exception ex) {
+                    log.warn("Không thể ghi nhận metrics cho đơn hàng {}: {}", order.getOrderCode(), ex.getMessage());
+                }
+            }
             log.info("Đơn hàng {} đã chuyển sang PAID_WAITING_FILM và khởi tạo {} cuộn film.",
                     order.getOrderCode(), order.getTotalRolls());
         });

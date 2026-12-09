@@ -13,6 +13,7 @@ import com.analoghub.platform.filmlab.repository.LabMemberRepository;
 import com.analoghub.platform.filmlab.repository.LabRepository;
 import com.analoghub.platform.filmlab.repository.LabReviewRepository;
 import com.analoghub.platform.filmlab.repository.ServicePackageRepository;
+import com.analoghub.platform.filmlab.service.LabAnalyticsService;
 import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
@@ -47,12 +48,13 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
     private final @Nullable LabMemberRepository labMemberRepository;
     private final @Nullable ApplicationEventPublisher eventPublisher;
     private final @Nullable LabReviewRepository labReviewRepository;
+    private final @Nullable LabAnalyticsService labAnalyticsService;
 
     public FilmLabFacadeImpl(
             LabCapacityRuleRepository capacityRuleRepository,
             ServicePackageRepository servicePackageRepository
     ) {
-        this(capacityRuleRepository, servicePackageRepository, null, null, null, null);
+        this(capacityRuleRepository, servicePackageRepository, null, null, null, null, null);
     }
 
     public FilmLabFacadeImpl(
@@ -62,7 +64,18 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
             @Nullable LabMemberRepository labMemberRepository,
             @Nullable ApplicationEventPublisher eventPublisher
     ) {
-        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, null);
+        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, null, null);
+    }
+
+    public FilmLabFacadeImpl(
+            LabCapacityRuleRepository capacityRuleRepository,
+            ServicePackageRepository servicePackageRepository,
+            @Nullable LabRepository labRepository,
+            @Nullable LabMemberRepository labMemberRepository,
+            @Nullable ApplicationEventPublisher eventPublisher,
+            @Nullable LabReviewRepository labReviewRepository
+    ) {
+        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, labReviewRepository, null);
     }
 
     @Autowired
@@ -72,7 +85,8 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
             @Nullable LabRepository labRepository,
             @Nullable LabMemberRepository labMemberRepository,
             @Nullable ApplicationEventPublisher eventPublisher,
-            @Nullable LabReviewRepository labReviewRepository
+            @Nullable LabReviewRepository labReviewRepository,
+            @Nullable LabAnalyticsService labAnalyticsService
     ) {
         this.capacityRuleRepository = capacityRuleRepository;
         this.servicePackageRepository = servicePackageRepository;
@@ -80,6 +94,7 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
         this.labMemberRepository = labMemberRepository;
         this.eventPublisher = eventPublisher;
         this.labReviewRepository = labReviewRepository;
+        this.labAnalyticsService = labAnalyticsService;
     }
 
     @Override
@@ -337,6 +352,14 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
         }
 
         return Optional.of(toReviewModerationInfo(savedReview));
+    }
+
+    @Override
+    @Transactional
+    public void recordOrderMetrics(UUID labId, int completedRolls, BigDecimal orderRevenueVnd) {
+        if (labAnalyticsService != null) {
+            labAnalyticsService.recordDailyMetrics(labId, completedRolls, orderRevenueVnd);
+        }
     }
 
     @Override

@@ -7,6 +7,7 @@ import com.analoghub.platform.booking.dto.LabOrderResponse;
 import com.analoghub.platform.booking.event.LabOrderCreatedEvent;
 import com.analoghub.platform.booking.repository.LabOrderItemRepository;
 import com.analoghub.platform.booking.repository.LabOrderRepository;
+import com.analoghub.platform.common.dto.PageResponse;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.exception.OrderException;
@@ -16,6 +17,8 @@ import com.analoghub.platform.payment.facade.PaymentFacade;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.ApplicationEventPublisher;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -173,6 +176,60 @@ public class LabOrderService {
         if (wasPaid) {
             paymentFacade.refundEscrow(orderId, "LAB_ORDER", reason != null ? reason : "LAB_REJECT");
         }
+        return mapToResponse(saved, items);
+    }
+
+    @Transactional(readOnly = true)
+    public PageResponse<LabOrderResponse> getOrdersByLab(
+            UUID labId,
+            String status,
+            String orderCode,
+            int page,
+            int size
+    ) {
+        int safePage = Math.max(0, page);
+        int safeSize = Math.min(100, Math.max(1, size));
+        String normalizedStatus = (status != null && !status.isBlank()) ? status.trim().toUpperCase() : null;
+        String normalizedCode = (orderCode != null && !orderCode.isBlank()) ? orderCode.trim() : null;
+
+        Page<LabOrder> resultPage = labOrderRepository.searchLabOrders(
+                labId,
+                normalizedStatus,
+                normalizedCode,
+                PageRequest.of(safePage, safeSize)
+        );
+        List<LabOrderResponse> items = resultPage.getContent().stream()
+                .map(order -> mapToResponse(order, labOrderItemRepository.findByOrderId(order.getId())))
+                .toList();
+
+        return PageResponse.from(
+                items,
+                resultPage.getNumber(),
+                resultPage.getSize(),
+                (int) resultPage.getTotalElements(),
+                resultPage.getTotalPages()
+        );
+    }
+
+    @Transactional
+    public LabOrderResponse confirmOrderByLab(UUID labId, UUID orderId) {
+        LabOrder order = labOrderRepository.findById(orderId)
+                .orElseThrow(() -> ResourceNotFoundException.order(orderId));
+
+        if (!order.getLabId().equals(labId)) {
+            throw new BusinessException(ErrorCode.ACCESS_DENIED, "Đơn hàng không thuộc quyền quản lý của Lab");
+        }
+
+        if (!"PAID_WAITING_FILM".equals(order.getStatus()) && !"IN_DELIVERY_TO_LAB".equals(order.getStatus())) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Chỉ có thể xác nhận nhận xử lý đơn hàng ở trạng thái PAID_WAITING_FILM hoặc IN_DELIVERY_TO_LAB (hiện tại: " + order.getStatus() + ")"
+            );
+        }
+
+        order.setStatus("IN_LAB_PROCESSING");
+        LabOrder saved = labOrderRepository.save(order);
+        List<LabOrderItem> items = labOrderItemRepository.findByOrderId(orderId);
         return mapToResponse(saved, items);
     }
 
