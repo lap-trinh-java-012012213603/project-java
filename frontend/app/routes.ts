@@ -6,6 +6,9 @@ export default [
     route("auth/register", "routes/auth/register.tsx"),
     route("auth/google/callback", "routes/auth/google-callback.tsx"),
   ]),
+  layout("layouts/DeliveryLayout.tsx", [
+    route("delivery", "routes/delivery/index.tsx"),
+  ]),
   layout("layouts/ConsumerLayout.tsx", [
     index("routes/home.tsx"),
     route("labs", "routes/customer/labs.tsx"),
