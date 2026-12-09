@@ -138,8 +138,15 @@ public class DeliveryFacadeImpl implements DeliveryFacade {
         if (direction == null || direction.isBlank()) {
             return DeliveryDirection.PICKUP_TO_LAB;
         }
+        String normalized = direction.trim().toUpperCase();
+        if ("CUSTOMER_TO_LAB".equals(normalized)) {
+            return DeliveryDirection.PICKUP_TO_LAB;
+        }
+        if ("LAB_TO_CUSTOMER".equals(normalized)) {
+            return DeliveryDirection.RETURN_TO_CUSTOMER;
+        }
         try {
-            return DeliveryDirection.valueOf(direction.trim().toUpperCase());
+            return DeliveryDirection.valueOf(normalized);
         } catch (IllegalArgumentException ex) {
             return DeliveryDirection.PICKUP_TO_LAB;
         }

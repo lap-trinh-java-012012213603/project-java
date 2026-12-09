@@ -27,6 +27,15 @@ public interface FilmLabFacade extends LabMembershipLookup {
             String status
     ) {}
 
+    record LabLocationInfo(
+            UUID labId,
+            String name,
+            String phone,
+            String fullAddress,
+            Double latitude,
+            Double longitude
+    ) {}
+
     record LabReviewModerationInfo(
             UUID reviewId,
             UUID labId,
@@ -45,6 +54,10 @@ public interface FilmLabFacade extends LabMembershipLookup {
     List<ProvisionedLabInfo> getLabsByStatus(String status);
 
     default Optional<ProvisionedLabInfo> findLabById(UUID labId) {
+        return Optional.empty();
+    }
+
+    default Optional<LabLocationInfo> findLabLocation(UUID labId) {
         return Optional.empty();
     }
 

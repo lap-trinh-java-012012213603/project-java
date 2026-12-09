@@ -72,6 +72,12 @@ public class LabOrder {
     @Column(name = "payment_expires_at")
     private Instant paymentExpiresAt;
 
+    @Column(name = "pickup_delivery_task_id")
+    private UUID pickupDeliveryTaskId;
+
+    @Column(name = "return_delivery_task_id")
+    private UUID returnDeliveryTaskId;
+
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;

@@ -3,10 +3,13 @@ package com.analoghub.platform.booking.domain;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.JdbcTypeCode;
 import org.hibernate.annotations.UpdateTimestamp;
+import org.hibernate.type.SqlTypes;
 
 import java.math.BigDecimal;
 import java.time.Instant;
+import java.util.Map;
 import java.util.UUID;
 
 @Entity
@@ -56,6 +59,14 @@ public class LabOrderItem {
 
     @Column(name = "special_instructions", length = 500)
     private String specialInstructions;
+
+    @JdbcTypeCode(SqlTypes.JSON)
+    @Column(name = "print_options", columnDefinition = "jsonb")
+    private Map<String, Object> printOptions;
+
+    @Builder.Default
+    @Column(name = "print_fee_vnd", nullable = false, precision = 12, scale = 0)
+    private BigDecimal printFeeVnd = BigDecimal.ZERO;
 
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)

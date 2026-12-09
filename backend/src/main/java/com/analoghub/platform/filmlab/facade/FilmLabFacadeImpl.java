@@ -308,6 +308,24 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
 
     @Override
     @Transactional(readOnly = true)
+    public Optional<LabLocationInfo> findLabLocation(UUID labId) {
+        if (labId == null || labRepository == null) {
+            return Optional.empty();
+        }
+        return labRepository.findById(labId)
+                .filter(lab -> !lab.isDeleted())
+                .map(lab -> new LabLocationInfo(
+                        lab.getId(),
+                        lab.getName(),
+                        lab.getPhone(),
+                        lab.getFullAddress(),
+                        lab.getLatitude(),
+                        lab.getLongitude()
+                ));
+    }
+
+    @Override
+    @Transactional(readOnly = true)
     public Optional<LabReviewModerationInfo> findReviewById(UUID reviewId) {
         if (reviewId == null || labReviewRepository == null) {
             return Optional.empty();

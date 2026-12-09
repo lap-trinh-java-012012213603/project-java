@@ -16,11 +16,29 @@ public record CreateLabOrderRequest(
         String negativeHandlingPolicy,
         @NotEmpty @Valid List<OrderItemRequest> items
 ) {
+    public record PrintOptionsRequest(
+            boolean enabled,
+            String paperSize,
+            String finish,
+            Integer copies
+    ) {}
+
     public record OrderItemRequest(
             @NotNull UUID servicePackageId,
             UUID filmStockId,
             @Min(1) int rollQuantity,
             int pushPullStops,
-            String specialInstructions
-    ) {}
+            String specialInstructions,
+            @Valid PrintOptionsRequest printOptions
+    ) {
+        public OrderItemRequest(
+                UUID servicePackageId,
+                UUID filmStockId,
+                int rollQuantity,
+                int pushPullStops,
+                String specialInstructions
+        ) {
+            this(servicePackageId, filmStockId, rollQuantity, pushPullStops, specialInstructions, null);
+        }
+    }
 }
