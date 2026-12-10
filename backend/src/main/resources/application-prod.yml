@@ -80,8 +80,6 @@ management:
   health:
     minio:
       enabled: ${ACTUATOR_HEALTH_MINIO_ENABLED}
-    backup:
-      enabled: ${ACTUATOR_HEALTH_BACKUP_ENABLED}
     mail:
       enabled: ${ACTUATOR_HEALTH_MAIL_ENABLED}
 
@@ -121,6 +119,18 @@ app:
     secret: ${JWT_SECRET}
     access-expiration-ms: ${JWT_ACCESS_EXPIRATION_MS}
     refresh-expiration-ms: ${JWT_REFRESH_EXPIRATION_MS}
+
+  oauth2:
+    google:
+      jwks-uri: https://www.googleapis.com/oauth2/v3/certs
+
+  delivery:
+    live-provider-enabled: ${DELIVERY_LIVE_PROVIDER_ENABLED}
+    webhooks:
+      ahamove-secret: ${AHAMOVE_WEBHOOK_SECRET}
+      lalamove-secret: ${LALAMOVE_WEBHOOK_SECRET}
+      mock-enabled: false
+      mock-secret: ${MOCK_LOGISTICS_WEBHOOK_SECRET}
 
   storage:
     endpoint: ${STORAGE_ENDPOINT}
