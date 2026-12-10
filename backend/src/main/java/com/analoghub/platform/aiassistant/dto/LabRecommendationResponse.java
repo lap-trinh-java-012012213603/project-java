@@ -19,7 +19,8 @@ public record LabRecommendationResponse(
             double wCf,
             double wCb,
             double wGeo,
-            double wSla
+            double wSla,
+            double wCommunity
     ) {
     }
 
@@ -48,7 +49,8 @@ public record LabRecommendationResponse(
             double cfScore,
             double cbCosineScore,
             double geoDecayScore,
-            double slaReliabilityScore
+            double slaReliabilityScore,
+            double communityScore
     ) {
     }
 }
