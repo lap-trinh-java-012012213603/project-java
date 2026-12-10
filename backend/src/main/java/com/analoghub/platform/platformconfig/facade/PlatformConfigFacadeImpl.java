@@ -7,6 +7,7 @@ import com.analoghub.platform.platformconfig.dto.ServiceCategoryDto;
 import com.analoghub.platform.platformconfig.dto.ServiceCategoryGroup;
 import com.analoghub.platform.platformconfig.dto.SystemConfigDto;
 import com.analoghub.platform.platformconfig.dto.UpdateFeeConfigCommand;
+import com.analoghub.platform.platformconfig.dto.UpdateServiceCategoryCommand;
 import com.analoghub.platform.platformconfig.dto.UpdateSystemConfigCommand;
 import com.analoghub.platform.platformconfig.service.FeeConfigurationService;
 import com.analoghub.platform.platformconfig.service.ServiceCategoryService;
@@ -19,9 +20,6 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
-/**
- * Default implementation of {@link PlatformConfigFacade} backed by PostgreSQL and Redis cache.
- */
 @Service
 @RequiredArgsConstructor
 public class PlatformConfigFacadeImpl implements PlatformConfigFacade {
@@ -29,10 +27,6 @@ public class PlatformConfigFacadeImpl implements PlatformConfigFacade {
     private final SystemConfigurationService systemConfigurationService;
     private final FeeConfigurationService feeConfigurationService;
     private final ServiceCategoryService serviceCategoryService;
-
-    // =========================================================================
-    // 1. System Configurations (cfg_system_configurations)
-    // =========================================================================
 
     @Override
     public Optional<String> getString(String configKey) {
@@ -74,10 +68,6 @@ public class PlatformConfigFacadeImpl implements PlatformConfigFacade {
         return systemConfigurationService.upsertSystemConfig(command, changedBy);
     }
 
-    // =========================================================================
-    // 2. Fee Configurations & Commission Calculation (cfg_fee_configurations)
-    // =========================================================================
-
     @Override
     public FeeConfigDto getFeeConfig(FeeScope feeScope) {
         return feeConfigurationService.getFeeConfig(feeScope);
@@ -103,13 +93,14 @@ public class PlatformConfigFacadeImpl implements PlatformConfigFacade {
         return feeConfigurationService.updateFeeConfig(command, changedBy);
     }
 
-    // =========================================================================
-    // 3. Service Categories (cfg_service_categories)
-    // =========================================================================
-
     @Override
     public List<ServiceCategoryDto> getActiveServiceCategories() {
         return serviceCategoryService.getActiveServiceCategories();
+    }
+
+    @Override
+    public List<ServiceCategoryDto> getAllServiceCategories() {
+        return serviceCategoryService.getAllServiceCategories();
     }
 
     @Override
@@ -125,5 +116,10 @@ public class PlatformConfigFacadeImpl implements PlatformConfigFacade {
     @Override
     public boolean isValidActiveServiceCategory(String code) {
         return serviceCategoryService.isValidActiveServiceCategory(code);
+    }
+
+    @Override
+    public ServiceCategoryDto updateServiceCategory(UpdateServiceCategoryCommand command, UUID changedBy) {
+        return serviceCategoryService.updateServiceCategory(command, changedBy);
     }
 }
