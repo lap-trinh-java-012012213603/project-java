@@ -23,7 +23,7 @@ import java.io.IOException;
  * <ol>
  *     <li>Extracts the {@code Bearer} token from the {@code Authorization} header.</li>
  *     <li>Verifies signature &amp; expiration and parses {@code sub}, {@code jti}, {@code roles[]}, {@code labIds[]}.</li>
- *     <li>Checks Redis key {@code auth:blacklist:{jti}} via {@link TokenBlacklistRedis}.</li>
+ *     <li>Checks Redis {@code auth:blacklist:{jti}} and {@code auth:user_revoked_after:{userId}} via {@link TokenBlacklistRedis}.</li>
  *     <li>Populates {@link SecurityContextHolder} with {@link AuthenticatedUser}.</li>
  * </ol>
  */
@@ -53,6 +53,13 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                 if (jti != null && tokenBlacklistRedis.isBlacklisted(jti)) {
                     log.warn("[JwtAuthFilter] Rejected blacklisted token jti={} userId={} path={}",
                             jti, authenticatedUser.getUserId(), request.getRequestURI());
+                    SecurityContextHolder.clearContext();
+                } else if (tokenBlacklistRedis.isTokenRevokedForUser(
+                        authenticatedUser.getUserId(),
+                        authenticatedUser.getIssuedAt()
+                )) {
+                    log.warn("[JwtAuthFilter] Rejected token issued before user_revoked_after userId={} iat={} path={}",
+                            authenticatedUser.getUserId(), authenticatedUser.getIssuedAt(), request.getRequestURI());
                     SecurityContextHolder.clearContext();
                 } else {
                     UsernamePasswordAuthenticationToken authentication = new UsernamePasswordAuthenticationToken(
