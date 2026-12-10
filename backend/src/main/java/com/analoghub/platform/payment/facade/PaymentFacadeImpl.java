@@ -1,12 +1,15 @@
 package com.analoghub.platform.payment.facade;
 
 import com.analoghub.platform.common.dto.PageResponse;
+import com.analoghub.platform.payment.domain.PaymentTransaction;
+import com.analoghub.platform.payment.domain.PaymentTransactionStatus;
 import com.analoghub.platform.payment.dto.AdminLedgerEntryDto;
 import com.analoghub.platform.payment.dto.EscrowHoldRequest;
 import com.analoghub.platform.payment.dto.EscrowSnapshotDto;
 import com.analoghub.platform.payment.dto.LedgerReconciliationReportDto;
 import com.analoghub.platform.payment.dto.PayoutAdminItemDto;
 import com.analoghub.platform.payment.dto.PayoutSettlementDto;
+import com.analoghub.platform.payment.repository.PaymentTransactionRepository;
 import com.analoghub.platform.payment.service.EscrowHoldService;
 import com.analoghub.platform.payment.service.WalletAndPayoutService;
 import org.jspecify.annotations.Nullable;
@@ -28,18 +31,28 @@ public class PaymentFacadeImpl implements PaymentFacade {
 
     private final EscrowHoldService escrowHoldService;
     private final @Nullable WalletAndPayoutService walletAndPayoutService;
+    private final @Nullable PaymentTransactionRepository paymentTransactionRepository;
 
     public PaymentFacadeImpl(EscrowHoldService escrowHoldService) {
-        this(escrowHoldService, null);
+        this(escrowHoldService, null, null);
+    }
+
+    public PaymentFacadeImpl(
+            EscrowHoldService escrowHoldService,
+            @Nullable WalletAndPayoutService walletAndPayoutService
+    ) {
+        this(escrowHoldService, walletAndPayoutService, null);
     }
 
     @Autowired
     public PaymentFacadeImpl(
             EscrowHoldService escrowHoldService,
-            @Nullable WalletAndPayoutService walletAndPayoutService
+            @Nullable WalletAndPayoutService walletAndPayoutService,
+            @Nullable PaymentTransactionRepository paymentTransactionRepository
     ) {
         this.escrowHoldService = escrowHoldService;
         this.walletAndPayoutService = walletAndPayoutService;
+        this.paymentTransactionRepository = paymentTransactionRepository;
     }
 
     @Override
@@ -157,6 +170,29 @@ public class PaymentFacadeImpl implements PaymentFacade {
     @Transactional(readOnly = true)
     public LedgerReconciliationReportDto reconcileLedger() {
         return requireWalletAndPayoutService().reconcileLedger();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public BigDecimal calculateSucceededGmvBetween(Instant fromInclusive, Instant toExclusive) {
+        if (paymentTransactionRepository == null) {
+            return BigDecimal.ZERO;
+        }
+        return paymentTransactionRepository.findAll().stream()
+                .filter(t -> t.getStatus() == PaymentTransactionStatus.SUCCEEDED)
+                .filter(t -> t.getPaymentPurpose() != null && !"WALLET_TOPUP".equals(t.getPaymentPurpose().name()))
+                .filter(t -> {
+                    Instant ts = t.getPaidAt() != null ? t.getPaidAt() : t.getCreatedAt();
+                    if (ts == null) {
+                        return false;
+                    }
+                    boolean afterStart = fromInclusive == null || !ts.isBefore(fromInclusive);
+                    boolean beforeEnd = toExclusive == null || ts.isBefore(toExclusive);
+                    return afterStart && beforeEnd;
+                })
+                .map(PaymentTransaction::getAmountVnd)
+                .filter(java.util.Objects::nonNull)
+                .reduce(BigDecimal.ZERO, BigDecimal::add);
     }
 
     private WalletAndPayoutService requireWalletAndPayoutService() {

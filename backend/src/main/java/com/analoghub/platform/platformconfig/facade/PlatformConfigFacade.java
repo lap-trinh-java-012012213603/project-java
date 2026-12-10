@@ -7,6 +7,7 @@ import com.analoghub.platform.platformconfig.dto.ServiceCategoryDto;
 import com.analoghub.platform.platformconfig.dto.ServiceCategoryGroup;
 import com.analoghub.platform.platformconfig.dto.SystemConfigDto;
 import com.analoghub.platform.platformconfig.dto.UpdateFeeConfigCommand;
+import com.analoghub.platform.platformconfig.dto.UpdateServiceCategoryCommand;
 import com.analoghub.platform.platformconfig.dto.UpdateSystemConfigCommand;
 
 import java.math.BigDecimal;
@@ -14,11 +15,6 @@ import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
 
-/**
- * Public cross-module contract for {@code platformconfig} (Tier 1).
- * Provides cached access to system parameters, fee/commission calculation rules,
- * and standardized Film Lab service categories without upward dependencies on {@code admin}.
- */
 public interface PlatformConfigFacade {
 
     // =========================================================================
@@ -61,9 +57,17 @@ public interface PlatformConfigFacade {
 
     List<ServiceCategoryDto> getActiveServiceCategories();
 
+    default List<ServiceCategoryDto> getAllServiceCategories() {
+        return getActiveServiceCategories();
+    }
+
     List<ServiceCategoryDto> getServiceCategoriesByGroup(ServiceCategoryGroup categoryGroup);
 
     Optional<ServiceCategoryDto> getServiceCategoryByCode(String code);
 
     boolean isValidActiveServiceCategory(String code);
+
+    default ServiceCategoryDto updateServiceCategory(UpdateServiceCategoryCommand command, UUID changedBy) {
+        throw new UnsupportedOperationException("updateServiceCategory not implemented");
+    }
 }

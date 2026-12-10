@@ -1,5 +1,6 @@
 package com.analoghub.platform.marketplace.facade;
 
+import com.analoghub.platform.common.dto.PageResponse;
 import com.analoghub.platform.marketplace.dto.MarketplaceListingDto;
 import com.analoghub.platform.marketplace.dto.MarketplaceOrderDto;
 import com.analoghub.platform.marketplace.service.MarketplaceListingService;
@@ -40,5 +41,25 @@ class MarketplaceFacadeImpl implements MarketplaceFacade {
     @Override
     public void hideListingByAdmin(UUID listingId, String reason) {
         listingService.hideListingByAdmin(listingId, reason);
+    }
+
+    @Override
+    public PageResponse<MarketplaceListingDto> searchListingsForAdmin(
+            String keyword,
+            String status,
+            UUID sellerUserId,
+            int page,
+            int size
+    ) {
+        return listingService.searchListingsForAdmin(keyword, status, sellerUserId, page, size);
+    }
+
+    @Override
+    public MarketplaceListingDto updateListingStatusByAdmin(
+            UUID listingId,
+            String targetStatus,
+            String reason
+    ) {
+        return listingService.updateListingStatusByAdmin(listingId, targetStatus, reason);
     }
 }
