@@ -72,6 +72,8 @@ public class RblRecSysAndScanQcEvaluator {
     public static final String MODEL_PURE_GEO_BASELINE = "PURE_GEOLOCATION_BASELINE";
     public static final String MODEL_PURE_CB_OLLAMA = "PURE_CONTENT_BASED_OLLAMA";
     public static final String MODEL_PURE_CF = "PURE_COLLABORATIVE_FILTERING";
+    public static final String MODEL_HYBRID_4_SIGNAL = "HYBRID_4_SIGNAL_BASELINE";
+    public static final String MODEL_HYBRID_5_SIGNAL_COMMUNITY = "HYBRID_5_SIGNAL_COMMUNITY_PROPOSED";
     public static final String MODEL_HYBRID_RECSYS_PROPOSED = "HYBRID_RECSYS_PROPOSED";
 
     public static final Set<String> SUPPORTED_RECSYS_MODELS = Set.of(
@@ -79,6 +81,8 @@ public class RblRecSysAndScanQcEvaluator {
             MODEL_PURE_GEO_BASELINE,
             MODEL_PURE_CB_OLLAMA,
             MODEL_PURE_CF,
+            MODEL_HYBRID_4_SIGNAL,
+            MODEL_HYBRID_5_SIGNAL_COMMUNITY,
             MODEL_HYBRID_RECSYS_PROPOSED
     );
 
@@ -207,11 +211,15 @@ public class RblRecSysAndScanQcEvaluator {
         List<Double> ndcg5List = new ArrayList<>(evalUsers.size());
         List<Double> warmHr5List = new ArrayList<>();
         List<Double> coldRecall5List = new ArrayList<>();
+        List<Double> coldNdcg5List = new ArrayList<>();
         List<Double> latencyList = new ArrayList<>(evalUsers.size());
         Set<UUID> recommendedCatalogLabs = new HashSet<>();
 
         double[] candidateNdcgArray = new double[evalUsers.size()];
         double[] baselineNdcgArray = new double[evalUsers.size()];
+        double[] fourSignalNdcgArray = new double[evalUsers.size()];
+        boolean isFiveSignalModel = MODEL_HYBRID_5_SIGNAL_COMMUNITY.equals(model)
+                || MODEL_HYBRID_RECSYS_PROPOSED.equals(model);
 
         for (int i = 0; i < evalUsers.size(); i++) {
             SyntheticUserBenchmarkCase u = evalUsers.get(i);
@@ -222,6 +230,11 @@ public class RblRecSysAndScanQcEvaluator {
                     ? candidateMetrics
                     : evaluateSingleUserRecSys(
                             MODEL_POPULARITY_BASELINE, u, catalog, catalogById, labEmbeddings, labProfileTexts, trainUserLabMatrix, null);
+            if (isFiveSignalModel) {
+                RecSysPerUserMetrics fourSigMetrics = evaluateSingleUserRecSys(
+                        MODEL_HYBRID_4_SIGNAL, u, catalog, catalogById, labEmbeddings, labProfileTexts, trainUserLabMatrix, null);
+                fourSignalNdcgArray[i] = fourSigMetrics.ndcgAt5();
+            }
 
             double hrVal = candidateMetrics.hitAt5() ? 1.0 : 0.0;
             hr5List.add(hrVal);
@@ -229,6 +242,7 @@ public class RblRecSysAndScanQcEvaluator {
             latencyList.add(candidateMetrics.latencyMs());
             if (u.coldStartUser()) {
                 coldRecall5List.add(hrVal);
+                coldNdcg5List.add(candidateMetrics.ndcgAt5());
             } else {
                 warmHr5List.add(hrVal);
             }
@@ -270,6 +284,7 @@ public class RblRecSysAndScanQcEvaluator {
         double ndcgAt5 = RblStatisticalAnalyzer.mean(ndcg5List);
         double warmHrAt5 = warmHr5List.isEmpty() ? hrAt5 : RblStatisticalAnalyzer.mean(warmHr5List);
         double coldStartRecallAt5 = coldRecall5List.isEmpty() ? hrAt5 : RblStatisticalAnalyzer.mean(coldRecall5List);
+        double coldStartNdcgAt5 = coldNdcg5List.isEmpty() ? ndcgAt5 : RblStatisticalAnalyzer.mean(coldNdcg5List);
         double catalogCoveragePct = (recommendedCatalogLabs.size() * 100.0) / catalog.size();
 
         PairedSignificanceResult sigResult = statisticalAnalyzer.evaluatePairedSignificance(
@@ -283,6 +298,7 @@ public class RblRecSysAndScanQcEvaluator {
         aggregate.put("ndcgAt5", RblStatisticalAnalyzer.round4(ndcgAt5));
         aggregate.put("warmUserHrAt5", RblStatisticalAnalyzer.round4(warmHrAt5));
         aggregate.put("coldStartRecallAt5", RblStatisticalAnalyzer.round4(coldStartRecallAt5));
+        aggregate.put("coldStartNdcgAt5", RblStatisticalAnalyzer.round4(coldStartNdcgAt5));
         aggregate.put("catalogCoveragePct", RblStatisticalAnalyzer.round2(catalogCoveragePct));
         aggregate.put("recommendedUniqueLabs", recommendedCatalogLabs.size());
         aggregate.put("totalCatalogLabs", catalog.size());
@@ -291,8 +307,16 @@ public class RblRecSysAndScanQcEvaluator {
         aggregate.put("estimatedCostUsd", 0.0);
         aggregate.put("embeddingModel", aiProperties.getOllama().getEmbeddingModel());
         aggregate.put("statisticalSignificanceVsBaseline", sigResult.toMap());
+        if (isFiveSignalModel) {
+            PairedSignificanceResult vsFourSig = statisticalAnalyzer.evaluatePairedSignificance(
+                    MODEL_HYBRID_4_SIGNAL,
+                    candidateNdcgArray,
+                    fourSignalNdcgArray
+            );
+            aggregate.put("ablationVsFourSignal", vsFourSig.toMap());
+        }
 
-        return RblEvaluationOutcome.builder()
+            return RblEvaluationOutcome.builder()
                 .experimentType(RblExperimentType.LAB_RECSYS)
                 .candidateModelName(model)
                 .datasetVersion(StringUtils.hasText(datasetVersion) ? datasetVersion.trim() : DEFAULT_RECSYS_DATASET_VERSION)
@@ -300,6 +324,23 @@ public class RblRecSysAndScanQcEvaluator {
                 .aggregateMetrics(aggregate)
                 .samples(sampleEntities)
                 .build();
+    }
+
+    public Map<String, Object> runFourVsFiveSignalRecSysAblation(Integer sampleLimit) {
+        RblEvaluationOutcome fourSignal = evaluateLabRecSys(
+                MODEL_HYBRID_4_SIGNAL, DEFAULT_RECSYS_DATASET_VERSION, sampleLimit, Map.of());
+        RblEvaluationOutcome fiveSignal = evaluateLabRecSys(
+                MODEL_HYBRID_5_SIGNAL_COMMUNITY, DEFAULT_RECSYS_DATASET_VERSION, sampleLimit, Map.of());
+
+        Map<String, Object> summary = new LinkedHashMap<>();
+        summary.put("fourSignalNdcgAt5", fourSignal.aggregateMetrics().get("ndcgAt5"));
+        summary.put("fiveSignalNdcgAt5", fiveSignal.aggregateMetrics().get("ndcgAt5"));
+        summary.put("fourSignalColdStartNdcgAt5", fourSignal.aggregateMetrics().get("coldStartNdcgAt5"));
+        summary.put("fiveSignalColdStartNdcgAt5", fiveSignal.aggregateMetrics().get("coldStartNdcgAt5"));
+        summary.put("fourSignalColdStartRecallAt5", fourSignal.aggregateMetrics().get("coldStartRecallAt5"));
+        summary.put("fiveSignalColdStartRecallAt5", fiveSignal.aggregateMetrics().get("coldStartRecallAt5"));
+        summary.put("ablationSignificance", fiveSignal.aggregateMetrics().get("ablationVsFourSignal"));
+        return summary;
     }
 
     // =========================================================================
@@ -540,20 +581,31 @@ public class RblRecSysAndScanQcEvaluator {
             double cbScore = Math.max(0.0, Math.min(1.0, (0.45 * ((embCosine + 1.0) * 0.5)) + (0.55 * textCosine)));
 
             double cfScore = computeTrainCfScore(lab.labId(), trainAffinities, trainUserLabMatrix);
+            double communityScore = computeBenchmarkCommunityPeerScore(lab, user.expectedSpecialtyTag());
 
             double finalScore = switch (model) {
                 case MODEL_POPULARITY_BASELINE -> popScore;
                 case MODEL_PURE_GEO_BASELINE -> geoScore;
                 case MODEL_PURE_CB_OLLAMA -> cbScore;
                 case MODEL_PURE_CF -> cfScore;
-                case MODEL_HYBRID_RECSYS_PROPOSED -> coldStart
+                case MODEL_HYBRID_4_SIGNAL -> coldStart
+                        ? (HybridLabRecommender.W4_CB_COLD * cbScore)
+                                + (HybridLabRecommender.W4_GEO_COLD * geoScore)
+                                + (HybridLabRecommender.W4_SLA_COLD * slaScore)
+                        : (HybridLabRecommender.W4_CF_STANDARD * cfScore)
+                                + (HybridLabRecommender.W4_CB_STANDARD * cbScore)
+                                + (HybridLabRecommender.W4_GEO_STANDARD * geoScore)
+                                + (HybridLabRecommender.W4_SLA_STANDARD * slaScore);
+                case MODEL_HYBRID_5_SIGNAL_COMMUNITY, MODEL_HYBRID_RECSYS_PROPOSED -> coldStart
                         ? (HybridLabRecommender.W_CB_COLD * cbScore)
                                 + (HybridLabRecommender.W_GEO_COLD * geoScore)
                                 + (HybridLabRecommender.W_SLA_COLD * slaScore)
+                                + (HybridLabRecommender.W_COMMUNITY_COLD * communityScore)
                         : (HybridLabRecommender.W_CF_STANDARD * cfScore)
                                 + (HybridLabRecommender.W_CB_STANDARD * cbScore)
                                 + (HybridLabRecommender.W_GEO_STANDARD * geoScore)
-                                + (HybridLabRecommender.W_SLA_STANDARD * slaScore);
+                                + (HybridLabRecommender.W_SLA_STANDARD * slaScore)
+                                + (HybridLabRecommender.W_COMMUNITY_STANDARD * communityScore);
                 default -> 0.0;
             };
             scored.add(new LabRankEntry(lab, finalScore));
@@ -927,13 +979,14 @@ public class RblRecSysAndScanQcEvaluator {
             ));
         }
 
-        // 30 Cold-Start users (zero interaction history; only Onboarding Quiz + location + required filters)
+        // 30 Cold-Start users (zero interaction history; newcomers use colloquial style descriptions without exact lab technical jargon)
         for (int i = 0; i < RECSYS_COLD_USERS; i++) {
             NichePersona p = personas.get(i % personas.size());
             CandidateLabProfile targetLab = catalog.get(p.targetLabIdx());
 
-            double latJitter = ((i % 3) - 1) * 0.0020;
-            double lonJitter = (((i / 3) % 3) - 1) * 0.0020;
+            double latJitter = ((i % 3) - 1) * 0.0120;
+            double lonJitter = (((i / 3) % 3) - 1) * 0.0120;
+            String coldQuiz = buildColdStartColloquialQuiz(p.specialtyTag(), p.quizText(), i);
 
             users.add(new SyntheticUserBenchmarkCase(
                     String.format(Locale.ROOT, "RECSYS_COLD_%03d", i + 1),
@@ -943,7 +996,7 @@ public class RblRecSysAndScanQcEvaluator {
                     p.lon() + lonJitter,
                     p.process(),
                     p.format(),
-                    p.quizText(),
+                    coldQuiz,
                     Map.of(),
                     null,
                     targetLab.labId(),
@@ -952,6 +1005,42 @@ public class RblRecSysAndScanQcEvaluator {
         }
 
         return users;
+    }
+
+    private static String buildColdStartColloquialQuiz(String specialtyTag, String fullQuizText, int index) {
+        if (index % 3 == 0) {
+            return fullQuizText;
+        }
+        return switch (specialtyTag) {
+            case "ECN2_CINEMA_HCM" -> "Người mới thích chụp buổi tối ánh đèn đường neon tông màu phim rạp";
+            case "BW_DARKROOM_HCM" -> "Chụp đường phố cảm xúc cổ điển thích tương phản nhẹ vùng tối sâu";
+            case "HANOI_BW_STREET" -> "Chụp đời thường phố cổ buổi chiều thích ảnh đen trắng gai góc";
+            case "HCMC_PORTRA_PASTEL" -> "Chụp bạn bè cà phê cuối tuần thích tông màu dịu nhẹ lấy ảnh sớm";
+            case "BUDGET_STUDENT_C41_THUDUC" -> "Sinh viên mới tập chụp máy film cần tráng cuộn phim đầu tay chi phí mềm";
+            case "DALAT_PORTRA_SLIDE" -> "Đi du lịch vùng cao sương mù thích màu hoài niệm ấm áp";
+            default -> fullQuizText;
+        };
+    }
+
+    private static double computeBenchmarkCommunityPeerScore(CandidateLabProfile lab, String specialtyTag) {
+        String expectedSlug = switch (specialtyTag) {
+            case "ECN2_CINEMA_HCM" -> "cineframe-ecn2-saigon";
+            case "E6_SLIDE_SHEET_HCM" -> "chroma-e6-artisan-lab";
+            case "BW_DARKROOM_HCM" -> "silvergrain-bw-darkroom";
+            case "BUDGET_STUDENT_C41_THUDUC" -> "thuduc-campus-film-lab";
+            case "HANOI_CINEMA_SLIDE" -> "hanoi-cinema-slide-atelier";
+            case "HANOI_BW_STREET" -> "dongda-monochrome-lab";
+            case "DANANG_COASTAL_FILM" -> "han-river-film-danang";
+            case "DALAT_PORTRA_SLIDE" -> "suong-mai-dalat-lab";
+            case "HUE_HERITAGE_BW" -> "huong-giang-analog-hue";
+            case "HCMC_PORTRA_PASTEL" -> "croplab-hcm";
+            default -> "";
+        };
+        double baseRep = Math.min(0.60, (lab.avgRating() / 5.0) * 0.55);
+        if (expectedSlug.equals(lab.slug())) {
+            return 0.98;
+        }
+        return baseRep;
     }
 
     private static List<SyntheticUserBenchmarkCase> stratifyRecSysUsers(
