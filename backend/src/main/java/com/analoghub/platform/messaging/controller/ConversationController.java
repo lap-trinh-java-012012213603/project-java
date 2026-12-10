@@ -6,6 +6,8 @@ import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.idempotency.Idempotent;
 import com.analoghub.platform.common.ratelimit.RateLimit;
 import com.analoghub.platform.common.ratelimit.RateLimitScope;
+import com.analoghub.platform.messaging.dto.ChatAttachmentPresignRequest;
+import com.analoghub.platform.messaging.dto.ChatAttachmentPresignResponse;
 import com.analoghub.platform.messaging.dto.ConversationDetailResponse;
 import com.analoghub.platform.messaging.dto.ConversationInboxResponse;
 import com.analoghub.platform.messaging.dto.CursorMessagePageResponse;
@@ -98,6 +100,21 @@ public class ConversationController {
         UUID currentUserId = extractUserId(authentication);
         MarkConversationReadResponse response = conversationService.markConversationAsRead(currentUserId, conversationId);
         return ResponseEntity.ok(ApiResponse.success("Đã đánh dấu đọc toàn bộ tin nhắn trong cuộc hội thoại", response));
+    }
+
+    @PostMapping("/{id}/attachments/presign")
+    @PreAuthorize("isAuthenticated()")
+    @RateLimit(keyPrefix = "msg:attachment:presign", capacity = 30, windowSeconds = 60, scope = RateLimitScope.USER)
+    public ResponseEntity<ApiResponse<ChatAttachmentPresignResponse>> presignAttachment(
+            Authentication authentication,
+            @PathVariable("id") UUID conversationId,
+            @Valid @RequestBody ChatAttachmentPresignRequest request
+    ) {
+        UUID currentUserId = extractUserId(authentication);
+        ChatAttachmentPresignResponse response = conversationService.presignChatAttachment(
+                currentUserId, conversationId, request
+        );
+        return ResponseEntity.ok(ApiResponse.success("Khởi tạo đường dẫn tải ảnh đính kèm thành công", response));
     }
 
     private UUID extractUserId(Authentication authentication) {

@@ -3,7 +3,6 @@ package com.analoghub.platform.iam.service;
 import com.analoghub.platform.common.exception.AuthException;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
-import com.analoghub.platform.common.security.LabMembershipLookup;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.domain.Role;
 import com.analoghub.platform.iam.domain.User;
@@ -14,12 +13,16 @@ import com.analoghub.platform.iam.dto.AuthTokenResponse;
 import com.analoghub.platform.iam.dto.AuthUserDto;
 import com.analoghub.platform.iam.dto.ChangePasswordRequest;
 import com.analoghub.platform.iam.dto.ChangePasswordResponse;
+import com.analoghub.platform.iam.dto.ForgotPasswordRequest;
+import com.analoghub.platform.iam.dto.ForgotPasswordResponse;
 import com.analoghub.platform.iam.dto.GoogleOAuth2LoginRequest;
 import com.analoghub.platform.iam.dto.LoginRequest;
 import com.analoghub.platform.iam.dto.LogoutRequest;
 import com.analoghub.platform.iam.dto.LogoutResponse;
 import com.analoghub.platform.iam.dto.RefreshTokenRequest;
 import com.analoghub.platform.iam.dto.RegisterUserRequest;
+import com.analoghub.platform.iam.dto.ResetPasswordRequest;
+import com.analoghub.platform.iam.dto.ResetPasswordResponse;
 import com.analoghub.platform.iam.dto.RoleCode;
 import com.analoghub.platform.iam.dto.StylePreferencesDto;
 import com.analoghub.platform.iam.event.UserRegisteredEvent;
@@ -32,45 +35,45 @@ import com.analoghub.platform.security.SecurityContextUtils;
 import com.analoghub.platform.security.TokenBlacklistRedis;
 import lombok.extern.slf4j.Slf4j;
 import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.data.redis.core.StringRedisTemplate;
+import org.springframework.data.redis.core.ValueOperations;
+import org.springframework.mail.SimpleMailMessage;
+import org.springframework.mail.javamail.JavaMailSender;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.security.SecureRandom;
 import java.time.Duration;
 import java.time.Instant;
+import java.util.Base64;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Objects;
 import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 
-/**
- * Core authentication service for {@code iam} implementing APIs 4.1 through 4.6 of {@code 04-iam.md}:
- * <ul>
- *     <li>{@code POST /api/v1/auth/register}</li>
- *     <li>{@code POST /api/v1/auth/login}</li>
- *     <li>{@code POST /api/v1/auth/oauth2/google}</li>
- *     <li>{@code POST /api/v1/auth/refresh}</li>
- *     <li>{@code POST /api/v1/auth/logout}</li>
- *     <li>{@code POST /api/v1/auth/change-password}</li>
- * </ul>
- */
 @Slf4j
 @Service
 public class AuthService {
 
     public static final String LOGIN_ATTEMPTS_KEY_PREFIX = "auth:login_attempts:";
+    public static final String PASSWORD_RESET_KEY_PREFIX = "auth:pwd_reset:";
+    public static final Duration PASSWORD_RESET_TTL = Duration.ofMinutes(15);
+    private static final String GENERIC_FORGOT_PASSWORD_MESSAGE =
+            "Nếu địa chỉ email tồn tại trên hệ thống, hướng dẫn đặt lại mật khẩu đã được gửi.";
     private static final int MAX_LOGIN_ATTEMPTS = 5;
     private static final Duration LOGIN_LOCKOUT_TTL = Duration.ofMinutes(15);
     private static final String TOKEN_TYPE_BEARER = "Bearer";
     private static final String DUMMY_BCRYPT_HASH = "$2a$10$7EqJtq98hPqEX7fNZaFWoOHi6M1ws4cH2c.8eK2p8e8R5v2t9w5yW";
+    private static final SecureRandom SECURE_RANDOM = new SecureRandom();
 
     private final UserRepository userRepository;
     private final RoleRepository roleRepository;
@@ -83,7 +86,8 @@ public class AuthService {
     private final GoogleIdTokenVerifier googleIdTokenVerifier;
     private final ApplicationEventPublisher eventPublisher;
     private final StorageService storageService;
-    private final @Nullable LabMembershipLookup labMembershipLookup;
+    private final @Nullable ObjectProvider<JavaMailSender> mailSenderProvider;
+    private final String mailFromAddress;
 
     public AuthService(
             UserRepository userRepository,
@@ -110,7 +114,8 @@ public class AuthService {
                 googleIdTokenVerifier,
                 eventPublisher,
                 storageService,
-                null
+                null,
+                "noreply@analoghub.vn"
         );
     }
 
@@ -127,7 +132,8 @@ public class AuthService {
             GoogleIdTokenVerifier googleIdTokenVerifier,
             ApplicationEventPublisher eventPublisher,
             StorageService storageService,
-            @Nullable LabMembershipLookup labMembershipLookup
+            @Nullable ObjectProvider<JavaMailSender> mailSenderProvider,
+            @Value("${spring.mail.username:noreply@analoghub.vn}") String mailFromAddress
     ) {
         this.userRepository = userRepository;
         this.roleRepository = roleRepository;
@@ -140,13 +146,12 @@ public class AuthService {
         this.googleIdTokenVerifier = googleIdTokenVerifier;
         this.eventPublisher = eventPublisher;
         this.storageService = storageService;
-        this.labMembershipLookup = labMembershipLookup;
+        this.mailSenderProvider = mailSenderProvider;
+        this.mailFromAddress = (mailFromAddress == null || mailFromAddress.isBlank())
+                ? "noreply@analoghub.vn"
+                : mailFromAddress.trim();
     }
 
-    /**
-     * API 4.1: Registers a new local user account, assigns default {@code CUSTOMER} role,
-     * initializes a new refresh token family, and publishes {@link UserRegisteredEvent}.
-     */
     @Transactional
     public AuthTokenResponse register(RegisterUserRequest request, String userAgent) {
         String normalizedEmail = normalizeEmail(request.email());
@@ -185,8 +190,7 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), userAgent);
-        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
-        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
+        String accessToken = issueJwtAccessToken(user.getId(), roles);
 
         eventPublisher.publishEvent(new UserRegisteredEvent(
                 user.getId(),
@@ -195,13 +199,9 @@ public class AuthService {
                 Instant.now()
         ));
 
-        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, null, null);
+        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, null, null);
     }
 
-    /**
-     * API 4.2: Authenticates user with email &amp; password, enforcing Redis brute-force protection
-     * ({@code auth:login_attempts:{email}}, max 5 failed attempts in 15 minutes).
-     */
     @Transactional(noRollbackFor = {AuthException.class, BusinessException.class})
     public AuthTokenResponse login(LoginRequest request, String userAgent) {
         String normalizedEmail = normalizeEmail(request.email());
@@ -230,16 +230,11 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), deviceInfo);
-        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
-        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
+        String accessToken = issueJwtAccessToken(user.getId(), roles);
 
-        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, null, null);
+        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, null, null);
     }
 
-    /**
-     * API 4.3: Verifies a Google OAuth2/OIDC ID Token and either provisions a new {@code GOOGLE}
-     * user account or links/authenticates an existing account.
-     */
     @Transactional
     public AuthTokenResponse loginWithGoogle(GoogleOAuth2LoginRequest request, String userAgent) {
         GoogleIdTokenVerifier.GoogleUserPayload googleUser = googleIdTokenVerifier.verify(request.idToken());
@@ -291,16 +286,11 @@ public class AuthService {
 
         RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh =
                 refreshTokenFamilyService.createNewTokenFamily(user.getId(), deviceInfo);
-        List<LabMembershipLookup.LabMembershipSummary> labMemberships = resolveUserLabMemberships(user.getId());
-        String accessToken = issueJwtAccessToken(user.getId(), roles, extractLabIds(labMemberships));
+        String accessToken = issueJwtAccessToken(user.getId(), roles);
 
-        return buildAuthTokenResponse(user, roles, labMemberships, accessToken, issuedRefresh, isNewUser, googleUser.pictureUrl());
+        return buildAuthTokenResponse(user, roles, accessToken, issuedRefresh, isNewUser, googleUser.pictureUrl());
     }
 
-    /**
-     * API 4.4: Rotates a Refresh Token within its {@code token_family_id} and issues a fresh
-     * Access Token + Refresh Token pair. Triggers Reuse Detection if the token was already revoked.
-     */
     @Transactional(noRollbackFor = {AuthException.class, BusinessException.class})
     public AuthTokenResponse refreshToken(RefreshTokenRequest request, String userAgent) {
         RefreshTokenFamilyService.IssuedRefreshToken rotated =
@@ -322,8 +312,7 @@ public class AuthService {
         }
 
         Set<RoleCode> roles = resolveUserRoles(userId);
-        List<UUID> labIds = resolveUserLabIds(userId);
-        String accessToken = issueJwtAccessToken(userId, roles, labIds);
+        String accessToken = issueJwtAccessToken(userId, roles);
 
         return AuthTokenResponse.builder()
                 .accessToken(accessToken)
@@ -334,10 +323,6 @@ public class AuthService {
                 .build();
     }
 
-    /**
-     * API 4.5: Logs out the current session (blacklisting the Access Token {@code jti} in Redis
-     * and revoking either the current device's Refresh Token or all user sessions).
-     */
     @Transactional
     public LogoutResponse logout(LogoutRequest request) {
         AuthenticatedUser currentUser = SecurityContextUtils.getRequiredCurrentUser();
@@ -362,10 +347,6 @@ public class AuthService {
         return new LogoutResponse(jti, logoutAllDevices, Instant.now());
     }
 
-    /**
-     * API 4.6: Changes the current user's password and immediately revokes all active
-     * Refresh Tokens and Access Tokens across all devices.
-     */
     @Transactional
     public ChangePasswordResponse changePassword(ChangePasswordRequest request) {
         AuthenticatedUser currentUser = SecurityContextUtils.getRequiredCurrentUser();
@@ -416,9 +397,117 @@ public class AuthService {
         return new ChangePasswordResponse(Instant.now());
     }
 
+    @Transactional(readOnly = true)
+    public ForgotPasswordResponse forgotPassword(ForgotPasswordRequest request) {
+        String normalizedEmail = normalizeEmail(request.email());
+        Instant now = Instant.now();
+
+        Optional<User> userOpt = userRepository.findByEmailAndDeletedAtIsNull(normalizedEmail);
+        if (userOpt.isPresent() && userOpt.get().isActive()) {
+            User user = userOpt.get();
+            String resetToken = generatePasswordResetToken();
+            storePasswordResetTokenInRedis(resetToken, user.getId());
+            sendPasswordResetEmail(user.getEmail(), user.getFullName(), resetToken);
+        }
+
+        return new ForgotPasswordResponse(GENERIC_FORGOT_PASSWORD_MESSAGE, now);
+    }
+
+    @Transactional
+    public ResetPasswordResponse resetPassword(ResetPasswordRequest request) {
+        if (request.confirmNewPassword() != null
+                && !request.confirmNewPassword().isBlank()
+                && !request.newPassword().equals(request.confirmNewPassword())) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Mật khẩu mới và xác nhận mật khẩu không khớp nhau."
+            );
+        }
+
+        String normalizedToken = request.token().trim();
+        String redisKey = PASSWORD_RESET_KEY_PREFIX + normalizedToken;
+        UUID userId = consumePasswordResetToken(redisKey);
+
+        User user = userRepository.findByIdForUpdate(userId)
+                .or(() -> userRepository.findByIdAndDeletedAtIsNull(userId))
+                .orElseThrow(() -> new BusinessException(
+                        ErrorCode.USER_NOT_FOUND,
+                        "Không tìm thấy hồ sơ người dùng."
+                ));
+
+        requireActiveAccount(user);
+
+        user.setPasswordHash(passwordEncoder.encode(request.newPassword()));
+        userRepository.saveAndFlush(user);
+
+        clearFailedLoginAttempts(user.getEmail());
+        Instant resetAt = Instant.now();
+        refreshTokenFamilyService.revokeAllUserTokens(userId);
+        tokenBlacklistRedis.recordUserRevokedAfter(userId, resetAt);
+
+        return new ResetPasswordResponse(resetAt);
+    }
+
     // =========================================================================
     // INTERNAL HELPERS
     // =========================================================================
+
+    private static String generatePasswordResetToken() {
+        byte[] bytes = new byte[32];
+        SECURE_RANDOM.nextBytes(bytes);
+        return Base64.getUrlEncoder().withoutPadding().encodeToString(bytes);
+    }
+
+    private void storePasswordResetTokenInRedis(String token, UUID userId) {
+        if (stringRedisTemplate == null) {
+            throw new BusinessException(ErrorCode.INTERNAL_SERVER_ERROR, "Dịch vụ phiên tạm Redis chưa sẵn sàng.");
+        }
+        ValueOperations<String, String> ops = stringRedisTemplate.opsForValue();
+        if (ops == null) {
+            throw new BusinessException(ErrorCode.INTERNAL_SERVER_ERROR, "Dịch vụ phiên tạm Redis chưa sẵn sàng.");
+        }
+        ops.set(PASSWORD_RESET_KEY_PREFIX + token, userId.toString(), PASSWORD_RESET_TTL);
+    }
+
+    private UUID consumePasswordResetToken(String redisKey) {
+        if (stringRedisTemplate == null) {
+            throw new AuthException(ErrorCode.UNAUTHORIZED, "Mã đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.");
+        }
+        ValueOperations<String, String> ops = stringRedisTemplate.opsForValue();
+        String rawUserId = ops != null ? ops.get(redisKey) : null;
+        if (rawUserId == null || rawUserId.isBlank()) {
+            throw new AuthException(ErrorCode.UNAUTHORIZED, "Mã đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.");
+        }
+        stringRedisTemplate.delete(redisKey);
+        try {
+            return UUID.fromString(rawUserId.trim());
+        } catch (IllegalArgumentException ex) {
+            throw new AuthException(ErrorCode.UNAUTHORIZED, "Mã đặt lại mật khẩu không hợp lệ hoặc đã hết hạn.");
+        }
+    }
+
+    private void sendPasswordResetEmail(String recipientEmail, String fullName, String resetToken) {
+        JavaMailSender mailSender = mailSenderProvider != null ? mailSenderProvider.getIfAvailable() : null;
+        if (mailSender == null) {
+            log.warn("[AuthService] JavaMailSender not configured; skipping password reset email dispatch for {}", recipientEmail);
+            return;
+        }
+        try {
+            SimpleMailMessage message = new SimpleMailMessage();
+            message.setFrom(mailFromAddress);
+            message.setTo(recipientEmail);
+            message.setSubject("[AnalogHub] Yêu cầu đặt lại mật khẩu tài khoản");
+            message.setText(
+                    "Xin chào " + fullName + ",\n\n"
+                            + "Mã xác thực đặt lại mật khẩu AnalogHub của bạn (hiệu lực 15 phút): "
+                            + resetToken + "\n\n"
+                            + "Nếu bạn không thực hiện yêu cầu này, vui lòng bỏ qua email."
+            );
+            mailSender.send(message);
+        } catch (Exception ex) {
+            log.warn("[AuthService] Failed to send password reset email to {}: {}", recipientEmail, ex.getMessage());
+        }
+    }
 
     private void assignDefaultCustomerRole(UUID userId) {
         Role customerRole = roleRepository.findByCode(RoleCode.CUSTOMER)
@@ -442,76 +531,9 @@ public class AuthService {
         return new LinkedHashSet<>(roles);
     }
 
-    private List<LabMembershipLookup.LabMembershipSummary> resolveUserLabMemberships(UUID userId) {
-        if (labMembershipLookup == null || userId == null) {
-            return List.of();
-        }
-        try {
-            List<LabMembershipLookup.LabMembershipSummary> memberships =
-                    labMembershipLookup.findLabMembershipsByMemberUserId(userId);
-            return memberships != null ? memberships : List.of();
-        } catch (Exception ex) {
-            log.warn("[AuthService] Failed to resolve lab memberships for userId={}: {}", userId, ex.getMessage());
-            return List.of();
-        }
-    }
-
-    private List<UUID> resolveUserLabIds(UUID userId) {
-        if (labMembershipLookup == null || userId == null) {
-            return List.of();
-        }
-        try {
-            List<UUID> labIds = labMembershipLookup.findLabIdsByMemberUserId(userId);
-            if (labIds == null || labIds.isEmpty()) {
-                return List.of();
-            }
-            return labIds.stream().filter(Objects::nonNull).distinct().toList();
-        } catch (Exception ex) {
-            log.warn("[AuthService] Failed to resolve labIds for userId={}: {}", userId, ex.getMessage());
-            return List.of();
-        }
-    }
-
-    private static List<UUID> extractLabIds(List<LabMembershipLookup.LabMembershipSummary> memberships) {
-        if (memberships == null || memberships.isEmpty()) {
-            return List.of();
-        }
-        return memberships.stream()
-                .filter(Objects::nonNull)
-                .map(LabMembershipLookup.LabMembershipSummary::labId)
-                .filter(Objects::nonNull)
-                .distinct()
-                .toList();
-    }
-
-    private static List<Map<String, Object>> toLabMembershipMaps(
-            List<LabMembershipLookup.LabMembershipSummary> memberships
-    ) {
-        if (memberships == null || memberships.isEmpty()) {
-            return List.of();
-        }
-        return memberships.stream()
-                .filter(m -> m != null && m.labId() != null)
-                .map(m -> {
-                    Map<String, Object> item = new LinkedHashMap<>();
-                    item.put("labId", m.labId());
-                    if (m.labName() != null) {
-                        item.put("labName", m.labName());
-                    }
-                    if (m.labSlug() != null) {
-                        item.put("labSlug", m.labSlug());
-                    }
-                    if (m.memberRole() != null) {
-                        item.put("memberRole", m.memberRole());
-                    }
-                    return item;
-                })
-                .toList();
-    }
-
-    private String issueJwtAccessToken(UUID userId, Set<RoleCode> roles, List<UUID> labIds) {
+    private String issueJwtAccessToken(UUID userId, Set<RoleCode> roles) {
         List<String> roleNames = roles.stream().map(RoleCode::name).toList();
-        return jwtTokenProvider.generateAccessToken(userId, roleNames, labIds != null ? labIds : List.of());
+        return jwtTokenProvider.generateAccessToken(userId, roleNames, List.of());
     }
 
     private long resolveAccessExpiresInSeconds() {
@@ -522,7 +544,6 @@ public class AuthService {
     private AuthTokenResponse buildAuthTokenResponse(
             User user,
             Set<RoleCode> roles,
-            List<LabMembershipLookup.LabMembershipSummary> labMemberships,
             String accessToken,
             RefreshTokenFamilyService.IssuedRefreshToken issuedRefresh,
             Boolean isNewUser,
@@ -537,7 +558,7 @@ public class AuthService {
                 .accountStatus(user.getAccountStatus())
                 .authProvider(user.getAuthProvider())
                 .roles(roles)
-                .labMemberships(toLabMembershipMaps(labMemberships))
+                .labMemberships(List.of())
                 .stylePreferences(StylePreferencesDto.fromMap(user.getStylePreferences()))
                 .createdAt(user.getCreatedAt())
                 .build();
