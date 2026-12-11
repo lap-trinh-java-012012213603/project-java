@@ -11,6 +11,7 @@ import com.analoghub.platform.labworkflow.domain.FilmRollStatusLog;
 import com.analoghub.platform.labworkflow.dto.FilmRollResponse;
 import com.analoghub.platform.labworkflow.dto.UpdateRollStatusRequest;
 import com.analoghub.platform.labworkflow.event.FilmRollStatusChangedEvent;
+import com.analoghub.platform.labworkflow.event.LabWorkflowEvent;
 import com.analoghub.platform.labworkflow.repository.FilmRollRepository;
 import com.analoghub.platform.labworkflow.repository.FilmRollStatusLogRepository;
 import lombok.RequiredArgsConstructor;
@@ -92,6 +93,11 @@ public class RollKanbanService {
                 targetStatus,
                 saved.getSlaDeadlineAt(),
                 now
+        ));
+        eventPublisher.publishEvent(new LabWorkflowEvent(
+                saved.getId(),
+                saved.getCustomerId(),
+                targetStatus
         ));
         return response;
     }
