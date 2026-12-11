@@ -1,5 +1,5 @@
 import React from "react";
-import { ArrowRight, Clock, MapPin } from "lucide-react";
+import { ArrowRight, Check, Clock, MapPin, Scale } from "lucide-react";
 import { Link } from "react-router";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
@@ -18,6 +18,8 @@ export interface LabCardProps {
   lab: LabSearchHitDto;
   isSelected?: boolean;
   onSelect?: (lab: LabSearchHitDto) => void;
+  isCompared?: boolean;
+  onToggleCompare?: (lab: LabSearchHitDto) => void;
   compact?: boolean;
 }
 
@@ -25,6 +27,8 @@ export const LabCard: React.FC<LabCardProps> = ({
   lab,
   isSelected = false,
   onSelect,
+  isCompared = false,
+  onToggleCompare,
   compact = false,
 }) => {
   const areaText =
@@ -124,14 +128,41 @@ export const LabCard: React.FC<LabCardProps> = ({
               )}
             </div>
 
-            <Link
-              to={`/labs/${lab.slug || lab.labId}`}
-              onClick={(e) => e.stopPropagation()}
-            >
-              <Button variant="outline" size="sm" rightIcon={<ArrowRight className="w-3.5 h-3.5" />}>
-                Xem bảng giá
-              </Button>
-            </Link>
+            <div className="flex items-center gap-2">
+              {onToggleCompare && (
+                <Button
+                  type="button"
+                  variant={isCompared ? "secondary" : "ghost"}
+                  size="sm"
+                  aria-pressed={isCompared}
+                  leftIcon={
+                    isCompared ? (
+                      <Check className="w-3.5 h-3.5 text-terracotta-cta" />
+                    ) : (
+                      <Scale className="w-3.5 h-3.5" />
+                    )
+                  }
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    onToggleCompare(lab);
+                  }}
+                  className={cn(
+                    isCompared && "border-terracotta/40 bg-terracotta-subtle/60 text-terracotta-cta"
+                  )}
+                >
+                  {isCompared ? "Đang so sánh" : "So sánh"}
+                </Button>
+              )}
+
+              <Link
+                to={`/labs/${lab.slug || lab.labId}`}
+                onClick={(e) => e.stopPropagation()}
+              >
+                <Button variant="outline" size="sm" rightIcon={<ArrowRight className="w-3.5 h-3.5" />}>
+                  Xem bảng giá
+                </Button>
+              </Link>
+            </div>
           </div>
         </div>
       </div>

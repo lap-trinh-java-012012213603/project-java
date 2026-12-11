@@ -1,10 +1,11 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
   ArrowRight,
   Clock,
   Filter,
   MapPin,
+  Scale,
   Search,
   SlidersHorizontal,
   X,
@@ -12,15 +13,18 @@ import {
 import { Link, useSearchParams } from "react-router";
 import { filmlabApi } from "@/features/filmlab/api/filmlabApi";
 import { LabCard } from "@/features/filmlab/components/LabCard";
+import { LabCompareDrawer } from "@/features/filmlab/components/LabCompareDrawer";
 import type { LabSearchHitDto, LabSortBy } from "@/features/filmlab/types";
 import { queryKeys } from "@/shared/api/queryKeys";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { ClientLightMap, type LightMapMarker } from "@/shared/components/ui/ClientLightMap";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
+import { PaginationBar } from "@/shared/components/ui/PaginationBar";
 import { Select } from "@/shared/components/ui/Select";
 import { Skeleton } from "@/shared/components/ui/Skeleton";
 import { StarRating } from "@/shared/components/ui/StarRating";
+import { notifyInfo } from "@/shared/stores/useToastStore";
 import { cn } from "@/shared/utils/cn";
 import { formatVnd } from "@/shared/utils/formatters";
 import { VN_PROVINCES } from "@/shared/utils/vnLocations";
@@ -57,54 +61,101 @@ const SORT_OPTIONS: Array<{ value: LabSortBy; label: string }> = [
   { value: "TURNAROUND_ASC", label: "Trả ảnh nhanh nhất" },
 ];
 
+const VALID_SORTS = new Set<LabSortBy>(["RATING", "PRICE_ASC", "TURNAROUND_ASC", "DISTANCE"]);
+const PAGE_SIZE = 6;
+const MAX_COMPARE_LABS = 3;
+
+function parseMultiParam(params: URLSearchParams, key: string): string[] {
+  const raw = params.getAll(key);
+  const split = raw.flatMap((entry) => entry.split(",")).map((s) => s.trim()).filter(Boolean);
+  return Array.from(new Set(split));
+}
+
+function parseSortBy(raw: string | null): LabSortBy {
+  if (raw && VALID_SORTS.has(raw as LabSortBy)) {
+    return raw as LabSortBy;
+  }
+  return "RATING";
+}
+
+function parsePage(raw: string | null): number {
+  const parsed = Number.parseInt(raw || "0", 10);
+  return Number.isFinite(parsed) && parsed >= 0 ? parsed : 0;
+}
+
 export default function LabsDiscoveryPage() {
-  const [searchParams] = useSearchParams();
+  const [searchParams, setSearchParams] = useSearchParams();
 
-  const [keyword, setKeyword] = useState(searchParams.get("q") || "");
-  const [debouncedPrefix, setDebouncedPrefix] = useState("");
+  const urlKeyword = searchParams.get("q") || "";
+  const provinceCode = searchParams.get("province") || "";
+  const selectedFormats = useMemo(() => parseMultiParam(searchParams, "format"), [searchParams]);
+  const selectedProcesses = useMemo(() => parseMultiParam(searchParams, "process"), [searchParams]);
+  const selectedScanners = useMemo(() => parseMultiParam(searchParams, "scanner"), [searchParams]);
+  const onlyAccepting = searchParams.get("onlyAccepting") !== "false";
+  const sortBy = parseSortBy(searchParams.get("sortBy"));
+  const page = parsePage(searchParams.get("page"));
+
+  const [keywordInput, setKeywordInput] = useState(urlKeyword);
   const [showSuggestions, setShowSuggestions] = useState(false);
-
-  const [provinceCode, setProvinceCode] = useState(searchParams.get("province") || "");
-  const [selectedFormats, setSelectedFormats] = useState<string[]>(() => {
-    const fmt = searchParams.get("format");
-    return fmt ? [fmt] : [];
-  });
-  const [selectedProcesses, setSelectedProcesses] = useState<string[]>(() => {
-    const proc = searchParams.get("process");
-    return proc ? [proc] : [];
-  });
-  const [selectedScanners, setSelectedScanners] = useState<string[]>([]);
-  const [onlyAccepting, setOnlyAccepting] = useState(true);
-  const [sortBy, setSortBy] = useState<LabSortBy>("RATING");
   const [selectedLabId, setSelectedLabId] = useState<string | null>(null);
+  const [comparedLabs, setComparedLabs] = useState<LabSearchHitDto[]>([]);
+  const [compareOpen, setCompareOpen] = useState(false);
 
   useEffect(() => {
+    setKeywordInput(urlKeyword);
+  }, [urlKeyword]);
+
+  const updateUrlParams = useCallback(
+    (mutator: (next: URLSearchParams) => void, resetPage = true) => {
+      setSearchParams(
+        (prev) => {
+          const next = new URLSearchParams(prev);
+          mutator(next);
+          if (resetPage) {
+            next.delete("page");
+          }
+          return next;
+        },
+        { replace: true }
+      );
+    },
+    [setSearchParams]
+  );
+
+  // Debounce syncing search keyword into URL
+  useEffect(() => {
+    const trimmed = keywordInput.trim();
+    if (trimmed === urlKeyword) return;
     const timer = window.setTimeout(() => {
-      setDebouncedPrefix(keyword.trim());
-    }, 220);
+      updateUrlParams((next) => {
+        if (trimmed) next.set("q", trimmed);
+        else next.delete("q");
+      });
+    }, 240);
     return () => window.clearTimeout(timer);
-  }, [keyword]);
+  }, [keywordInput, urlKeyword, updateUrlParams]);
 
   const queryParams = useMemo(
     () => ({
-      q: debouncedPrefix || undefined,
+      q: urlKeyword || undefined,
       provinceCode: provinceCode || undefined,
       formats: selectedFormats.length > 0 ? selectedFormats : undefined,
       processes: selectedProcesses.length > 0 ? selectedProcesses : undefined,
       scannerModels: selectedScanners.length > 0 ? selectedScanners : undefined,
       onlyAccepting,
       sortBy,
-      page: 0,
-      size: 20,
+      page,
+      size: PAGE_SIZE,
     }),
     [
-      debouncedPrefix,
+      urlKeyword,
       provinceCode,
       selectedFormats,
       selectedProcesses,
       selectedScanners,
       onlyAccepting,
       sortBy,
+      page,
     ]
   );
 
@@ -113,13 +164,16 @@ export default function LabsDiscoveryPage() {
     queryFn: () => filmlabApi.searchLabs(queryParams),
   });
 
+  const autocompletePrefix = keywordInput.trim();
   const { data: suggestions = [] } = useQuery({
-    queryKey: ["labs", "autocomplete", debouncedPrefix, provinceCode],
-    queryFn: () => filmlabApi.autocompleteLabs(debouncedPrefix, provinceCode || undefined, 6),
-    enabled: debouncedPrefix.length >= 2,
+    queryKey: ["labs", "autocomplete", autocompletePrefix, provinceCode],
+    queryFn: () => filmlabApi.autocompleteLabs(autocompletePrefix, provinceCode || undefined, 6),
+    enabled: autocompletePrefix.length >= 2,
   });
 
   const labs = searchResult?.items ?? [];
+  const totalPages = searchResult?.totalPages ?? 1;
+  const totalElements = searchResult?.totalElements ?? labs.length;
 
   const mapMarkers: LightMapMarker[] = useMemo(
     () =>
@@ -142,34 +196,48 @@ export default function LabsDiscoveryPage() {
     [labs, selectedLabId]
   );
 
-  const toggleChip = (
-    setter: React.Dispatch<React.SetStateAction<string[]>>,
-    value: string
-  ) => {
-    setter((prev) =>
-      prev.includes(value) ? prev.filter((item) => item !== value) : [...prev, value]
-    );
+  const toggleMultiParam = (paramKey: string, currentValues: string[], value: string) => {
+    const nextValues = currentValues.includes(value)
+      ? currentValues.filter((item) => item !== value)
+      : [...currentValues, value];
+    updateUrlParams((next) => {
+      if (nextValues.length > 0) next.set(paramKey, nextValues.join(","));
+      else next.delete(paramKey);
+    });
   };
 
   const resetFilters = () => {
-    setKeyword("");
-    setProvinceCode("");
-    setSelectedFormats([]);
-    setSelectedProcesses([]);
-    setSelectedScanners([]);
-    setOnlyAccepting(true);
-    setSortBy("RATING");
+    setKeywordInput("");
+    setSearchParams(new URLSearchParams(), { replace: true });
+  };
+
+  const handleToggleCompare = (lab: LabSearchHitDto) => {
+    setComparedLabs((prev) => {
+      if (prev.some((item) => item.labId === lab.labId)) {
+        return prev.filter((item) => item.labId !== lab.labId);
+      }
+      if (prev.length >= MAX_COMPARE_LABS) {
+        notifyInfo(
+          "Đã đủ 3 Phòng Lab để so sánh",
+          "Hãy bỏ bớt 1 tiệm trước khi thêm Phòng Lab khác vào bảng đối chiếu."
+        );
+        return prev;
+      }
+      return [...prev, lab];
+    });
   };
 
   const hasActiveFilter =
-    Boolean(keyword.trim()) ||
+    Boolean(keywordInput.trim()) ||
     Boolean(provinceCode) ||
     selectedFormats.length > 0 ||
     selectedProcesses.length > 0 ||
-    selectedScanners.length > 0;
+    selectedScanners.length > 0 ||
+    !onlyAccepting ||
+    sortBy !== "RATING";
 
   return (
-    <main className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+    <main className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-6 pb-24">
       {/* Header */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div className="space-y-1">
@@ -177,7 +245,7 @@ export default function LabsDiscoveryPage() {
             Tìm Phòng Lab tráng &amp; scan phim
           </h1>
           <p className="text-sm text-ink-secondary">
-            So sánh bảng giá, thời gian trả ảnh và chọn tiệm hợp gu màu của bạn.
+            So sánh bảng giá, máy scan, thời gian trả ảnh và chọn tiệm hợp gu màu của bạn.
           </p>
         </div>
 
@@ -186,7 +254,13 @@ export default function LabsDiscoveryPage() {
             aria-label="Sắp xếp kết quả"
             options={SORT_OPTIONS}
             value={sortBy}
-            onChange={(e) => setSortBy(e.target.value as LabSortBy)}
+            onChange={(e) => {
+              const nextSort = e.target.value as LabSortBy;
+              updateUrlParams((next) => {
+                if (nextSort === "RATING") next.delete("sortBy");
+                else next.set("sortBy", nextSort);
+              });
+            }}
           />
         </div>
       </div>
@@ -200,24 +274,27 @@ export default function LabsDiscoveryPage() {
               <Search className="w-4 h-4 text-ink-muted absolute left-3.5 pointer-events-none" />
               <input
                 type="text"
-                value={keyword}
+                value={keywordInput}
                 onFocus={() => setShowSuggestions(true)}
                 onBlur={() => {
                   window.setTimeout(() => setShowSuggestions(false), 180);
                 }}
                 onChange={(e) => {
-                  setKeyword(e.target.value);
+                  setKeywordInput(e.target.value);
                   setShowSuggestions(true);
                 }}
                 placeholder="Tìm theo tên Phòng Lab, quận hoặc tên đường..."
                 aria-label="Tìm theo tên Phòng Lab"
                 className="w-full h-10 pl-9 pr-9 bg-canvas border border-border-strong rounded-[var(--radius-control)] text-sm text-ink placeholder-ink-muted focus:outline-none focus:border-terracotta"
               />
-              {keyword && (
+              {keywordInput && (
                 <button
                   type="button"
                   aria-label="Xóa từ khóa"
-                  onClick={() => setKeyword("")}
+                  onClick={() => {
+                    setKeywordInput("");
+                    updateUrlParams((next) => next.delete("q"));
+                  }}
                   className="absolute right-3 text-ink-muted hover:text-ink cursor-pointer"
                 >
                   <X className="w-4 h-4" />
@@ -225,7 +302,7 @@ export default function LabsDiscoveryPage() {
               )}
             </div>
 
-            {showSuggestions && debouncedPrefix.length >= 2 && suggestions.length > 0 && (
+            {showSuggestions && autocompletePrefix.length >= 2 && suggestions.length > 0 && (
               <div className="absolute left-0 right-0 mt-1.5 bg-canvas border border-border rounded-[var(--radius-card)] shadow-[var(--shadow-editorial-float)] overflow-hidden z-30">
                 {suggestions.map((s) => (
                   <Link
@@ -254,7 +331,13 @@ export default function LabsDiscoveryPage() {
             <Select
               aria-label="Chọn khu vực"
               value={provinceCode}
-              onChange={(e) => setProvinceCode(e.target.value)}
+              onChange={(e) => {
+                const nextProvince = e.target.value;
+                updateUrlParams((next) => {
+                  if (nextProvince) next.set("province", nextProvince);
+                  else next.delete("province");
+                });
+              }}
               options={[
                 { value: "", label: "Tất cả tỉnh / thành phố" },
                 ...VN_PROVINCES.map((p) => ({ value: p.code, label: p.name })),
@@ -267,7 +350,13 @@ export default function LabsDiscoveryPage() {
               <input
                 type="checkbox"
                 checked={onlyAccepting}
-                onChange={(e) => setOnlyAccepting(e.target.checked)}
+                onChange={(e) => {
+                  const checked = e.target.checked;
+                  updateUrlParams((next) => {
+                    if (checked) next.delete("onlyAccepting");
+                    else next.set("onlyAccepting", "false");
+                  });
+                }}
                 className="w-4 h-4 accent-terracotta-cta rounded"
               />
               <span>Chỉ hiện Lab đang nhận phim</span>
@@ -288,7 +377,8 @@ export default function LabsDiscoveryPage() {
               <button
                 key={chip.value}
                 type="button"
-                onClick={() => toggleChip(setSelectedFormats, chip.value)}
+                aria-pressed={active}
+                onClick={() => toggleMultiParam("format", selectedFormats, chip.value)}
                 className={cn(
                   "px-3 py-1 rounded-full text-xs border transition-colors cursor-pointer",
                   active
@@ -309,7 +399,8 @@ export default function LabsDiscoveryPage() {
               <button
                 key={chip.value}
                 type="button"
-                onClick={() => toggleChip(setSelectedProcesses, chip.value)}
+                aria-pressed={active}
+                onClick={() => toggleMultiParam("process", selectedProcesses, chip.value)}
                 className={cn(
                   "px-3 py-1 rounded-full text-xs border transition-colors cursor-pointer",
                   active
@@ -330,7 +421,8 @@ export default function LabsDiscoveryPage() {
               <button
                 key={chip.value}
                 type="button"
-                onClick={() => toggleChip(setSelectedScanners, chip.value)}
+                aria-pressed={active}
+                onClick={() => toggleMultiParam("scanner", selectedScanners, chip.value)}
                 className={cn(
                   "px-3 py-1 rounded-full text-xs border transition-colors cursor-pointer",
                   active
@@ -360,8 +452,18 @@ export default function LabsDiscoveryPage() {
         <div className="lg:col-span-7 space-y-4">
           <div className="flex items-center justify-between text-xs text-ink-secondary px-1">
             <span>
-              Tìm thấy <strong className="text-ink">{labs.length}</strong> phòng Lab phù hợp
+              Tìm thấy <strong className="text-ink">{totalElements}</strong> phòng Lab phù hợp
             </span>
+            {comparedLabs.length > 0 && (
+              <button
+                type="button"
+                onClick={() => setCompareOpen(true)}
+                className="inline-flex items-center gap-1.5 font-medium text-terracotta-cta hover:underline cursor-pointer"
+              >
+                <Scale className="w-3.5 h-3.5" />
+                <span>Đang chọn so sánh ({comparedLabs.length}/3)</span>
+              </button>
+            )}
           </div>
 
           {isLoading ? (
@@ -389,8 +491,24 @@ export default function LabsDiscoveryPage() {
                   lab={lab}
                   isSelected={selectedLab?.labId === lab.labId}
                   onSelect={(clicked) => setSelectedLabId(clicked.labId)}
+                  isCompared={comparedLabs.some((item) => item.labId === lab.labId)}
+                  onToggleCompare={handleToggleCompare}
                 />
               ))}
+
+              <PaginationBar
+                page={page}
+                totalPages={totalPages}
+                totalElements={totalElements}
+                pageSize={PAGE_SIZE}
+                itemLabel="Phòng Lab"
+                onPageChange={(nextPage) => {
+                  updateUrlParams((next) => {
+                    if (nextPage <= 0) next.delete("page");
+                    else next.set("page", String(nextPage));
+                  }, false);
+                }}
+              />
             </div>
           )}
         </div>
@@ -449,6 +567,69 @@ export default function LabsDiscoveryPage() {
           )}
         </aside>
       </div>
+
+      {/* Floating Bottom Compare Bar */}
+      {comparedLabs.length > 0 && (
+        <div
+          role="region"
+          aria-label="Thanh so sánh Phòng Lab"
+          className="fixed bottom-4 left-1/2 -translate-x-1/2 z-30 w-[calc(100%-2rem)] max-w-4xl bg-ink text-white rounded-[var(--radius-card)] shadow-[var(--shadow-editorial-float)] px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
+        >
+          <div className="flex flex-wrap items-center gap-2 min-w-0">
+            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta-subtle shrink-0">
+              <Scale className="w-4 h-4" />
+              So sánh ({comparedLabs.length}/{MAX_COMPARE_LABS}):
+            </span>
+            {comparedLabs.map((lab) => (
+              <span
+                key={lab.labId}
+                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/10 text-xs text-white max-w-[180px]"
+              >
+                <span className="truncate">{lab.name}</span>
+                <button
+                  type="button"
+                  aria-label={`Bỏ ${lab.name}`}
+                  onClick={() => handleToggleCompare(lab)}
+                  className="hover:text-terracotta-subtle cursor-pointer shrink-0"
+                >
+                  <X className="w-3 h-3" />
+                </button>
+              </span>
+            ))}
+          </div>
+
+          <div className="flex items-center gap-2 shrink-0">
+            <button
+              type="button"
+              onClick={() => setComparedLabs([])}
+              className="text-xs text-white/75 hover:text-white px-2 py-1 cursor-pointer"
+            >
+              Xóa hết
+            </button>
+            <Button
+              type="button"
+              variant="primary"
+              size="sm"
+              onClick={() => setCompareOpen(true)}
+            >
+              So sánh ngay ({comparedLabs.length})
+            </Button>
+          </div>
+        </div>
+      )}
+
+      <LabCompareDrawer
+        isOpen={compareOpen}
+        onClose={() => setCompareOpen(false)}
+        labs={comparedLabs}
+        onRemoveLab={(labId) =>
+          setComparedLabs((prev) => prev.filter((item) => item.labId !== labId))
+        }
+        onClearAll={() => {
+          setComparedLabs([]);
+          setCompareOpen(false);
+        }}
+      />
     </main>
   );
 }
