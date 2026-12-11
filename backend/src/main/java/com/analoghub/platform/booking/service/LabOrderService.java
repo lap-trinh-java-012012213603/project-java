@@ -4,6 +4,7 @@ import com.analoghub.platform.booking.domain.LabOrder;
 import com.analoghub.platform.booking.domain.LabOrderItem;
 import com.analoghub.platform.booking.dto.CreateLabOrderRequest;
 import com.analoghub.platform.booking.dto.LabOrderResponse;
+import com.analoghub.platform.booking.event.BookingCreatedEvent;
 import com.analoghub.platform.booking.event.LabOrderCreatedEvent;
 import com.analoghub.platform.booking.repository.LabOrderItemRepository;
 import com.analoghub.platform.booking.repository.LabOrderRepository;
@@ -135,6 +136,10 @@ public class LabOrderService {
                 savedOrder.getTotalRolls(),
                 savedOrder.getTotalAmountVnd(),
                 now.atOffset(ZoneOffset.UTC)
+        ));
+        eventPublisher.publishEvent(new BookingCreatedEvent(
+                savedOrder.getId(),
+                savedOrder.getLabId()
         ));
 
         return mapToResponse(savedOrder, savedItems);
