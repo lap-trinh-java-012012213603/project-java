@@ -7,5 +7,6 @@ public enum LedgerEntryType {
     BLANK_ROLL_REFUND,
     FULL_REFUND,
     PAYOUT_LOCK,
-    PAYOUT_SETTLE
+    PAYOUT_SETTLE,
+    WALLET_TOPUP
 }
