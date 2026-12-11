@@ -1,10 +1,13 @@
 import React, { useMemo, useState } from "react";
 import { useMutation, useQueries, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
+  Check,
+  Edit3,
   Film,
   FolderOpen,
   FolderPlus,
   Images,
+  Link2,
   Lock,
   Plus,
   Search,
@@ -12,7 +15,7 @@ import {
   Trash2,
   Users,
 } from "lucide-react";
-import { Link, useLocation } from "react-router";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { archiveApi } from "@/features/archive/api/archiveApi";
 import { RollCard } from "@/features/archive/components/RollCard";
 import {
@@ -25,6 +28,7 @@ import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
+import { ErrorRetryState } from "@/shared/components/ui/ErrorRetryState";
 import { Input } from "@/shared/components/ui/Input";
 import { Modal } from "@/shared/components/ui/Modal";
 import { Select } from "@/shared/components/ui/Select";
@@ -57,14 +61,18 @@ function getVisibilityLabel(visibility?: string | null): string {
 
 export default function ArchiveOverviewPage() {
   const location = useLocation();
+  const [searchParams] = useSearchParams();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
   const queryClient = useQueryClient();
 
   const [activeTab, setActiveTab] = useState<"rolls" | "albums">("rolls");
-  const [selectedAlbumId, setSelectedAlbumId] = useState<string>("all");
+  const [selectedAlbumId, setSelectedAlbumId] = useState<string>(
+    () => searchParams.get("album") || "all"
+  );
   const [searchQuery, setSearchQuery] = useState("");
   const [processFilter, setProcessFilter] = useState("");
   const [previewSample, setPreviewSample] = useState(false);
+  const [copiedAlbumId, setCopiedAlbumId] = useState<string | null>(null);
 
   // Local sample album state when viewing curated demo archive
   const [demoAlbums, setDemoAlbums] = useState<ArchiveAlbum[]>(CURATED_ARCHIVE_ALBUMS);
@@ -74,6 +82,12 @@ export default function ArchiveOverviewPage() {
   const [newAlbumTitle, setNewAlbumTitle] = useState("");
   const [newAlbumDesc, setNewAlbumDesc] = useState("");
   const [newAlbumVisibility, setNewAlbumVisibility] = useState<"PRIVATE" | "PUBLIC">("PRIVATE");
+
+  // Edit Album Modal state
+  const [editingAlbum, setEditingAlbum] = useState<ArchiveAlbum | null>(null);
+  const [editAlbumTitle, setEditAlbumTitle] = useState("");
+  const [editAlbumDesc, setEditAlbumDesc] = useState("");
+  const [editAlbumVisibility, setEditAlbumVisibility] = useState<"PRIVATE" | "PUBLIC">("PRIVATE");
 
   // Delete Album confirmation state
   const [albumToDelete, setAlbumToDelete] = useState<ArchiveAlbum | null>(null);
@@ -94,7 +108,6 @@ export default function ArchiveOverviewPage() {
 
   const realRolls = rollsQuery.data || [];
   const realAlbums = albumsQuery.data || [];
-  const hasRealContent = realRolls.length > 0 || realAlbums.length > 0;
 
   // Hydrate preview frames for up to 6 real rolls (since GET /rolls returns empty frames list)
   const previewDetailQueries = useQueries({
@@ -122,13 +135,14 @@ export default function ArchiveOverviewPage() {
     });
   }, [realRolls, previewDetailQueries]);
 
-  const isDemoMode =
-    !isAuthenticated ||
-    Boolean(rollsQuery.isError && albumsQuery.isError) ||
-    (!hasRealContent && previewSample);
+  // Tách bạch rõ: chỉ vào chế độ bộ sưu tập mẫu khi người dùng chủ động bấm previewSample
+  const hasNetworkError =
+    isAuthenticated && !previewSample && Boolean(rollsQuery.isError || albumsQuery.isError);
+  const isGuestGate = !isAuthenticated && !previewSample;
+  const isSampleMode = previewSample;
 
-  const activeAlbums = isDemoMode ? demoAlbums : realAlbums;
-  const activeRolls = isDemoMode ? CURATED_ARCHIVE_ROLLS : hydratedRealRolls;
+  const activeAlbums = isSampleMode ? demoAlbums : realAlbums;
+  const activeRolls = isSampleMode ? CURATED_ARCHIVE_ROLLS : hydratedRealRolls;
 
   const albumTitleById = useMemo(() => {
     const map = new Map<string, string>();
@@ -157,7 +171,7 @@ export default function ArchiveOverviewPage() {
 
   const createAlbumMutation = useMutation({
     mutationFn: async () => {
-      if (isDemoMode) {
+      if (isSampleMode) {
         const created: ArchiveAlbum = {
           id: `demo-album-${Date.now()}`,
           title: newAlbumTitle.trim(),
@@ -175,10 +189,10 @@ export default function ArchiveOverviewPage() {
       });
     },
     onSuccess: (created) => {
-      if (isDemoMode) {
+      if (isSampleMode) {
         setDemoAlbums((prev) => [created, ...prev]);
       } else {
-        queryClient.invalidateQueries({ queryKey: queryKeys.archive.albums() });
+        void queryClient.invalidateQueries({ queryKey: queryKeys.archive.albums() });
       }
       setCreateModalOpen(false);
       setNewAlbumTitle("");
@@ -191,19 +205,55 @@ export default function ArchiveOverviewPage() {
     },
   });
 
+  const updateAlbumMutation = useMutation({
+    mutationFn: async () => {
+      if (!editingAlbum) throw new Error("Không tìm thấy Album cần sửa");
+      const payload = {
+        title: editAlbumTitle.trim(),
+        description: editAlbumDesc.trim() || undefined,
+        visibility: editAlbumVisibility,
+      };
+      if (isSampleMode || editingAlbum.isDemo) {
+        return {
+          ...editingAlbum,
+          title: payload.title,
+          description: payload.description ?? null,
+          visibility: payload.visibility,
+        };
+      }
+      const updated = await archiveApi.updateAlbum(editingAlbum.id, payload);
+      return { ...editingAlbum, ...updated };
+    },
+    onSuccess: (updated) => {
+      if (isSampleMode || updated.isDemo) {
+        setDemoAlbums((prev) => prev.map((a) => (a.id === updated.id ? updated : a)));
+      } else {
+        queryClient.setQueryData<ArchiveAlbum[]>(queryKeys.archive.albums(), (old) =>
+          old ? old.map((a) => (a.id === updated.id ? { ...a, ...updated } : a)) : [updated]
+        );
+        void queryClient.invalidateQueries({ queryKey: queryKeys.archive.albums() });
+      }
+      setEditingAlbum(null);
+      notifySuccess("Đã cập nhật bộ sưu tập", `Album "${updated.title}" đã được lưu.`);
+    },
+    onError: (err: Error) => {
+      notifyError("Không thể cập nhật bộ sưu tập", err.message);
+    },
+  });
+
   const deleteAlbumMutation = useMutation({
     mutationFn: async (album: ArchiveAlbum) => {
-      if (isDemoMode || album.isDemo) {
+      if (isSampleMode || album.isDemo) {
         return album;
       }
       await archiveApi.deleteAlbum(album.id);
       return album;
     },
     onSuccess: (deleted) => {
-      if (isDemoMode || deleted.isDemo) {
+      if (isSampleMode || deleted.isDemo) {
         setDemoAlbums((prev) => prev.filter((item) => item.id !== deleted.id));
       } else {
-        queryClient.invalidateQueries({ queryKey: queryKeys.archive.albums() });
+        void queryClient.invalidateQueries({ queryKey: queryKeys.archive.albums() });
       }
       if (selectedAlbumId === deleted.id) {
         setSelectedAlbumId("all");
@@ -216,14 +266,48 @@ export default function ArchiveOverviewPage() {
     },
   });
 
+  const openEditAlbumModal = (album: ArchiveAlbum) => {
+    setEditingAlbum(album);
+    setEditAlbumTitle(album.title || "");
+    setEditAlbumDesc(album.description || "");
+    setEditAlbumVisibility(album.visibility?.toUpperCase() === "PUBLIC" ? "PUBLIC" : "PRIVATE");
+  };
+
+  const handleCopyShareLink = async (album: ArchiveAlbum) => {
+    const shareUrl =
+      typeof window !== "undefined"
+        ? `${window.location.origin}/archive?album=${encodeURIComponent(album.id)}`
+        : `/archive?album=${encodeURIComponent(album.id)}`;
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(shareUrl);
+      }
+      setCopiedAlbumId(album.id);
+      notifySuccess("Đã sao chép liên kết chia sẻ", `Bạn có thể gửi link Album "${album.title}" cho bạn bè.`);
+      if (typeof window !== "undefined") {
+        window.setTimeout(() => {
+          setCopiedAlbumId((curr) => (curr === album.id ? null : curr));
+        }, 2400);
+      }
+    } catch {
+      notifyError("Không thể sao chép tự động", "Vui lòng sao chép đường dẫn từ thanh địa chỉ.");
+    }
+  };
+
   const handleCreateSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!newAlbumTitle.trim()) return;
     createAlbumMutation.mutate();
   };
 
+  const handleEditSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!editAlbumTitle.trim()) return;
+    updateAlbumMutation.mutate();
+  };
+
   const isLoading =
-    isAuthenticated && (albumsQuery.isLoading || rollsQuery.isLoading) && !isDemoMode;
+    isAuthenticated && !isSampleMode && (albumsQuery.isLoading || rollsQuery.isLoading);
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 space-y-8">
@@ -243,14 +327,16 @@ export default function ArchiveOverviewPage() {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-          <Button
-            type="button"
-            variant="outline"
-            onClick={() => setCreateModalOpen(true)}
-            leftIcon={<FolderPlus className="w-4 h-4" />}
-          >
-            Tạo Album mới
-          </Button>
+          {!isGuestGate && !hasNetworkError && (
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setCreateModalOpen(true)}
+              leftIcon={<FolderPlus className="w-4 h-4" />}
+            >
+              Tạo Album mới
+            </Button>
+          )}
           <Link to="/labs">
             <Button variant="primary" leftIcon={<Film className="w-4 h-4" />}>
               Gửi cuộn phim mới
@@ -259,25 +345,17 @@ export default function ArchiveOverviewPage() {
         </div>
       </header>
 
-      {/* Notice Banner for Unauthenticated / Sample Mode */}
-      {isDemoMode && (
+      {/* Notice Banner ONLY when user intentionally entered Sample Mode */}
+      {isSampleMode && (
         <div className="rounded-[var(--radius-card)] bg-surface border border-border px-4 sm:px-5 py-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-start sm:items-center gap-3">
             <div className="w-9 h-9 rounded-full bg-terracotta-subtle text-terracotta-cta flex items-center justify-center shrink-0">
               <Sparkles className="w-4 h-4" />
             </div>
             <div className="text-xs sm:text-sm">
-              <p className="font-semibold text-ink">
-                {!isAuthenticated
-                  ? "Đang xem bộ sưu tập mẫu AnalogHub"
-                  : rollsQuery.isError
-                    ? "Không thể kết nối máy chủ — đang hiển thị bộ sưu tập mẫu"
-                    : "Đang xem bộ sưu tập mẫu AnalogHub"}
-              </p>
+              <p className="font-semibold text-ink">Đang xem bộ sưu tập mẫu AnalogHub</p>
               <p className="text-ink-secondary">
-                {!isAuthenticated
-                  ? "Đăng nhập để xem toàn bộ cuộn phim phòng lab đã trả ảnh và lưu album riêng tư của bạn."
-                  : "Bạn có thể thử xem chi tiết khung hình, bảng Contact Sheet và trợ lý AI trước khi gửi cuộn phim đầu tiên."}
+                Bạn đang trải nghiệm bộ sưu tập mẫu (Contact Sheet, Album chia sẻ và Trợ lý AI).
               </p>
             </div>
           </div>
@@ -286,237 +364,325 @@ export default function ArchiveOverviewPage() {
             {!isAuthenticated ? (
               <Link to={buildLoginRedirectUrl(location.pathname, location.search)}>
                 <Button size="sm" variant="primary">
-                  Đăng nhập
+                  Đăng nhập vào kho của tôi
                 </Button>
               </Link>
-            ) : (
-              previewSample && (
-                <Button
-                  size="sm"
-                  variant="ghost"
-                  onClick={() => setPreviewSample(false)}
-                >
-                  Quay lại kho của tôi
-                </Button>
-              )
-            )}
+            ) : null}
+            <Button size="sm" variant="ghost" onClick={() => setPreviewSample(false)}>
+              {isAuthenticated ? "Quay lại kho của tôi" : "Đóng chế độ mẫu"}
+            </Button>
           </div>
         </div>
       )}
 
-      {/* Top View Switcher + Filter Toolbar */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <Tabs
-          value={activeTab}
-          onChange={(val) => setActiveTab(val as "rolls" | "albums")}
-          items={[
-            { id: "rolls", label: "Tất cả cuộn phim", count: activeRolls.length },
-            { id: "albums", label: "Bộ sưu tập (Album)", count: activeAlbums.length },
-          ]}
-        />
-
-        {activeTab === "rolls" && (
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 lg:max-w-xl justify-end">
-            <div className="flex-1 min-w-[200px]">
-              <Input
-                placeholder="Tìm theo tên cuộn, máy chụp, ống kính..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                leftIcon={<Search className="w-4 h-4" />}
-              />
-            </div>
-            <div className="w-full sm:w-52">
-              <Select
-                options={PROCESS_FILTER_OPTIONS}
-                value={processFilter}
-                onChange={(e) => setProcessFilter(e.target.value)}
-                aria-label="Lọc theo quy trình hóa chất"
-              />
-            </div>
+      {/* Unauthenticated Gate vs Network Error vs Real/Sample Content */}
+      {isGuestGate ? (
+        <div className="rounded-[var(--radius-card)] bg-surface border border-border p-8 sm:p-10 text-center max-w-2xl mx-auto space-y-5 shadow-[var(--shadow-editorial-sm)]">
+          <div className="w-12 h-12 rounded-2xl bg-terracotta-subtle text-terracotta-cta flex items-center justify-center mx-auto">
+            <Lock className="w-6 h-6" />
           </div>
-        )}
-      </div>
+          <div className="space-y-2">
+            <h2 className="font-serif text-2xl font-semibold text-ink">
+              Đăng nhập để mở Kho ảnh số cá nhân
+            </h2>
+            <p className="text-sm text-ink-secondary leading-relaxed">
+              Toàn bộ cuộn phim đã tráng/scan từ Phòng Lab, bảng Contact Sheet và Album riêng tư của
+              bạn sẽ xuất hiện ngay sau khi đăng nhập.
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
+            <Link to={buildLoginRedirectUrl(location.pathname, location.search)}>
+              <Button variant="primary">Đăng nhập ngay</Button>
+            </Link>
+            <Button
+              type="button"
+              variant="outline"
+              leftIcon={<Sparkles className="w-4 h-4" />}
+              onClick={() => setPreviewSample(true)}
+            >
+              Xem bộ sưu tập mẫu
+            </Button>
+          </div>
+        </div>
+      ) : hasNetworkError ? (
+        <div className="space-y-4">
+          <ErrorRetryState
+            title="Không thể tải Kho ảnh số của bạn"
+            description="Kết nối tới máy chủ lưu trữ ảnh đang tạm gián đoạn. Vui lòng thử tải lại hoặc xem trước bộ sưu tập mẫu trong lúc chờ."
+            onRetry={() => {
+              void albumsQuery.refetch();
+              void rollsQuery.refetch();
+            }}
+            isRetrying={albumsQuery.isFetching || rollsQuery.isFetching}
+          />
+          <div className="text-center">
+            <Button
+              type="button"
+              variant="ghost"
+              size="sm"
+              leftIcon={<Sparkles className="w-4 h-4" />}
+              onClick={() => setPreviewSample(true)}
+            >
+              Xem bộ sưu tập mẫu trong lúc chờ
+            </Button>
+          </div>
+        </div>
+      ) : (
+        <>
+          {/* Top View Switcher + Filter Toolbar */}
+          <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+            <Tabs
+              value={activeTab}
+              onChange={(val) => setActiveTab(val as "rolls" | "albums")}
+              items={[
+                { id: "rolls", label: "Tất cả cuộn phim", count: activeRolls.length },
+                { id: "albums", label: "Bộ sưu tập (Album)", count: activeAlbums.length },
+              ]}
+            />
 
-      {/* Album Filter Chips when viewing Rolls */}
-      {activeTab === "rolls" && activeAlbums.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setSelectedAlbumId("all")}
-            className={cn(
-              "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
-              selectedAlbumId === "all"
-                ? "bg-terracotta-cta text-white border-terracotta-cta"
-                : "bg-canvas text-ink-secondary border-border hover:border-border-strong hover:text-ink"
+            {activeTab === "rolls" && (
+              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-1 lg:max-w-xl justify-end">
+                <div className="flex-1 min-w-[200px]">
+                  <Input
+                    placeholder="Tìm theo tên cuộn, máy chụp, ống kính..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    leftIcon={<Search className="w-4 h-4" />}
+                  />
+                </div>
+                <div className="w-full sm:w-52">
+                  <Select
+                    options={PROCESS_FILTER_OPTIONS}
+                    value={processFilter}
+                    onChange={(e) => setProcessFilter(e.target.value)}
+                    aria-label="Lọc theo quy trình hóa chất"
+                  />
+                </div>
+              </div>
             )}
-          >
-            Tất cả cuộn ({activeRolls.length})
-          </button>
-          {activeAlbums.map((album) => {
-            const count = activeRolls.filter((r) => r.albumId === album.id).length;
-            const selected = selectedAlbumId === album.id;
-            return (
+          </div>
+
+          {/* Album Filter Chips when viewing Rolls */}
+          {activeTab === "rolls" && activeAlbums.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2">
               <button
-                key={album.id}
                 type="button"
-                onClick={() => setSelectedAlbumId(album.id)}
+                onClick={() => setSelectedAlbumId("all")}
                 className={cn(
-                  "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer inline-flex items-center gap-1.5",
-                  selected
+                  "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
+                  selectedAlbumId === "all"
                     ? "bg-terracotta-cta text-white border-terracotta-cta"
                     : "bg-canvas text-ink-secondary border-border hover:border-border-strong hover:text-ink"
                 )}
               >
-                <FolderOpen className="w-3.5 h-3.5" />
-                <span>{album.title}</span>
-                <span className={selected ? "text-white/80" : "text-ink-muted"}>
-                  ({count})
-                </span>
+                Tất cả cuộn ({activeRolls.length})
               </button>
-            );
-          })}
-        </div>
-      )}
-
-      {/* Main Content Area */}
-      {isLoading ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {[1, 2, 3].map((idx) => (
-            <div
-              key={idx}
-              className="rounded-[var(--radius-card)] border border-border bg-canvas overflow-hidden p-4 space-y-4"
-            >
-              <Skeleton className="h-36 w-full" />
-              <Skeleton className="h-5 w-3/4" />
-              <Skeleton className="h-4 w-1/2" />
-            </div>
-          ))}
-        </div>
-      ) : activeTab === "albums" ? (
-        activeAlbums.length === 0 ? (
-          <EmptyState
-            icon={<FolderOpen className="w-5 h-5" />}
-            title="Chưa có bộ sưu tập nào"
-            description="Tạo Album theo chuyến đi, dòng phim hoặc chủ đề để tìm lại ảnh nhanh hơn."
-            action={
-              <Button
-                type="button"
-                onClick={() => setCreateModalOpen(true)}
-                leftIcon={<Plus className="w-4 h-4" />}
-              >
-                Tạo Album đầu tiên
-              </Button>
-            }
-          />
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            {activeAlbums.map((album) => {
-              const rollsInAlbum = activeRolls.filter((r) => r.albumId === album.id);
-              const isPublic = album.visibility?.toUpperCase() === "PUBLIC";
-              return (
-                <article
-                  key={album.id}
-                  className="rounded-[var(--radius-card)] bg-canvas border border-border p-5 flex flex-col justify-between gap-4 hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)] transition-all"
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-start justify-between gap-3">
-                      <Badge variant={isPublic ? "sage" : "neutral"} size="sm">
-                        {isPublic ? (
-                          <Users className="w-3 h-3 mr-1" />
-                        ) : (
-                          <Lock className="w-3 h-3 mr-1" />
-                        )}
-                        {getVisibilityLabel(album.visibility)}
-                      </Badge>
-                      <button
-                        type="button"
-                        aria-label={`Xóa album ${album.title}`}
-                        onClick={() => setAlbumToDelete(album)}
-                        className="p-1.5 rounded-lg text-ink-muted hover:text-brick-text hover:bg-brick-bg/50 transition-colors cursor-pointer"
-                      >
-                        <Trash2 className="w-4 h-4" />
-                      </button>
-                    </div>
-
-                    <h2 className="font-serif text-xl font-semibold text-ink">
-                      {album.title}
-                    </h2>
-
-                    <p className="text-sm text-ink-secondary line-clamp-2 leading-relaxed">
-                      {album.description || "Bộ sưu tập ảnh phim cá nhân."}
-                    </p>
-                  </div>
-
-                  <div className="pt-3 border-t border-border flex items-center justify-between text-xs">
-                    <span className="text-ink-muted">
-                      {rollsInAlbum.length} cuộn phim
-                      {album.createdAt ? ` · Tạo ${formatDateVi(album.createdAt)}` : ""}
+              {activeAlbums.map((album) => {
+                const count = activeRolls.filter((r) => r.albumId === album.id).length;
+                const selected = selectedAlbumId === album.id;
+                return (
+                  <button
+                    key={album.id}
+                    type="button"
+                    onClick={() => setSelectedAlbumId(album.id)}
+                    className={cn(
+                      "px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer inline-flex items-center gap-1.5",
+                      selected
+                        ? "bg-terracotta-cta text-white border-terracotta-cta"
+                        : "bg-canvas text-ink-secondary border-border hover:border-border-strong hover:text-ink"
+                    )}
+                  >
+                    <FolderOpen className="w-3.5 h-3.5" />
+                    <span>{album.title}</span>
+                    <span className={selected ? "text-white/80" : "text-ink-muted"}>
+                      ({count})
                     </span>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSelectedAlbumId(album.id);
-                        setActiveTab("rolls");
-                      }}
-                      className="font-medium text-terracotta-cta hover:underline cursor-pointer"
-                    >
-                      Xem các cuộn
-                    </button>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        )
-      ) : activeRolls.length === 0 ? (
-        <EmptyState
-          icon={<Film className="w-5 h-5" />}
-          title="Kho ảnh số của bạn đang trống"
-          description="Khi bạn đặt tráng/scan tại phòng lab trên AnalogHub, cuộn phim hoàn thiện sẽ tự động xuất hiện tại đây."
-          action={
-            <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link to="/labs">
-                <Button variant="primary">Đặt lịch tráng phim ngay</Button>
-              </Link>
-              <Button
-                type="button"
-                variant="outline"
-                onClick={() => setPreviewSample(true)}
-              >
-                Xem bộ sưu tập mẫu
-              </Button>
+                  </button>
+                );
+              })}
             </div>
-          }
-        />
-      ) : filteredRolls.length === 0 ? (
-        <EmptyState
-          icon={<Search className="w-5 h-5" />}
-          title="Không tìm thấy cuộn phim phù hợp"
-          description="Thử xóa bộ lọc tìm kiếm hoặc chọn lại tất cả bộ sưu tập để xem toàn bộ kho ảnh."
-          action={
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => {
-                setSearchQuery("");
-                setProcessFilter("");
-                setSelectedAlbumId("all");
-              }}
-            >
-              Xóa bộ lọc
-            </Button>
-          }
-        />
-      ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {filteredRolls.map((roll) => (
-            <RollCard
-              key={roll.id}
-              roll={roll}
-              albumTitle={roll.albumId ? albumTitleById.get(roll.albumId) : undefined}
+          )}
+
+          {/* Main Content Area */}
+          {isLoading ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {[1, 2, 3].map((idx) => (
+                <div
+                  key={idx}
+                  className="rounded-[var(--radius-card)] border border-border bg-canvas overflow-hidden p-4 space-y-4"
+                >
+                  <Skeleton className="h-36 w-full" />
+                  <Skeleton className="h-5 w-3/4" />
+                  <Skeleton className="h-4 w-1/2" />
+                </div>
+              ))}
+            </div>
+          ) : activeTab === "albums" ? (
+            activeAlbums.length === 0 ? (
+              <EmptyState
+                icon={<FolderOpen className="w-5 h-5" />}
+                title="Chưa có bộ sưu tập nào"
+                description="Tạo Album theo chuyến đi, dòng phim hoặc chủ đề để tìm lại ảnh nhanh hơn."
+                action={
+                  <Button
+                    type="button"
+                    onClick={() => setCreateModalOpen(true)}
+                    leftIcon={<Plus className="w-4 h-4" />}
+                  >
+                    Tạo Album đầu tiên
+                  </Button>
+                }
+              />
+            ) : (
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                {activeAlbums.map((album) => {
+                  const rollsInAlbum = activeRolls.filter((r) => r.albumId === album.id);
+                  const isPublic = album.visibility?.toUpperCase() === "PUBLIC";
+                  const justCopied = copiedAlbumId === album.id;
+                  return (
+                    <article
+                      key={album.id}
+                      className="rounded-[var(--radius-card)] bg-canvas border border-border p-5 flex flex-col justify-between gap-4 hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)] transition-all"
+                    >
+                      <div className="space-y-3">
+                        <div className="flex items-start justify-between gap-2">
+                          <Badge variant={isPublic ? "sage" : "neutral"} size="sm">
+                            {isPublic ? (
+                              <Users className="w-3 h-3 mr-1" />
+                            ) : (
+                              <Lock className="w-3 h-3 mr-1" />
+                            )}
+                            {getVisibilityLabel(album.visibility)}
+                          </Badge>
+                          <div className="flex items-center gap-1">
+                            {isPublic && (
+                              <button
+                                type="button"
+                                aria-label={`Sao chép liên kết chia sẻ album ${album.title}`}
+                                title="Sao chép liên kết chia sẻ"
+                                onClick={() => void handleCopyShareLink(album)}
+                                className="p-1.5 rounded-lg text-ink-muted hover:text-sage-text hover:bg-sage-bg/60 transition-colors cursor-pointer"
+                              >
+                                {justCopied ? (
+                                  <Check className="w-4 h-4 text-sage-text" />
+                                ) : (
+                                  <Link2 className="w-4 h-4" />
+                                )}
+                              </button>
+                            )}
+                            <button
+                              type="button"
+                              aria-label={`Sửa album ${album.title}`}
+                              title="Sửa Album"
+                              onClick={() => openEditAlbumModal(album)}
+                              className="p-1.5 rounded-lg text-ink-muted hover:text-terracotta-cta hover:bg-terracotta-subtle/50 transition-colors cursor-pointer"
+                            >
+                              <Edit3 className="w-4 h-4" />
+                            </button>
+                            <button
+                              type="button"
+                              aria-label={`Xóa album ${album.title}`}
+                              title="Xóa Album"
+                              onClick={() => setAlbumToDelete(album)}
+                              className="p-1.5 rounded-lg text-ink-muted hover:text-brick-text hover:bg-brick-bg/50 transition-colors cursor-pointer"
+                            >
+                              <Trash2 className="w-4 h-4" />
+                            </button>
+                          </div>
+                        </div>
+
+                        <h2 className="font-serif text-xl font-semibold text-ink">
+                          {album.title}
+                        </h2>
+
+                        <p className="text-sm text-ink-secondary line-clamp-2 leading-relaxed">
+                          {album.description || "Bộ sưu tập ảnh phim cá nhân."}
+                        </p>
+                      </div>
+
+                      <div className="pt-3 border-t border-border flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <span className="text-ink-muted">
+                          {rollsInAlbum.length} cuộn phim
+                          {album.createdAt ? ` · Tạo ${formatDateVi(album.createdAt)}` : ""}
+                        </span>
+                        <div className="flex items-center gap-3">
+                          {isPublic && (
+                            <button
+                              type="button"
+                              onClick={() => void handleCopyShareLink(album)}
+                              className="font-medium text-sage-text hover:underline cursor-pointer"
+                            >
+                              {justCopied ? "Đã sao chép link" : "Sao chép liên kết chia sẻ"}
+                            </button>
+                          )}
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setSelectedAlbumId(album.id);
+                              setActiveTab("rolls");
+                            }}
+                            className="font-medium text-terracotta-cta hover:underline cursor-pointer"
+                          >
+                            Xem các cuộn
+                          </button>
+                        </div>
+                      </div>
+                    </article>
+                  );
+                })}
+              </div>
+            )
+          ) : activeRolls.length === 0 ? (
+            <EmptyState
+              icon={<Film className="w-5 h-5" />}
+              title="Kho ảnh số của bạn đang trống"
+              description="Khi bạn đặt tráng/scan tại phòng lab trên AnalogHub, cuộn phim hoàn thiện sẽ tự động xuất hiện tại đây."
+              action={
+                <div className="flex flex-wrap items-center justify-center gap-3">
+                  <Link to="/labs">
+                    <Button variant="primary">Đặt lịch tráng phim ngay</Button>
+                  </Link>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    onClick={() => setPreviewSample(true)}
+                  >
+                    Xem bộ sưu tập mẫu
+                  </Button>
+                </div>
+              }
             />
-          ))}
-        </div>
+          ) : filteredRolls.length === 0 ? (
+            <EmptyState
+              icon={<Search className="w-5 h-5" />}
+              title="Không tìm thấy cuộn phim phù hợp"
+              description="Thử xóa bộ lọc tìm kiếm hoặc chọn lại tất cả bộ sưu tập để xem toàn bộ kho ảnh."
+              action={
+                <Button
+                  type="button"
+                  variant="outline"
+                  onClick={() => {
+                    setSearchQuery("");
+                    setProcessFilter("");
+                    setSelectedAlbumId("all");
+                  }}
+                >
+                  Xóa bộ lọc
+                </Button>
+              }
+            />
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {filteredRolls.map((roll) => (
+                <RollCard
+                  key={roll.id}
+                  roll={roll}
+                  albumTitle={roll.albumId ? albumTitleById.get(roll.albumId) : undefined}
+                />
+              ))}
+            </div>
+          )}
+        </>
       )}
 
       {/* Create Album Modal */}
@@ -564,6 +730,54 @@ export default function ArchiveOverviewPage() {
               disabled={!newAlbumTitle.trim()}
             >
               Tạo Album
+            </Button>
+          </div>
+        </form>
+      </Modal>
+
+      {/* Edit Album Modal */}
+      <Modal
+        isOpen={Boolean(editingAlbum)}
+        onClose={() => setEditingAlbum(null)}
+        title="Sửa thông tin bộ sưu tập"
+        description="Cập nhật tên, mô tả hoặc chuyển sang chế độ chia sẻ cộng đồng để lấy liên kết gửi bạn bè."
+      >
+        <form onSubmit={handleEditSubmit} className="space-y-4">
+          <Input
+            label="Tên bộ sưu tập"
+            required
+            maxLength={150}
+            value={editAlbumTitle}
+            onChange={(e) => setEditAlbumTitle(e.target.value)}
+          />
+          <Textarea
+            label="Mô tả ngắn (tùy chọn)"
+            rows={3}
+            value={editAlbumDesc}
+            onChange={(e) => setEditAlbumDesc(e.target.value)}
+          />
+          <Select
+            label="Quyền riêng tư"
+            options={VISIBILITY_OPTIONS}
+            value={editAlbumVisibility}
+            onChange={(e) =>
+              setEditAlbumVisibility(e.target.value as "PRIVATE" | "PUBLIC")
+            }
+          />
+          <div className="flex items-center justify-end gap-2.5 pt-2">
+            <Button
+              type="button"
+              variant="ghost"
+              onClick={() => setEditingAlbum(null)}
+            >
+              Hủy
+            </Button>
+            <Button
+              type="submit"
+              isLoading={updateAlbumMutation.isPending}
+              disabled={!editAlbumTitle.trim()}
+            >
+              Lưu thay đổi
             </Button>
           </div>
         </form>
