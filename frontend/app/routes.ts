@@ -9,6 +9,10 @@ export default [
   layout("layouts/DeliveryLayout.tsx", [
     route("delivery", "routes/delivery/index.tsx"),
   ]),
+  layout("layouts/LabOwnerLayout.tsx", [
+    route("lab-portal", "routes/lab-portal/dashboard.tsx"),
+    route("lab-portal/orders", "routes/lab-portal/orders.tsx"),
+  ]),
   layout("layouts/AdminLayout.tsx", [
     route("admin", "routes/admin/index.tsx"),
     route("admin/approvals", "routes/admin/approvals.tsx"),
