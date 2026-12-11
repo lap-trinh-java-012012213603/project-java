@@ -8,6 +8,9 @@ import '../../features/auth_profile/presentation/screens/login_screen.dart';
 import '../../features/auth_profile/presentation/screens/profile_screen.dart';
 import '../../features/auth_profile/presentation/screens/register_screen.dart';
 import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
+import '../../features/marketplace/presentation/screens/listing_detail_screen.dart';
+import '../../features/marketplace/presentation/screens/marketplace_screen.dart';
+import '../../features/marketplace/presentation/screens/upsert_listing_screen.dart';
 import '../../features/notifications/presentation/screens/notifications_screen.dart';
 import '../../features/orders_wallet/models/orders_wallet_models.dart';
 import '../../features/orders_wallet/presentation/screens/lab_order_detail_screen.dart';
@@ -28,6 +31,7 @@ const Set<String> _authenticatedOnlyPaths = {
   AppRoutes.addresses,
   AppRoutes.roleApplications,
   AppRoutes.notifications,
+  AppRoutes.marketplaceCreate,
 };
 
 /// Hàm kiểm tra RoleGuard thuần để dùng trong `GoRouter.redirect` và unit test.
@@ -47,8 +51,17 @@ String? evaluateAppRedirect(AuthSessionState session, String location) {
   final isOrdersRoute =
       location == AppRoutes.ordersWallet ||
       location.startsWith('${AppRoutes.ordersWallet}/');
+  final isMarketplaceEditRoute =
+      location.startsWith('/marketplace/listings/') &&
+      location.endsWith('/edit');
+  final isMessagesRoute =
+      location == AppRoutes.messages ||
+      location.startsWith('${AppRoutes.messages}/');
 
-  if ((_authenticatedOnlyPaths.contains(location) || isOrdersRoute) &&
+  if ((_authenticatedOnlyPaths.contains(location) ||
+          isOrdersRoute ||
+          isMarketplaceEditRoute ||
+          isMessagesRoute) &&
       !session.isAuthenticated) {
     final encoded = Uri.encodeQueryComponent(location);
     return '${AppRoutes.login}?from=$encoded';
@@ -132,6 +145,43 @@ final appRouterProvider = Provider<GoRouter>((ref) {
           orderId: state.pathParameters['orderId']!,
         ),
       ),
+      GoRoute(
+        path: AppRoutes.marketplaceCreate,
+        builder: (context, state) => const UpsertListingScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.marketplaceEdit,
+        builder: (context, state) => UpsertListingScreen(
+          editingListingId: state.pathParameters['listingId'],
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.marketplaceDetail,
+        builder: (context, state) => ListingDetailScreen(
+          slugOrId: state.pathParameters['slugOrId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.messages,
+        builder: (context, state) => const ShellPlaceholderScreen(
+          title: 'Hộp thư hội thoại',
+          description:
+              'Trao đổi trực tiếp với người bán máy ảnh và phòng Lab theo ngữ cảnh đơn hàng.',
+          icon: Icons.chat_bubble_outline_rounded,
+          badgeLabel: 'STOMP Realtime',
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.chatRoom,
+        builder: (context, state) => ShellPlaceholderScreen(
+          title: state.uri.queryParameters['name'] ?? 'Hội thoại giao dịch',
+          description:
+              state.uri.queryParameters['ctxTitle'] ??
+              'Đàm phán thương lượng thiết bị và theo dõi trạng thái trực tuyến.',
+          icon: Icons.swap_horiz_rounded,
+          badgeLabel: 'Đàm phán trực tiếp',
+        ),
+      ),
 
       // 1. Photographer 5-tab Shell
       StatefulShellRoute.indexedStack(
@@ -157,14 +207,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.marketplace,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Chợ máy ảnh phim',
-                  description:
-                      'Mua bán và giao lưu thân máy, ống kính phim với bảo vệ kiểm tra máy trong 72 giờ.',
-                  icon: Icons.storefront_outlined,
-                  badgeLabel: 'Bảo vệ 72 giờ',
-                  badgeVariant: AnalogBadgeVariant.sage,
-                ),
+                builder: (context, state) => const MarketplaceScreen(),
               ),
             ],
           ),
