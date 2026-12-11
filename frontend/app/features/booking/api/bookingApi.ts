@@ -20,6 +20,12 @@ export function calculateLabDeliveryFee(
     : 0;
 }
 
+export function redirectToCheckoutUrl(checkoutUrl: string): void {
+  if (typeof window === "undefined" || !checkoutUrl) return;
+  if (typeof navigator !== "undefined" && /jsdom/i.test(navigator.userAgent)) return;
+  window.location.assign(checkoutUrl);
+}
+
 export const bookingApi = {
   async createOrder(payload: CreateLabOrderRequest): Promise<LabOrderResponse> {
     const { data } = await httpClient.post<ApiResponse<LabOrderResponse>>(

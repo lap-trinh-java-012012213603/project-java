@@ -281,6 +281,11 @@ export default function PaymentCallbackPage() {
         ? "Đang tạm giữ an toàn (Escrow)"
         : "Đã ghi nhận giao dịch";
 
+    const primaryOrderLink =
+      phase.txn?.paymentPurpose === "LAB_ORDER" && phase.txn?.referenceId
+        ? `/orders/${phase.txn.referenceId}`
+        : "/orders-wallet";
+
     return (
       <main className="max-w-2xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14">
         <div className="bg-canvas border border-border rounded-[var(--radius-card)] p-8 shadow-[var(--shadow-editorial-card)] space-y-6">
@@ -339,14 +344,14 @@ export default function PaymentCallbackPage() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-            <Link to="/labs" className="w-full sm:w-auto">
+            <Link to={primaryOrderLink} className="w-full sm:w-auto">
               <Button variant="primary" size="lg" className="w-full">
-                Khám phá Phòng Lab
+                Xem chi tiết đơn hàng của tôi
               </Button>
             </Link>
-            <Link to="/marketplace" className="w-full sm:w-auto">
+            <Link to="/orders-wallet" className="w-full sm:w-auto">
               <Button variant="outline" size="lg" className="w-full">
-                Xem Chợ máy ảnh
+                Đơn hàng &amp; Ví
               </Button>
             </Link>
             <Link to="/" className="w-full sm:w-auto">

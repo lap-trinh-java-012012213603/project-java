@@ -1,33 +1,50 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
   CreditCard,
   Film,
+  Lock,
   MapPin,
   Minus,
   Plus,
+  Printer,
   ShieldCheck,
   Trash2,
   Truck,
   Wallet,
 } from "lucide-react";
-import { Link, useNavigate } from "react-router";
-import { bookingApi, calculateLabDeliveryFee } from "@/features/booking/api/bookingApi";
+import { Link, useLocation, useNavigate } from "react-router";
+import {
+  bookingApi,
+  calculateLabDeliveryFee,
+  redirectToCheckoutUrl,
+} from "@/features/booking/api/bookingApi";
 import type { LabOrderResponse } from "@/features/booking/types";
 import { filmlabApi } from "@/features/filmlab/api/filmlabApi";
 import { iamApi } from "@/features/iam/api/iamApi";
+import { InlineAddressPicker } from "@/features/iam/components/InlineAddressPicker";
+import type { UserAddressDto } from "@/features/iam/types";
+import { ordersWalletApi } from "@/features/payment/api/ordersWalletApi";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { Badge } from "@/shared/components/ui/Badge";
 import { Button } from "@/shared/components/ui/Button";
 import { EmptyState } from "@/shared/components/ui/EmptyState";
 import { Input } from "@/shared/components/ui/Input";
 import { Select } from "@/shared/components/ui/Select";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
-import { useBookingDraftStore } from "@/shared/stores/useBookingDraftStore";
+import {
+  PRINT_OPTION_PRICES_VND,
+  useBookingDraftStore,
+  type BookingDraftRollItem,
+  type PrintPaperFinish,
+  type PrintPaperSize,
+} from "@/shared/stores/useBookingDraftStore";
 import { useLabOrderHistoryStore } from "@/shared/stores/useLabOrderHistoryStore";
 import { notifyError, notifySuccess } from "@/shared/stores/useToastStore";
 import { cn } from "@/shared/utils/cn";
@@ -38,7 +55,6 @@ import {
   formatFulfillmentOutLabel,
   formatNegativePolicyLabel,
   formatProcessLabel,
-  formatScanResolutionLabel,
   formatVnd,
 } from "@/shared/utils/formatters";
 import { formatLocationArea } from "@/shared/utils/vnLocations";
@@ -57,13 +73,41 @@ const PUSH_PULL_OPTIONS = [
   { value: "-1", label: "Giảm sáng -1 stop" },
 ];
 
-const NEGATIVE_POLICY_OPTIONS = [
+const ALL_NEGATIVE_POLICY_OPTIONS = [
   { value: "HOLD_30_DAYS", label: "Tiệm giữ hộ phim gốc miễn phí 30 ngày" },
   { value: "RETURN_IMMEDIATELY", label: "Gửi trả phim gốc ngay sau khi quét" },
   { value: "DISPOSE_AFTER_SCAN", label: "Không cần giữ lại phim gốc" },
 ];
 
+export function getAllowedNegativePolicies(
+  fulfillmentOut: "DIGITAL_ONLY" | "SELF_PICKUP_NEGATIVE" | "RETURN_DELIVERY_NEGATIVE"
+) {
+  if (fulfillmentOut === "RETURN_DELIVERY_NEGATIVE") {
+    return ALL_NEGATIVE_POLICY_OPTIONS.filter((opt) => opt.value !== "DISPOSE_AFTER_SCAN");
+  }
+  if (fulfillmentOut === "SELF_PICKUP_NEGATIVE") {
+    return ALL_NEGATIVE_POLICY_OPTIONS.filter((opt) => opt.value === "HOLD_30_DAYS");
+  }
+  // DIGITAL_ONLY: nhận ảnh online, giữ hộ tại tiệm hoặc không giữ phim gốc
+  return ALL_NEGATIVE_POLICY_OPTIONS.filter((opt) => opt.value !== "RETURN_IMMEDIATELY");
+}
+
+function getDefaultPolicyForFulfillmentOut(
+  fulfillmentOut: "DIGITAL_ONLY" | "SELF_PICKUP_NEGATIVE" | "RETURN_DELIVERY_NEGATIVE"
+): string {
+  if (fulfillmentOut === "RETURN_DELIVERY_NEGATIVE") return "RETURN_IMMEDIATELY";
+  return "HOLD_30_DAYS";
+}
+
+function formatPrintInstructionTag(item: BookingDraftRollItem): string {
+  if (!item.printOption?.enabled) return "";
+  const sizeLabel = item.printOption.size === "13x18" ? "13×18 cm" : "10×15 cm";
+  const finishLabel = item.printOption.finish === "GLOSSY" ? "Glossy (Bóng)" : "Matte (Mờ)";
+  return `[In ảnh: ${sizeLabel} · ${finishLabel}]`;
+}
+
 export default function BookingWizardPage() {
+  const location = useLocation();
   const navigate = useNavigate();
   const { isAuthenticated, user } = useAuthStore();
   const {
@@ -88,6 +132,7 @@ export default function BookingWizardPage() {
 
   const [step, setStep] = useState<1 | 2 | 3>(1);
   const [gatewayProvider, setGatewayProvider] = useState<"VNPAY" | "INTERNAL_WALLET">("VNPAY");
+  const [selectedAddressObjState, setSelectedAddressObjState] = useState<UserAddressDto | null>(null);
   const [confirmedOrder, setConfirmedOrder] = useState<{
     order: LabOrderResponse;
     checkoutUrl?: string | null;
@@ -101,7 +146,7 @@ export default function BookingWizardPage() {
     enabled: !labId,
   });
 
-  const { data: labDetail } = useQuery({
+  const { data: labDetail, isLoading: isLabDetailLoading } = useQuery({
     queryKey: queryKeys.labs.detail(labSlug || labId || ""),
     queryFn: () => filmlabApi.getLabDetail(labSlug || labId || ""),
     enabled: Boolean(labSlug || labId),
@@ -118,13 +163,52 @@ export default function BookingWizardPage() {
     enabled: isAuthenticated,
   });
 
-  // Tự động chọn địa chỉ mặc định nếu cần giao nhận
+  const walletQuery = useQuery({
+    queryKey: queryKeys.wallet.summary(),
+    queryFn: () => ordersWalletApi.getMyWallet(),
+    enabled: isAuthenticated,
+    retry: 1,
+  });
+
+  // Đồng bộ labOwnerUserId thật khi labDetail tải xong (không dùng hardcode demo)
   useEffect(() => {
-    if (!selectedAddressId && addresses.length > 0) {
-      const def = addresses.find((a) => a.isDefault) || addresses[0];
-      setFulfillment({ selectedAddressId: def.id });
+    if (labDetail?.lab?.id && labDetail.lab.ownerUserId && labDetail.lab.ownerUserId !== labOwnerUserId) {
+      setLabContext({
+        labId: labDetail.lab.id,
+        labSlug: labDetail.lab.slug,
+        labName: labDetail.lab.name,
+        labAddress: labDetail.lab.fullAddress,
+        labOwnerUserId: labDetail.lab.ownerUserId,
+      });
     }
+  }, [labDetail?.lab, labOwnerUserId, setLabContext]);
+
+  // Tự động chọn địa chỉ mặc định nếu có trong sổ địa chỉ
+  useEffect(() => {
+    if (addresses.length === 0) return;
+    const matched = addresses.find((a) => a.id === selectedAddressId);
+    if (matched) {
+      setSelectedAddressObjState(matched);
+      return;
+    }
+    const def = addresses.find((a) => a.isDefault) || addresses[0];
+    setSelectedAddressObjState(def);
+    setFulfillment({ selectedAddressId: def.id });
   }, [addresses, selectedAddressId, setFulfillment]);
+
+  // Ràng buộc nhất quán giữa fulfillmentOut và negativeHandlingPolicy
+  const allowedNegativePolicies = useMemo(
+    () => getAllowedNegativePolicies(fulfillmentOut),
+    [fulfillmentOut]
+  );
+
+  useEffect(() => {
+    if (!allowedNegativePolicies.some((opt) => opt.value === negativeHandlingPolicy)) {
+      setFulfillment({
+        negativeHandlingPolicy: getDefaultPolicyForFulfillmentOut(fulfillmentOut),
+      });
+    }
+  }, [allowedNegativePolicies, fulfillmentOut, negativeHandlingPolicy, setFulfillment]);
 
   const activePackages = useMemo(
     () => (labDetail?.packages || []).filter((p) => p.isActive !== false && p.active !== false),
@@ -149,26 +233,65 @@ export default function BookingWizardPage() {
   }, [labId, items.length, activePackages, confirmedOrder, addOrUpdateItem]);
 
   const totalRolls = items.reduce((sum, i) => sum + i.rollQuantity, 0);
-  const subtotalVnd = items.reduce((sum, i) => sum + i.unitPriceVnd * i.rollQuantity, 0);
+  const devScanSubtotalVnd = items.reduce((sum, i) => sum + i.unitPriceVnd * i.rollQuantity, 0);
+  const printAddOnTotalVnd = items.reduce((sum, i) => {
+    const extra = i.printOption?.enabled ? i.printOption.pricePerRollVnd : 0;
+    return sum + extra * i.rollQuantity;
+  }, 0);
   const deliveryFeeVnd = calculateLabDeliveryFee(fulfillmentIn, fulfillmentOut);
-  const grandTotalVnd = subtotalVnd + deliveryFeeVnd;
+  const grandTotalVnd = devScanSubtotalVnd + printAddOnTotalVnd + deliveryFeeVnd;
 
   const needsShippingAddress =
     fulfillmentIn === "PICKUP_DELIVERY" || fulfillmentOut === "RETURN_DELIVERY_NEGATIVE";
 
-  const selectedAddressObj = addresses.find((a) => a.id === selectedAddressId) || addresses[0];
+  const selectedAddressObj =
+    selectedAddressObjState ||
+    addresses.find((a) => a.id === selectedAddressId) ||
+    addresses.find((a) => a.isDefault) ||
+    addresses[0] ||
+    null;
+
+  const effectivePayeeUserId = (labDetail?.lab?.ownerUserId || labOwnerUserId || "").trim();
+
+  // Quy tắc xác thực cho từng bước của Stepper
+  const isStep1Valid = Boolean(
+    labId && items.length > 0 && items.every((item) => item.rollQuantity >= 1)
+  );
+  const isStep2Valid =
+    isStep1Valid &&
+    allowedNegativePolicies.some((opt) => opt.value === negativeHandlingPolicy) &&
+    (!needsShippingAddress || Boolean(selectedAddressObj));
+
+  const canNavigateToStep = (target: 1 | 2 | 3): boolean => {
+    if (target <= step) return true;
+    if (target === 2) return isStep1Valid;
+    if (target === 3) return isStep1Valid && isStep2Valid;
+    return false;
+  };
+
+  const walletAvailableVnd = walletQuery.data?.availableBalanceVnd ?? null;
+  const walletHasEnoughBalance =
+    walletAvailableVnd !== null && walletAvailableVnd >= grandTotalVnd;
 
   const submitMutation = useMutation({
     mutationFn: async () => {
       if (!labId) {
         throw new Error("Vui lòng chọn Phòng Lab trước khi đặt lịch.");
       }
+      if (!effectivePayeeUserId) {
+        throw new Error("Đang đồng bộ thông tin chủ Phòng Lab, vui lòng đợi giây lát rồi thử lại.");
+      }
       if (items.length === 0) {
         throw new Error("Vui lòng thêm ít nhất 1 cuộn phim.");
       }
       if (needsShippingAddress && !selectedAddressObj) {
         throw new Error(
-          "Bạn đã chọn giao nhận tận nơi. Vui lòng thêm địa chỉ trong Sổ địa chỉ trước khi tiếp tục."
+          "Bạn đã chọn giao nhận tận nơi. Vui lòng chọn hoặc thêm địa chỉ giao nhận ngay tại Bước 2."
+        );
+      }
+      if (gatewayProvider === "INTERNAL_WALLET" && walletAvailableVnd !== null && !walletHasEnoughBalance) {
+        throw new Error(
+          "Số dư Ví AnalogHub hiện chưa đủ để thanh toán đơn này. Hãy nạp thêm tiền hoặc chọn cổng VNPay."
         );
       }
 
@@ -177,24 +300,30 @@ export default function BookingWizardPage() {
           ? `Địa chỉ giao nhận: ${selectedAddressObj.recipientName} (${selectedAddressObj.recipientPhone}) - ${selectedAddressObj.fullAddress}, ${formatLocationArea(selectedAddressObj.provinceCode, selectedAddressObj.districtCode, selectedAddressObj.wardCode)}`
           : "";
 
+      // TODO(backend-phase): Khi CreateLabOrderRequest hỗ trợ trường printOptions riêng, gửi structured payload thay vì nối vào specialInstructions.
       const order = await bookingApi.createOrder({
         labId,
         fulfillmentIn,
         fulfillmentOut,
         negativeHandlingPolicy,
-        items: items.map((item, idx) => ({
-          servicePackageId: item.servicePackageId,
-          filmStockId: item.filmStockId || undefined,
-          rollQuantity: item.rollQuantity,
-          pushPullStops: item.pushPullStops,
-          specialInstructions:
-            idx === 0 && addressSummary
-              ? [item.specialInstructions?.trim(), addressSummary].filter(Boolean).join(" | ")
-              : item.specialInstructions?.trim() || undefined,
-        })),
+        items: items.map((item, idx) => {
+          const printTag = formatPrintInstructionTag(item);
+          const mergedNote = [
+            printTag,
+            item.specialInstructions?.trim(),
+            idx === 0 ? addressSummary : "",
+          ]
+            .filter(Boolean)
+            .join(" | ");
+          return {
+            servicePackageId: item.servicePackageId,
+            filmStockId: item.filmStockId || undefined,
+            rollQuantity: item.rollQuantity,
+            pushPullStops: item.pushPullStops,
+            specialInstructions: mergedNote || undefined,
+          };
+        }),
       });
-
-      const effectivePayeeUserId = labDetail?.lab?.ownerUserId || labOwnerUserId;
 
       recordOrder({
         orderId: order.id,
@@ -202,28 +331,24 @@ export default function BookingWizardPage() {
         userId: user?.id,
         labId: order.labId,
         labName: labName || "Phòng Lab AnalogHub",
-        labOwnerUserId: effectivePayeeUserId || undefined,
+        labOwnerUserId: effectivePayeeUserId,
         totalRolls: order.totalRolls,
         totalAmountVnd: Number(order.totalAmountVnd),
         status: order.status,
         createdAt: order.createdAt || new Date().toISOString(),
       });
 
-      let checkoutUrl: string | null | undefined;
-      if (effectivePayeeUserId) {
-        const checkout = await bookingApi.createCheckout({
-          paymentPurpose: "LAB_ORDER",
-          referenceId: order.id,
-          referenceCode: order.orderCode,
-          payeeUserId: effectivePayeeUserId,
-          amountVnd: Number(order.totalAmountVnd),
-          gatewayProvider,
-          locale: "vn",
-        });
-        checkoutUrl = checkout.checkoutUrl;
-      }
+      const checkout = await bookingApi.createCheckout({
+        paymentPurpose: "LAB_ORDER",
+        referenceId: order.id,
+        referenceCode: order.orderCode,
+        payeeUserId: effectivePayeeUserId,
+        amountVnd: Number(order.totalAmountVnd),
+        gatewayProvider,
+        locale: "vn",
+      });
 
-      return { order, checkoutUrl, gateway: gatewayProvider };
+      return { order, checkoutUrl: checkout.checkoutUrl, gateway: gatewayProvider };
     },
     onSuccess: (result) => {
       setConfirmedOrder(result);
@@ -232,6 +357,9 @@ export default function BookingWizardPage() {
         "Đặt lịch tráng phim thành công",
         `Mã đơn ${result.order.orderCode} đã được ghi nhận.`
       );
+      if (result.gateway === "VNPAY" && result.checkoutUrl) {
+        redirectToCheckoutUrl(result.checkoutUrl);
+      }
     },
     onError: (err) => {
       notifyError("Chưa thể hoàn tất đặt lịch", parseApiError(err));
@@ -247,7 +375,11 @@ export default function BookingWizardPage() {
           </div>
 
           <div className="space-y-2">
-            <Badge variant="sage">Đặt lịch thành công</Badge>
+            <Badge variant="sage">
+              {confirmedOrder.gateway === "VNPAY" && confirmedOrder.checkoutUrl
+                ? "Đang chuyển sang cổng VNPay"
+                : "Đặt lịch thành công"}
+            </Badge>
             <h1 className="text-2xl sm:text-3xl font-semibold font-serif text-ink">
               Đơn hàng {confirmedOrder.order.orderCode} đã được khởi tạo
             </h1>
@@ -269,22 +401,19 @@ export default function BookingWizardPage() {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             {confirmedOrder.checkoutUrl && (
-              <a
-                href={confirmedOrder.checkoutUrl}
-                className="w-full sm:w-auto"
-              >
+              <a href={confirmedOrder.checkoutUrl} className="w-full sm:w-auto">
                 <Button variant="primary" size="lg" className="w-full">
-                  Thanh toán ngay qua VNPay
+                  Mở cổng thanh toán VNPay ngay
                 </Button>
               </a>
             )}
-            <Link to="/orders-wallet" className="w-full sm:w-auto">
+            <Link to={`/orders/${confirmedOrder.order.id}`} className="w-full sm:w-auto">
               <Button
                 variant={confirmedOrder.checkoutUrl ? "outline" : "primary"}
                 size="lg"
                 className="w-full"
               >
-                Theo dõi đơn hàng của tôi
+                Xem chi tiết đơn hàng của tôi
               </Button>
             </Link>
             <Link to="/labs" className="w-full sm:w-auto">
@@ -325,7 +454,7 @@ export default function BookingWizardPage() {
                     labSlug: lab.slug,
                     labName: lab.name,
                     labAddress: lab.fullAddress,
-                    labOwnerUserId: "owner-demo-01",
+                    labOwnerUserId: "",
                   })
                 }
                 className="p-4 text-left bg-canvas border border-border hover:border-terracotta rounded-[var(--radius-card)] transition-colors space-y-1.5 cursor-pointer"
@@ -364,6 +493,41 @@ export default function BookingWizardPage() {
     });
   };
 
+  const handleTogglePrintOption = (item: BookingDraftRollItem, enabled: boolean) => {
+    const size: PrintPaperSize = item.printOption?.size || "10x15";
+    const finish: PrintPaperFinish = item.printOption?.finish || "MATTE";
+    updateItem(item.draftItemId, {
+      printOption: {
+        enabled,
+        size,
+        finish,
+        pricePerRollVnd: PRINT_OPTION_PRICES_VND[size],
+      },
+    });
+  };
+
+  const handleUpdatePrintOption = (
+    item: BookingDraftRollItem,
+    patch: Partial<{ size: PrintPaperSize; finish: PrintPaperFinish }>
+  ) => {
+    const nextSize: PrintPaperSize = patch.size ?? item.printOption?.size ?? "10x15";
+    const nextFinish: PrintPaperFinish = patch.finish ?? item.printOption?.finish ?? "MATTE";
+    updateItem(item.draftItemId, {
+      printOption: {
+        enabled: true,
+        size: nextSize,
+        finish: nextFinish,
+        pricePerRollVnd: PRINT_OPTION_PRICES_VND[nextSize],
+      },
+    });
+  };
+
+  const stepperSteps = [
+    { num: 1 as const, label: "1. Cấu hình phim" },
+    { num: 2 as const, label: "2. Giao nhận" },
+    { num: 3 as const, label: "3. Thanh toán" },
+  ];
+
   return (
     <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -386,30 +550,40 @@ export default function BookingWizardPage() {
           </p>
         </div>
 
-        {/* Stepper Pills */}
-        <ol className="flex items-center gap-2 text-xs font-medium">
-          {[
-            { num: 1 as const, label: "1. Cấu hình phim" },
-            { num: 2 as const, label: "2. Giao nhận" },
-            { num: 3 as const, label: "3. Thanh toán" },
-          ].map((s) => (
-            <li key={s.num}>
-              <button
-                type="button"
-                onClick={() => setStep(s.num)}
-                className={cn(
-                  "px-3.5 py-1.5 rounded-full border transition-colors cursor-pointer",
-                  step === s.num
-                    ? "bg-terracotta-subtle border-terracotta/40 text-terracotta-cta"
-                    : step > s.num
-                      ? "bg-sage-bg border-sage-text/20 text-sage-text"
-                      : "bg-surface border-border text-ink-muted"
-                )}
-              >
-                {s.label}
-              </button>
-            </li>
-          ))}
+        {/* Strict 3-Step Stepper */}
+        <ol className="flex flex-wrap items-center gap-2 text-xs font-medium" aria-label="Tiến trình đặt lịch">
+          {stepperSteps.map((s) => {
+            const isCurrent = step === s.num;
+            const isCompleted = step > s.num;
+            const unlocked = canNavigateToStep(s.num);
+            return (
+              <li key={s.num}>
+                <button
+                  type="button"
+                  disabled={!unlocked}
+                  aria-current={isCurrent ? "step" : undefined}
+                  onClick={() => unlocked && setStep(s.num)}
+                  className={cn(
+                    "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border transition-colors",
+                    isCurrent
+                      ? "bg-terracotta-cta border-terracotta-cta text-white shadow-[var(--shadow-editorial-sm)] cursor-pointer"
+                      : isCompleted
+                        ? "bg-sage-bg border-sage-text/25 text-sage-text cursor-pointer hover:border-sage-text/50"
+                        : unlocked
+                          ? "bg-canvas border-border-strong text-ink-secondary hover:text-ink cursor-pointer"
+                          : "bg-surface border-border text-ink-muted opacity-65 cursor-not-allowed"
+                  )}
+                >
+                  {isCompleted ? (
+                    <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+                  ) : !unlocked ? (
+                    <Lock className="w-3 h-3 shrink-0" />
+                  ) : null}
+                  <span>{s.label}</span>
+                </button>
+              </li>
+            );
+          })}
         </ol>
       </div>
 
@@ -433,139 +607,217 @@ export default function BookingWizardPage() {
                 </Button>
               </div>
 
-              {items.map((item, idx) => (
-                <div
-                  key={item.draftItemId}
-                  className="bg-canvas border border-border rounded-[var(--radius-card)] p-5 shadow-[var(--shadow-editorial-sm)] space-y-4"
-                >
-                  <div className="flex items-center justify-between pb-3 border-b border-border">
-                    <span className="text-sm font-semibold text-ink">
-                      Nhóm cuộn #{idx + 1} · {formatProcessLabel(item.processType)}
-                    </span>
-                    {items.length > 1 && (
-                      <button
-                        type="button"
-                        aria-label="Xóa nhóm cuộn phim"
-                        onClick={() => removeItem(item.draftItemId)}
-                        className="text-xs text-brick-text hover:underline inline-flex items-center gap-1 cursor-pointer"
-                      >
-                        <Trash2 className="w-3.5 h-3.5" />
-                        <span>Bỏ</span>
-                      </button>
-                    )}
-                  </div>
-
-                  {activePackages.length > 0 && (
-                    <Select
-                      label="Gói dịch vụ của Phòng Lab"
-                      value={item.servicePackageId}
-                      options={activePackages.map((p) => ({
-                        value: p.id,
-                        label: `${p.name} — ${formatVnd(p.unitPriceVnd)}/cuộn`,
-                      }))}
-                      onChange={(e) => {
-                        const chosen = activePackages.find((p) => p.id === e.target.value);
-                        if (chosen) {
-                          updateItem(item.draftItemId, {
-                            servicePackageId: chosen.id,
-                            packageName: chosen.name,
-                            filmFormat: chosen.filmFormat,
-                            processType: chosen.processType,
-                            scanResolution: chosen.scanResolution,
-                            unitPriceVnd: Number(chosen.unitPriceVnd),
-                          });
-                        }
-                      }}
-                    />
-                  )}
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <Select
-                      label="Dòng phim bạn chụp"
-                      value={item.filmStockId || ""}
-                      options={[
-                        { value: "", label: "Chưa rõ / Để tiệm xem trên vỏ phim" },
-                        ...filmStocks.map((fs) => ({
-                          value: fs.id,
-                          label: `${fs.name} · ISO ${fs.iso}`,
-                        })),
-                      ]}
-                      onChange={(e) => {
-                        const fs = filmStocks.find((s) => s.id === e.target.value);
-                        updateItem(item.draftItemId, {
-                          filmStockId: fs?.id || undefined,
-                          filmStockName: fs?.name || undefined,
-                        });
-                      }}
-                    />
-
-                    <Select
-                      label="Bù sáng khi tráng (Push / Pull)"
-                      value={String(item.pushPullStops)}
-                      options={PUSH_PULL_OPTIONS}
-                      onChange={(e) =>
-                        updateItem(item.draftItemId, {
-                          pushPullStops: Number(e.target.value),
-                        })
-                      }
-                    />
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
-                    <div className="sm:col-span-4 space-y-1.5">
-                      <label className="block text-xs font-medium text-ink-secondary">
-                        Số lượng cuộn
-                      </label>
-                      <div className="h-10 inline-flex items-center justify-between w-full border border-border-strong rounded-[var(--radius-control)] bg-canvas px-2">
+              {items.map((item, idx) => {
+                const printEnabled = Boolean(item.printOption?.enabled);
+                const printSize: PrintPaperSize = item.printOption?.size || "10x15";
+                const printFinish: PrintPaperFinish = item.printOption?.finish || "MATTE";
+                return (
+                  <div
+                    key={item.draftItemId}
+                    className="bg-canvas border border-border rounded-[var(--radius-card)] p-5 shadow-[var(--shadow-editorial-sm)] space-y-4"
+                  >
+                    <div className="flex items-center justify-between pb-3 border-b border-border">
+                      <span className="text-sm font-semibold text-ink">
+                        Nhóm cuộn #{idx + 1} · {formatProcessLabel(item.processType)}
+                      </span>
+                      {items.length > 1 && (
                         <button
                           type="button"
-                          aria-label="Giảm số cuộn"
-                          onClick={() =>
-                            updateItem(item.draftItemId, {
-                              rollQuantity: Math.max(1, item.rollQuantity - 1),
-                            })
-                          }
-                          className="w-7 h-7 rounded flex items-center justify-center hover:bg-pill cursor-pointer"
+                          aria-label="Xóa nhóm cuộn phim"
+                          onClick={() => removeItem(item.draftItemId)}
+                          className="text-xs text-brick-text hover:underline inline-flex items-center gap-1 cursor-pointer"
                         >
-                          <Minus className="w-3.5 h-3.5" />
+                          <Trash2 className="w-3.5 h-3.5" />
+                          <span>Bỏ</span>
                         </button>
-                        <span className="text-sm font-semibold text-ink">
-                          {item.rollQuantity}
-                        </span>
-                        <button
-                          type="button"
-                          aria-label="Tăng số cuộn"
-                          onClick={() =>
-                            updateItem(item.draftItemId, {
-                              rollQuantity: Math.min(20, item.rollQuantity + 1),
-                            })
-                          }
-                          className="w-7 h-7 rounded flex items-center justify-center hover:bg-pill cursor-pointer"
-                        >
-                          <Plus className="w-3.5 h-3.5" />
-                        </button>
-                      </div>
+                      )}
                     </div>
 
-                    <div className="sm:col-span-8">
-                      <Input
-                        label="Lời dặn kỹ thuật viên (Tùy chọn)"
-                        placeholder="Ví dụ: Giữ lại vỏ cuộn phim, ưu tiên màu da sáng nhẹ..."
-                        value={item.specialInstructions || ""}
+                    {activePackages.length > 0 && (
+                      <Select
+                        label="Gói dịch vụ của Phòng Lab"
+                        value={item.servicePackageId}
+                        options={activePackages.map((p) => ({
+                          value: p.id,
+                          label: `${p.name} — ${formatVnd(p.unitPriceVnd)}/cuộn`,
+                        }))}
+                        onChange={(e) => {
+                          const chosen = activePackages.find((p) => p.id === e.target.value);
+                          if (chosen) {
+                            updateItem(item.draftItemId, {
+                              servicePackageId: chosen.id,
+                              packageName: chosen.name,
+                              filmFormat: chosen.filmFormat,
+                              processType: chosen.processType,
+                              scanResolution: chosen.scanResolution,
+                              unitPriceVnd: Number(chosen.unitPriceVnd),
+                            });
+                          }
+                        }}
+                      />
+                    )}
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <Select
+                        label="Dòng phim bạn chụp"
+                        value={item.filmStockId || ""}
+                        options={[
+                          { value: "", label: "Chưa rõ / Để tiệm xem trên vỏ phim" },
+                          ...filmStocks.map((fs) => ({
+                            value: fs.id,
+                            label: `${fs.name} · ISO ${fs.iso}`,
+                          })),
+                        ]}
+                        onChange={(e) => {
+                          const fs = filmStocks.find((s) => s.id === e.target.value);
+                          updateItem(item.draftItemId, {
+                            filmStockId: fs?.id || undefined,
+                            filmStockName: fs?.name || undefined,
+                          });
+                        }}
+                      />
+
+                      <Select
+                        label="Bù sáng khi tráng (Push / Pull)"
+                        value={String(item.pushPullStops)}
+                        options={PUSH_PULL_OPTIONS}
                         onChange={(e) =>
-                          updateItem(item.draftItemId, { specialInstructions: e.target.value })
+                          updateItem(item.draftItemId, {
+                            pushPullStops: Number(e.target.value),
+                          })
                         }
                       />
                     </div>
+
+                    {/* Công tắc Dịch vụ in ảnh (Printing) */}
+                    <div className="rounded-[var(--radius-control)] bg-surface border border-border p-3.5 space-y-3">
+                      <label className="flex items-center justify-between gap-3 cursor-pointer select-none">
+                        <span className="flex items-center gap-2 text-xs sm:text-sm font-medium text-ink">
+                          <Printer className="w-4 h-4 text-terracotta-cta shrink-0" />
+                          <span>Dịch vụ in ảnh (Printing)</span>
+                        </span>
+                        <input
+                          type="checkbox"
+                          checked={printEnabled}
+                          aria-label={`Bật dịch vụ in ảnh cho nhóm cuộn #${idx + 1}`}
+                          onChange={(e) => handleTogglePrintOption(item, e.target.checked)}
+                          className="w-4 h-4 accent-terracotta-cta rounded cursor-pointer"
+                        />
+                      </label>
+
+                      {printEnabled && (
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-border/70">
+                          <div className="space-y-1.5">
+                            <span className="block text-[11px] font-medium text-ink-secondary">
+                              Khổ giấy in
+                            </span>
+                            <div className="grid grid-cols-2 gap-1.5">
+                              {(["10x15", "13x18"] as const).map((sz) => (
+                                <button
+                                  key={sz}
+                                  type="button"
+                                  onClick={() => handleUpdatePrintOption(item, { size: sz })}
+                                  className={cn(
+                                    "px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer",
+                                    printSize === sz
+                                      ? "bg-terracotta-subtle border-terracotta text-terracotta-cta"
+                                      : "bg-canvas border-border text-ink-secondary hover:text-ink"
+                                  )}
+                                >
+                                  {sz === "10x15" ? "10×15 cm (+45k)" : "13×18 cm (+65k)"}
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+
+                          <div className="space-y-1.5">
+                            <span className="block text-[11px] font-medium text-ink-secondary">
+                              Bề mặt giấy
+                            </span>
+                            <div className="grid grid-cols-2 gap-1.5">
+                              {(
+                                [
+                                  { id: "MATTE" as const, label: "Matte (Mờ)" },
+                                  { id: "GLOSSY" as const, label: "Glossy (Bóng)" },
+                                ]
+                              ).map((fin) => (
+                                <button
+                                  key={fin.id}
+                                  type="button"
+                                  onClick={() => handleUpdatePrintOption(item, { finish: fin.id })}
+                                  className={cn(
+                                    "px-2.5 py-1.5 rounded-lg border text-xs font-medium transition-colors cursor-pointer",
+                                    printFinish === fin.id
+                                      ? "bg-terracotta-subtle border-terracotta text-terracotta-cta"
+                                      : "bg-canvas border-border text-ink-secondary hover:text-ink"
+                                  )}
+                                >
+                                  {fin.label}
+                                </button>
+                              ))}
+                            </div>
+                          </div>
+                        </div>
+                      )}
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
+                      <div className="sm:col-span-4 space-y-1.5">
+                        <label className="block text-xs font-medium text-ink-secondary">
+                          Số lượng cuộn
+                        </label>
+                        <div className="h-10 inline-flex items-center justify-between w-full border border-border-strong rounded-[var(--radius-control)] bg-canvas px-2">
+                          <button
+                            type="button"
+                            aria-label="Giảm số cuộn"
+                            onClick={() =>
+                              updateItem(item.draftItemId, {
+                                rollQuantity: Math.max(1, item.rollQuantity - 1),
+                              })
+                            }
+                            className="w-7 h-7 rounded flex items-center justify-center hover:bg-pill cursor-pointer"
+                          >
+                            <Minus className="w-3.5 h-3.5" />
+                          </button>
+                          <span className="text-sm font-semibold text-ink">
+                            {item.rollQuantity}
+                          </span>
+                          <button
+                            type="button"
+                            aria-label="Tăng số cuộn"
+                            onClick={() =>
+                              updateItem(item.draftItemId, {
+                                rollQuantity: Math.min(20, item.rollQuantity + 1),
+                              })
+                            }
+                            className="w-7 h-7 rounded flex items-center justify-center hover:bg-pill cursor-pointer"
+                          >
+                            <Plus className="w-3.5 h-3.5" />
+                          </button>
+                        </div>
+                      </div>
+
+                      <div className="sm:col-span-8">
+                        <Input
+                          label="Lời dặn kỹ thuật viên (Tùy chọn)"
+                          placeholder="Ví dụ: Giữ lại vỏ cuộn phim, ưu tiên màu da sáng nhẹ..."
+                          value={item.specialInstructions || ""}
+                          onChange={(e) =>
+                            updateItem(item.draftItemId, { specialInstructions: e.target.value })
+                          }
+                        />
+                      </div>
+                    </div>
                   </div>
-                </div>
-              ))}
+                );
+              })}
 
               <div className="flex justify-end pt-2">
                 <Button
                   type="button"
                   variant="primary"
                   size="lg"
+                  disabled={!isStep1Valid}
                   rightIcon={<ArrowRight className="w-4 h-4" />}
                   onClick={() => setStep(2)}
                 >
@@ -582,7 +834,9 @@ export default function BookingWizardPage() {
               </h2>
 
               <div className="space-y-2.5">
-                <p className="text-xs font-medium text-ink-secondary">1. Bạn gửi cuộn phim bằng cách nào?</p>
+                <p className="text-xs font-medium text-ink-secondary">
+                  1. Bạn gửi cuộn phim bằng cách nào?
+                </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {(["SELF_DROP_OFF", "PICKUP_DELIVERY"] as const).map((opt) => {
                     const active = fulfillmentIn === opt;
@@ -625,7 +879,12 @@ export default function BookingWizardPage() {
                       <button
                         key={opt}
                         type="button"
-                        onClick={() => setFulfillment({ fulfillmentOut: opt })}
+                        onClick={() =>
+                          setFulfillment({
+                            fulfillmentOut: opt,
+                            negativeHandlingPolicy: getDefaultPolicyForFulfillmentOut(opt),
+                          })
+                        }
                         className={cn(
                           "p-3.5 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1",
                           active
@@ -652,7 +911,7 @@ export default function BookingWizardPage() {
               <Select
                 label="Chính sách lưu giữ phim gốc"
                 value={negativeHandlingPolicy}
-                options={NEGATIVE_POLICY_OPTIONS}
+                options={allowedNegativePolicies}
                 onChange={(e) => setFulfillment({ negativeHandlingPolicy: e.target.value })}
               />
 
@@ -663,64 +922,28 @@ export default function BookingWizardPage() {
                       <Truck className="w-4 h-4 text-terracotta-cta" />
                       <span>Địa chỉ giao nhận phim</span>
                     </p>
-                    <Link
-                      to="/profile"
-                      className="text-xs font-medium text-terracotta-cta hover:underline"
-                    >
-                      Quản lý sổ địa chỉ
-                    </Link>
                   </div>
 
                   {!isAuthenticated ? (
                     <p className="text-xs text-ink-secondary">
                       Bạn cần{" "}
                       <Link
-                        to="/auth/login?redirect=/bookings/new"
+                        to={buildLoginRedirectUrl(location.pathname, location.search)}
                         className="text-terracotta-cta font-medium underline"
                       >
                         đăng nhập
                       </Link>{" "}
-                      để chọn địa chỉ từ Sổ địa chỉ cá nhân.
-                    </p>
-                  ) : addresses.length === 0 ? (
-                    <p className="text-xs text-amber-text">
-                      Sổ địa chỉ của bạn đang trống. Vui lòng{" "}
-                      <Link to="/profile" className="underline font-medium">
-                        thêm địa chỉ mới tại Hồ sơ
-                      </Link>{" "}
-                      hoặc chọn tự mang phim tới tiệm.
+                      để chọn hoặc thêm địa chỉ giao nhận ngay tại đây.
                     </p>
                   ) : (
-                    <div className="space-y-2">
-                      {addresses.map((addr) => {
-                        const selected = selectedAddressObj?.id === addr.id;
-                        return (
-                          <button
-                            key={addr.id}
-                            type="button"
-                            onClick={() => setFulfillment({ selectedAddressId: addr.id })}
-                            className={cn(
-                              "w-full text-left p-3 rounded-[var(--radius-control)] border text-xs transition-colors cursor-pointer",
-                              selected
-                                ? "bg-canvas border-terracotta"
-                                : "bg-canvas/70 border-border hover:border-border-strong"
-                            )}
-                          >
-                            <p className="font-semibold text-ink">
-                              {addr.recipientName} · {addr.recipientPhone}
-                            </p>
-                            <p className="text-ink-secondary mt-0.5">
-                              {addr.fullAddress},{" "}
-                              {formatLocationArea(
-                                addr.provinceCode,
-                                addr.districtCode,
-                                addr.wardCode
-                              )}
-                            </p>
-                          </button>
-                        );
-                      })}
-                    </div>
+                    <InlineAddressPicker
+                      label="Chọn hoặc thêm địa chỉ lấy / trả phim"
+                      selectedAddressId={selectedAddressId}
+                      onSelectAddress={(nextId, addr) => {
+                        setFulfillment({ selectedAddressId: nextId || null });
+                        setSelectedAddressObjState(addr ?? null);
+                      }}
+                    />
                   )}
                 </div>
               )}
@@ -733,6 +956,7 @@ export default function BookingWizardPage() {
                   type="button"
                   variant="primary"
                   size="lg"
+                  disabled={!isStep2Valid}
                   rightIcon={<ArrowRight className="w-4 h-4" />}
                   onClick={() => setStep(3)}
                 >
@@ -753,7 +977,7 @@ export default function BookingWizardPage() {
                   type="button"
                   onClick={() => setGatewayProvider("VNPAY")}
                   className={cn(
-                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1",
+                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1.5",
                     gatewayProvider === "VNPAY"
                       ? "bg-terracotta-subtle/50 border-terracotta"
                       : "bg-surface border-border"
@@ -764,7 +988,7 @@ export default function BookingWizardPage() {
                     <span>Cổng thanh toán VNPay</span>
                   </div>
                   <p className="text-xs text-ink-secondary">
-                    Quét QR ngân hàng nội địa hoặc thẻ ATM/Visa.
+                    Chuyển thẳng sang cổng VNPay quét QR ngân hàng hoặc thẻ ATM/Visa.
                   </p>
                 </button>
 
@@ -772,19 +996,53 @@ export default function BookingWizardPage() {
                   type="button"
                   onClick={() => setGatewayProvider("INTERNAL_WALLET")}
                   className={cn(
-                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1",
+                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-2",
                     gatewayProvider === "INTERNAL_WALLET"
                       ? "bg-terracotta-subtle/50 border-terracotta"
                       : "bg-surface border-border"
                   )}
                 >
-                  <div className="flex items-center gap-2 text-sm font-semibold text-ink">
-                    <Wallet className="w-4 h-4 text-terracotta-cta" />
-                    <span>Ví AnalogHub</span>
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 text-sm font-semibold text-ink">
+                      <Wallet className="w-4 h-4 text-terracotta-cta" />
+                      <span>Ví AnalogHub</span>
+                    </div>
+                    {isAuthenticated && walletAvailableVnd !== null && (
+                      <Badge variant={walletHasEnoughBalance ? "sage" : "amber"} size="sm">
+                        {walletHasEnoughBalance ? "Đủ thanh toán" : "Chưa đủ số dư"}
+                      </Badge>
+                    )}
                   </div>
-                  <p className="text-xs text-ink-secondary">
-                    Thanh toán nhanh bằng số dư khả dụng trong ví của bạn.
-                  </p>
+
+                  {isAuthenticated && walletAvailableVnd !== null ? (
+                    <div className="space-y-1.5">
+                      <p className="text-xs text-ink-secondary">
+                        Số dư khả dụng:{" "}
+                        <strong className="text-ink font-semibold">
+                          {formatVnd(walletAvailableVnd)}
+                        </strong>
+                      </p>
+                      {!walletHasEnoughBalance && (
+                        <div className="flex items-center justify-between gap-2 text-[11px] text-amber-text bg-amber-bg px-2.5 py-1.5 rounded-lg">
+                          <span className="inline-flex items-center gap-1">
+                            <AlertTriangle className="w-3.5 h-3.5 shrink-0" />
+                            Thiếu {formatVnd(grandTotalVnd - walletAvailableVnd)}
+                          </span>
+                          <Link
+                            to="/orders-wallet"
+                            onClick={(e) => e.stopPropagation()}
+                            className="font-semibold underline shrink-0"
+                          >
+                            Nạp thêm
+                          </Link>
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    <p className="text-xs text-ink-secondary">
+                      Thanh toán nhanh bằng số dư khả dụng trong ví của bạn.
+                    </p>
+                  )}
                 </button>
               </div>
 
@@ -811,10 +1069,17 @@ export default function BookingWizardPage() {
                   type="button"
                   variant="primary"
                   size="lg"
-                  isLoading={submitMutation.isPending}
+                  isLoading={submitMutation.isPending || isLabDetailLoading}
+                  disabled={
+                    !effectivePayeeUserId ||
+                    (gatewayProvider === "INTERNAL_WALLET" &&
+                      isAuthenticated &&
+                      walletAvailableVnd !== null &&
+                      !walletHasEnoughBalance)
+                  }
                   onClick={() => {
                     if (!isAuthenticated) {
-                      navigate("/auth/login?redirect=/bookings/new");
+                      navigate(buildLoginRedirectUrl(location.pathname, location.search));
                       return;
                     }
                     submitMutation.mutate();
@@ -832,25 +1097,36 @@ export default function BookingWizardPage() {
           <h2 className="text-lg font-semibold font-serif text-ink">Tóm tắt đơn đặt lịch</h2>
 
           <div className="space-y-2.5 text-sm divide-y divide-border">
-            {items.map((item) => (
-              <div key={item.draftItemId} className="pt-2.5 first:pt-0 flex justify-between gap-3">
-                <div className="min-w-0">
-                  <p className="font-medium text-ink">
-                    {item.rollQuantity} × {item.packageName}
-                  </p>
-                  <p className="text-xs text-ink-secondary">
-                    {formatFilmFormatLabel(item.filmFormat)}
-                    {item.filmStockName ? ` · ${item.filmStockName}` : ""}
-                    {item.pushPullStops !== 0
-                      ? ` · ${item.pushPullStops > 0 ? `+${item.pushPullStops}` : item.pushPullStops} stop`
-                      : ""}
-                  </p>
+            {items.map((item) => {
+              const printExtra = item.printOption?.enabled
+                ? item.printOption.pricePerRollVnd * item.rollQuantity
+                : 0;
+              return (
+                <div key={item.draftItemId} className="pt-2.5 first:pt-0 flex justify-between gap-3">
+                  <div className="min-w-0">
+                    <p className="font-medium text-ink">
+                      {item.rollQuantity} × {item.packageName}
+                    </p>
+                    <p className="text-xs text-ink-secondary">
+                      {formatFilmFormatLabel(item.filmFormat)}
+                      {item.filmStockName ? ` · ${item.filmStockName}` : ""}
+                      {item.pushPullStops !== 0
+                        ? ` · ${item.pushPullStops > 0 ? `+${item.pushPullStops}` : item.pushPullStops} stop`
+                        : ""}
+                    </p>
+                    {item.printOption?.enabled && (
+                      <p className="text-[11px] text-terracotta-cta mt-0.5">
+                        + In ảnh {item.printOption.size === "13x18" ? "13×18 cm" : "10×15 cm"} (
+                        {item.printOption.finish === "GLOSSY" ? "Glossy" : "Matte"})
+                      </p>
+                    )}
+                  </div>
+                  <span className="font-semibold text-ink shrink-0">
+                    {formatVnd(item.unitPriceVnd * item.rollQuantity + printExtra)}
+                  </span>
                 </div>
-                <span className="font-semibold text-ink shrink-0">
-                  {formatVnd(item.unitPriceVnd * item.rollQuantity)}
-                </span>
-              </div>
-            ))}
+              );
+            })}
           </div>
 
           <div className="pt-3 border-t border-border space-y-2 text-xs text-ink-secondary">
@@ -864,13 +1140,25 @@ export default function BookingWizardPage() {
                 {formatFulfillmentOutLabel(fulfillmentOut)}
               </span>
             </div>
+            <div className="flex justify-between">
+              <span>Lưu giữ phim gốc:</span>
+              <span className="text-ink font-medium text-right">
+                {formatNegativePolicyLabel(negativeHandlingPolicy)}
+              </span>
+            </div>
           </div>
 
           <div className="pt-3 border-t border-border space-y-2 text-sm">
             <div className="flex justify-between text-ink-secondary">
               <span>Tiền tráng &amp; scan ({totalRolls} cuộn)</span>
-              <span>{formatVnd(subtotalVnd)}</span>
+              <span>{formatVnd(devScanSubtotalVnd)}</span>
             </div>
+            {printAddOnTotalVnd > 0 && (
+              <div className="flex justify-between text-ink-secondary">
+                <span>Phụ phí in ảnh (Printing)</span>
+                <span>{formatVnd(printAddOnTotalVnd)}</span>
+              </div>
+            )}
             <div className="flex justify-between text-ink-secondary">
               <span>Phí giao nhận phim tận nơi</span>
               <span>{formatVnd(deliveryFeeVnd, { freeLabel: "Miễn phí" })}</span>
