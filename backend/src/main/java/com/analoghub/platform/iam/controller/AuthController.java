@@ -7,12 +7,16 @@ import com.analoghub.platform.common.ratelimit.RateLimitScope;
 import com.analoghub.platform.iam.dto.AuthTokenResponse;
 import com.analoghub.platform.iam.dto.ChangePasswordRequest;
 import com.analoghub.platform.iam.dto.ChangePasswordResponse;
+import com.analoghub.platform.iam.dto.ForgotPasswordRequest;
+import com.analoghub.platform.iam.dto.ForgotPasswordResponse;
 import com.analoghub.platform.iam.dto.GoogleOAuth2LoginRequest;
 import com.analoghub.platform.iam.dto.LoginRequest;
 import com.analoghub.platform.iam.dto.LogoutRequest;
 import com.analoghub.platform.iam.dto.LogoutResponse;
 import com.analoghub.platform.iam.dto.RefreshTokenRequest;
 import com.analoghub.platform.iam.dto.RegisterUserRequest;
+import com.analoghub.platform.iam.dto.ResetPasswordRequest;
+import com.analoghub.platform.iam.dto.ResetPasswordResponse;
 import com.analoghub.platform.iam.service.AuthService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
@@ -26,9 +30,6 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-/**
- * REST Controller for Authentication &amp; Session Management (APIs 4.1 - 4.6 of {@code 04-iam.md}).
- */
 @RestController
 @RequestMapping("/api/v1/auth")
 @RequiredArgsConstructor
@@ -100,6 +101,27 @@ public class AuthController {
         ChangePasswordResponse response = authService.changePassword(request);
         return ResponseEntity.ok(ApiResponse.success(
                 "Đổi mật khẩu thành công. Toàn bộ các phiên đăng nhập cũ đã được thu hồi.",
+                response
+        ));
+    }
+
+    @PostMapping("/forgot-password")
+    @RateLimit(keyPrefix = "auth_forgot_pwd", capacity = 5, windowSeconds = 300, scope = RateLimitScope.IP)
+    public ResponseEntity<ApiResponse<ForgotPasswordResponse>> forgotPassword(
+            @Valid @RequestBody ForgotPasswordRequest request
+    ) {
+        ForgotPasswordResponse response = authService.forgotPassword(request);
+        return ResponseEntity.ok(ApiResponse.success(response.message(), response));
+    }
+
+    @PostMapping("/reset-password")
+    @RateLimit(keyPrefix = "auth_reset_pwd", capacity = 5, windowSeconds = 300, scope = RateLimitScope.IP)
+    public ResponseEntity<ApiResponse<ResetPasswordResponse>> resetPassword(
+            @Valid @RequestBody ResetPasswordRequest request
+    ) {
+        ResetPasswordResponse response = authService.resetPassword(request);
+        return ResponseEntity.ok(ApiResponse.success(
+                "Đặt lại mật khẩu thành công. Toàn bộ các phiên đăng nhập cũ đã được thu hồi.",
                 response
         ));
     }

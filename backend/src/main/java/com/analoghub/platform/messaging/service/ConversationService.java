@@ -12,6 +12,8 @@ import com.analoghub.platform.messaging.domain.Conversation;
 import com.analoghub.platform.messaging.domain.ConversationContextType;
 import com.analoghub.platform.messaging.domain.ConversationParticipant;
 import com.analoghub.platform.messaging.domain.Message;
+import com.analoghub.platform.messaging.dto.ChatAttachmentPresignRequest;
+import com.analoghub.platform.messaging.dto.ChatAttachmentPresignResponse;
 import com.analoghub.platform.messaging.dto.ChatMessageResponse;
 import com.analoghub.platform.messaging.dto.ConversationDetailResponse;
 import com.analoghub.platform.messaging.dto.ConversationInboxResponse;
@@ -434,6 +436,60 @@ public class ConversationService {
         }
 
         return new MarkConversationReadResponse(conversationId, currentUserId, 0, now);
+    }
+
+    @Transactional(readOnly = true)
+    public ChatAttachmentPresignResponse presignChatAttachment(
+            UUID currentUserId,
+            UUID conversationId,
+            ChatAttachmentPresignRequest request
+    ) {
+        if (!conversationRepository.existsById(conversationId)) {
+            throw new BusinessException(
+                    ErrorCode.RESOURCE_NOT_FOUND,
+                    "Không tìm thấy cuộc hội thoại với định danh " + conversationId
+            );
+        }
+        if (!participantRepository.existsByConversationIdAndUserId(conversationId, currentUserId)) {
+            throw new BusinessException(
+                    ErrorCode.ACCESS_DENIED,
+                    "Bạn không phải là thành viên của cuộc hội thoại này"
+            );
+        }
+
+        String normalizedContentType = request.contentType() != null
+                ? request.contentType().trim().toLowerCase()
+                : "";
+        if (!Set.of("image/jpeg", "image/png", "image/webp").contains(normalizedContentType)) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Chỉ hỗ trợ định dạng ảnh image/jpeg, image/png hoặc image/webp"
+            );
+        }
+        long maxBytes = 10L * 1024 * 1024;
+        if (request.fileSizeBytes() <= 0 || request.fileSizeBytes() > maxBytes) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Kích thước ảnh đính kèm phải lớn hơn 0 và không vượt quá 10MB"
+            );
+        }
+
+        StorageService.PresignedUploadResult presigned = storageService.generateChatAttachmentUploadUrl(
+                conversationId,
+                request.fileName(),
+                normalizedContentType,
+                request.fileSizeBytes()
+        );
+        String previewReadUrl = storageService.resolveReadUrl(presigned.objectKey());
+
+        return new ChatAttachmentPresignResponse(
+                presigned.objectKey(),
+                presigned.uploadPutUrl(),
+                presigned.objectKey(),
+                presigned.uploadPutUrl(),
+                previewReadUrl,
+                presigned.expiresInSeconds()
+        );
     }
 
     public ChatMessageResponse toChatMessageResponse(Message message) {
