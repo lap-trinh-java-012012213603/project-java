@@ -28,6 +28,51 @@ abstract final class AppRoutes {
   static String marketOrderDetailPath(String orderId) =>
       '/orders-wallet/market/$orderId';
 
+  // Chợ máy ảnh C2C & Bảo vệ 72h (MOB-07)
+  static const String marketplaceCreate = '/marketplace/create';
+  static const String marketplaceDetail = '/marketplace/listings/:slugOrId';
+  static const String marketplaceEdit =
+      '/marketplace/listings/:listingId/edit';
+
+  static String marketplaceDetailPath(String slugOrId) =>
+      '/marketplace/listings/${Uri.encodeComponent(slugOrId)}';
+  static String marketplaceEditPath(String listingId) =>
+      '/marketplace/listings/${Uri.encodeComponent(listingId)}/edit';
+
+  // Nhắn tin & Đàm phán giao lưu STOMP (MOB-08)
+  static const String messages = '/messages';
+  static const String chatRoom = '/messages/:conversationId';
+
+  static String chatRoomPath(
+    String conversationId, {
+    String? counterpartyName,
+    String? counterpartyRole,
+    String? contextTitle,
+    num? contextPriceVnd,
+    String? contextImageUrl,
+    String? contextType,
+    String? contextReferenceId,
+  }) {
+    final query = <String, String>{
+      if (counterpartyName != null && counterpartyName.isNotEmpty)
+        'name': counterpartyName,
+      if (counterpartyRole != null && counterpartyRole.isNotEmpty)
+        'role': counterpartyRole,
+      if (contextTitle != null && contextTitle.isNotEmpty)
+        'ctxTitle': contextTitle,
+      if (contextPriceVnd != null) 'ctxPrice': '${contextPriceVnd.round()}',
+      if (contextImageUrl != null && contextImageUrl.isNotEmpty)
+        'ctxImg': contextImageUrl,
+      if (contextType != null && contextType.isNotEmpty)
+        'ctxType': contextType,
+      if (contextReferenceId != null && contextReferenceId.isNotEmpty)
+        'ctxRef': contextReferenceId,
+    };
+    final base = '/messages/${Uri.encodeComponent(conversationId)}';
+    if (query.isEmpty) return base;
+    return Uri(path: base, queryParameters: query).toString();
+  }
+
   // Shipper 4-tab Shell (yêu cầu role DELIVERY_PARTNER)
   static const String shipperPrefix = '/shipper';
   static const String shipperAvailable = '/shipper/available';
