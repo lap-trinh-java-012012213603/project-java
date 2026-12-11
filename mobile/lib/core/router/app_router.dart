@@ -8,6 +8,7 @@ import '../../features/auth_profile/presentation/screens/login_screen.dart';
 import '../../features/auth_profile/presentation/screens/profile_screen.dart';
 import '../../features/auth_profile/presentation/screens/register_screen.dart';
 import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
+import '../../features/delivery/presentation/screens/shipper_screens.dart';
 import '../../features/marketplace/presentation/screens/listing_detail_screen.dart';
 import '../../features/marketplace/presentation/screens/marketplace_screen.dart';
 import '../../features/marketplace/presentation/screens/upsert_listing_screen.dart';
@@ -19,7 +20,6 @@ import '../../features/orders_wallet/presentation/screens/lab_order_detail_scree
 import '../../features/orders_wallet/presentation/screens/market_order_detail_screen.dart';
 import '../../features/orders_wallet/presentation/screens/orders_wallet_screen.dart';
 import '../storage/auth_session.dart';
-import '../widgets/analog_badge.dart';
 import 'app_routes.dart';
 import 'app_shells.dart';
 
@@ -254,7 +254,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         ],
       ),
 
-      // 2. Shipper 4-tab Shell (Delivery Partner)
+      // 2. Shipper 4-tab Shell (Delivery Partner — MOB-11)
       StatefulShellRoute.indexedStack(
         builder: (context, state, navigationShell) {
           return ShipperShellScaffold(navigationShell: navigationShell);
@@ -264,15 +264,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.shipperAvailable,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Đơn quanh đây',
-                  description:
-                      'Nhận các chuyến lấy cuộn phim từ khách hàng đến phòng Lab và giao trả phim âm bản gần bạn.',
-                  icon: Icons.explore_outlined,
-                  badgeLabel: 'Đang nhận đơn',
-                  badgeVariant: AnalogBadgeVariant.sage,
-                  isShipperMode: true,
-                ),
+                builder: (context, state) =>
+                    const ShipperAvailableTasksScreen(),
               ),
             ],
           ),
@@ -280,15 +273,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.shipperActive,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Chuyến đang giao',
-                  description:
-                      'Theo dõi lộ trình Khách hàng ↔ Phòng Lab, quét mã QR túi phim và chụp ảnh xác nhận bàn giao.',
-                  icon: Icons.local_shipping_outlined,
-                  badgeLabel: 'Bảo quản tránh nắng nóng',
-                  badgeVariant: AnalogBadgeVariant.amber,
-                  isShipperMode: true,
-                ),
+                builder: (context, state) =>
+                    const ShipperActiveDeliveryScreen(),
               ),
             ],
           ),
@@ -296,15 +282,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.shipperEarnings,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Thu nhập đối tác',
-                  description:
-                      'Xem cước phí hoàn thành trong ngày, lịch sử chuyến giao và số dư sẵn sàng rút về ngân hàng.',
-                  icon: Icons.account_balance_wallet_outlined,
-                  badgeLabel: 'Minh bạch theo chuyến',
-                  badgeVariant: AnalogBadgeVariant.sage,
-                  isShipperMode: true,
-                ),
+                builder: (context, state) => const ShipperEarningsScreen(),
               ),
             ],
           ),
@@ -312,15 +290,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.shipperAccount,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Tài khoản Đối tác',
-                  description:
-                      'Cập nhật trạng thái nhận đơn và chuyển nhanh về chế độ Nhiếp ảnh gia bất cứ lúc nào.',
-                  icon: Icons.person_outline_rounded,
-                  badgeLabel: 'Đối tác Giao nhận',
-                  isShipperMode: true,
-                  showModeSwitcher: true,
-                ),
+                builder: (context, state) => const ShipperAccountScreen(),
               ),
             ],
           ),
