@@ -12,6 +12,9 @@ export default [
   layout("layouts/LabOwnerLayout.tsx", [
     route("lab-portal", "routes/lab-portal/dashboard.tsx"),
     route("lab-portal/orders", "routes/lab-portal/orders.tsx"),
+    route("lab-portal/scan-upload", "routes/lab-portal/scan-upload.tsx"),
+    route("lab-portal/packages", "routes/lab-portal/packages.tsx"),
+    route("lab-portal/analytics", "routes/lab-portal/analytics.tsx"),
   ]),
   layout("layouts/AdminLayout.tsx", [
     route("admin", "routes/admin/index.tsx"),
