@@ -11,6 +11,8 @@ import '../../features/auth_profile/presentation/screens/role_application_screen
 import '../../features/marketplace/presentation/screens/listing_detail_screen.dart';
 import '../../features/marketplace/presentation/screens/marketplace_screen.dart';
 import '../../features/marketplace/presentation/screens/upsert_listing_screen.dart';
+import '../../features/messaging/presentation/screens/chat_room_screen.dart';
+import '../../features/messaging/presentation/screens/conversations_inbox_screen.dart';
 import '../../features/notifications/presentation/screens/notifications_screen.dart';
 import '../../features/orders_wallet/models/orders_wallet_models.dart';
 import '../../features/orders_wallet/presentation/screens/lab_order_detail_screen.dart';
@@ -163,24 +165,26 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       ),
       GoRoute(
         path: AppRoutes.messages,
-        builder: (context, state) => const ShellPlaceholderScreen(
-          title: 'Hộp thư hội thoại',
-          description:
-              'Trao đổi trực tiếp với người bán máy ảnh và phòng Lab theo ngữ cảnh đơn hàng.',
-          icon: Icons.chat_bubble_outline_rounded,
-          badgeLabel: 'STOMP Realtime',
-        ),
+        builder: (context, state) => const ConversationsInboxScreen(),
       ),
       GoRoute(
         path: AppRoutes.chatRoom,
-        builder: (context, state) => ShellPlaceholderScreen(
-          title: state.uri.queryParameters['name'] ?? 'Hội thoại giao dịch',
-          description:
-              state.uri.queryParameters['ctxTitle'] ??
-              'Đàm phán thương lượng thiết bị và theo dõi trạng thái trực tuyến.',
-          icon: Icons.swap_horiz_rounded,
-          badgeLabel: 'Đàm phán trực tiếp',
-        ),
+        builder: (context, state) {
+          final q = state.uri.queryParameters;
+          final parsedPrice = q['ctxPrice'] != null
+              ? num.tryParse(q['ctxPrice']!)
+              : null;
+          return ChatRoomScreen(
+            conversationId: state.pathParameters['conversationId']!,
+            counterpartyName: q['name'],
+            counterpartyRole: q['role'],
+            contextTitle: q['ctxTitle'],
+            contextPriceVnd: parsedPrice,
+            contextImageUrl: q['ctxImg'],
+            contextType: q['ctxType'],
+            contextReferenceId: q['ctxRef'],
+          );
+        },
       ),
 
       // 1. Photographer 5-tab Shell

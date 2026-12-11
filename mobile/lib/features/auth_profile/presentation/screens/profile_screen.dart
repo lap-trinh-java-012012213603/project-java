@@ -10,6 +10,7 @@ import 'package:analoghub_mobile/features/auth_profile/models/auth_profile_model
 import 'package:analoghub_mobile/features/auth_profile/presentation/controllers/auth_profile_controllers.dart';
 import 'package:analoghub_mobile/features/auth_profile/presentation/screens/register_screen.dart';
 import 'package:analoghub_mobile/features/auth_profile/presentation/validators.dart';
+import 'package:analoghub_mobile/features/messaging/presentation/controllers/messaging_controllers.dart';
 import 'package:analoghub_mobile/features/notifications/presentation/controllers/notification_controller.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -127,6 +128,11 @@ class ProfileScreen extends ConsumerWidget {
     final session = ref.watch(authSessionProvider);
     final unreadCount = ref.watch(
       notificationControllerProvider.select((s) => s.unreadCount),
+    );
+    final unreadChatCount = ref.watch(
+      conversationsInboxControllerProvider.select(
+        (s) => s.totalUnreadMessages,
+      ),
     );
 
     if (!session.isAuthenticated) {
@@ -253,6 +259,7 @@ class ProfileScreen extends ConsumerWidget {
                 stats: viewState?.stats ?? const ProfileQuickStats(),
                 isUploadingAvatar: viewState?.isUploadingAvatar ?? false,
                 unreadCount: unreadCount,
+                unreadChatCount: unreadChatCount,
               )
             : const Center(
                 child: CircularProgressIndicator(
@@ -267,6 +274,7 @@ class ProfileScreen extends ConsumerWidget {
                 stats: viewState?.stats ?? const ProfileQuickStats(),
                 isUploadingAvatar: false,
                 unreadCount: unreadCount,
+                unreadChatCount: unreadChatCount,
               )
             : ErrorRetryView(
                 message: parseApiError(error),
@@ -289,6 +297,7 @@ class ProfileScreen extends ConsumerWidget {
             stats: data?.stats ?? const ProfileQuickStats(),
             isUploadingAvatar: data?.isUploadingAvatar ?? false,
             unreadCount: unreadCount,
+            unreadChatCount: unreadChatCount,
           );
         },
       ),
@@ -302,6 +311,7 @@ class ProfileScreen extends ConsumerWidget {
     required ProfileQuickStats stats,
     required bool isUploadingAvatar,
     required int unreadCount,
+    int unreadChatCount = 0,
   }) {
     final tasteChips = <String>[
       ...profile.stylePreferences.favoriteFormats.map(formatFilmFormatLabel),
@@ -461,6 +471,23 @@ class ProfileScreen extends ConsumerWidget {
                   title: 'Đơn hàng & Ví AnalogHub',
                   subtitle: 'Theo dõi tráng phim 6 bước, đơn Chợ 72h & ví',
                   onTap: () => context.push(AppRoutes.ordersWallet),
+                ),
+                const Divider(height: 1),
+                _ProfileMenuItem(
+                  key: const Key('profile_messages_inbox_item'),
+                  icon: Icons.chat_bubble_outline_rounded,
+                  title: 'Tin nhắn & Đàm phán giao lưu',
+                  subtitle: unreadChatCount > 0
+                      ? '$unreadChatCount tin nhắn mới đang chờ'
+                      : 'Trao đổi trực tiếp với người bán & phòng Lab',
+                  trailing: unreadChatCount > 0
+                      ? AnalogBadge(
+                          label: '$unreadChatCount mới',
+                          variant: AnalogBadgeVariant.terracotta,
+                          compact: true,
+                        )
+                      : null,
+                  onTap: () => context.push(AppRoutes.messages),
                 ),
                 const Divider(height: 1),
                 _ProfileMenuItem(
