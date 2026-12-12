@@ -158,7 +158,7 @@ export default function LabPortalPackagesPage() {
             </p>
           </div>
           <div className="flex items-center gap-3">
-            <span className="font-serif text-2xl font-semibold text-terracotta-cta tabular-nums">
+            <span className="rounded-full bg-terracotta-subtle px-3.5 py-1 text-sm font-semibold text-terracotta-cta tabular-nums">
               {dailyCapacity} cuộn/ngày
             </span>
             <Button
@@ -187,8 +187,7 @@ export default function LabPortalPackagesPage() {
           />
           <div className="flex justify-between text-[11px] text-ink-muted">
             <span>10 cuộn/ngày</span>
-            <span>40 cuộn/ngày (Khuyến nghị)</span>
-            <span>80 cuộn/ngày</span>
+            <span>Tự động tạm ngưng nhận đơn khi đạt ngưỡng</span>
             <span>120 cuộn/ngày</span>
           </div>
         </div>

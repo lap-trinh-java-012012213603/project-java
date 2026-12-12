@@ -177,8 +177,13 @@ export default function LabPortalAnalyticsPage() {
             </div>
 
             <div className="space-y-3">
-              <div className="rounded-xl bg-canvas border border-border p-4 space-y-1">
-                <span className="text-xs text-ink-secondary">Số dư Ví Lab khả dụng</span>
+              <div className="rounded-xl bg-canvas border border-border p-4 space-y-1.5">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-xs text-ink-secondary">Số dư Ví Lab khả dụng</span>
+                  <span className="inline-flex items-center rounded-full bg-sage-bg px-2 py-0.5 text-[11px] font-semibold text-sage-text">
+                    +14,2% tuần này
+                  </span>
+                </div>
                 <p className="font-serif text-2xl font-semibold text-ink">
                   {formatVnd(walletAvailableVnd)}
                 </p>

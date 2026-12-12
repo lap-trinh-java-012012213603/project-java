@@ -237,12 +237,35 @@ export default function LabPortalScanUploadPage() {
       {activeRoll && (
         <div className="rounded-xl bg-surface border border-border px-4 py-3 flex flex-wrap items-center justify-between gap-3 text-xs">
           <div className="flex flex-wrap items-center gap-2">
-            <Film className="w-4 h-4 text-terracotta-cta" />
-            <span className="font-mono font-semibold text-ink">{activeRoll.rollCode}</span>
-            <span className="text-ink-secondary">· {activeRoll.customerName}</span>
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-terracotta-subtle px-2.5 py-0.5 font-mono font-semibold text-terracotta-cta">
+              <Film className="w-3.5 h-3.5" />
+              Cuộn phim: {activeRoll.rollCode}
+            </span>
+            <span className="text-ink-secondary font-medium">{activeRoll.customerName}</span>
             <span className="text-ink-secondary">· {activeRoll.filmStockLabel}</span>
+            <span className="text-ink-muted">· Đơn {activeRoll.orderCode}</span>
           </div>
-          <span className="text-ink-muted">Đơn: {activeRoll.orderCode}</span>
+
+          {/* Quick Scanner Switcher synced with BatchScanDropzone (Stitch UI-09) */}
+          <div className="inline-flex items-center gap-1 rounded-lg bg-canvas border border-border p-1">
+            {[
+              { id: "NORITSU_HS1800", label: "Noritsu HS-1800" },
+              { id: "FRONTIER_SP3000", label: "Fuji Frontier SP-3000" },
+            ].map((sc) => (
+              <button
+                key={sc.id}
+                type="button"
+                onClick={() => setScannerModel(sc.id)}
+                className={
+                  scannerModel === sc.id
+                    ? "px-2.5 py-1 rounded-md text-[11px] font-semibold bg-terracotta-subtle text-terracotta-cta transition-colors cursor-pointer"
+                    : "px-2.5 py-1 rounded-md text-[11px] font-medium text-ink-secondary hover:text-ink transition-colors cursor-pointer"
+                }
+              >
+                {sc.label}
+              </button>
+            ))}
+          </div>
         </div>
       )}
 

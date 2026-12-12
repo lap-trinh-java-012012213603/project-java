@@ -34,11 +34,14 @@ export const AiScanQcPanel: React.FC<AiScanQcPanelProps> = ({
       aria-label="Bảng kết quả kiểm định AI QC 2 tầng"
       className="rounded-[var(--radius-card)] bg-surface border border-border p-5 sm:p-6 space-y-5"
     >
-      {/* Header Summary */}
-      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-4 border-b border-border">
+      {/* AI QC Summary Strip (Stitch UI-09) */}
+      <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 rounded-xl bg-canvas border border-border px-5 py-4">
         <div className="space-y-1.5">
           <div className="flex flex-wrap items-center gap-2">
-            <Badge variant="sage">AI QC 2 tầng hoàn tất</Badge>
+            <Badge variant="sage">
+              <ShieldCheck className="w-3 h-3 mr-1" />
+              AI QC Đạt chuẩn
+            </Badge>
             <Badge variant="outline">{formatScannerLabel(report.scannerModel)}</Badge>
           </div>
           <h2 className="font-serif text-xl sm:text-2xl font-semibold text-ink">

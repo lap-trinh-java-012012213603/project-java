@@ -153,14 +153,16 @@ const SortableRollCard: React.FC<SortableRollCardProps> = ({
       <div
         className={cn(
           "flex items-center justify-between text-[11px] px-2.5 py-1 rounded-lg border",
-          isUrgentSla
-            ? "bg-brick-bg border-brick-text/20 text-brick-text font-medium"
-            : "bg-surface border-border text-ink-secondary"
+          roll.stage === "QC_READY"
+            ? "bg-sage-bg border-sage-text/25 text-sage-text font-medium"
+            : isUrgentSla
+              ? "bg-brick-bg border-brick-text/20 text-brick-text font-medium"
+              : "bg-surface border-border text-ink-secondary"
         )}
       >
         <span className="inline-flex items-center gap-1">
           <Clock className="w-3 h-3 shrink-0" />
-          SLA còn {roll.slaHoursRemaining}h
+          {roll.stage === "QC_READY" ? "Hoàn tất SLA" : `SLA còn ${roll.slaHoursRemaining}h`}
         </span>
         <span className="font-mono text-[10px] opacity-80">{roll.orderCode}</span>
       </div>
@@ -255,7 +257,9 @@ const KanbanColumn: React.FC<KanbanColumnProps> = ({
         >
           {meta.label}
         </span>
-        <span className="text-xs font-semibold text-ink-muted tabular-nums">{rolls.length}</span>
+        <span className="px-2 py-0.5 rounded-full bg-canvas border border-border text-xs font-semibold text-ink-secondary tabular-nums">
+          {rolls.length}
+        </span>
       </header>
 
       <SortableContext

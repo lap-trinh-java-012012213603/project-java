@@ -192,7 +192,7 @@ export default function LabPortalDashboardPage() {
             <span className="text-xs text-ink-muted">Đồng bộ realtime qua STOMP</span>
           </div>
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-ink">
-            Xin chào, {kpi?.labName || "Saigon Analog Lab"}
+            {kpi?.labName || "Saigon Analog Lab"} — Ca làm việc hôm nay
           </h1>
         </div>
 
@@ -233,29 +233,36 @@ export default function LabPortalDashboardPage() {
           </>
         ) : (
           <>
-            <article className="rounded-[var(--radius-card)] bg-surface border border-border p-4 space-y-2">
-              <div className="flex items-center justify-between text-xs text-ink-secondary">
-                <span>Doanh thu tháng</span>
-                <Wallet className="w-4 h-4 text-terracotta-cta" />
+            <article className="rounded-[var(--radius-card)] bg-canvas border border-border p-4 shadow-[var(--shadow-editorial-sm)] flex flex-col justify-between gap-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-medium text-ink-secondary">Doanh thu tháng</span>
+                <span className="inline-flex items-center gap-0.5 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-sage-bg text-sage-text">
+                  <TrendingUp className="w-3 h-3" />+{kpi.monthlyRevenueDeltaPct}%
+                </span>
               </div>
               <p className="font-serif text-2xl font-semibold text-ink">
                 {formatVnd(kpi.monthlyRevenueVnd)}
               </p>
-              <p className="text-xs text-sage-text font-medium inline-flex items-center gap-1">
-                <TrendingUp className="w-3.5 h-3.5" />+{kpi.monthlyRevenueDeltaPct}% so với tháng trước
+              <p className="text-xs text-ink-secondary inline-flex items-center gap-1">
+                <Wallet className="w-3.5 h-3.5 text-terracotta-cta" />
+                <span>So với cùng kỳ tháng trước</span>
               </p>
             </article>
 
-            <article className="rounded-[var(--radius-card)] bg-surface border border-border p-4 space-y-2.5">
-              <div className="flex items-center justify-between text-xs text-ink-secondary">
-                <span>Công suất hôm nay</span>
-                <Film className="w-4 h-4 text-terracotta-cta" />
+            <article className="rounded-[var(--radius-card)] bg-canvas border border-border p-4 shadow-[var(--shadow-editorial-sm)] flex flex-col justify-between gap-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-medium text-ink-secondary">Công suất hôm nay</span>
+                <span className="text-xs font-semibold text-terracotta-cta tabular-nums">
+                  {capacityPct}%
+                </span>
               </div>
-              <p className="font-serif text-2xl font-semibold text-ink">
-                {kpi.todayCapacityUsed} / {kpi.todayCapacityMax}{" "}
+              <p className="font-serif text-2xl font-semibold text-ink flex items-baseline gap-1.5">
+                <span>
+                  {kpi.todayCapacityUsed} / {kpi.todayCapacityMax}
+                </span>
                 <span className="text-xs font-sans font-normal text-ink-muted">cuộn</span>
               </p>
-              <div className="w-full h-2 rounded-full bg-pill overflow-hidden">
+              <div className="w-full h-1.5 rounded-full bg-pill overflow-hidden">
                 <div
                   className="h-full rounded-full bg-terracotta-cta transition-all"
                   style={{ width: `${capacityPct}%` }}
@@ -263,24 +270,31 @@ export default function LabPortalDashboardPage() {
               </div>
             </article>
 
-            <article className="rounded-[var(--radius-card)] bg-surface border border-border p-4 space-y-2">
-              <div className="flex items-center justify-between text-xs text-ink-secondary">
-                <span>Đơn mới chờ xác nhận</span>
-                <ClipboardList className="w-4 h-4 text-amber-text" />
+            <article className="rounded-[var(--radius-card)] bg-canvas border border-border p-4 shadow-[var(--shadow-editorial-sm)] flex flex-col justify-between gap-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-medium text-ink-secondary">
+                  Đơn mới chờ xác nhận
+                </span>
+                <ClipboardList className="w-4 h-4 text-terracotta-cta" />
               </div>
               <p className="font-serif text-2xl font-semibold text-ink">
                 {kpi.pendingOrdersCount} đơn
               </p>
-              <p className="text-xs text-amber-text font-medium">Cần duyệt trong 2 giờ tới</p>
+              <p className="text-xs text-ink-secondary">Cần xác nhận lịch nhận phim</p>
             </article>
 
-            <article className="rounded-[var(--radius-card)] bg-surface border border-border p-4 space-y-2">
-              <div className="flex items-center justify-between text-xs text-ink-secondary">
-                <span>Tỷ lệ đúng hẹn SLA</span>
+            <article className="rounded-[var(--radius-card)] bg-canvas border border-border p-4 shadow-[var(--shadow-editorial-sm)] flex flex-col justify-between gap-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <span className="text-xs font-medium text-ink-secondary">
+                  Tỷ lệ trả ảnh đúng hẹn SLA
+                </span>
                 <CheckCircle2 className="w-4 h-4 text-sage-text" />
               </div>
               <p className="font-serif text-2xl font-semibold text-ink">{kpi.slaOnTimeRatePct}%</p>
-              <p className="text-xs text-sage-text font-medium">Đạt chuẩn Phòng Lab ưu tiên</p>
+              <p className="text-xs text-ink-secondary inline-flex items-center gap-1">
+                <Film className="w-3.5 h-3.5 text-sage-text" />
+                <span>Mục tiêu cam kết ≥ 95%</span>
+              </p>
             </article>
           </>
         )}
@@ -294,9 +308,13 @@ export default function LabPortalDashboardPage() {
               Bảng Kanban Buồng tối ({filteredRolls.length} cuộn)
             </h2>
             <p className="text-xs text-ink-secondary">
-              Kéo-thả cuộn phim giữa 5 công đoạn hoặc bấm nút chuyển nhanh trên từng thẻ.
+              Theo dõi tiến độ từng cuộn phim từ lúc nhận đến khi trả ảnh số — kéo-thả giữa 5 công đoạn hoặc bấm nút chuyển nhanh.
             </p>
           </div>
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-canvas border border-border text-xs text-ink-secondary">
+            <span className="w-2 h-2 rounded-full bg-terracotta-cta" />
+            Cần chú ý SLA (≤ 4 giờ)
+          </span>
         </div>
 
         {kanbanQuery.isLoading ? (

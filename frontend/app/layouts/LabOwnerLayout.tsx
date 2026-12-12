@@ -112,10 +112,20 @@ export default function LabOwnerLayout() {
           </button>
         </div>
 
-        {/* Toggle Trạng thái đang nhận cuộn phim */}
+        {/* Toggle Trạng thái đang nhận cuộn phim (Stitch UI-08) */}
         <div className="rounded-xl bg-canvas border border-border p-3 space-y-2">
           <div className="flex items-center justify-between gap-2">
-            <span className="text-xs font-semibold text-ink">Đang nhận cuộn phim</span>
+            <div className="flex items-center gap-2 min-w-0">
+              <span
+                className={cn(
+                  "w-2 h-2 rounded-full shrink-0",
+                  isAcceptingOrders ? "bg-sage-text" : "bg-ink-muted"
+                )}
+              />
+              <span className="text-xs font-semibold text-ink truncate">
+                {isAcceptingOrders ? "Đang nhận cuộn phim" : "Tạm ngưng nhận phim"}
+              </span>
+            </div>
             <button
               type="button"
               role="switch"

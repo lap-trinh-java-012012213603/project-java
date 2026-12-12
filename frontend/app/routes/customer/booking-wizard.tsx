@@ -5,6 +5,7 @@ import {
   ArrowLeft,
   ArrowRight,
   CheckCircle2,
+  Clock,
   CreditCard,
   Film,
   Lock,
@@ -12,7 +13,10 @@ import {
   Minus,
   Plus,
   Printer,
+  QrCode,
   ShieldCheck,
+  Star,
+  Store,
   Trash2,
   Truck,
   Wallet,
@@ -529,67 +533,94 @@ export default function BookingWizardPage() {
   ];
 
   return (
-    <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="space-y-1">
-          <Link
-            to={`/labs/${labSlug || labId}`}
-            className="inline-flex items-center gap-1.5 text-xs text-ink-secondary hover:text-ink"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Quay lại {labName}</span>
-          </Link>
+    <main className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+      <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-5 border-b border-border">
+        <div className="space-y-1.5">
+          <div className="flex items-center gap-3">
+            <Link
+              to={`/labs/${labSlug || labId}`}
+              className="inline-flex items-center gap-1.5 text-xs text-ink-secondary hover:text-ink"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              <span>Quay lại {labName}</span>
+            </Link>
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-terracotta-cta">
+              Phòng tráng đối tác
+            </span>
+          </div>
           <h1 className="text-2xl sm:text-3xl font-semibold font-serif text-ink">
-            Đặt lịch tráng &amp; scan phim
+            Đặt tráng &amp; scan tại {labName}
           </h1>
           <p className="text-sm text-ink-secondary flex items-center gap-1.5">
             <MapPin className="w-3.5 h-3.5 text-terracotta shrink-0" />
-            <span>
-              {labName} · {labAddress}
-            </span>
+            <span>{labAddress || "Phòng Lab đối tác AnalogHub"}</span>
           </p>
         </div>
 
-        {/* Strict 3-Step Stepper */}
-        <ol className="flex flex-wrap items-center gap-2 text-xs font-medium" aria-label="Tiến trình đặt lịch">
-          {stepperSteps.map((s) => {
+        {/* Strict 3-Step Stepper with Connecting Lines (Stitch UI-04) */}
+        <ol
+          className="flex flex-wrap items-center gap-1.5 text-xs font-medium"
+          aria-label="Tiến trình đặt lịch"
+        >
+          {stepperSteps.map((s, idx) => {
             const isCurrent = step === s.num;
             const isCompleted = step > s.num;
             const unlocked = canNavigateToStep(s.num);
             return (
-              <li key={s.num}>
-                <button
-                  type="button"
-                  disabled={!unlocked}
-                  aria-current={isCurrent ? "step" : undefined}
-                  onClick={() => unlocked && setStep(s.num)}
-                  className={cn(
-                    "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border transition-colors",
-                    isCurrent
-                      ? "bg-terracotta-cta border-terracotta-cta text-white shadow-[var(--shadow-editorial-sm)] cursor-pointer"
-                      : isCompleted
-                        ? "bg-sage-bg border-sage-text/25 text-sage-text cursor-pointer hover:border-sage-text/50"
-                        : unlocked
-                          ? "bg-canvas border-border-strong text-ink-secondary hover:text-ink cursor-pointer"
-                          : "bg-surface border-border text-ink-muted opacity-65 cursor-not-allowed"
-                  )}
-                >
-                  {isCompleted ? (
-                    <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
-                  ) : !unlocked ? (
-                    <Lock className="w-3 h-3 shrink-0" />
-                  ) : null}
-                  <span>{s.label}</span>
-                </button>
-              </li>
+              <React.Fragment key={s.num}>
+                {idx > 0 && (
+                  <li aria-hidden="true" className="hidden sm:block">
+                    <span
+                      className={cn(
+                        "block w-6 h-[2px] rounded-full transition-colors",
+                        step >= s.num ? "bg-terracotta/50" : "bg-border"
+                      )}
+                    />
+                  </li>
+                )}
+                <li>
+                  <button
+                    type="button"
+                    disabled={!unlocked}
+                    aria-current={isCurrent ? "step" : undefined}
+                    onClick={() => unlocked && setStep(s.num)}
+                    className={cn(
+                      "inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full border transition-colors",
+                      isCurrent
+                        ? "bg-terracotta-cta border-terracotta-cta text-white shadow-[var(--shadow-editorial-sm)] cursor-pointer"
+                        : isCompleted
+                          ? "bg-sage-bg border-sage-text/25 text-sage-text cursor-pointer hover:border-sage-text/50"
+                          : unlocked
+                            ? "bg-canvas border-border-strong text-ink-secondary hover:text-ink cursor-pointer"
+                            : "bg-surface border-border text-ink-muted opacity-70 cursor-not-allowed"
+                    )}
+                  >
+                    {isCompleted ? (
+                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+                    ) : !unlocked ? (
+                      <Lock className="w-3 h-3 shrink-0" />
+                    ) : (
+                      <span
+                        className={cn(
+                          "w-4 h-4 rounded-full text-[10px] font-semibold inline-flex items-center justify-center shrink-0",
+                          isCurrent ? "bg-white/20 text-white" : "bg-pill text-ink-secondary"
+                        )}
+                      >
+                        {s.num}
+                      </span>
+                    )}
+                    <span>{s.label}</span>
+                  </button>
+                </li>
+              </React.Fragment>
             );
           })}
         </ol>
       </div>
 
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        {/* Left Main Wizard Content */}
-        <div className="lg:col-span-7 space-y-6">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+        {/* Left Main Wizard Content (8 Cols) */}
+        <div className="lg:col-span-8 space-y-6">
           {step === 1 && (
             <section className="space-y-4">
               <div className="flex items-center justify-between">
@@ -690,11 +721,14 @@ export default function BookingWizardPage() {
                     </div>
 
                     {/* Công tắc Dịch vụ in ảnh (Printing) */}
-                    <div className="rounded-[var(--radius-control)] bg-surface border border-border p-3.5 space-y-3">
+                    <div className="rounded-xl bg-surface border border-border p-3.5 space-y-3">
                       <label className="flex items-center justify-between gap-3 cursor-pointer select-none">
                         <span className="flex items-center gap-2 text-xs sm:text-sm font-medium text-ink">
                           <Printer className="w-4 h-4 text-terracotta-cta shrink-0" />
                           <span>Dịch vụ in ảnh (Printing)</span>
+                          <span className="px-2 py-0.5 rounded-full bg-terracotta-subtle text-terracotta-cta text-[11px] font-semibold">
+                            +{formatVnd(PRINT_OPTION_PRICES_VND[printSize])} / cuộn
+                          </span>
                         </span>
                         <input
                           type="checkbox"
@@ -846,19 +880,37 @@ export default function BookingWizardPage() {
                         type="button"
                         onClick={() => setFulfillment({ fulfillmentIn: opt })}
                         className={cn(
-                          "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1",
+                          "p-4 rounded-xl border text-left transition-all cursor-pointer space-y-2",
                           active
-                            ? "bg-terracotta-subtle/50 border-terracotta text-ink"
-                            : "bg-surface border-border text-ink-secondary hover:text-ink"
+                            ? "bg-terracotta-subtle/45 border-terracotta ring-1 ring-terracotta/25 text-ink"
+                            : "bg-surface border-border text-ink-secondary hover:border-border-strong hover:text-ink"
                         )}
                       >
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="w-8 h-8 rounded-lg bg-canvas border border-border flex items-center justify-center text-terracotta-cta">
+                            {opt === "SELF_DROP_OFF" ? (
+                              <Store className="w-4 h-4" />
+                            ) : (
+                              <Truck className="w-4 h-4" />
+                            )}
+                          </div>
+                          {opt === "SELF_DROP_OFF" ? (
+                            <Badge variant="sage" size="sm">
+                              Miễn phí
+                            </Badge>
+                          ) : (
+                            <Badge variant="terracotta" size="sm">
+                              Tiện lợi nhất · +30k
+                            </Badge>
+                          )}
+                        </div>
                         <p className="text-sm font-semibold text-ink">
                           {formatFulfillmentInLabel(opt)}
                         </p>
-                        <p className="text-xs text-ink-secondary">
+                        <p className="text-xs text-ink-secondary leading-relaxed">
                           {opt === "SELF_DROP_OFF"
-                            ? "Miễn phí · Mang trực tiếp tới quầy tiếp nhận của tiệm"
-                            : "Phụ phí giao nhận tận nơi · Tài xế đến lấy tận cửa"}
+                            ? "Mang trực tiếp tới quầy tiếp nhận của tiệm, nhận tem QR tức thì"
+                            : "Tài xế đối tác đến tận cửa lấy cuộn phim an toàn trong ngày"}
                         </p>
                       </button>
                     );
@@ -977,18 +1029,24 @@ export default function BookingWizardPage() {
                   type="button"
                   onClick={() => setGatewayProvider("VNPAY")}
                   className={cn(
-                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-1.5",
+                    "p-4 rounded-xl border text-left transition-all cursor-pointer space-y-2",
                     gatewayProvider === "VNPAY"
-                      ? "bg-terracotta-subtle/50 border-terracotta"
-                      : "bg-surface border-border"
+                      ? "bg-terracotta-subtle/45 border-terracotta ring-1 ring-terracotta/25"
+                      : "bg-surface border-border hover:border-border-strong"
                   )}
                 >
-                  <div className="flex items-center gap-2 text-sm font-semibold text-ink">
-                    <CreditCard className="w-4 h-4 text-terracotta-cta" />
-                    <span>Cổng thanh toán VNPay</span>
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 text-sm font-semibold text-ink">
+                      <CreditCard className="w-4 h-4 text-terracotta-cta" />
+                      <span>Cổng thanh toán VNPay</span>
+                    </div>
+                    <Badge variant="neutral" size="sm">
+                      <QrCode className="w-3 h-3 mr-1" />
+                      QR
+                    </Badge>
                   </div>
-                  <p className="text-xs text-ink-secondary">
-                    Chuyển thẳng sang cổng VNPay quét QR ngân hàng hoặc thẻ ATM/Visa.
+                  <p className="text-xs text-ink-secondary leading-relaxed">
+                    Chuyển thẳng sang cổng VNPay quét mã QR ngân hàng hoặc thẻ ATM/Visa.
                   </p>
                 </button>
 
@@ -996,10 +1054,10 @@ export default function BookingWizardPage() {
                   type="button"
                   onClick={() => setGatewayProvider("INTERNAL_WALLET")}
                   className={cn(
-                    "p-4 rounded-[var(--radius-control)] border text-left transition-all cursor-pointer space-y-2",
+                    "p-4 rounded-xl border text-left transition-all cursor-pointer space-y-2",
                     gatewayProvider === "INTERNAL_WALLET"
-                      ? "bg-terracotta-subtle/50 border-terracotta"
-                      : "bg-surface border-border"
+                      ? "bg-terracotta-subtle/45 border-terracotta ring-1 ring-terracotta/25"
+                      : "bg-surface border-border hover:border-border-strong"
                   )}
                 >
                   <div className="flex items-center justify-between gap-2">
@@ -1007,9 +1065,13 @@ export default function BookingWizardPage() {
                       <Wallet className="w-4 h-4 text-terracotta-cta" />
                       <span>Ví AnalogHub</span>
                     </div>
-                    {isAuthenticated && walletAvailableVnd !== null && (
+                    {isAuthenticated && walletAvailableVnd !== null ? (
                       <Badge variant={walletHasEnoughBalance ? "sage" : "amber"} size="sm">
                         {walletHasEnoughBalance ? "Đủ thanh toán" : "Chưa đủ số dư"}
+                      </Badge>
+                    ) : (
+                      <Badge variant="sage" size="sm">
+                        Tức thì
                       </Badge>
                     )}
                   </div>
@@ -1017,7 +1079,7 @@ export default function BookingWizardPage() {
                   {isAuthenticated && walletAvailableVnd !== null ? (
                     <div className="space-y-1.5">
                       <p className="text-xs text-ink-secondary">
-                        Số dư khả dụng:{" "}
+                        Trừ ví tự động · Số dư khả dụng:{" "}
                         <strong className="text-ink font-semibold">
                           {formatVnd(walletAvailableVnd)}
                         </strong>
@@ -1040,7 +1102,7 @@ export default function BookingWizardPage() {
                     </div>
                   ) : (
                     <p className="text-xs text-ink-secondary">
-                      Thanh toán nhanh bằng số dư khả dụng trong ví của bạn.
+                      Thanh toán nhanh tức thì bằng số dư khả dụng trong ví của bạn.
                     </p>
                   )}
                 </button>
@@ -1092,9 +1154,25 @@ export default function BookingWizardPage() {
           )}
         </div>
 
-        {/* Right Sticky Transparent Breakdown */}
-        <aside className="lg:col-span-5 lg:sticky lg:top-20 bg-surface border border-border rounded-[var(--radius-card)] p-6 shadow-[var(--shadow-editorial-card)] space-y-4">
-          <h2 className="text-lg font-semibold font-serif text-ink">Tóm tắt đơn đặt lịch</h2>
+        {/* Right Sticky Transparent Breakdown (4 Cols — Stitch UI-04) */}
+        <aside className="lg:col-span-4 lg:sticky lg:top-20 bg-canvas border border-border rounded-[var(--radius-card)] p-5 sm:p-6 shadow-[var(--shadow-editorial-card)] space-y-4">
+          <div className="flex items-start justify-between gap-2 pb-3 border-b border-border">
+            <div className="min-w-0">
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-ink-muted">
+                Tóm tắt đơn đặt lịch
+              </p>
+              <h2 className="text-base font-semibold font-serif text-ink truncate mt-0.5">
+                {labName}
+              </h2>
+              {labAddress && (
+                <p className="text-[11px] text-ink-secondary line-clamp-1">{labAddress}</p>
+              )}
+            </div>
+            <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface border border-border text-xs font-semibold text-ink shrink-0">
+              <Star className="w-3 h-3 fill-terracotta text-terracotta" />
+              {labDetail?.lab?.avgRating ? labDetail.lab.avgRating.toFixed(1) : "4.9"}
+            </span>
+          </div>
 
           <div className="space-y-2.5 text-sm divide-y divide-border">
             {items.map((item) => {
@@ -1104,7 +1182,7 @@ export default function BookingWizardPage() {
               return (
                 <div key={item.draftItemId} className="pt-2.5 first:pt-0 flex justify-between gap-3">
                   <div className="min-w-0">
-                    <p className="font-medium text-ink">
+                    <p className="font-medium text-ink text-xs sm:text-sm">
                       {item.rollQuantity} × {item.packageName}
                     </p>
                     <p className="text-xs text-ink-secondary">
@@ -1121,7 +1199,7 @@ export default function BookingWizardPage() {
                       </p>
                     )}
                   </div>
-                  <span className="font-semibold text-ink shrink-0">
+                  <span className="font-semibold text-ink text-xs sm:text-sm shrink-0">
                     {formatVnd(item.unitPriceVnd * item.rollQuantity + printExtra)}
                   </span>
                 </div>
@@ -1130,17 +1208,19 @@ export default function BookingWizardPage() {
           </div>
 
           <div className="pt-3 border-t border-border space-y-2 text-xs text-ink-secondary">
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-2">
               <span>Gửi phim:</span>
-              <span className="text-ink font-medium">{formatFulfillmentInLabel(fulfillmentIn)}</span>
+              <span className="text-ink font-medium text-right">
+                {formatFulfillmentInLabel(fulfillmentIn)}
+              </span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-2">
               <span>Nhận phim gốc:</span>
-              <span className="text-ink font-medium">
+              <span className="text-ink font-medium text-right">
                 {formatFulfillmentOutLabel(fulfillmentOut)}
               </span>
             </div>
-            <div className="flex justify-between">
+            <div className="flex justify-between gap-2">
               <span>Lưu giữ phim gốc:</span>
               <span className="text-ink font-medium text-right">
                 {formatNegativePolicyLabel(negativeHandlingPolicy)}
@@ -1148,7 +1228,7 @@ export default function BookingWizardPage() {
             </div>
           </div>
 
-          <div className="pt-3 border-t border-border space-y-2 text-sm">
+          <div className="pt-3 border-t border-border space-y-2 text-xs sm:text-sm">
             <div className="flex justify-between text-ink-secondary">
               <span>Tiền tráng &amp; scan ({totalRolls} cuộn)</span>
               <span>{formatVnd(devScanSubtotalVnd)}</span>
@@ -1163,11 +1243,33 @@ export default function BookingWizardPage() {
               <span>Phí giao nhận phim tận nơi</span>
               <span>{formatVnd(deliveryFeeVnd, { freeLabel: "Miễn phí" })}</span>
             </div>
-            <div className="pt-2 border-t border-border flex justify-between items-baseline">
+            <div className="flex justify-between text-ink-secondary">
+              <span>Lưu trữ AnalogCloud</span>
+              <span className="text-sage-text font-medium">Miễn phí (60 ngày)</span>
+            </div>
+            <div className="pt-2.5 border-t border-border flex justify-between items-baseline">
               <span className="font-semibold text-ink">Tổng thanh toán</span>
-              <span className="text-xl font-semibold text-terracotta-cta">
+              <span className="font-serif text-xl font-semibold text-terracotta-cta">
                 {formatVnd(grandTotalVnd)}
               </span>
+            </div>
+            <p className="text-[11px] text-ink-muted text-right">
+              Đã bao gồm VAT &amp; bảo hiểm SafeLab
+            </p>
+          </div>
+
+          {/* Estimated Delivery & SafeLab Trust Strip */}
+          <div className="rounded-xl bg-surface border border-border p-3.5 space-y-2 text-xs">
+            <div className="flex items-start gap-2 text-ink">
+              <Clock className="w-3.5 h-3.5 text-terracotta-cta shrink-0 mt-0.5" />
+              <span>
+                <strong>Dự kiến có ảnh số:</strong> Trong vòng 16–24 giờ kể từ khi Lab check-in
+                cuộn phim.
+              </span>
+            </div>
+            <div className="flex items-start gap-2 text-sage-text">
+              <ShieldCheck className="w-3.5 h-3.5 shrink-0 mt-0.5" />
+              <span>Hoàn 100% phí scan nếu cuộn trắng · Bảo quản âm bản trong bìa acid-free.</span>
             </div>
           </div>
         </aside>

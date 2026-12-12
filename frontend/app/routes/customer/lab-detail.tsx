@@ -1,9 +1,10 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import {
-  ArrowLeft,
   ArrowRight,
+  Bookmark,
   CheckCircle2,
+  ChevronRight,
   Clock,
   ExternalLink,
   Film,
@@ -15,8 +16,10 @@ import {
   Plus,
   Printer,
   Scale,
+  Share2,
   ShieldCheck,
   ShoppingBag,
+  Sparkles,
   Trash2,
 } from "lucide-react";
 import { Link, useLocation, useNavigate, useParams } from "react-router";
@@ -63,16 +66,19 @@ const FAVORITE_LABS_STORAGE_KEY = "analoghub_favorite_labs";
 
 const LAB_GALLERY_PHOTOS = [
   {
-    src: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=960&q=80",
-    caption: "Quầy nhận phim & kiểm tra vỏ cuộn",
+    src: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80",
+    caption: "Không gian phòng Lab & Khu vực nhận phim",
+    badge: "Đạt chuẩn SafeLab",
   },
   {
     src: "https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=80",
-    caption: "Khu vực máy scan Noritsu & Frontier",
+    caption: "Noritsu HS-1800 · Scan nét sâu",
+    badge: "Noritsu TrueTone",
   },
   {
     src: "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=80",
-    caption: "Bàn soi phim âm bản & đóng gói chống ẩm",
+    caption: "Frontier SP-3000 · Màu da tự nhiên",
+    badge: "Frontier Pastel",
   },
 ];
 
@@ -80,6 +86,7 @@ const SCANNER_SAMPLES = [
   {
     id: "NORITSU_HS1800",
     title: "Noritsu HS-1800",
+    toneBadge: "Noritsu TrueTone Warm",
     tagline: "Chi tiết vùng tối sâu · Trung tính dễ hậu kỳ",
     description:
       "Chuyển sắc êm, giữ tốt chi tiết highlight/shadow và tông da tự nhiên — phù hợp Kodak Portra, Vision3 ECN-2 và phim đen trắng.",
@@ -90,6 +97,7 @@ const SCANNER_SAMPLES = [
   {
     id: "FRONTIER_SP3000",
     title: "Fuji Frontier SP-3000",
+    toneBadge: "Frontier Classic Pastel",
     tagline: "Tương phản nổi khối · Ánh xanh rêu hoài cổ",
     description:
       "Độ bão hòa màu ấm áp, hạt phim nổi rõ nét và sắc xanh đặc trưng của Fujifilm — rất hợp chụp đường phố ban ngày và du lịch.",
@@ -142,6 +150,8 @@ export default function LabDetailPage() {
   const [rollQty, setRollQty] = useState(1);
   const [activeScannerSample, setActiveScannerSample] = useState<string>("NORITSU_HS1800");
   const [isFavorite, setIsFavorite] = useState(false);
+  const [copiedLink, setCopiedLink] = useState(false);
+  const [heroPhotoIdx, setHeroPhotoIdx] = useState(0);
 
   const [compareOpen, setCompareOpen] = useState(false);
   const [switchLabModalOpen, setSwitchLabModalOpen] = useState(false);
@@ -425,284 +435,385 @@ export default function LabDetailPage() {
     `${lab.name} ${lab.fullAddress}`
   )}`;
 
+  const handleShareLab = async () => {
+    try {
+      if (typeof window !== "undefined" && navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(window.location.href);
+      }
+      setCopiedLink(true);
+      notifySuccess("Đã sao chép liên kết Phòng Lab");
+      setTimeout(() => setCopiedLink(false), 2000);
+    } catch {
+      notifyInfo("Bạn có thể sao chép đường dẫn trực tiếp từ thanh địa chỉ");
+    }
+  };
+
   return (
-    <main className="max-w-6xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8 space-y-8">
-      {/* Breadcrumb */}
-      <div>
-        <Link
-          to="/labs"
-          className="inline-flex items-center gap-1.5 text-sm text-ink-secondary hover:text-ink transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          <span>Quay lại danh sách Phòng Lab</span>
-        </Link>
+    <main className="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
+      {/* Top Breadcrumb + Quick Actions Bar (Stitch Editorial) */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <nav aria-label="Điều hướng phân cấp" className="flex items-center gap-1.5 text-xs sm:text-sm text-ink-secondary">
+          <Link to="/" className="hover:text-ink transition-colors">
+            Trang chủ
+          </Link>
+          <ChevronRight className="w-3.5 h-3.5 text-ink-muted" />
+          <Link to="/labs" className="hover:text-ink transition-colors">
+            Phòng Lab
+          </Link>
+          <ChevronRight className="w-3.5 h-3.5 text-ink-muted" />
+          <span className="font-medium text-ink">Chi tiết Phòng Lab</span>
+        </nav>
+
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleShareLab}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium bg-surface border border-border text-ink-secondary hover:text-ink hover:border-border-strong transition-colors cursor-pointer"
+          >
+            <Share2 className="w-3.5 h-3.5" />
+            <span>{copiedLink ? "Đã sao chép link!" : "Chia sẻ"}</span>
+          </button>
+          <button
+            type="button"
+            onClick={handleToggleFavorite}
+            className={cn(
+              "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
+              isFavorite
+                ? "bg-terracotta-subtle border-terracotta/40 text-terracotta-cta"
+                : "bg-surface border-border text-ink-secondary hover:text-ink hover:border-border-strong"
+            )}
+          >
+            <Bookmark className={cn("w-3.5 h-3.5", isFavorite && "fill-terracotta-cta")} />
+            <span>{isFavorite ? "Đã lưu Lab" : "Lưu phòng Lab"}</span>
+          </button>
+        </div>
       </div>
 
-      {/* Lab Header Card */}
-      <section className="bg-canvas border border-border rounded-[var(--radius-card)] p-6 sm:p-8 shadow-[var(--shadow-editorial-card)] space-y-5">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div className="flex flex-wrap items-center gap-2">
-            <Badge variant="sage">Đang nhận cuộn phim</Badge>
-            {areaLabel && <Badge variant="neutral">{areaLabel}</Badge>}
-          </div>
-
-          <div className="flex flex-wrap items-center gap-2">
-            <StarRating rating={lab.avgRating} reviewCount={lab.reviewCount} />
-            <Button
+      {/* Hero Photo Gallery — 12-Col Editorial Grid (Stitch UI-03) */}
+      <section aria-label="Không gian và thiết bị Phòng Lab" className="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:h-[400px]">
+        <div className="lg:col-span-8 relative rounded-[var(--radius-card)] overflow-hidden border border-border bg-surface h-64 sm:h-80 lg:h-full group">
+          <img
+            src={LAB_GALLERY_PHOTOS[heroPhotoIdx].src}
+            alt={LAB_GALLERY_PHOTOS[heroPhotoIdx].caption}
+            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+          />
+          <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 via-ink/25 to-transparent p-4 sm:p-5 flex items-end justify-between gap-3">
+            <div className="space-y-1">
+              <span className="inline-block px-2.5 py-0.5 rounded-full bg-canvas/90 text-ink text-[11px] font-medium">
+                {LAB_GALLERY_PHOTOS[heroPhotoIdx].badge}
+              </span>
+              <p className="text-sm sm:text-base font-medium text-white">
+                {LAB_GALLERY_PHOTOS[heroPhotoIdx].caption}
+              </p>
+            </div>
+            <button
               type="button"
-              variant="outline"
-              size="sm"
-              leftIcon={<Scale className="w-3.5 h-3.5" />}
-              onClick={() => setCompareOpen(true)}
+              onClick={() => setHeroPhotoIdx((idx) => (idx + 1) % LAB_GALLERY_PHOTOS.length)}
+              className="shrink-0 px-3 py-1.5 rounded-lg bg-canvas/95 text-ink text-xs font-medium hover:bg-canvas transition-colors cursor-pointer"
             >
-              So sánh với Lab khác
-            </Button>
-            <Button
-              type="button"
-              variant={isFavorite ? "secondary" : "outline"}
-              size="sm"
-              aria-pressed={isFavorite}
-              leftIcon={
-                <Heart
-                  className={cn(
-                    "w-3.5 h-3.5",
-                    isFavorite ? "fill-terracotta-cta text-terracotta-cta" : ""
-                  )}
-                />
-              }
-              onClick={handleToggleFavorite}
-            >
-              {isFavorite ? "Đã lưu yêu thích" : "Lưu yêu thích"}
-            </Button>
+              Xem ảnh tiếp ({heroPhotoIdx + 1}/{LAB_GALLERY_PHOTOS.length})
+            </button>
           </div>
         </div>
 
-        <div className="space-y-2.5">
-          <h1 className="text-2xl sm:text-4xl font-semibold font-serif text-ink">{lab.name}</h1>
-          {lab.bio && (
-            <p className="text-sm sm:text-base text-ink-secondary leading-relaxed max-w-3xl">
-              {lab.bio}
-            </p>
-          )}
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-3 border-t border-border text-sm">
-          <div className="flex items-start gap-2.5">
-            <MapPin className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
-            <div>
-              <p className="text-xs text-ink-muted">Địa chỉ gửi phim</p>
-              <p className="text-ink font-medium">{lab.fullAddress}</p>
-            </div>
-          </div>
-
-          <div className="flex items-start gap-2.5">
-            <Clock className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
-            <div>
-              <p className="text-xs text-ink-muted">Giờ mở cửa</p>
-              {operatingHoursEntries.length > 0 ? (
-                <ul className="space-y-0.5 text-ink">
-                  {operatingHoursEntries.map(([day, hours]) => (
-                    <li key={day}>
-                      <span className="font-medium">{day}:</span> {String(hours)}
-                    </li>
-                  ))}
-                </ul>
-              ) : (
-                <p className="text-ink font-medium">Thứ 2 – Chủ nhật · 09:00 – 20:00</p>
-              )}
-            </div>
-          </div>
-
-          <div className="flex items-start gap-2.5">
-            <Phone className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
-            <div>
-              <p className="text-xs text-ink-muted">Liên hệ trực tiếp</p>
-              <p className="text-ink font-medium">{lab.phone || "Nhắn tin qua AnalogHub"}</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Gallery Không gian tiệm + So sánh ảnh mẫu máy scan + Bản đồ mini */}
-      <section className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-        <div className="lg:col-span-8 space-y-5">
-          {/* Không gian tiệm */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            {LAB_GALLERY_PHOTOS.map((photo, idx) => (
-              <figure
+        <div className="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-3 h-40 sm:h-48 lg:h-full">
+          {LAB_GALLERY_PHOTOS.slice(1).map((photo, offset) => {
+            const targetIdx = offset + 1;
+            const active = heroPhotoIdx === targetIdx;
+            return (
+              <button
                 key={photo.caption}
+                type="button"
+                onClick={() => setHeroPhotoIdx(targetIdx)}
                 className={cn(
-                  "rounded-[var(--radius-card)] overflow-hidden border border-border bg-surface",
-                  idx === 0 && "sm:col-span-2 sm:row-span-1"
+                  "relative rounded-[var(--radius-card)] overflow-hidden border text-left group cursor-pointer h-full",
+                  active ? "border-terracotta ring-2 ring-terracotta/30" : "border-border"
                 )}
               >
                 <img
                   src={photo.src}
                   alt={photo.caption}
                   loading="lazy"
-                  className="w-full h-44 object-cover"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
-                <figcaption className="px-3 py-2 text-[11px] text-ink-secondary">
-                  {photo.caption}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-
-          {/* Dải So sánh ảnh mẫu máy scan */}
-          <div className="bg-surface border border-border rounded-[var(--radius-card)] p-5 space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div>
-                <h2 className="text-base sm:text-lg font-semibold font-serif text-ink">
-                  So sánh ảnh mẫu máy scan tại tiệm
-                </h2>
-                <p className="text-xs text-ink-secondary">
-                  Đối chiếu sắc thái màu thực tế giữa Noritsu HS-1800 và Fuji Frontier SP-3000.
-                </p>
-              </div>
-              <div className="inline-flex items-center gap-1.5 bg-canvas p-1 rounded-full border border-border">
-                {SCANNER_SAMPLES.map((sample) => (
-                  <button
-                    key={sample.id}
-                    type="button"
-                    onClick={() => setActiveScannerSample(sample.id)}
-                    className={cn(
-                      "px-3 py-1 rounded-full text-xs font-medium transition-colors cursor-pointer",
-                      activeScannerSample === sample.id
-                        ? "bg-terracotta-cta text-white"
-                        : "text-ink-secondary hover:text-ink"
-                    )}
-                  >
-                    {sample.title}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {SCANNER_SAMPLES.map((sample) => {
-                const highlighted = activeScannerSample === sample.id;
-                return (
-                  <div
-                    key={sample.id}
-                    onClick={() => setActiveScannerSample(sample.id)}
-                    className={cn(
-                      "rounded-[var(--radius-card)] overflow-hidden border transition-all bg-canvas cursor-pointer",
-                      highlighted
-                        ? "border-terracotta ring-1 ring-terracotta/30"
-                        : "border-border opacity-85 hover:opacity-100"
-                    )}
-                  >
-                    <div className="relative aspect-[3/2] bg-surface overflow-hidden">
-                      <img
-                        src={sample.sampleUrl}
-                        alt={`Ảnh mẫu scan từ ${sample.title}`}
-                        loading="lazy"
-                        className="w-full h-full object-cover"
-                      />
-                      <span className="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-ink/80 text-white text-[11px] font-medium">
-                        {sample.filmLabel}
-                      </span>
-                    </div>
-                    <div className="p-3.5 space-y-1">
-                      <div className="flex items-center justify-between gap-2">
-                        <p className="text-sm font-semibold text-ink">{sample.title}</p>
-                        {highlighted && (
-                          <Badge variant="terracotta" size="sm">
-                            Đang xem
-                          </Badge>
-                        )}
-                      </div>
-                      <p className="text-xs font-medium text-terracotta-cta">{sample.tagline}</p>
-                      <p className="text-xs text-ink-secondary leading-relaxed">
-                        {sample.description}
-                      </p>
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/80 to-transparent p-3">
+                  <p className="text-xs font-medium text-white leading-snug">{photo.caption}</p>
+                </div>
+              </button>
+            );
+          })}
         </div>
-
-        {/* Thẻ bản đồ mini + Chỉ đường */}
-        <aside className="lg:col-span-4 bg-surface border border-border rounded-[var(--radius-card)] p-4 flex flex-col justify-between gap-4">
-          <div className="space-y-3">
-            <div className="flex items-center justify-between gap-2">
-              <h2 className="text-base font-semibold font-serif text-ink">Vị trí Phòng Lab</h2>
-              <a
-                href={directionsUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 text-xs font-medium text-terracotta-cta hover:underline"
-              >
-                <span>Chỉ đường</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            </div>
-            <ClientLightMap
-              markers={[
-                {
-                  id: lab.id,
-                  slug: lab.slug,
-                  name: lab.name,
-                  address: lab.fullAddress,
-                  lat: mapLat,
-                  lon: mapLon,
-                },
-              ]}
-              selectedId={lab.id}
-              className="h-64"
-            />
-            <p className="text-xs text-ink-secondary leading-relaxed flex items-start gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-terracotta shrink-0 mt-0.5" />
-              <span>{lab.fullAddress}</span>
-            </p>
-          </div>
-
-          <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="block">
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              className="w-full"
-              rightIcon={<ExternalLink className="w-3.5 h-3.5" />}
-            >
-              Mở chỉ đường trên Google Maps
-            </Button>
-          </a>
-        </aside>
       </section>
 
-      {/* Main Split: Service Packages Pricing Table + Sticky Multi-Roll Cart */}
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <div className="lg:col-span-7 space-y-6">
-          {/* Blank-roll Refund Trust Banner */}
-          <div className="bg-sage-bg border border-sage-text/20 rounded-[var(--radius-card)] p-4 sm:p-5 flex items-start gap-3">
-            <ShieldCheck className="w-5 h-5 text-sage-text shrink-0 mt-0.5" />
-            <div className="space-y-1">
-              <p className="text-sm font-semibold text-sage-text">
-                Cam kết hoàn 100% phí quét ảnh nếu cuộn phim trắng
-              </p>
-              <p className="text-xs text-ink-secondary leading-relaxed">
-                Nếu cuộn phim của bạn không may tuột phim hoặc không có hình sau khi tráng,
-                tiệm sẽ tự động hoàn lại toàn bộ tiền scan vào Ví AnalogHub.
-              </p>
-            </div>
-          </div>
+      {/* Main 2-Column Editorial Split: Left 8 cols (Header + Scanner/Map + Pricing + Reviews) | Right 4 cols (Sticky Multi-Roll Cart) */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
+        <div className="lg:col-span-8 space-y-7">
+          {/* Lab Header Card + 3 Key Highlights */}
+          <section className="bg-canvas border border-border rounded-[var(--radius-card)] p-6 sm:p-7 shadow-[var(--shadow-editorial-card)] space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div className="flex flex-wrap items-center gap-2">
+                <Badge variant="sage">
+                  <span className="w-1.5 h-1.5 rounded-full bg-sage-text mr-1.5 inline-block" />
+                  Đang nhận cuộn phim
+                </Badge>
+                <Badge variant="neutral">
+                  <ShieldCheck className="w-3 h-3 mr-1 text-terracotta" />
+                  Đã kiểm định chuẩn hóa chất SafeLab
+                </Badge>
+                <Badge variant="amber">Trả ảnh đúng hạn 99.4%</Badge>
+                {areaLabel && <Badge variant="outline">{areaLabel}</Badge>}
+              </div>
 
-          <div className="space-y-4">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <h2 className="text-xl font-semibold font-serif text-ink">
-                Bảng giá tráng, scan &amp; in ảnh
-              </h2>
-              {processTabs.length > 1 && (
-                <Tabs items={processTabs} value={processFilter} onChange={setProcessFilter} />
+              <div className="flex flex-wrap items-center gap-2">
+                <StarRating rating={lab.avgRating} reviewCount={lab.reviewCount} />
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  leftIcon={<Scale className="w-3.5 h-3.5" />}
+                  onClick={() => setCompareOpen(true)}
+                >
+                  So sánh với Lab khác
+                </Button>
+                <Button
+                  type="button"
+                  variant={isFavorite ? "secondary" : "outline"}
+                  size="sm"
+                  aria-pressed={isFavorite}
+                  leftIcon={
+                    <Heart
+                      className={cn(
+                        "w-3.5 h-3.5",
+                        isFavorite ? "fill-terracotta-cta text-terracotta-cta" : ""
+                      )}
+                    />
+                  }
+                  onClick={handleToggleFavorite}
+                >
+                  {isFavorite ? "Đã lưu yêu thích" : "Lưu yêu thích"}
+                </Button>
+              </div>
+            </div>
+
+            <div className="space-y-2.5">
+              <h1 className="text-2xl sm:text-4xl font-semibold font-serif text-ink">{lab.name}</h1>
+              {lab.bio && (
+                <p className="text-sm sm:text-base text-ink-secondary leading-relaxed max-w-3xl">
+                  {lab.bio}
+                </p>
               )}
             </div>
 
+            {/* 3 Editorial Trust Highlight Cards (Stitch UI-03) */}
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+              <div className="rounded-xl bg-surface border border-border p-3.5 space-y-1">
+                <p className="font-serif text-lg font-semibold text-ink">24 giờ</p>
+                <p className="text-xs text-ink-secondary leading-relaxed">
+                  Trả file đám mây riêng tư tốc độ cao
+                </p>
+              </div>
+              <div className="rounded-xl bg-surface border border-border p-3.5 space-y-1">
+                <p className="font-serif text-lg font-semibold text-sage-text">100% Hoàn tiền</p>
+                <p className="text-xs text-ink-secondary leading-relaxed">
+                  Bồi hoàn phí nếu cuộn phim chụp hỏng trắng
+                </p>
+              </div>
+              <div className="rounded-xl bg-surface border border-border p-3.5 space-y-1">
+                <p className="font-serif text-lg font-semibold text-ink">60 ngày lưu trữ</p>
+                <p className="text-xs text-ink-secondary leading-relaxed">
+                  Bảo quản phim âm bản acid-free miễn phí
+                </p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-border text-sm">
+              <div className="flex items-start gap-2.5">
+                <MapPin className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-xs text-ink-muted">Địa chỉ gửi phim</p>
+                  <p className="text-ink font-medium">{lab.fullAddress}</p>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-2.5">
+                <Clock className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-xs text-ink-muted">Giờ mở cửa</p>
+                  {operatingHoursEntries.length > 0 ? (
+                    <ul className="space-y-0.5 text-ink">
+                      {operatingHoursEntries.map(([day, hours]) => (
+                        <li key={day}>
+                          <span className="font-medium">{day}:</span> {String(hours)}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : (
+                    <p className="text-ink font-medium">Thứ 2 – Chủ nhật · 08:30 – 20:30</p>
+                  )}
+                </div>
+              </div>
+
+              <div className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-terracotta shrink-0 mt-0.5" />
+                <div>
+                  <p className="text-xs text-ink-muted">Liên hệ trực tiếp</p>
+                  <p className="text-ink font-medium">{lab.phone || "Nhắn tin qua AnalogHub"}</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Sample Scan Comparison (8 cols) + Compact Mini-Map Card (4 cols) */}
+          <section className="grid grid-cols-1 xl:grid-cols-12 gap-5">
+            <div className="xl:col-span-8 bg-surface border border-border rounded-[var(--radius-card)] p-5 space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h2 className="text-base sm:text-lg font-semibold font-serif text-ink">
+                    So sánh ảnh mẫu máy scan tại tiệm
+                  </h2>
+                  <p className="text-xs text-ink-secondary">
+                    Đối chiếu sắc thái màu thực tế giữa Noritsu HS-1800 và Fuji Frontier SP-3000.
+                  </p>
+                </div>
+                <div className="inline-flex items-center gap-1 bg-canvas p-1 rounded-full border border-border self-start">
+                  {SCANNER_SAMPLES.map((sample) => (
+                    <button
+                      key={sample.id}
+                      type="button"
+                      onClick={() => setActiveScannerSample(sample.id)}
+                      className={cn(
+                        "px-2.5 py-1 rounded-full text-[11px] font-medium transition-colors cursor-pointer",
+                        activeScannerSample === sample.id
+                          ? "bg-terracotta-cta text-white"
+                          : "text-ink-secondary hover:text-ink"
+                      )}
+                    >
+                      {sample.title}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                {SCANNER_SAMPLES.map((sample) => {
+                  const highlighted = activeScannerSample === sample.id;
+                  return (
+                    <div
+                      key={sample.id}
+                      onClick={() => setActiveScannerSample(sample.id)}
+                      className={cn(
+                        "rounded-[var(--radius-card)] overflow-hidden border transition-all bg-canvas cursor-pointer",
+                        highlighted
+                          ? "border-terracotta ring-1 ring-terracotta/30"
+                          : "border-border opacity-85 hover:opacity-100"
+                      )}
+                    >
+                      <div className="relative aspect-[3/2] bg-surface overflow-hidden">
+                        <img
+                          src={sample.sampleUrl}
+                          alt={`Ảnh mẫu scan từ ${sample.title}`}
+                          loading="lazy"
+                          className="w-full h-full object-cover"
+                        />
+                        <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-canvas/90 text-ink text-[10px] font-semibold">
+                          {sample.toneBadge}
+                        </span>
+                        <span className="absolute bottom-2 left-2 px-2.5 py-0.5 rounded-full bg-ink/80 text-white text-[11px] font-medium">
+                          {sample.filmLabel}
+                        </span>
+                      </div>
+                      <div className="p-3.5 space-y-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <p className="text-sm font-semibold text-ink">{sample.title}</p>
+                          {highlighted && (
+                            <Badge variant="terracotta" size="sm">
+                              Đang xem
+                            </Badge>
+                          )}
+                        </div>
+                        <p className="text-xs font-medium text-terracotta-cta">{sample.tagline}</p>
+                        <p className="text-xs text-ink-secondary leading-relaxed">
+                          {sample.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Compact Location Mini-Map Card */}
+            <aside className="xl:col-span-4 bg-surface border border-border rounded-[var(--radius-card)] p-4 flex flex-col justify-between gap-3.5">
+              <div className="space-y-3">
+                <div className="flex items-center justify-between gap-2">
+                  <h2 className="text-base font-semibold font-serif text-ink">Vị trí Phòng Lab</h2>
+                  <a
+                    href={directionsUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 text-xs font-medium text-terracotta-cta hover:underline"
+                  >
+                    <span>Chỉ đường</span>
+                    <ExternalLink className="w-3.5 h-3.5" />
+                  </a>
+                </div>
+                <ClientLightMap
+                  markers={[
+                    {
+                      id: lab.id,
+                      slug: lab.slug,
+                      name: lab.name,
+                      address: lab.fullAddress,
+                      lat: mapLat,
+                      lon: mapLon,
+                    },
+                  ]}
+                  selectedId={lab.id}
+                  className="h-48"
+                />
+                <p className="text-xs text-ink-secondary leading-relaxed flex items-start gap-1.5">
+                  <MapPin className="w-3.5 h-3.5 text-terracotta shrink-0 mt-0.5" />
+                  <span>{lab.fullAddress}</span>
+                </p>
+              </div>
+
+              <a href={directionsUrl} target="_blank" rel="noopener noreferrer" className="block">
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="sm"
+                  className="w-full"
+                  rightIcon={<ExternalLink className="w-3.5 h-3.5" />}
+                >
+                  Mở chỉ đường trên Google Maps
+                </Button>
+              </a>
+            </aside>
+          </section>
+
+          {/* Service Packages Pricing Table (Stitch Editorial Card) */}
+          <section className="bg-canvas border border-border rounded-[var(--radius-card)] p-5 sm:p-6 shadow-[var(--shadow-editorial-sm)] space-y-5">
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h2 className="text-xl font-semibold font-serif text-ink">
+                  Bảng giá tráng, scan &amp; in ảnh
+                </h2>
+                <p className="text-xs text-ink-secondary mt-0.5">
+                  Chọn nhiều gói dịch vụ khác nhau để gom chung trong một đơn gửi phim.
+                </p>
+              </div>
+              <Badge variant="sage" size="sm">
+                <Sparkles className="w-3 h-3 mr-1" />
+                Hóa chất tươi mỗi sáng
+              </Badge>
+            </div>
+
+            {processTabs.length > 1 && (
+              <Tabs items={processTabs} value={processFilter} onChange={setProcessFilter} />
+            )}
+
             <div className="space-y-3">
-              {filteredPackages.map((pkg) => {
+              {filteredPackages.map((pkg, idx) => {
                 const isSelected = selectedPackage?.id === pkg.id;
                 const isPrint = isPrintingPackage(pkg);
                 const inCartCount = currentLabCartItems
@@ -728,6 +839,16 @@ export default function LabDetailPage() {
                         <span className="font-semibold text-sm sm:text-base text-ink">
                           {pkg.name}
                         </span>
+                        {idx === 0 && !isPrint && (
+                          <Badge variant="terracotta" size="sm">
+                            Phổ biến
+                          </Badge>
+                        )}
+                        {isPrint && (
+                          <Badge variant="amber" size="sm">
+                            Mới
+                          </Badge>
+                        )}
                         {inCartCount > 0 && (
                           <Badge variant="sage" size="sm">
                             Trong giỏ: {inCartCount}
@@ -780,30 +901,53 @@ export default function LabDetailPage() {
                 );
               })}
             </div>
-          </div>
+
+            {/* Blank-roll Refund SafeLab Guarantee Banner */}
+            <div className="bg-sage-bg border border-sage-text/20 rounded-[var(--radius-card)] p-4 flex items-start gap-3">
+              <ShieldCheck className="w-5 h-5 text-sage-text shrink-0 mt-0.5" />
+              <div className="space-y-1">
+                <p className="text-sm font-semibold text-sage-text">
+                  Cam kết hoàn 100% phí quét ảnh nếu cuộn phim trắng
+                </p>
+                <p className="text-xs text-ink-secondary leading-relaxed">
+                  Nếu cuộn phim của bạn không may tuột phim hoặc không có hình sau khi tráng,
+                  tiệm sẽ tự động hoàn lại toàn bộ tiền scan vào Ví AnalogHub.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Đánh giá khách hàng */}
+          <LabReviewSection
+            labId={lab.id}
+            labName={lab.name}
+            avgRating={lab.avgRating}
+            reviewCount={lab.reviewCount}
+          />
         </div>
 
-        {/* Sticky Multi-Roll Cart Summary Card */}
-        <aside className="lg:col-span-5 lg:sticky lg:top-20 bg-surface border border-border rounded-[var(--radius-card)] p-6 shadow-[var(--shadow-editorial-card)] space-y-5">
-          <div className="flex items-start justify-between gap-2">
-            <div className="space-y-1">
+        {/* Sticky Multi-Roll Booking Cart Card (Right 4 Cols — Stitch UI-03) */}
+        <aside className="lg:col-span-4 lg:sticky lg:top-20 bg-canvas border border-border rounded-[var(--radius-card)] p-5 sm:p-6 shadow-[var(--shadow-editorial-card)] space-y-5">
+          <div className="space-y-2 pb-3 border-b border-border">
+            <div className="flex items-center justify-between gap-2">
               <h2 className="text-lg font-semibold font-serif text-ink inline-flex items-center gap-2">
                 <ShoppingBag className="w-4 h-4 text-terracotta-cta" />
-                <span>Giỏ cuộn phim tại tiệm</span>
+                <span>Đặt dịch vụ tráng &amp; scan</span>
               </h2>
-              <p className="text-xs text-ink-secondary">
-                Thêm nhiều gói tráng, scan hoặc in ảnh khác nhau cho cùng một đơn gửi.
-              </p>
+              {cartTotalRolls > 0 && (
+                <Badge variant="terracotta" size="sm">
+                  {cartTotalRolls} cuộn
+                </Badge>
+              )}
             </div>
-            {cartTotalRolls > 0 && (
-              <Badge variant="terracotta" size="sm">
-                {cartTotalRolls} cuộn
-              </Badge>
-            )}
+            <div className="flex items-center gap-1.5 text-xs text-ink-secondary">
+              <span className="w-2 h-2 rounded-full bg-sage-text shrink-0" />
+              <span>Hôm nay nhận phim bình thường · Trả ảnh trong 24h</span>
+            </div>
           </div>
 
           {currentLabCartItems.length > 0 ? (
-            <div className="space-y-2.5 max-h-72 overflow-y-auto pr-1">
+            <div className="space-y-2.5 max-h-72 overflow-y-auto pr-0.5">
               {currentLabCartItems.map((item) => {
                 const printExtra = item.printOption?.enabled
                   ? item.printOption.pricePerRollVnd
@@ -812,14 +956,14 @@ export default function LabDetailPage() {
                 return (
                   <div
                     key={item.draftItemId}
-                    className="bg-canvas border border-border rounded-[var(--radius-control)] p-3.5 space-y-2.5"
+                    className="bg-terracotta-subtle/30 border border-terracotta/20 rounded-xl p-3.5 space-y-2.5"
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0">
-                        <p className="text-sm font-semibold text-ink leading-snug">
-                          {item.packageName}
+                        <p className="text-xs sm:text-sm font-semibold text-ink leading-snug">
+                          {item.rollQuantity}× {item.packageName}
                         </p>
-                        <p className="text-xs text-ink-secondary mt-0.5">
+                        <p className="text-[11px] text-ink-secondary mt-0.5">
                           {formatFilmFormatLabel(item.filmFormat)} · {formatVnd(lineUnitPrice)}/cuộn
                         </p>
                       </div>
@@ -833,8 +977,8 @@ export default function LabDetailPage() {
                       </button>
                     </div>
 
-                    <div className="flex items-center justify-between pt-2 border-t border-border/70">
-                      <div className="inline-flex items-center gap-1.5 border border-border-strong rounded-lg bg-surface px-1 py-0.5">
+                    <div className="flex items-center justify-between pt-2 border-t border-border/60">
+                      <div className="inline-flex items-center gap-1.5 border border-border-strong rounded-lg bg-canvas px-1 py-0.5">
                         <button
                           type="button"
                           aria-label={`Giảm số lượng ${item.packageName}`}
@@ -863,7 +1007,7 @@ export default function LabDetailPage() {
                         </button>
                       </div>
 
-                      <span className="text-sm font-semibold text-ink">
+                      <span className="text-xs sm:text-sm font-semibold text-terracotta-cta">
                         {formatVnd(lineUnitPrice * item.rollQuantity)}
                       </span>
                     </div>
@@ -872,7 +1016,7 @@ export default function LabDetailPage() {
               })}
             </div>
           ) : selectedPackage ? (
-            <div className="bg-canvas border border-border rounded-[var(--radius-control)] p-4 space-y-3">
+            <div className="bg-surface border border-border rounded-xl p-4 space-y-3">
               <div className="flex items-start justify-between gap-2">
                 <div>
                   <p className="text-sm font-semibold text-ink">{selectedPackage.name}</p>
@@ -889,7 +1033,7 @@ export default function LabDetailPage() {
               </div>
 
               <div className="flex items-center justify-between pt-3 border-t border-border">
-                <span className="text-sm text-ink-secondary">Số lượng cuộn phim</span>
+                <span className="text-xs sm:text-sm text-ink-secondary">Số lượng cuộn phim</span>
                 <div className="inline-flex items-center gap-2 border border-border-strong rounded-lg bg-canvas px-1.5 py-1">
                   <button
                     type="button"
@@ -916,15 +1060,26 @@ export default function LabDetailPage() {
           )}
 
           {(currentLabCartItems.length > 0 || selectedPackage) && (
-            <div className="flex items-center justify-between text-sm pt-2 border-t border-border">
-              <span className="text-ink-secondary">Tổng tạm tính</span>
-              <span className="text-xl font-semibold text-ink">
-                {formatVnd(
-                  currentLabCartItems.length > 0
-                    ? cartTotalVnd
-                    : Number(selectedPackage?.unitPriceVnd || 0) * rollQty
-                )}
-              </span>
+            <div className="pt-3 border-t border-border space-y-2 text-xs">
+              <div className="flex items-center justify-between text-ink-secondary">
+                <span>Lưu trữ AnalogHub Cloud</span>
+                <span className="px-2 py-0.5 rounded bg-sage-bg text-sage-text font-medium">
+                  Miễn phí
+                </span>
+              </div>
+              <div className="flex items-center justify-between text-sm pt-2 border-t border-border">
+                <span className="font-medium text-ink">Tổng cộng thanh toán</span>
+                <span className="font-serif text-xl font-semibold text-terracotta-cta">
+                  {formatVnd(
+                    currentLabCartItems.length > 0
+                      ? cartTotalVnd
+                      : Number(selectedPackage?.unitPriceVnd || 0) * rollQty
+                  )}
+                </span>
+              </div>
+              <p className="text-[11px] text-ink-muted text-right">
+                Đã bao gồm VAT &amp; bảo hiểm SafeLab
+              </p>
             </div>
           )}
 
@@ -959,16 +1114,19 @@ export default function LabDetailPage() {
               Nhắn tin hỏi tiệm
             </Button>
           </div>
+
+          <div className="p-3 rounded-xl bg-surface border border-border/80 space-y-2 text-[11px] text-ink-secondary">
+            <div className="flex items-start gap-2">
+              <MapPin className="w-3.5 h-3.5 text-terracotta shrink-0 mt-0.5" />
+              <span>Gửi phim qua hỏa tốc hoặc mang trực tiếp tới {lab.fullAddress}.</span>
+            </div>
+            <div className="flex items-start gap-2">
+              <Clock className="w-3.5 h-3.5 text-terracotta shrink-0 mt-0.5" />
+              <span>Nhận phim liên tục: 08:30 – 20:30 (Cả thứ 7 &amp; Chủ Nhật).</span>
+            </div>
+          </div>
         </aside>
       </div>
-
-      {/* Đánh giá khách hàng */}
-      <LabReviewSection
-        labId={lab.id}
-        labName={lab.name}
-        avgRating={lab.avgRating}
-        reviewCount={lab.reviewCount}
-      />
 
       {/* Compare Drawer */}
       <LabCompareDrawer

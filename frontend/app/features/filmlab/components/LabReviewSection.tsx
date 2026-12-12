@@ -28,6 +28,13 @@ export interface LabReviewSectionProps {
 
 type ReviewFilter = "ALL" | "WITH_PHOTOS" | "5_STAR" | "4_STAR";
 
+function getAuthorInitials(name: string): string {
+  const parts = name.trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 0) return "AH";
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return `${parts[0][0]}${parts[parts.length - 1][0]}`.toUpperCase();
+}
+
 export const LabReviewSection: React.FC<LabReviewSectionProps> = ({
   labId,
   labName,
@@ -46,6 +53,7 @@ export const LabReviewSection: React.FC<LabReviewSectionProps> = ({
   const [scannerLabel, setScannerLabel] = useState("Noritsu HS-1800");
   const [comment, setComment] = useState("");
   const [localReviews, setLocalReviews] = useState<LabReviewDto[]>([]);
+  const [showAll, setShowAll] = useState(false);
 
   const reviewsQuery = useQuery({
     queryKey: queryKeys.labs.reviews(labId),
@@ -194,7 +202,9 @@ export const LabReviewSection: React.FC<LabReviewSectionProps> = ({
                   style={{ width: `${row.percent}%` }}
                 />
               </div>
-              <span className="w-10 text-ink-muted tabular-nums shrink-0">{row.count}</span>
+              <span className="w-16 text-right text-ink-muted tabular-nums shrink-0">
+                {row.percent}% ({row.count})
+              </span>
             </div>
           ))}
         </div>
@@ -228,76 +238,100 @@ export const LabReviewSection: React.FC<LabReviewSectionProps> = ({
           Chưa có đánh giá nào khớp bộ lọc này.
         </p>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {filteredReviews.map((rev) => (
-            <article
-              key={rev.id}
-              className="rounded-[var(--radius-card)] bg-surface border border-border p-4 sm:p-5 space-y-3 flex flex-col justify-between"
-            >
-              <div className="space-y-2.5">
-                <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <div className="flex items-center gap-1.5">
-                      <p className="text-sm font-semibold text-ink">{rev.authorName}</p>
-                      {rev.verifiedOrder && (
-                        <CheckCircle2
-                          className="w-3.5 h-3.5 text-sage-text shrink-0"
-                          aria-label="Đã gửi phim tại tiệm"
-                        />
-                      )}
+        <div className="space-y-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            {(showAll ? filteredReviews : filteredReviews.slice(0, 4)).map((rev) => (
+              <article
+                key={rev.id}
+                className="rounded-[var(--radius-card)] bg-surface border border-border p-4 sm:p-5 space-y-3 flex flex-col justify-between"
+              >
+                <div className="space-y-2.5">
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="flex items-center gap-2.5 min-w-0">
+                      <span className="w-9 h-9 rounded-full bg-terracotta-subtle text-terracotta-cta text-xs font-semibold flex items-center justify-center shrink-0">
+                        {getAuthorInitials(rev.authorName)}
+                      </span>
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-1.5">
+                          <p className="text-sm font-semibold text-ink truncate">
+                            {rev.authorName}
+                          </p>
+                          {rev.verifiedOrder && (
+                            <CheckCircle2
+                              className="w-3.5 h-3.5 text-sage-text shrink-0"
+                              aria-label="Đã gửi phim tại tiệm"
+                            />
+                          )}
+                        </div>
+                        <p className="text-[11px] text-ink-muted">{formatDateVi(rev.createdAt)}</p>
+                      </div>
                     </div>
-                    <p className="text-[11px] text-ink-muted">{formatDateVi(rev.createdAt)}</p>
+
+                    <div className="inline-flex items-center gap-0.5 shrink-0">
+                      {[1, 2, 3, 4, 5].map((s) => (
+                        <Star
+                          key={s}
+                          className={cn(
+                            "w-3.5 h-3.5",
+                            s <= Math.round(rev.rating)
+                              ? "fill-terracotta text-terracotta"
+                              : "text-border-strong"
+                          )}
+                        />
+                      ))}
+                    </div>
                   </div>
 
-                  <div className="inline-flex items-center gap-0.5 shrink-0">
-                    {[1, 2, 3, 4, 5].map((s) => (
-                      <Star
-                        key={s}
-                        className={cn(
-                          "w-3.5 h-3.5",
-                          s <= Math.round(rev.rating)
-                            ? "fill-terracotta text-terracotta"
-                            : "text-border-strong"
-                        )}
+                  {(rev.filmStockLabel || rev.scannerLabel) && (
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {rev.filmStockLabel && (
+                        <Badge variant="neutral" size="sm">
+                          <Camera className="w-3 h-3 mr-1" />
+                          {rev.filmStockLabel}
+                        </Badge>
+                      )}
+                      {rev.scannerLabel && (
+                        <Badge variant="outline" size="sm">
+                          {rev.scannerLabel}
+                        </Badge>
+                      )}
+                    </div>
+                  )}
+
+                  <p className="text-sm text-ink-secondary leading-relaxed">{rev.comment}</p>
+                </div>
+
+                {rev.samplePhotoUrls && rev.samplePhotoUrls.length > 0 && (
+                  <div className="flex items-center gap-2 pt-2 border-t border-border/70">
+                    {rev.samplePhotoUrls.map((photoUrl, idx) => (
+                      <img
+                        key={`${rev.id}-img-${idx}`}
+                        src={photoUrl}
+                        alt={`Ảnh scan mẫu từ ${rev.authorName}`}
+                        loading="lazy"
+                        className="w-20 h-14 object-cover rounded-lg border border-border bg-canvas"
                       />
                     ))}
                   </div>
-                </div>
-
-                {(rev.filmStockLabel || rev.scannerLabel) && (
-                  <div className="flex flex-wrap items-center gap-1.5">
-                    {rev.filmStockLabel && (
-                      <Badge variant="neutral" size="sm">
-                        <Camera className="w-3 h-3 mr-1" />
-                        {rev.filmStockLabel}
-                      </Badge>
-                    )}
-                    {rev.scannerLabel && (
-                      <Badge variant="outline" size="sm">
-                        {rev.scannerLabel}
-                      </Badge>
-                    )}
-                  </div>
                 )}
+              </article>
+            ))}
+          </div>
 
-                <p className="text-sm text-ink-secondary leading-relaxed">{rev.comment}</p>
-              </div>
-
-              {rev.samplePhotoUrls && rev.samplePhotoUrls.length > 0 && (
-                <div className="flex items-center gap-2 pt-2 border-t border-border/70">
-                  {rev.samplePhotoUrls.map((photoUrl, idx) => (
-                    <img
-                      key={`${rev.id}-img-${idx}`}
-                      src={photoUrl}
-                      alt={`Ảnh scan mẫu từ ${rev.authorName}`}
-                      loading="lazy"
-                      className="w-20 h-14 object-cover rounded-lg border border-border bg-canvas"
-                    />
-                  ))}
-                </div>
-              )}
-            </article>
-          ))}
+          {filteredReviews.length > 4 && (
+            <div className="text-center pt-1">
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={() => setShowAll((prev) => !prev)}
+              >
+                {showAll
+                  ? "Thu gọn danh sách đánh giá"
+                  : `Xem thêm ${filteredReviews.length - 4} đánh giá`}
+              </Button>
+            </div>
+          )}
         </div>
       )}
 
