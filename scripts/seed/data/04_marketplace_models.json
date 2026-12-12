@@ -1,0 +1,4338 @@
+[
+  {
+    "id": "model-001",
+    "slug": "nikon-fm2n",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "FM2n",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 7500000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI/AI-S)",
+      "shutterSpeed": "1s – 1/4000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ hoàn toàn huyền thoại tốc độ màn trập 1/4000s, đo sáng LED +-0 chuẩn xác.",
+    "photoAssetIds": [
+      "mkt-nikon-fm2n-1",
+      "mkt-nikon-fm2n-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-fm2n-1.jpg",
+      "public/marketplace/models/nikon-fm2n-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-002",
+    "slug": "nikon-fm",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "FM",
+    "priceMinVnd": 2800000,
+    "priceMaxVnd": 4200000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI)",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Thân máy Nikon FM cơ khí bền bỉ, đo sáng chính xác, view ngắm sáng rõ.",
+    "photoAssetIds": [
+      "mkt-nikon-fm-1",
+      "mkt-nikon-fm-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-fm-1.jpg",
+      "public/marketplace/models/nikon-fm-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-003",
+    "slug": "nikon-fe2",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "FE2",
+    "priceMinVnd": 3800000,
+    "priceMaxVnd": 5800000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI/AI-S)",
+      "shutterSpeed": "8s – 1/4000s + Auto",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR bán tự động ưu tiên khẩu độ với kim đo sáng trực quan và đồng bộ flash 1/250s.",
+    "photoAssetIds": [
+      "mkt-nikon-fe2-1",
+      "mkt-nikon-fe2-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-fe2-1.jpg",
+      "public/marketplace/models/nikon-fe2-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-004",
+    "slug": "nikon-f3-hp",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F3 HP",
+    "priceMinVnd": 6800000,
+    "priceMaxVnd": 11500000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI/AI-S)",
+      "shutterSpeed": "8s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Flagship Nikon F3 High-Eyepoint thiết kế bởi Giugiaro, màn trập Titanium siêu bền.",
+    "photoAssetIds": [
+      "mkt-nikon-f3-hp-1",
+      "mkt-nikon-f3-hp-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f3-hp-1.jpg",
+      "public/marketplace/models/nikon-f3-hp-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-005",
+    "slug": "nikon-f2-photomic",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F2 Photomic",
+    "priceMinVnd": 5500000,
+    "priceMaxVnd": 9000000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "shutterSpeed": "10s – 1/2000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Đỉnh cao máy cơ chuyên nghiệp thập niên 70 của Nikon, gù đo sáng thay thế linh hoạt.",
+    "photoAssetIds": [
+      "mkt-nikon-f2-photomic-1",
+      "mkt-nikon-f2-photomic-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f2-photomic-1.jpg",
+      "public/marketplace/models/nikon-f2-photomic-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-006",
+    "slug": "nikon-f",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F",
+    "priceMinVnd": 5000000,
+    "priceMaxVnd": 8500000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Huyền thoại Nikon F đời đầu mở ra kỷ nguyên SLR chuyên nghiệp.",
+    "photoAssetIds": [
+      "mkt-nikon-f-1",
+      "mkt-nikon-f-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f-1.jpg",
+      "public/marketplace/models/nikon-f-2.jpg"
+    ],
+    "matchType": "wikidata_exact"
+  },
+  {
+    "id": "model-007",
+    "slug": "nikon-f4",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F4",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 7800000,
+    "technicalSpecs": {
+      "mountType": "Nikon F AF",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR lấy nét tự động đầu bảng Nikon kết hợp núm vặn cơ học cổ điển.",
+    "photoAssetIds": [
+      "mkt-nikon-f4-1",
+      "mkt-nikon-f4-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f4-1.jpg",
+      "public/marketplace/models/nikon-f4-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-008",
+    "slug": "nikon-f5",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F5",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 12000000,
+    "technicalSpecs": {
+      "mountType": "Nikon F AF",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Quái vật tốc độ 8 fps dùng đo sáng ma trận màu 1005 pixel cực kỳ chuẩn xác.",
+    "photoAssetIds": [
+      "mkt-nikon-f5-1",
+      "mkt-nikon-f5-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f5-1.jpg",
+      "public/marketplace/models/nikon-f5-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-009",
+    "slug": "nikon-f6",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F6",
+    "priceMinVnd": 19000000,
+    "priceMaxVnd": 29000000,
+    "technicalSpecs": {
+      "mountType": "Nikon F AF-S/G",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR phim tối tân cuối cùng của Nikon, tương thích hoàn hảo lens G VR hiện đại.",
+    "photoAssetIds": [
+      "mkt-nikon-f6-1",
+      "mkt-nikon-f6-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f6-1.jpg",
+      "public/marketplace/models/nikon-f6-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-010",
+    "slug": "nikon-f100",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "F100",
+    "priceMinVnd": 4200000,
+    "priceMaxVnd": 6800000,
+    "technicalSpecs": {
+      "mountType": "Nikon F AF-S/G",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy film AF gọn nhẹ, lấy nét nhanh chuẩn, tương thích mọi ống kính AF-S.",
+    "photoAssetIds": [
+      "mkt-nikon-f100-1",
+      "mkt-nikon-f100-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-f100-1.jpg",
+      "public/marketplace/models/nikon-f100-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-011",
+    "slug": "nikon-fa",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "FA",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 5200000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI-S)",
+      "shutterSpeed": "1s – 1/4000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy SLR đầu tiên trang bị đo sáng ma trận đa vùng AMP của Nikon.",
+    "photoAssetIds": [
+      "mkt-nikon-fa-1",
+      "mkt-nikon-fa-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-fa-1.jpg",
+      "public/marketplace/models/nikon-fa-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-012",
+    "slug": "nikon-fg",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "FG",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 2900000,
+    "technicalSpecs": {
+      "mountType": "Nikon F (AI-S)",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Thân máy Nikon nhỏ gọn, nhẹ tay, có chế độ Program và Aperture Priority.",
+    "photoAssetIds": [
+      "mkt-nikon-fg-1",
+      "mkt-nikon-fg-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-fg-1.jpg",
+      "public/marketplace/models/nikon-fg-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-013",
+    "slug": "nikon-nikkormat-ft2",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "Nikkormat FT2",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Thân máy cơ thép đúc chắc nịch, dùng pin LR44 tiện lợi.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkormat-ft2-1",
+      "mkt-nikon-nikkormat-ft2-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkormat-ft2-1.jpg",
+      "public/marketplace/models/nikon-nikkormat-ft2-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-014",
+    "slug": "nikon-35ti",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "35Ti",
+    "priceMinVnd": 14500000,
+    "priceMaxVnd": 21000000,
+    "technicalSpecs": {
+      "mountType": "Ống kính Nikkor 35mm f/2.8",
+      "shutterSpeed": "2s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Compact Titanium cao cấp nổi tiếng với cụm đồng hồ kim Seiko analog trên nóc máy.",
+    "photoAssetIds": [
+      "mkt-nikon-35ti-1",
+      "mkt-nikon-35ti-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-35ti-1.jpg",
+      "public/marketplace/models/nikon-35ti-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-015",
+    "slug": "nikon-28ti",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "28Ti",
+    "priceMinVnd": 16000000,
+    "priceMaxVnd": 24000000,
+    "technicalSpecs": {
+      "mountType": "Ống kính Nikkor 28mm f/2.8",
+      "shutterSpeed": "2s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Phiên bản góc rộng 28mm vỏ đen Titanium sang trọng cho ảnh đường phố.",
+    "photoAssetIds": [
+      "mkt-nikon-28ti-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-28ti-1.jpg"
+    ],
+    "matchType": "brand_fallback"
+  },
+  {
+    "id": "model-016",
+    "slug": "nikon-nikonos-v",
+    "category": "CAMERA_BODY",
+    "brand": "Nikon",
+    "modelName": "Nikonos V",
+    "priceMinVnd": 3800000,
+    "priceMaxVnd": 6200000,
+    "technicalSpecs": {
+      "mountType": "Nikonos UW",
+      "shutterSpeed": "1/30s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy ảnh film lặn biển chịu áp lực sâu 50m không cần housing.",
+    "photoAssetIds": [
+      "mkt-nikon-nikonos-v-1",
+      "mkt-nikon-nikonos-v-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikonos-v-1.jpg",
+      "public/marketplace/models/nikon-nikonos-v-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-017",
+    "slug": "canon-ae-1",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "AE-1",
+    "priceMinVnd": 1600000,
+    "priceMaxVnd": 2900000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "shutterSpeed": "2s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR bán tự động quốc dân ưu tiên tốc độ, màn trập vang tiếng đặc trưng.",
+    "photoAssetIds": [
+      "mkt-canon-ae-1-1",
+      "mkt-canon-ae-1-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-ae-1-1.jpg",
+      "public/marketplace/models/canon-ae-1-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-018",
+    "slug": "canon-ae-1-program",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "AE-1 Program",
+    "priceMinVnd": 2000000,
+    "priceMaxVnd": 3400000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "shutterSpeed": "2s – 1/1000s + Program",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Bản nâng cấp của AE-1 bổ sung chế độ Program tự động hoàn toàn cho người mới.",
+    "photoAssetIds": [
+      "mkt-canon-ae-1-program-1",
+      "mkt-canon-ae-1-program-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-ae-1-program-1.jpg",
+      "public/marketplace/models/canon-ae-1-program-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-019",
+    "slug": "canon-a-1",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "A-1",
+    "priceMinVnd": 2600000,
+    "priceMaxVnd": 4200000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "shutterSpeed": "30s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR đầu tiên tích hợp đủ cả 4 chế độ P/Av/Tv/M với màn hình LED trong viewfinder.",
+    "photoAssetIds": [
+      "mkt-canon-a-1-1",
+      "mkt-canon-a-1-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-a-1-1.jpg",
+      "public/marketplace/models/canon-a-1-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-020",
+    "slug": "canon-f-1-new",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "F-1 New",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 10500000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "shutterSpeed": "8s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Body chuyên nghiệp đầu bảng ngàm FD, khung kim loại siêu bền.",
+    "photoAssetIds": [
+      "mkt-canon-f-1-new-1",
+      "mkt-canon-f-1-new-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-f-1-new-1.jpg",
+      "public/marketplace/models/canon-f-1-new-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-021",
+    "slug": "canon-ftb-ql",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "FTb QL",
+    "priceMinVnd": 1600000,
+    "priceMaxVnd": 2800000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ hoàn toàn với cơ chế lắp film nhanh QL tiện lợi.",
+    "photoAssetIds": [
+      "mkt-canon-ftb-ql-1",
+      "mkt-canon-ftb-ql-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-ftb-ql-1.jpg",
+      "public/marketplace/models/canon-ftb-ql-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-022",
+    "slug": "canon-eos-1v",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "EOS-1V",
+    "priceMinVnd": 11000000,
+    "priceMaxVnd": 17500000,
+    "technicalSpecs": {
+      "mountType": "Canon EF",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Đỉnh cao SLR phim ngàm EF của Canon, chống chịu thời tiết và AF 45 điểm.",
+    "photoAssetIds": [
+      "mkt-canon-eos-1v-1",
+      "mkt-canon-eos-1v-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-eos-1v-1.jpg",
+      "public/marketplace/models/canon-eos-1v-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-023",
+    "slug": "canon-eos-3",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "EOS 3",
+    "priceMinVnd": 5200000,
+    "priceMaxVnd": 8200000,
+    "technicalSpecs": {
+      "mountType": "Canon EF",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR ngàm EF trang bị công nghệ Eye-Control AF độc đáo.",
+    "photoAssetIds": [
+      "mkt-canon-eos-3-1",
+      "mkt-canon-eos-3-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-eos-3-1.jpg",
+      "public/marketplace/models/canon-eos-3-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-024",
+    "slug": "canon-eos-50-elan-ii",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "EOS 50 / Elan II",
+    "priceMinVnd": 1200000,
+    "priceMaxVnd": 2200000,
+    "technicalSpecs": {
+      "mountType": "Canon EF",
+      "shutterSpeed": "30s – 1/4000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Body ngàm EF nhẹ nhàng dễ dùng với toàn bộ ống kính Canon DSLR.",
+    "photoAssetIds": [
+      "mkt-canon-eos-50-elan-ii-1",
+      "mkt-canon-eos-50-elan-ii-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-eos-50-elan-ii-1.jpg",
+      "public/marketplace/models/canon-eos-50-elan-ii-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-025",
+    "slug": "canon-canonet-ql17-giii",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "Canonet QL17 GIII",
+    "priceMinVnd": 2800000,
+    "priceMaxVnd": 4600000,
+    "technicalSpecs": {
+      "mountType": "Ống kính liền 40mm f/1.7",
+      "shutterSpeed": "1/4s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder nhỏ gọn lừng danh với ống kính 40mm f/1.7 sắc nét và màn trập lá siêu êm.",
+    "photoAssetIds": [
+      "mkt-canon-canonet-ql17-giii-1",
+      "mkt-canon-canonet-ql17-giii-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-canonet-ql17-giii-1.jpg",
+      "public/marketplace/models/canon-canonet-ql17-giii-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-026",
+    "slug": "canon-7-rangefinder",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "7 Rangefinder",
+    "priceMinVnd": 5500000,
+    "priceMaxVnd": 8800000,
+    "technicalSpecs": {
+      "mountType": "Leica Thread Mount L39",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder ngàm L39 với khung ngắm 35/50/85/100/135mm sáng rõ.",
+    "photoAssetIds": [
+      "mkt-canon-7-rangefinder-1",
+      "mkt-canon-7-rangefinder-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-7-rangefinder-1.jpg",
+      "public/marketplace/models/canon-7-rangefinder-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-027",
+    "slug": "canon-p-populaire",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "P (Populaire)",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 7600000,
+    "technicalSpecs": {
+      "mountType": "Leica Thread Mount L39",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder cơ thuần túy dáng cổ điển tuyệt đẹp của Canon năm 1959.",
+    "photoAssetIds": [
+      "mkt-canon-p-populaire-1",
+      "mkt-canon-p-populaire-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-p-populaire-1.jpg",
+      "public/marketplace/models/canon-p-populaire-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-028",
+    "slug": "canon-demi-ee17",
+    "category": "CAMERA_BODY",
+    "brand": "Canon",
+    "modelName": "Demi EE17",
+    "priceMinVnd": 1500000,
+    "priceMaxVnd": 2600000,
+    "technicalSpecs": {
+      "mountType": "Ống kính 30mm f/1.7",
+      "shutterSpeed": "1/8s – 1/500s",
+      "filmFormat": "35mm Half-frame (72 kiểu)"
+    },
+    "descriptionVi": "Máy Half-frame cao cấp chụp 72 kiểu trên 1 cuộn film 36 tấm.",
+    "photoAssetIds": [
+      "mkt-canon-demi-ee17-1",
+      "mkt-canon-demi-ee17-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-demi-ee17-1.jpg",
+      "public/marketplace/models/canon-demi-ee17-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-029",
+    "slug": "leica-m6-classic",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "M6 Classic",
+    "priceMinVnd": 56000000,
+    "priceMaxVnd": 78000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Biểu tượng Rangefinder cơ học kết hợp đo sáng TTL, khung ngắm 0.72x sáng trong.",
+    "photoAssetIds": [
+      "mkt-leica-m6-classic-1",
+      "mkt-leica-m6-classic-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-m6-classic-1.jpg",
+      "public/marketplace/models/leica-m6-classic-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-030",
+    "slug": "leica-m3-double-stroke",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "M3 Double Stroke",
+    "priceMinVnd": 36000000,
+    "priceMaxVnd": 54000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Huyền thoại mở đầu dòng M năm 1954 với khung ngắm 0.91x lớn nhất lịch sử Leica.",
+    "photoAssetIds": [
+      "mkt-leica-m3-double-stroke-1",
+      "mkt-leica-m3-double-stroke-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-m3-double-stroke-1.jpg",
+      "public/marketplace/models/leica-m3-double-stroke-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-031",
+    "slug": "leica-m2",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "M2",
+    "priceMinVnd": 30000000,
+    "priceMaxVnd": 44000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder tối giản dành cho tiêu cự 35mm, 50mm và 90mm.",
+    "photoAssetIds": [
+      "mkt-leica-m2-1",
+      "mkt-leica-m2-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-m2-1.jpg",
+      "public/marketplace/models/leica-m2-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-032",
+    "slug": "leica-m4",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "M4",
+    "priceMinVnd": 35000000,
+    "priceMaxVnd": 52000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Cải tiến cần tua phim chéo và nạp film nhanh cực kỳ được giới sưu tầm ưa chuộng.",
+    "photoAssetIds": [
+      "mkt-leica-m4-1",
+      "mkt-leica-m4-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-m4-1.jpg",
+      "public/marketplace/models/leica-m4-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-033",
+    "slug": "leica-m7",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "M7",
+    "priceMinVnd": 58000000,
+    "priceMaxVnd": 82000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "32s – 1/1000s AE",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Leica M màn trập điện tử hỗ trợ ưu tiên khẩu độ A và mã DX tự động.",
+    "photoAssetIds": [
+      "mkt-leica-m7-1",
+      "mkt-leica-m7-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-m7-1.jpg",
+      "public/marketplace/models/leica-m7-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-034",
+    "slug": "leica-mp",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "MP",
+    "priceMinVnd": 85000000,
+    "priceMaxVnd": 118000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Phiên bản cơ khí hoàn hảo phủ sơn đen bóng hoặc bạc chrome cổ điển.",
+    "photoAssetIds": [
+      "mkt-leica-mp-1",
+      "mkt-leica-mp-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-mp-1.jpg",
+      "public/marketplace/models/leica-mp-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-035",
+    "slug": "leica-cl",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "CL",
+    "priceMinVnd": 14500000,
+    "priceMaxVnd": 21000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1/2s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder ngàm M nhỏ gọn nhất, đồng phát triển cùng Minolta.",
+    "photoAssetIds": [
+      "mkt-leica-cl-1",
+      "mkt-leica-cl-2"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-cl-1.jpg",
+      "public/marketplace/models/leica-cl-2.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-036",
+    "slug": "leica-r6-2",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "R6.2",
+    "priceMinVnd": 18000000,
+    "priceMaxVnd": 27000000,
+    "technicalSpecs": {
+      "mountType": "Leica R",
+      "shutterSpeed": "1s – 1/2000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ hoàn toàn đỉnh cao của dòng Leica R với tốc độ 1/2000s.",
+    "photoAssetIds": [
+      "mkt-leica-r6-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-r6-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-037",
+    "slug": "leica-iiic-iiif",
+    "category": "CAMERA_BODY",
+    "brand": "Leica",
+    "modelName": "IIIc / IIIf",
+    "priceMinVnd": 10500000,
+    "priceMaxVnd": 17000000,
+    "technicalSpecs": {
+      "mountType": "Leica Thread Mount L39",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Barnack Leica cổ điển nhỏ gọn bỏ túi, hoàn thiện cơ khí Đức tinh xảo.",
+    "photoAssetIds": [
+      "mkt-leica-iiic-iiif-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-iiic-iiif-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-038",
+    "slug": "olympus-om-1",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "OM-1",
+    "priceMinVnd": 2400000,
+    "priceMaxVnd": 4200000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ khí siêu nhỏ gọn của kỹ sư Maitani với viewfinder khổng lồ sáng rực.",
+    "photoAssetIds": [
+      "mkt-olympus-om-1-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-om-1-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-039",
+    "slug": "olympus-om-2n",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "OM-2n",
+    "priceMinVnd": 2800000,
+    "priceMaxVnd": 4600000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "shutterSpeed": "120s – 1/1000s AE",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Nổi tiếng với hệ thống đo sáng OTF trực tiếp trên bề mặt phim khi phơi đêm.",
+    "photoAssetIds": [
+      "mkt-olympus-om-2n-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-om-2n-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-040",
+    "slug": "olympus-om-4-ti",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "OM-4 Ti",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 10500000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "shutterSpeed": "240s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Đo sáng đa điểm Multi-Spot lên tới 8 điểm, vỏ Titanium siêu nhẹ.",
+    "photoAssetIds": [
+      "mkt-olympus-om-4-ti-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-om-4-ti-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-041",
+    "slug": "olympus-mju-ii-stylus-epic",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "Mju II (Stylus Epic)",
+    "priceMinVnd": 5500000,
+    "priceMaxVnd": 8800000,
+    "technicalSpecs": {
+      "mountType": "Zuiko 35mm f/2.8",
+      "shutterSpeed": "4s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Point & Shoot chống nước nhẹ huyền thoại với ống kính 35mm f/2.8 cực nét.",
+    "photoAssetIds": [
+      "mkt-olympus-mju-ii-stylus-epic-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-mju-ii-stylus-epic-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-042",
+    "slug": "olympus-xa",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "XA",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 4900000,
+    "technicalSpecs": {
+      "mountType": "Zuiko 35mm f/2.8",
+      "shutterSpeed": "10s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder nắp trượt siêu nhỏ gọn lấy nét điểm vàng thực thụ.",
+    "photoAssetIds": [
+      "mkt-olympus-xa-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-xa-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-043",
+    "slug": "olympus-trip-35",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "Trip 35",
+    "priceMinVnd": 1400000,
+    "priceMaxVnd": 2400000,
+    "technicalSpecs": {
+      "mountType": "Zuiko 40mm f/2.8",
+      "shutterSpeed": "1/40s – 1/200s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy du lịch dùng pin năng lượng mặt trời Selenium không cần pin.",
+    "photoAssetIds": [
+      "mkt-olympus-trip-35-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-trip-35-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-044",
+    "slug": "olympus-pen-ee-3",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "Pen EE-3",
+    "priceMinVnd": 1300000,
+    "priceMaxVnd": 2300000,
+    "technicalSpecs": {
+      "mountType": "Zuiko 28mm f/3.5",
+      "shutterSpeed": "1/40s – 1/200s",
+      "filmFormat": "35mm Half-frame"
+    },
+    "descriptionVi": "Máy Half-frame 72 kiểu đo sáng Selenium cổ điển.",
+    "photoAssetIds": [
+      "mkt-olympus-pen-ee-3-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-pen-ee-3-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-045",
+    "slug": "olympus-pen-f-ft",
+    "category": "CAMERA_BODY",
+    "brand": "Olympus",
+    "modelName": "Pen F / FT",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 7800000,
+    "technicalSpecs": {
+      "mountType": "Olympus Pen F",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "35mm Half-frame"
+    },
+    "descriptionVi": "Máy SLR Half-frame thay ống kính duy nhất với màn trập titanium xoay.",
+    "photoAssetIds": [
+      "mkt-olympus-pen-f-ft-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-pen-f-ft-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-046",
+    "slug": "pentax-k1000",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "K1000",
+    "priceMinVnd": 1900000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ hoàn toàn chuẩn mực cho sinh viên nhiếp ảnh, bền bỉ suốt nhiều thập kỷ.",
+    "photoAssetIds": [
+      "mkt-pentax-k1000-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-k1000-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-047",
+    "slug": "pentax-spotmatic-sp",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "Spotmatic SP",
+    "priceMinVnd": 1500000,
+    "priceMaxVnd": 2800000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR ngàm xoáy M42 kinh điển tương thích kho ống kính Takumar và Helios.",
+    "photoAssetIds": [
+      "mkt-pentax-spotmatic-sp-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-spotmatic-sp-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-048",
+    "slug": "pentax-mx",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "MX",
+    "priceMinVnd": 2800000,
+    "priceMaxVnd": 4500000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ nhỏ gọn nhất ngàm K, hiển thị tốc độ và khẩu độ trực tiếp trong kính ngắm.",
+    "photoAssetIds": [
+      "mkt-pentax-mx-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-mx-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-049",
+    "slug": "pentax-me-super",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "ME Super",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 3000000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "shutterSpeed": "4s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Nhỏ gọn với chế độ A và chỉnh tốc bằng nút bấm điện tử.",
+    "photoAssetIds": [
+      "mkt-pentax-me-super-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-me-super-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-050",
+    "slug": "pentax-lx",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "LX",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 12000000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "shutterSpeed": "125s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Flagship chuyên nghiệp của Pentax chống bụi ẩm và thay gù ngắm linh hoạt.",
+    "photoAssetIds": [
+      "mkt-pentax-lx-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-lx-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-051",
+    "slug": "pentax-67-ii",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "67 II",
+    "priceMinVnd": 28000000,
+    "priceMaxVnd": 44000000,
+    "technicalSpecs": {
+      "mountType": "Pentax 67",
+      "shutterSpeed": "30s – 1/1000s",
+      "filmFormat": "120 / 220 (6x7cm)"
+    },
+    "descriptionVi": "SLR khổ trung 6x7 dáng máy 35mm phóng đại, nổi danh với lens 105mm f/2.4.",
+    "photoAssetIds": [
+      "mkt-pentax-67-ii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-67-ii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-052",
+    "slug": "pentax-645n",
+    "category": "CAMERA_BODY",
+    "brand": "Pentax",
+    "modelName": "645N",
+    "priceMinVnd": 12500000,
+    "priceMaxVnd": 18500000,
+    "technicalSpecs": {
+      "mountType": "Pentax 645AF",
+      "shutterSpeed": "30s – 1/1000s",
+      "filmFormat": "120 (6x4.5cm)"
+    },
+    "descriptionVi": "Medium format lấy nét tự động cực nhanh, in thông số chụp lên viền phim.",
+    "photoAssetIds": [
+      "mkt-pentax-645n-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-645n-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-053",
+    "slug": "minolta-x-700",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "X-700",
+    "priceMinVnd": 2200000,
+    "priceMaxVnd": 3800000,
+    "technicalSpecs": {
+      "mountType": "Minolta SR/MD",
+      "shutterSpeed": "4s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR bán chạy nhất của Minolta với chế độ P/A/M và viewfinder siêu sáng.",
+    "photoAssetIds": [
+      "mkt-minolta-x-700-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-x-700-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-054",
+    "slug": "minolta-srt-101",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "SRT-101",
+    "priceMinVnd": 1600000,
+    "priceMaxVnd": 2800000,
+    "technicalSpecs": {
+      "mountType": "Minolta SR/MC",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy cơ cổ điển đo sáng CLC tương phản cao rất bền.",
+    "photoAssetIds": [
+      "mkt-minolta-srt-101-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-srt-101-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-055",
+    "slug": "minolta-cle",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "CLE",
+    "priceMinVnd": 15000000,
+    "priceMaxVnd": 22000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "1/2s – 1/1000s AE",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder ngàm M đo sáng OTF ưu tiên khẩu độ, khung ngắm 28/40/90mm.",
+    "photoAssetIds": [
+      "mkt-minolta-cle-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-cle-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-056",
+    "slug": "minolta-hi-matic-7sii",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "Hi-Matic 7sII",
+    "priceMinVnd": 3600000,
+    "priceMaxVnd": 5800000,
+    "technicalSpecs": {
+      "mountType": "Rokkor 40mm f/1.7",
+      "shutterSpeed": "1/8s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder nhỏ gọn với ống kính Rokkor 40mm f/1.7 danh tiếng.",
+    "photoAssetIds": [
+      "mkt-minolta-hi-matic-7sii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-hi-matic-7sii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-057",
+    "slug": "minolta-tc-1",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "TC-1",
+    "priceMinVnd": 19000000,
+    "priceMaxVnd": 28000000,
+    "technicalSpecs": {
+      "mountType": "G-Rokkor 28mm f/3.5",
+      "shutterSpeed": "8s – 1/750s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Compact Titanium siêu nhỏ với khẩu độ tròn hoàn hảo độc nhất vô nhị.",
+    "photoAssetIds": [
+      "mkt-minolta-tc-1-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-tc-1-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-058",
+    "slug": "minolta-dynax-7-maxxum-7",
+    "category": "CAMERA_BODY",
+    "brand": "Minolta",
+    "modelName": "Dynax 7 / Maxxum 7",
+    "priceMinVnd": 4500000,
+    "priceMaxVnd": 7200000,
+    "technicalSpecs": {
+      "mountType": "Minolta A-mount",
+      "shutterSpeed": "30s – 1/8000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR AF hiện đại có màn hình LCD lưu thông số 7 cuộn film gần nhất.",
+    "photoAssetIds": [
+      "mkt-minolta-dynax-7-maxxum-7-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-dynax-7-maxxum-7-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-059",
+    "slug": "contax-t2-titanium",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "T2 Titanium",
+    "priceMinVnd": 20000000,
+    "priceMaxVnd": 29000000,
+    "technicalSpecs": {
+      "mountType": "Zeiss Sonnar 38mm f/2.8 T*",
+      "shutterSpeed": "8s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Point & Shoot Titanium cao cấp huyền thoại với ống kính Carl Zeiss T* 38mm f/2.8.",
+    "photoAssetIds": [
+      "mkt-contax-t2-titanium-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-t2-titanium-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-060",
+    "slug": "contax-t3",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "T3",
+    "priceMinVnd": 36000000,
+    "priceMaxVnd": 52000000,
+    "technicalSpecs": {
+      "mountType": "Zeiss Sonnar 35mm f/2.8 T*",
+      "shutterSpeed": "16s – 1/1200s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Compact cao cấp gọn nhẹ hơn T2 với tiêu cự 35mm f/2.8 cực nét.",
+    "photoAssetIds": [
+      "mkt-contax-t3-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-t3-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-061",
+    "slug": "contax-g2",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "G2",
+    "priceMinVnd": 24000000,
+    "priceMaxVnd": 36000000,
+    "technicalSpecs": {
+      "mountType": "Contax G AF",
+      "shutterSpeed": "16s – 1/6000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder AF tốc độ cao hỗ trợ bộ ống kính Carl Zeiss G trứ danh.",
+    "photoAssetIds": [
+      "mkt-contax-g2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-g2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-062",
+    "slug": "contax-g1",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "G1",
+    "priceMinVnd": 11000000,
+    "priceMaxVnd": 17000000,
+    "technicalSpecs": {
+      "mountType": "Contax G AF",
+      "shutterSpeed": "16s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder điện tử ngàm G tinh xảo với vỏ hợp kim Titanium.",
+    "photoAssetIds": [
+      "mkt-contax-g1-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-g1-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-063",
+    "slug": "contax-rts-ii-quartz",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "RTS II Quartz",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 10500000,
+    "technicalSpecs": {
+      "mountType": "Contax/Yashica C/Y",
+      "shutterSpeed": "16s – 1/2000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR thiết kế bởi Porsche Design sử dụng màn trập Titanium điều khiển thạch anh.",
+    "photoAssetIds": [
+      "mkt-contax-rts-ii-quartz-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-rts-ii-quartz-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-064",
+    "slug": "contax-aria",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "Aria",
+    "priceMinVnd": 7200000,
+    "priceMaxVnd": 11500000,
+    "technicalSpecs": {
+      "mountType": "Contax/Yashica C/Y",
+      "shutterSpeed": "16s – 1/4000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Thân máy C/Y nhỏ nhẹ hiện đại nhất của Contax, có đo sáng ma trận.",
+    "photoAssetIds": [
+      "mkt-contax-aria-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-aria-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-065",
+    "slug": "contax-139-quartz",
+    "category": "CAMERA_BODY",
+    "brand": "Contax",
+    "modelName": "139 Quartz",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 5200000,
+    "technicalSpecs": {
+      "mountType": "Contax/Yashica C/Y",
+      "shutterSpeed": "11s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR gọn nhẹ ngàm C/Y phù hợp cho ống kính Carl Zeiss Planar 50mm.",
+    "photoAssetIds": [
+      "mkt-contax-139-quartz-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-139-quartz-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-066",
+    "slug": "yashica-electro-35-gsn",
+    "category": "CAMERA_BODY",
+    "brand": "Yashica",
+    "modelName": "Electro 35 GSN",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "mountType": "Yashinon-DX 45mm f/1.7",
+      "shutterSpeed": "30s – 1/500s AE",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder ưu tiên khẩu độ với ống kính 45mm f/1.7 rất sáng.",
+    "photoAssetIds": [
+      "mkt-yashica-electro-35-gsn-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/yashica-electro-35-gsn-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-067",
+    "slug": "yashica-t4-super",
+    "category": "CAMERA_BODY",
+    "brand": "Yashica",
+    "modelName": "T4 (Super)",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 13500000,
+    "technicalSpecs": {
+      "mountType": "Zeiss Tessar 35mm f/3.5 T*",
+      "shutterSpeed": "1s – 1/700s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Point & Shoot chống nước nhẹ gắn ống kính Carl Zeiss Tessar T* sắc nét.",
+    "photoAssetIds": [
+      "mkt-yashica-t4-super-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/yashica-t4-super-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-068",
+    "slug": "yashica-mat-124g",
+    "category": "CAMERA_BODY",
+    "brand": "Yashica",
+    "modelName": "Mat-124G",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 12000000,
+    "technicalSpecs": {
+      "mountType": "Yashinon 80mm f/3.5",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 / 220 (6x6cm)"
+    },
+    "descriptionVi": "TLR khổ vuông 6x6 mạ đen kinh điển, phù hợp người mới bước vào medium format.",
+    "photoAssetIds": [
+      "mkt-yashica-mat-124g-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/yashica-mat-124g-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-069",
+    "slug": "rollei-rolleiflex-3-5f-planar",
+    "category": "CAMERA_BODY",
+    "brand": "Rollei",
+    "modelName": "Rolleiflex 3.5F Planar",
+    "priceMinVnd": 28000000,
+    "priceMaxVnd": 42000000,
+    "technicalSpecs": {
+      "mountType": "Carl Zeiss Planar 75mm f/3.5",
+      "shutterSpeed": "1s – 1/500s Compur",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Huyền thoại TLR khổ vuông với thấu kính Planar 75mm f/3.5 lừng danh.",
+    "photoAssetIds": [
+      "mkt-rollei-rolleiflex-3-5f-planar-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/rollei-rolleiflex-3-5f-planar-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-070",
+    "slug": "rollei-rolleiflex-2-8f",
+    "category": "CAMERA_BODY",
+    "brand": "Rollei",
+    "modelName": "Rolleiflex 2.8F",
+    "priceMinVnd": 42000000,
+    "priceMaxVnd": 68000000,
+    "technicalSpecs": {
+      "mountType": "Zeiss Planar / Xenotar 80mm f/2.8",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Đỉnh cao dòng TLR 2.8 với khẩu lớn f/2.8 cho xóa phông tuyệt mỹ.",
+    "photoAssetIds": [
+      "mkt-rollei-rolleiflex-2-8f-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/rollei-rolleiflex-2-8f-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-071",
+    "slug": "rollei-rolleicord-vb",
+    "category": "CAMERA_BODY",
+    "brand": "Rollei",
+    "modelName": "Rolleicord Vb",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 15000000,
+    "technicalSpecs": {
+      "mountType": "Schneider Xenar 75mm f/3.5",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "TLR nhẹ hơn Rolleiflex, thay được gù ngắm và kính nét.",
+    "photoAssetIds": [
+      "mkt-rollei-rolleicord-vb-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/rollei-rolleicord-vb-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-072",
+    "slug": "rollei-rollei-35-s",
+    "category": "CAMERA_BODY",
+    "brand": "Rollei",
+    "modelName": "Rollei 35 S",
+    "priceMinVnd": 5800000,
+    "priceMaxVnd": 9200000,
+    "technicalSpecs": {
+      "mountType": "Zeiss Sonnar 40mm f/2.8",
+      "shutterSpeed": "1/2s – 1/500s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Máy film full-frame cơ khí nhỏ gọn nhất lịch sử với ống kính thụt Sonnar.",
+    "photoAssetIds": [
+      "mkt-rollei-rollei-35-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/rollei-rollei-35-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-073",
+    "slug": "hasselblad-500c-m",
+    "category": "CAMERA_BODY",
+    "brand": "Hasselblad",
+    "modelName": "500C/M",
+    "priceMinVnd": 28000000,
+    "priceMaxVnd": 45000000,
+    "technicalSpecs": {
+      "mountType": "Hasselblad V",
+      "shutterSpeed": "1s – 1/500s Synchro-Compur",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Hệ máy Medium Format module huyền thoại từng lên Mặt Trăng, kết hợp lens Zeiss Planar 80mm.",
+    "photoAssetIds": [
+      "mkt-hasselblad-500c-m-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/hasselblad-500c-m-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-074",
+    "slug": "hasselblad-501cm",
+    "category": "CAMERA_BODY",
+    "brand": "Hasselblad",
+    "modelName": "501CM",
+    "priceMinVnd": 42000000,
+    "priceMaxVnd": 62000000,
+    "technicalSpecs": {
+      "mountType": "Hasselblad V",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Bản cải tiến gương trượt GMS không tối góc kính ngắm khi dùng tiêu cự dài.",
+    "photoAssetIds": [
+      "mkt-hasselblad-501cm-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/hasselblad-501cm-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-075",
+    "slug": "hasselblad-xpan",
+    "category": "CAMERA_BODY",
+    "brand": "Hasselblad",
+    "modelName": "XPan",
+    "priceMinVnd": 82000000,
+    "priceMaxVnd": 115000000,
+    "technicalSpecs": {
+      "mountType": "Hasselblad XPan",
+      "shutterSpeed": "8s – 1/1000s",
+      "filmFormat": "35mm Panoramic 24x65mm"
+    },
+    "descriptionVi": "Máy ảnh panorama hai khổ 24x36mm và 24x65mm độc bản trên cuộn film 35mm.",
+    "photoAssetIds": [
+      "mkt-hasselblad-xpan-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/hasselblad-xpan-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-076",
+    "slug": "mamiya-rb67-pro-s",
+    "category": "CAMERA_BODY",
+    "brand": "Mamiya",
+    "modelName": "RB67 Pro S",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 14500000,
+    "technicalSpecs": {
+      "mountType": "Mamiya RB67",
+      "shutterSpeed": "1s – 1/400s leaf shutter",
+      "filmFormat": "120 (6x7cm)"
+    },
+    "descriptionVi": "SLR 6x7 cơ khí xoay back ngang/dọc cực tiện cho studio và chân dung.",
+    "photoAssetIds": [
+      "mkt-mamiya-rb67-pro-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-rb67-pro-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-077",
+    "slug": "mamiya-rz67-pro-ii",
+    "category": "CAMERA_BODY",
+    "brand": "Mamiya",
+    "modelName": "RZ67 Pro II",
+    "priceMinVnd": 17500000,
+    "priceMaxVnd": 26000000,
+    "technicalSpecs": {
+      "mountType": "Mamiya RZ67",
+      "shutterSpeed": "8s – 1/400s",
+      "filmFormat": "120 (6x7cm)"
+    },
+    "descriptionVi": "Phiên bản điện tử nâng cấp từ RB67 hỗ trợ khóa chốt half-stop chính xác.",
+    "photoAssetIds": [
+      "mkt-mamiya-rz67-pro-ii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-rz67-pro-ii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-078",
+    "slug": "mamiya-645-1000s",
+    "category": "CAMERA_BODY",
+    "brand": "Mamiya",
+    "modelName": "645 1000S",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 12000000,
+    "technicalSpecs": {
+      "mountType": "Mamiya 645",
+      "shutterSpeed": "8s – 1/1000s",
+      "filmFormat": "120 (6x4.5cm)"
+    },
+    "descriptionVi": "Medium format gọn gàng cho 15 kiểu mỗi cuộn, tốc 1/1000s.",
+    "photoAssetIds": [
+      "mkt-mamiya-645-1000s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-645-1000s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-079",
+    "slug": "mamiya-7-ii",
+    "category": "CAMERA_BODY",
+    "brand": "Mamiya",
+    "modelName": "7 II",
+    "priceMinVnd": 48000000,
+    "priceMaxVnd": 72000000,
+    "technicalSpecs": {
+      "mountType": "Mamiya 7",
+      "shutterSpeed": "4s – 1/500s",
+      "filmFormat": "120 / 220 (6x7cm)"
+    },
+    "descriptionVi": "Rangefinder 6x7 siêu nhẹ với chất lượng quang học đứng đầu thế giới film.",
+    "photoAssetIds": [
+      "mkt-mamiya-7-ii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-7-ii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-080",
+    "slug": "mamiya-c330-professional",
+    "category": "CAMERA_BODY",
+    "brand": "Mamiya",
+    "modelName": "C330 Professional",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 13500000,
+    "technicalSpecs": {
+      "mountType": "Mamiya C TLR",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "TLR duy nhất thay được ống kính và có bellows lấy nét cận cảnh.",
+    "photoAssetIds": [
+      "mkt-mamiya-c330-professional-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-c330-professional-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-081",
+    "slug": "bronica-sq-a",
+    "category": "CAMERA_BODY",
+    "brand": "Bronica",
+    "modelName": "SQ-A",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 14500000,
+    "technicalSpecs": {
+      "mountType": "Bronica SQ",
+      "shutterSpeed": "8s – 1/500s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Hệ máy vuông 6x6 gọn hơn Hasselblad với back film tháo rời linh hoạt.",
+    "photoAssetIds": [
+      "mkt-bronica-sq-a-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/bronica-sq-a-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-082",
+    "slug": "bronica-etrsi",
+    "category": "CAMERA_BODY",
+    "brand": "Bronica",
+    "modelName": "ETRSi",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 11800000,
+    "technicalSpecs": {
+      "mountType": "Bronica ETR",
+      "shutterSpeed": "8s – 1/500s",
+      "filmFormat": "120 (6x4.5cm)"
+    },
+    "descriptionVi": "SLR 6x4.5 giá dễ tiếp cận với tay cầm tốc độ speed grip.",
+    "photoAssetIds": [
+      "mkt-bronica-etrsi-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/bronica-etrsi-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-083",
+    "slug": "fujifilm-gw690-iii",
+    "category": "CAMERA_BODY",
+    "brand": "Fujifilm",
+    "modelName": "GW690 III",
+    "priceMinVnd": 14000000,
+    "priceMaxVnd": 21000000,
+    "technicalSpecs": {
+      "mountType": "EBC Fujinon 90mm f/3.5",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "120 (6x9cm)"
+    },
+    "descriptionVi": "Texas Leica khổ khổng lồ 6x9cm cho độ chi tiết ngang ngửa large format.",
+    "photoAssetIds": [
+      "mkt-fujifilm-gw690-iii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-gw690-iii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-084",
+    "slug": "fujifilm-ga645i",
+    "category": "CAMERA_BODY",
+    "brand": "Fujifilm",
+    "modelName": "GA645i",
+    "priceMinVnd": 11500000,
+    "priceMaxVnd": 17500000,
+    "technicalSpecs": {
+      "mountType": "Super-EBC Fujinon 60mm f/4",
+      "shutterSpeed": "2s – 1/700s",
+      "filmFormat": "120 (6x4.5cm)"
+    },
+    "descriptionVi": "Point & Shoot khổ trung 645 lấy nét tự động cực kỳ cơ động.",
+    "photoAssetIds": [
+      "mkt-fujifilm-ga645i-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-ga645i-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-085",
+    "slug": "fujifilm-klasse-w",
+    "category": "CAMERA_BODY",
+    "brand": "Fujifilm",
+    "modelName": "Klasse W",
+    "priceMinVnd": 15000000,
+    "priceMaxVnd": 22000000,
+    "technicalSpecs": {
+      "mountType": "Super-EBC Fujinon 28mm f/2.8",
+      "shutterSpeed": "4s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Compact cao cấp góc rộng 28mm sản xuất thập niên 2000.",
+    "photoAssetIds": [
+      "mkt-fujifilm-klasse-w-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-klasse-w-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-086",
+    "slug": "konica-hexar-af",
+    "category": "CAMERA_BODY",
+    "brand": "Konica",
+    "modelName": "Hexar AF",
+    "priceMinVnd": 11000000,
+    "priceMaxVnd": 16500000,
+    "technicalSpecs": {
+      "mountType": "Hexanon 35mm f/2",
+      "shutterSpeed": "30s – 1/250s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Nổi tiếng với chế độ chụp im lặng tuyệt đối và ống kính 35mm f/2.",
+    "photoAssetIds": [
+      "mkt-konica-hexar-af-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/konica-hexar-af-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-087",
+    "slug": "konica-autoreflex-t3",
+    "category": "CAMERA_BODY",
+    "brand": "Konica",
+    "modelName": "Autoreflex T3",
+    "priceMinVnd": 1700000,
+    "priceMaxVnd": 2900000,
+    "technicalSpecs": {
+      "mountType": "Konica AR",
+      "shutterSpeed": "1s – 1/1000s cơ khí",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR cơ chắc chắn dùng dòng ống kính Hexanon siêu nét.",
+    "photoAssetIds": [
+      "mkt-konica-autoreflex-t3-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/konica-autoreflex-t3-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-088",
+    "slug": "ricoh-gr1v",
+    "category": "CAMERA_BODY",
+    "brand": "Ricoh",
+    "modelName": "GR1v",
+    "priceMinVnd": 13500000,
+    "priceMaxVnd": 20000000,
+    "technicalSpecs": {
+      "mountType": "GR Lens 28mm f/2.8",
+      "shutterSpeed": "2s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Huyền thoại street photography bỏ túi với lens 28mm f/2.8 vỏ hợp kim magie.",
+    "photoAssetIds": [
+      "mkt-ricoh-gr1v-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/ricoh-gr1v-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-089",
+    "slug": "voigtlander-bessa-r2a",
+    "category": "CAMERA_BODY",
+    "brand": "Voigtländer",
+    "modelName": "Bessa R2A",
+    "priceMinVnd": 16000000,
+    "priceMaxVnd": 24000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "shutterSpeed": "8s – 1/2000s AE",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder ngàm M đo sáng ưu tiên khẩu độ với viewfinder cực sáng.",
+    "photoAssetIds": [
+      "mkt-voigtlander-bessa-r2a-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/voigtlander-bessa-r2a-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-090",
+    "slug": "zenit-e-122",
+    "category": "CAMERA_BODY",
+    "brand": "Zenit",
+    "modelName": "E / 122",
+    "priceMinVnd": 850000,
+    "priceMaxVnd": 1500000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "shutterSpeed": "1/30s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR Liên Xô nồi đồng cối đá thường đi kèm ống kính Helios 44-2.",
+    "photoAssetIds": [
+      "mkt-zenit-e-122-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/zenit-e-122-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-091",
+    "slug": "kiev-88-cm",
+    "category": "CAMERA_BODY",
+    "brand": "Kiev",
+    "modelName": "88 CM",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 7800000,
+    "technicalSpecs": {
+      "mountType": "Pentacon Six / Kiev",
+      "shutterSpeed": "1/2s – 1/1000s",
+      "filmFormat": "120 (6x6cm)"
+    },
+    "descriptionVi": "Medium format 6x6 Liên Xô thay ống kính và lưng film.",
+    "photoAssetIds": [
+      "mkt-kiev-88-cm-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kiev-88-cm-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-092",
+    "slug": "zorki-4k",
+    "category": "CAMERA_BODY",
+    "brand": "Zorki",
+    "modelName": "4K",
+    "priceMinVnd": 1600000,
+    "priceMaxVnd": 2800000,
+    "technicalSpecs": {
+      "mountType": "L39 Screw Mount",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder Liên Xô với cần lên phim tiện lợi và lens Jupiter-8.",
+    "photoAssetIds": [
+      "mkt-zorki-4k-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/zorki-4k-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-093",
+    "slug": "fed-2-3",
+    "category": "CAMERA_BODY",
+    "brand": "FED",
+    "modelName": "2 / 3",
+    "priceMinVnd": 1200000,
+    "priceMaxVnd": 2200000,
+    "technicalSpecs": {
+      "mountType": "L39 Screw Mount",
+      "shutterSpeed": "1s – 1/500s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "Rangefinder cổ điển Ukraine dễ tiếp cận cho người mới chơi ngàm L39.",
+    "photoAssetIds": [
+      "mkt-fed-2-3-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fed-2-3-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-094",
+    "slug": "praktica-mtl-5b",
+    "category": "CAMERA_BODY",
+    "brand": "Praktica",
+    "modelName": "MTL 5B",
+    "priceMinVnd": 1100000,
+    "priceMaxVnd": 1900000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "shutterSpeed": "1s – 1/1000s",
+      "filmFormat": "35mm (135)"
+    },
+    "descriptionVi": "SLR Đông Đức màn trập lá thép bền bỉ cho ngàm xoáy M42.",
+    "photoAssetIds": [
+      "mkt-praktica-mtl-5b-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/praktica-mtl-5b-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-095",
+    "slug": "polaroid-sx-70-land-camera",
+    "category": "CAMERA_BODY",
+    "brand": "Polaroid",
+    "modelName": "SX-70 Land Camera",
+    "priceMinVnd": 4500000,
+    "priceMaxVnd": 7800000,
+    "technicalSpecs": {
+      "mountType": "116mm f/8 glass",
+      "shutterSpeed": "10s – 1/175s",
+      "filmFormat": "Polaroid SX-70"
+    },
+    "descriptionVi": "SLR chụp lấy liền gập gọn mạ chrome bọc da bò kinh điển.",
+    "photoAssetIds": [
+      "mkt-polaroid-sx-70-land-camera-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/polaroid-sx-70-land-camera-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-096",
+    "slug": "graflex-speed-graphic-4x5",
+    "category": "CAMERA_BODY",
+    "brand": "Graflex",
+    "modelName": "Speed Graphic 4x5",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 16500000,
+    "technicalSpecs": {
+      "mountType": "4x5 Lensboard",
+      "shutterSpeed": "1/10s – 1/1000s focal plane",
+      "filmFormat": "4x5 Sheet Film"
+    },
+    "descriptionVi": "Máy ảnh báo chí Large Format 4x5 biểu tượng thập niên 1940-1950.",
+    "photoAssetIds": [
+      "mkt-graflex-speed-graphic-4x5-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/graflex-speed-graphic-4x5-1.jpg"
+    ],
+    "matchType": "wikimedia_brand_model"
+  },
+  {
+    "id": "model-097",
+    "slug": "linhof-master-technika-4x5",
+    "category": "CAMERA_BODY",
+    "brand": "Linhof",
+    "modelName": "Master Technika 4x5",
+    "priceMinVnd": 32000000,
+    "priceMaxVnd": 52000000,
+    "technicalSpecs": {
+      "mountType": "Linhof Technika",
+      "shutterSpeed": "Tùy ống kính",
+      "filmFormat": "4x5 Sheet Film"
+    },
+    "descriptionVi": "Máy field camera 4x5 chuẩn mực kỹ thuật Đức với rangefinder tích hợp.",
+    "photoAssetIds": [
+      "mkt-linhof-master-technika-4x5-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/linhof-master-technika-4x5-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-098",
+    "slug": "nikon-nikkor-50mm-f-1-4-ai-s",
+    "category": "LENS",
+    "brand": "Nikon",
+    "modelName": "Nikkor 50mm f/1.4 AI-S",
+    "priceMinVnd": 2600000,
+    "priceMaxVnd": 4200000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "optics": "Sạch trong, không mốc rễ",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính tiêu chuẩn khẩu lớn AI-S trứ danh của Nikon cho màu sắc trung thực.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkor-50mm-f-1-4-ai-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkor-50mm-f-1-4-ai-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-099",
+    "slug": "nikon-nikkor-35mm-f-1-4-ai-s",
+    "category": "LENS",
+    "brand": "Nikon",
+    "modelName": "Nikkor 35mm f/1.4 AI-S",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 11500000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "optics": "Coat CRC nguyên bản",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính góc rộng khẩu f/1.4 dùng cơ chế thấu kính nổi CRC cực kỳ hiếm.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkor-35mm-f-1-4-ai-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkor-35mm-f-1-4-ai-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-100",
+    "slug": "nikon-nikkor-105mm-f-2-5-ai-s",
+    "category": "LENS",
+    "brand": "Nikon",
+    "modelName": "Nikkor 105mm f/2.5 AI-S",
+    "priceMinVnd": 3500000,
+    "priceMaxVnd": 5400000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "optics": "Hood trượt zin",
+      "aperture": "f/2.5 – f/32"
+    },
+    "descriptionVi": "Ống kính chân dung huyền thoại từng chụp bức ảnh Afghan Girl.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkor-105mm-f-2-5-ai-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkor-105mm-f-2-5-ai-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-101",
+    "slug": "nikon-nikkor-28mm-f-2-8-ai-s",
+    "category": "LENS",
+    "brand": "Nikon",
+    "modelName": "Nikkor 28mm f/2.8 AI-S",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 4800000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "optics": "CRC lấy nét gần 0.2m",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Ống kính 28mm sắc nét bậc nhất của Nikon dòng lấy nét tay.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkor-28mm-f-2-8-ai-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkor-28mm-f-2-8-ai-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-102",
+    "slug": "nikon-nikkor-85mm-f-1-4-ai-s",
+    "category": "LENS",
+    "brand": "Nikon",
+    "modelName": "Nikkor 85mm f/1.4 AI-S",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 12500000,
+    "technicalSpecs": {
+      "mountType": "Nikon F",
+      "optics": "Bokeh mịn",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Kính chân dung xóa phông mềm mại với chất liệu thủy tinh nặng đặc trưng.",
+    "photoAssetIds": [
+      "mkt-nikon-nikkor-85mm-f-1-4-ai-s-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-nikkor-85mm-f-1-4-ai-s-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-103",
+    "slug": "canon-fd-50mm-f-1-4-s-s-c",
+    "category": "LENS",
+    "brand": "Canon",
+    "modelName": "FD 50mm f/1.4 S.S.C.",
+    "priceMinVnd": 2100000,
+    "priceMaxVnd": 3400000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "optics": "Lớp phủ S.S.C đỏ",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính khẩu f/1.4 gắn liền với AE-1 và F-1 cho màu ấm mịn.",
+    "photoAssetIds": [
+      "mkt-canon-fd-50mm-f-1-4-s-s-c-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-fd-50mm-f-1-4-s-s-c-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-104",
+    "slug": "canon-fd-35mm-f-2-concave",
+    "category": "LENS",
+    "brand": "Canon",
+    "modelName": "FD 35mm f/2 Concave",
+    "priceMinVnd": 5500000,
+    "priceMaxVnd": 8800000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "optics": "Thấu kính trước lõm",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Phiên bản thấu kính lõm nổi tiếng về độ nét và tương phản đen trắng.",
+    "photoAssetIds": [
+      "mkt-canon-fd-35mm-f-2-concave-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-fd-35mm-f-2-concave-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-105",
+    "slug": "canon-fd-85mm-f-1-2-l",
+    "category": "LENS",
+    "brand": "Canon",
+    "modelName": "FD 85mm f/1.2 L",
+    "priceMinVnd": 14500000,
+    "priceMaxVnd": 21000000,
+    "technicalSpecs": {
+      "mountType": "Canon FD",
+      "optics": "Aspherical L-series",
+      "aperture": "f/1.2 – f/16"
+    },
+    "descriptionVi": "Ống kính chân dung khẩu f/1.2 cao cấp nhất của hệ Canon FD.",
+    "photoAssetIds": [
+      "mkt-canon-fd-85mm-f-1-2-l-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-fd-85mm-f-1-2-l-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-106",
+    "slug": "canon-ef-50mm-f-1-4-usm",
+    "category": "LENS",
+    "brand": "Canon",
+    "modelName": "EF 50mm f/1.4 USM",
+    "priceMinVnd": 3500000,
+    "priceMaxVnd": 5000000,
+    "technicalSpecs": {
+      "mountType": "Canon EF",
+      "optics": "USM êm",
+      "aperture": "f/1.4 – f/22"
+    },
+    "descriptionVi": "Ống kính đa dụng cho máy film Canon EOS.",
+    "photoAssetIds": [
+      "mkt-canon-ef-50mm-f-1-4-usm-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/canon-ef-50mm-f-1-4-usm-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-107",
+    "slug": "leica-summicron-m-35mm-f-2-asph",
+    "category": "LENS",
+    "brand": "Leica",
+    "modelName": "Summicron-M 35mm f/2 ASPH",
+    "priceMinVnd": 46000000,
+    "priceMaxVnd": 62000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "6-bit coded",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Chuẩn mực đường phố 35mm với độ nét từ tâm ra rìa ngay tại f/2.",
+    "photoAssetIds": [
+      "mkt-leica-summicron-m-35mm-f-2-asph-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-summicron-m-35mm-f-2-asph-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-108",
+    "slug": "leica-summicron-m-50mm-f-2",
+    "category": "LENS",
+    "brand": "Leica",
+    "modelName": "Summicron-M 50mm f/2",
+    "priceMinVnd": 26000000,
+    "priceMaxVnd": 38000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "Kính trong đẹp",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Ống kính 50mm cân bằng hoàn hảo nhất giữa kích thước và quang học.",
+    "photoAssetIds": [
+      "mkt-leica-summicron-m-50mm-f-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-summicron-m-50mm-f-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-109",
+    "slug": "leica-summilux-m-50mm-f-1-4-asph",
+    "category": "LENS",
+    "brand": "Leica",
+    "modelName": "Summilux-M 50mm f/1.4 ASPH",
+    "priceMinVnd": 58000000,
+    "priceMaxVnd": 78000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "FLE floating element",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Khẩu lớn f/1.4 tạo chiều sâu 3D đặc trưng của Leica M.",
+    "photoAssetIds": [
+      "mkt-leica-summilux-m-50mm-f-1-4-asph-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-summilux-m-50mm-f-1-4-asph-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-110",
+    "slug": "leica-elmarit-m-28mm-f-2-8",
+    "category": "LENS",
+    "brand": "Leica",
+    "modelName": "Elmarit-M 28mm f/2.8",
+    "priceMinVnd": 24000000,
+    "priceMaxVnd": 34000000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "Gọn nhẹ",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Góc rộng phóng sự nhỏ gọn không che tầm nhìn khung ngắm M.",
+    "photoAssetIds": [
+      "mkt-leica-elmarit-m-28mm-f-2-8-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-elmarit-m-28mm-f-2-8-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-111",
+    "slug": "carl-zeiss-planar-t-50mm-f-1-4-c-y",
+    "category": "LENS",
+    "brand": "Carl Zeiss",
+    "modelName": "Planar T* 50mm f/1.4 C/Y",
+    "priceMinVnd": 5800000,
+    "priceMaxVnd": 8800000,
+    "technicalSpecs": {
+      "mountType": "Contax/Yashica C/Y",
+      "optics": "Coat tím T* nguyên vẹn",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính tiêu chuẩn trứ danh với độ chuyển sắc vùng tối và bokeh kem mịn.",
+    "photoAssetIds": [
+      "mkt-carl-zeiss-planar-t-50mm-f-1-4-c-y-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/carl-zeiss-planar-t-50mm-f-1-4-c-y-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-112",
+    "slug": "carl-zeiss-distagon-t-35mm-f-1-4-c-y",
+    "category": "LENS",
+    "brand": "Carl Zeiss",
+    "modelName": "Distagon T* 35mm f/1.4 C/Y",
+    "priceMinVnd": 18000000,
+    "priceMaxVnd": 27000000,
+    "technicalSpecs": {
+      "mountType": "Contax/Yashica C/Y",
+      "optics": "AEG/MMG Đức",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính huyền thoại dòng C/Y với chất ảnh nổi khối 3D ấn tượng.",
+    "photoAssetIds": [
+      "mkt-carl-zeiss-distagon-t-35mm-f-1-4-c-y-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/carl-zeiss-distagon-t-35mm-f-1-4-c-y-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-113",
+    "slug": "carl-zeiss-planar-t-45mm-f-2-g",
+    "category": "LENS",
+    "brand": "Carl Zeiss",
+    "modelName": "Planar T* 45mm f/2 G",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 12500000,
+    "technicalSpecs": {
+      "mountType": "Contax G",
+      "optics": "Titanium finish",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Được đánh giá là một trong những ống kính 45mm sắc nét nhất từng chế tạo.",
+    "photoAssetIds": [
+      "mkt-carl-zeiss-planar-t-45mm-f-2-g-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/carl-zeiss-planar-t-45mm-f-2-g-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-114",
+    "slug": "carl-zeiss-biogon-t-28mm-f-2-8-g",
+    "category": "LENS",
+    "brand": "Carl Zeiss",
+    "modelName": "Biogon T* 28mm f/2.8 G",
+    "priceMinVnd": 7800000,
+    "priceMaxVnd": 11500000,
+    "technicalSpecs": {
+      "mountType": "Contax G",
+      "optics": "Không méo hình",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Thiết kế đối xứng Biogon cho độ méo gần như bằng không.",
+    "photoAssetIds": [
+      "mkt-carl-zeiss-biogon-t-28mm-f-2-8-g-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/carl-zeiss-biogon-t-28mm-f-2-8-g-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-115",
+    "slug": "olympus-zuiko-50mm-f-1-4-mc",
+    "category": "LENS",
+    "brand": "Olympus",
+    "modelName": "Zuiko 50mm f/1.4 MC",
+    "priceMinVnd": 2200000,
+    "priceMaxVnd": 3600000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "optics": "Multi-Coated",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính OM nhỏ gọn với khẩu độ f/1.4 sáng rực.",
+    "photoAssetIds": [
+      "mkt-olympus-zuiko-50mm-f-1-4-mc-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-zuiko-50mm-f-1-4-mc-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-116",
+    "slug": "olympus-zuiko-28mm-f-2-8",
+    "category": "LENS",
+    "brand": "Olympus",
+    "modelName": "Zuiko 28mm f/2.8",
+    "priceMinVnd": 2000000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "optics": "Sạch đẹp",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Góc rộng du lịch siêu gọn khớp hoàn hảo với dòng OM-1/OM-2.",
+    "photoAssetIds": [
+      "mkt-olympus-zuiko-28mm-f-2-8-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-zuiko-28mm-f-2-8-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-117",
+    "slug": "olympus-zuiko-85mm-f-2",
+    "category": "LENS",
+    "brand": "Olympus",
+    "modelName": "Zuiko 85mm f/2",
+    "priceMinVnd": 5200000,
+    "priceMaxVnd": 7800000,
+    "technicalSpecs": {
+      "mountType": "Olympus OM",
+      "optics": "Gọn nhẹ hiếm",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Ống kính chân dung nhỏ hơn cả lens 50mm của các hãng khác.",
+    "photoAssetIds": [
+      "mkt-olympus-zuiko-85mm-f-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-zuiko-85mm-f-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-118",
+    "slug": "pentax-super-takumar-50mm-f-1-4",
+    "category": "LENS",
+    "brand": "Pentax",
+    "modelName": "Super-Takumar 50mm f/1.4",
+    "priceMinVnd": 1900000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "optics": "7 elements thorium",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính M42 nổi tiếng với vòng nét kim loại mượt mà và sắc màu ấm.",
+    "photoAssetIds": [
+      "mkt-pentax-super-takumar-50mm-f-1-4-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-super-takumar-50mm-f-1-4-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-119",
+    "slug": "pentax-smc-pentax-m-50mm-f-1-7",
+    "category": "LENS",
+    "brand": "Pentax",
+    "modelName": "SMC Pentax-M 50mm f/1.7",
+    "priceMinVnd": 1100000,
+    "priceMaxVnd": 1900000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "optics": "SMC coating",
+      "aperture": "f/1.7 – f/22"
+    },
+    "descriptionVi": "Ống kính sắc nét, nhỏ gọn phù hợp cho mọi thân máy Pentax K.",
+    "photoAssetIds": [
+      "mkt-pentax-smc-pentax-m-50mm-f-1-7-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-smc-pentax-m-50mm-f-1-7-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-120",
+    "slug": "pentax-smc-pentax-a-28mm-f-2-8",
+    "category": "LENS",
+    "brand": "Pentax",
+    "modelName": "SMC Pentax-A 28mm f/2.8",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 2900000,
+    "technicalSpecs": {
+      "mountType": "Pentax K",
+      "optics": "Có nấc A",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Hỗ trợ chế độ Program và tự động trên cả máy phim và DSLR Pentax.",
+    "photoAssetIds": [
+      "mkt-pentax-smc-pentax-a-28mm-f-2-8-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-smc-pentax-a-28mm-f-2-8-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-121",
+    "slug": "minolta-mc-rokkor-pg-58mm-f-1-2",
+    "category": "LENS",
+    "brand": "Minolta",
+    "modelName": "MC Rokkor-PG 58mm f/1.2",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 13000000,
+    "technicalSpecs": {
+      "mountType": "Minolta SR/MC",
+      "optics": "Thủy tinh nặng",
+      "aperture": "f/1.2 – f/16"
+    },
+    "descriptionVi": "Bokeh mượt mà danh tiếng biệt danh 'Hawk Eye' của Minolta.",
+    "photoAssetIds": [
+      "mkt-minolta-mc-rokkor-pg-58mm-f-1-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-mc-rokkor-pg-58mm-f-1-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-122",
+    "slug": "minolta-md-50mm-f-1-7",
+    "category": "LENS",
+    "brand": "Minolta",
+    "modelName": "MD 50mm f/1.7",
+    "priceMinVnd": 950000,
+    "priceMaxVnd": 1600000,
+    "technicalSpecs": {
+      "mountType": "Minolta SR/MD",
+      "optics": "Coat xanh lục",
+      "aperture": "f/1.7 – f/22"
+    },
+    "descriptionVi": "Ống kính tiêu chuẩn nhẹ và sắc nét của hệ Minolta X-series.",
+    "photoAssetIds": [
+      "mkt-minolta-md-50mm-f-1-7-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-md-50mm-f-1-7-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-123",
+    "slug": "helios-44-2-58mm-f-2",
+    "category": "LENS",
+    "brand": "Helios",
+    "modelName": "44-2 58mm f/2",
+    "priceMinVnd": 1000000,
+    "priceMaxVnd": 1800000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "optics": "8 lá khẩu",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Ống kính Liên Xô huyền thoại tạo hiệu ứng bokeh xoáy (swirly bokeh) đặc trưng.",
+    "photoAssetIds": [
+      "mkt-helios-44-2-58mm-f-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/helios-44-2-58mm-f-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-124",
+    "slug": "helios-40-2-85mm-f-1-5",
+    "category": "LENS",
+    "brand": "Helios",
+    "modelName": "40-2 85mm f/1.5",
+    "priceMinVnd": 7500000,
+    "priceMaxVnd": 11000000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "optics": "Thân kim loại nặng",
+      "aperture": "f/1.5 – f/22"
+    },
+    "descriptionVi": "Ống kính chân dung tạo hiệu ứng xoáy bokeh cực mạnh ở khẩu f/1.5.",
+    "photoAssetIds": [
+      "mkt-helios-40-2-85mm-f-1-5-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/helios-40-2-85mm-f-1-5-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-125",
+    "slug": "jupiter-8-50mm-f-2",
+    "category": "LENS",
+    "brand": "Jupiter",
+    "modelName": "8 50mm f/2",
+    "priceMinVnd": 1200000,
+    "priceMaxVnd": 2100000,
+    "technicalSpecs": {
+      "mountType": "L39 Screw Mount",
+      "optics": "Bản sao Zeiss Sonnar",
+      "aperture": "f/2 – f/22"
+    },
+    "descriptionVi": "Ống kính rangefinder L39 nhỏ gọn cho chất ảnh chân dung dịu mắt.",
+    "photoAssetIds": [
+      "mkt-jupiter-8-50mm-f-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/jupiter-8-50mm-f-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-126",
+    "slug": "jupiter-9-85mm-f-2",
+    "category": "LENS",
+    "brand": "Jupiter",
+    "modelName": "9 85mm f/2",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 4900000,
+    "technicalSpecs": {
+      "mountType": "M42 / L39",
+      "optics": "15 lá khẩu tròn",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "15 lá khẩu cho bokeh tròn hoàn hảo ở mọi khẩu độ.",
+    "photoAssetIds": [
+      "mkt-jupiter-9-85mm-f-2-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/jupiter-9-85mm-f-2-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-127",
+    "slug": "industar-50-2-50mm-f-3-5",
+    "category": "LENS",
+    "brand": "Industar",
+    "modelName": "50-2 50mm f/3.5",
+    "priceMinVnd": 650000,
+    "priceMaxVnd": 1100000,
+    "technicalSpecs": {
+      "mountType": "M42 Screw Mount",
+      "optics": "Pancake siêu mỏng",
+      "aperture": "f/3.5 – f/16"
+    },
+    "descriptionVi": "Ống kính bánh kẹp nhỏ gọn siêu nhẹ mang cảm hứng Tessar.",
+    "photoAssetIds": [
+      "mkt-industar-50-2-50mm-f-3-5-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/industar-50-2-50mm-f-3-5-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-128",
+    "slug": "voigtlander-nokton-classic-35mm-f-1-4-mc",
+    "category": "LENS",
+    "brand": "Voigtländer",
+    "modelName": "Nokton Classic 35mm f/1.4 MC",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 13500000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "Multi-Coated",
+      "aperture": "f/1.4 – f/16"
+    },
+    "descriptionVi": "Ống kính 35mm f/1.4 gọn nhất cho ngàm Leica M với nét cổ điển.",
+    "photoAssetIds": [
+      "mkt-voigtlander-nokton-classic-35mm-f-1-4-mc-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/voigtlander-nokton-classic-35mm-f-1-4-mc-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-129",
+    "slug": "voigtlander-color-skopar-35mm-f-2-5-pii",
+    "category": "LENS",
+    "brand": "Voigtländer",
+    "modelName": "Color-Skopar 35mm f/2.5 PII",
+    "priceMinVnd": 6800000,
+    "priceMaxVnd": 9500000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "Pancake",
+      "aperture": "f/2.5 – f/22"
+    },
+    "descriptionVi": "Ống kính 35mm siêu mỏng sắc nét giá hợp lý cho Leica M và Bessa.",
+    "photoAssetIds": [
+      "mkt-voigtlander-color-skopar-35mm-f-2-5-pii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/voigtlander-color-skopar-35mm-f-2-5-pii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-130",
+    "slug": "voigtlander-ultron-35mm-f-2-type-ii",
+    "category": "LENS",
+    "brand": "Voigtländer",
+    "modelName": "Ultron 35mm f/2 Type II",
+    "priceMinVnd": 12500000,
+    "priceMaxVnd": 16500000,
+    "technicalSpecs": {
+      "mountType": "Leica M",
+      "optics": "Hiện đại sắc nét",
+      "aperture": "f/2 – f/16"
+    },
+    "descriptionVi": "Chất lượng quang học tiệm cận Summicron 35mm với kích thước cực nhỏ.",
+    "photoAssetIds": [
+      "mkt-voigtlander-ultron-35mm-f-2-type-ii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/voigtlander-ultron-35mm-f-2-type-ii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-131",
+    "slug": "mamiya-sekor-c-90mm-f-3-8",
+    "category": "LENS",
+    "brand": "Mamiya",
+    "modelName": "Sekor C 90mm f/3.8",
+    "priceMinVnd": 3500000,
+    "priceMaxVnd": 5500000,
+    "technicalSpecs": {
+      "mountType": "Mamiya RB67",
+      "optics": "Màn trập lá Seiko",
+      "aperture": "f/3.8 – f/32"
+    },
+    "descriptionVi": "Ống kính tiêu chuẩn cho Mamiya RB67 đồng bộ flash mọi tốc độ.",
+    "photoAssetIds": [
+      "mkt-mamiya-sekor-c-90mm-f-3-8-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/mamiya-sekor-c-90mm-f-3-8-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-132",
+    "slug": "hasselblad-carl-zeiss-planar-80mm-f-2-8-t",
+    "category": "LENS",
+    "brand": "Hasselblad",
+    "modelName": "Carl Zeiss Planar 80mm f/2.8 T*",
+    "priceMinVnd": 13500000,
+    "priceMaxVnd": 19500000,
+    "technicalSpecs": {
+      "mountType": "Hasselblad V",
+      "optics": "Coat T*",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Ống kính tiêu chuẩn biểu tượng của hệ Hasselblad 500.",
+    "photoAssetIds": [
+      "mkt-hasselblad-carl-zeiss-planar-80mm-f-2-8-t-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/hasselblad-carl-zeiss-planar-80mm-f-2-8-t-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-133",
+    "slug": "tamron-sp-90mm-f-2-5-macro-52bb",
+    "category": "LENS",
+    "brand": "Tamron",
+    "modelName": "SP 90mm f/2.5 Macro (52BB)",
+    "priceMinVnd": 2200000,
+    "priceMaxVnd": 3600000,
+    "technicalSpecs": {
+      "mountType": "Adaptall-2",
+      "optics": "Macro 1:2",
+      "aperture": "f/2.5 – f/32"
+    },
+    "descriptionVi": "Ống kính macro chân dung nổi tiếng của Tamron dùng ngàm chuyển Adaptall-2.",
+    "photoAssetIds": [
+      "mkt-tamron-sp-90mm-f-2-5-macro-52bb-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/tamron-sp-90mm-f-2-5-macro-52bb-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-134",
+    "slug": "sigma-mini-wide-28mm-f-2-8",
+    "category": "LENS",
+    "brand": "Sigma",
+    "modelName": "Mini-Wide 28mm f/2.8",
+    "priceMinVnd": 1200000,
+    "priceMaxVnd": 2000000,
+    "technicalSpecs": {
+      "mountType": "Nikon F / Canon FD",
+      "optics": "Macro 1:4.5",
+      "aperture": "f/2.8 – f/22"
+    },
+    "descriptionVi": "Góc rộng lấy nét cận cảnh giá tốt cho máy SLR cổ.",
+    "photoAssetIds": [
+      "mkt-sigma-mini-wide-28mm-f-2-8-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/sigma-mini-wide-28mm-f-2-8-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-135",
+    "slug": "schneider-symmar-s-150mm-f-5-6",
+    "category": "LENS",
+    "brand": "Schneider",
+    "modelName": "Symmar-S 150mm f/5.6",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 10500000,
+    "technicalSpecs": {
+      "mountType": "Copal 0 / Linhof",
+      "optics": "Multi-Coated",
+      "aperture": "f/5.6 – f/45"
+    },
+    "descriptionVi": "Ống kính chuẩn cho máy Large Format 4x5 inch với độ phủ lớn.",
+    "photoAssetIds": [
+      "mkt-schneider-symmar-s-150mm-f-5-6-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/schneider-symmar-s-150mm-f-5-6-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-136",
+    "slug": "kodak-combo-5-cuon-kodak-portra-400-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Combo 5 cuộn Kodak Portra 400 (135/36)",
+    "priceMinVnd": 1750000,
+    "priceMaxVnd": 2050000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Pro-pack 5 cuộn Kodak Portra 400 nguyên hộp bảo quản tủ lạnh 12°C.",
+    "photoAssetIds": [
+      "mkt-kodak-combo-5-cuon-kodak-portra-400-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-combo-5-cuon-kodak-portra-400-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-137",
+    "slug": "kodak-combo-5-cuon-kodak-portra-400-120",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Combo 5 cuộn Kodak Portra 400 (120)",
+    "priceMinVnd": 1650000,
+    "priceMaxVnd": 1950000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Hộp 5 cuộn khổ trung 120 Kodak Portra 400 nguyên seal.",
+    "photoAssetIds": [
+      "mkt-kodak-combo-5-cuon-kodak-portra-400-120-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-combo-5-cuon-kodak-portra-400-120-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-138",
+    "slug": "kodak-combo-3-cuon-kodak-gold-200-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Combo 3 cuộn Kodak Gold 200 (135/36)",
+    "priceMinVnd": 720000,
+    "priceMaxVnd": 880000,
+    "technicalSpecs": {
+      "iso": "200",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Hộp 3 cuộn Kodak Gold 200 tông vàng ấm kinh điển.",
+    "photoAssetIds": [
+      "mkt-kodak-combo-3-cuon-kodak-gold-200-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-combo-3-cuon-kodak-gold-200-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-139",
+    "slug": "kodak-kodak-ultramax-400-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Kodak UltraMax 400 (135/36)",
+    "priceMinVnd": 230000,
+    "priceMaxVnd": 290000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Cuộn film đa dụng ISO 400 mới nguyên hộp.",
+    "photoAssetIds": [
+      "mkt-kodak-kodak-ultramax-400-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-kodak-ultramax-400-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-140",
+    "slug": "kodak-kodak-ektar-100-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Kodak Ektar 100 (135/36)",
+    "priceMinVnd": 340000,
+    "priceMaxVnd": 410000,
+    "technicalSpecs": {
+      "iso": "100",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Film âm bản màu hạt mịn nhất thế giới cho phong cảnh.",
+    "photoAssetIds": [
+      "mkt-kodak-kodak-ektar-100-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-kodak-ektar-100-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-141",
+    "slug": "kodak-kodak-tri-x-400-bulk-roll-100ft",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Kodak Tri-X 400 Bulk Roll 100ft",
+    "priceMinVnd": 3800000,
+    "priceMaxVnd": 4500000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "BW",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Hộp thiếc 30.5m (100ft) tự chiết được khoảng 18 cuộn 36 kiểu.",
+    "photoAssetIds": [
+      "mkt-kodak-kodak-tri-x-400-bulk-roll-100ft-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-kodak-tri-x-400-bulk-roll-100ft-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-142",
+    "slug": "kodak-kodak-ektachrome-e100-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Kodak Ektachrome E100 (135/36)",
+    "priceMinVnd": 480000,
+    "priceMaxVnd": 560000,
+    "technicalSpecs": {
+      "iso": "100",
+      "processType": "E6",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Phim dương bản slide E-6 màu sắc trung thực rực rỡ.",
+    "photoAssetIds": [
+      "mkt-kodak-kodak-ektachrome-e100-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-kodak-ektachrome-e100-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-143",
+    "slug": "kodak-kodak-vision3-500t-135-36-chiet-vo",
+    "category": "FILM_ROLL",
+    "brand": "Kodak",
+    "modelName": "Kodak Vision3 500T (135/36 chiết vỏ)",
+    "priceMinVnd": 190000,
+    "priceMaxVnd": 240000,
+    "technicalSpecs": {
+      "iso": "500",
+      "processType": "ECN2",
+      "expiry": "Chiết mới"
+    },
+    "descriptionVi": "Phim điện ảnh quay đêm Tungsten ISO 500, cần tráng ECN-2.",
+    "photoAssetIds": [
+      "mkt-kodak-kodak-vision3-500t-135-36-chiet-vo-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-kodak-vision3-500t-135-36-chiet-vo-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-144",
+    "slug": "fujifilm-fujicolor-c200-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Fujifilm",
+    "modelName": "Fujicolor C200 (135/36)",
+    "priceMinVnd": 250000,
+    "priceMaxVnd": 320000,
+    "technicalSpecs": {
+      "iso": "200",
+      "processType": "C41",
+      "expiry": "Date 2026"
+    },
+    "descriptionVi": "Màu xanh lá nhẹ nhàng đặc trưng Fuji cho chụp đời thường.",
+    "photoAssetIds": [
+      "mkt-fujifilm-fujicolor-c200-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-fujicolor-c200-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-145",
+    "slug": "fujifilm-fujicolor-superia-x-tra-400-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Fujifilm",
+    "modelName": "Fujicolor Superia X-TRA 400 (135/36)",
+    "priceMinVnd": 290000,
+    "priceMaxVnd": 360000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2026"
+    },
+    "descriptionVi": "Film đa dụng 4 lớp màu cho sắc xanh và đỏ nổi khối.",
+    "photoAssetIds": [
+      "mkt-fujifilm-fujicolor-superia-x-tra-400-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-fujicolor-superia-x-tra-400-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-146",
+    "slug": "fujifilm-fujifilm-provia-100f-120",
+    "category": "FILM_ROLL",
+    "brand": "Fujifilm",
+    "modelName": "Fujifilm Provia 100F (120)",
+    "priceMinVnd": 390000,
+    "priceMaxVnd": 480000,
+    "technicalSpecs": {
+      "iso": "100",
+      "processType": "E6",
+      "expiry": "Date 2026"
+    },
+    "descriptionVi": "Slide khổ trung 120 bảo quản tủ đông chuẩn mực.",
+    "photoAssetIds": [
+      "mkt-fujifilm-fujifilm-provia-100f-120-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-fujifilm-provia-100f-120-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-147",
+    "slug": "fujifilm-fujifilm-velvia-50-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Fujifilm",
+    "modelName": "Fujifilm Velvia 50 (135/36)",
+    "priceMinVnd": 520000,
+    "priceMaxVnd": 650000,
+    "technicalSpecs": {
+      "iso": "50",
+      "processType": "E6",
+      "expiry": "Date 2026"
+    },
+    "descriptionVi": "Phim dương bản huyền thoại cho cảnh bình minh và hoàng hôn.",
+    "photoAssetIds": [
+      "mkt-fujifilm-fujifilm-velvia-50-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-fujifilm-velvia-50-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-148",
+    "slug": "fujifilm-fujifilm-pro-400h-120-outdate-lanh",
+    "category": "FILM_ROLL",
+    "brand": "Fujifilm",
+    "modelName": "Fujifilm Pro 400H (120) Outdate lạnh",
+    "priceMinVnd": 450000,
+    "priceMaxVnd": 620000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Outdate bảo quản lạnh"
+    },
+    "descriptionVi": "Dòng phim pastel cưới đã ngừng sản xuất, lưu trữ ngăn đông -18°C.",
+    "photoAssetIds": [
+      "mkt-fujifilm-fujifilm-pro-400h-120-outdate-lanh-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/fujifilm-fujifilm-pro-400h-120-outdate-lanh-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-149",
+    "slug": "ilford-ilford-hp5-plus-400-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Ilford",
+    "modelName": "Ilford HP5 Plus 400 (135/36)",
+    "priceMinVnd": 210000,
+    "priceMaxVnd": 260000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "BW",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Phim đen trắng đa dụng dễ push 800-3200.",
+    "photoAssetIds": [
+      "mkt-ilford-ilford-hp5-plus-400-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/ilford-ilford-hp5-plus-400-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-150",
+    "slug": "ilford-ilford-delta-3200-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Ilford",
+    "modelName": "Ilford Delta 3200 (135/36)",
+    "priceMinVnd": 290000,
+    "priceMaxVnd": 350000,
+    "technicalSpecs": {
+      "iso": "3200",
+      "processType": "BW",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Phim đen trắng chụp đêm và ánh sáng sân khấu.",
+    "photoAssetIds": [
+      "mkt-ilford-ilford-delta-3200-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/ilford-ilford-delta-3200-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-151",
+    "slug": "ilford-ilford-xp2-super-400-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Ilford",
+    "modelName": "Ilford XP2 Super 400 (135/36)",
+    "priceMinVnd": 230000,
+    "priceMaxVnd": 280000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Phim đen trắng tráng được bằng hóa chất màu C-41 ở mọi lab.",
+    "photoAssetIds": [
+      "mkt-ilford-ilford-xp2-super-400-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/ilford-ilford-xp2-super-400-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-152",
+    "slug": "cinestill-cinestill-800t-135-36",
+    "category": "FILM_ROLL",
+    "brand": "CineStill",
+    "modelName": "CineStill 800T (135/36)",
+    "priceMinVnd": 390000,
+    "priceMaxVnd": 460000,
+    "technicalSpecs": {
+      "iso": "800",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Film đêm điện ảnh tạo quầng halation đỏ ở nguồn sáng mạnh.",
+    "photoAssetIds": [
+      "mkt-cinestill-cinestill-800t-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/cinestill-cinestill-800t-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-153",
+    "slug": "cinestill-cinestill-400d-135-36",
+    "category": "FILM_ROLL",
+    "brand": "CineStill",
+    "modelName": "CineStill 400D (135/36)",
+    "priceMinVnd": 380000,
+    "priceMaxVnd": 440000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Film cine ban ngày không lớp remjet, tráng C-41 tiêu chuẩn.",
+    "photoAssetIds": [
+      "mkt-cinestill-cinestill-400d-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/cinestill-cinestill-400d-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-154",
+    "slug": "lomography-lomochrome-purple-xr-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Lomography",
+    "modelName": "LomoChrome Purple XR (135/36)",
+    "priceMinVnd": 340000,
+    "priceMaxVnd": 410000,
+    "technicalSpecs": {
+      "iso": "400",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Phim hiệu ứng đổi màu xanh lá thành sắc tím mộng mơ.",
+    "photoAssetIds": [
+      "mkt-lomography-lomochrome-purple-xr-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/lomography-lomochrome-purple-xr-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-155",
+    "slug": "foma-combo-5-cuon-fomapan-100-classic-135",
+    "category": "FILM_ROLL",
+    "brand": "Foma",
+    "modelName": "Combo 5 cuộn Fomapan 100 Classic (135)",
+    "priceMinVnd": 650000,
+    "priceMaxVnd": 780000,
+    "technicalSpecs": {
+      "iso": "100",
+      "processType": "BW",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Bộ 5 cuộn đen trắng Séc tiết kiệm cho tập chụp và buồng tối.",
+    "photoAssetIds": [
+      "mkt-foma-combo-5-cuon-fomapan-100-classic-135-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/foma-combo-5-cuon-fomapan-100-classic-135-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-156",
+    "slug": "harman-harman-phoenix-200-135-36",
+    "category": "FILM_ROLL",
+    "brand": "Harman",
+    "modelName": "Harman Phoenix 200 (135/36)",
+    "priceMinVnd": 310000,
+    "priceMaxVnd": 370000,
+    "technicalSpecs": {
+      "iso": "200",
+      "processType": "C41",
+      "expiry": "Date 2027"
+    },
+    "descriptionVi": "Nhũ tương màu C-41 hoàn toàn mới sản xuất tại Anh.",
+    "photoAssetIds": [
+      "mkt-harman-harman-phoenix-200-135-36-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/harman-harman-phoenix-200-135-36-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-157",
+    "slug": "polaroid-polaroid-sx-70-color-film-pack-8-tam",
+    "category": "FILM_ROLL",
+    "brand": "Polaroid",
+    "modelName": "Polaroid SX-70 Color Film Pack (8 tấm)",
+    "priceMinVnd": 550000,
+    "priceMaxVnd": 640000,
+    "technicalSpecs": {
+      "iso": "160",
+      "processType": "Instant",
+      "expiry": "Date 2026"
+    },
+    "descriptionVi": "Hộp phim lấy liền 8 tấm dành cho máy Polaroid SX-70.",
+    "photoAssetIds": [
+      "mkt-polaroid-polaroid-sx-70-color-film-pack-8-tam-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/polaroid-polaroid-sx-70-color-film-pack-8-tam-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-158",
+    "slug": "sekonic-l-308x-flashmate-light-meter",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Sekonic",
+    "modelName": "L-308X Flashmate Light Meter",
+    "priceMinVnd": 4200000,
+    "priceMaxVnd": 5600000,
+    "technicalSpecs": {
+      "meterType": "Incident & Reflected",
+      "display": "LCD Backlit",
+      "battery": "1x AA"
+    },
+    "descriptionVi": "Máy đo sáng cầm tay gọn nhẹ đo cả ánh sáng liên tục, flash và cine.",
+    "photoAssetIds": [
+      "mkt-sekonic-l-308x-flashmate-light-meter-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/sekonic-l-308x-flashmate-light-meter-1.jpg"
+    ],
+    "matchType": "brand_fallback"
+  },
+  {
+    "id": "model-159",
+    "slug": "sekonic-l-558-dualmaster-light-meter",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Sekonic",
+    "modelName": "L-558 DualMaster Light Meter",
+    "priceMinVnd": 6800000,
+    "priceMaxVnd": 9500000,
+    "technicalSpecs": {
+      "meterType": "1° Spot + Incident",
+      "display": "LCD",
+      "battery": "CR123A"
+    },
+    "descriptionVi": "Đo sáng điểm 1 độ kết hợp đo sáng tới chuyên nghiệp.",
+    "photoAssetIds": [
+      "mkt-sekonic-l-558-dualmaster-light-meter-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/sekonic-l-558-dualmaster-light-meter-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-160",
+    "slug": "sekonic-l-208-twinmate",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Sekonic",
+    "modelName": "L-208 TwinMate",
+    "priceMinVnd": 2100000,
+    "priceMaxVnd": 3000000,
+    "technicalSpecs": {
+      "meterType": "Analog Needle",
+      "mount": "Hot-shoe / cầm tay",
+      "battery": "CR2032"
+    },
+    "descriptionVi": "Đo sáng kim cơ học nhỏ gọn gắn vừa hot-shoe máy ảnh rangefinder.",
+    "photoAssetIds": [
+      "mkt-sekonic-l-208-twinmate-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/sekonic-l-208-twinmate-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-161",
+    "slug": "gossen-luna-pro-lunasix-3",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Gossen",
+    "modelName": "Luna-Pro / Lunasix 3",
+    "priceMinVnd": 1900000,
+    "priceMaxVnd": 3200000,
+    "technicalSpecs": {
+      "meterType": "CdS Analog",
+      "range": "EV -8 to 24",
+      "condition": "Đo chính xác"
+    },
+    "descriptionVi": "Máy đo sáng cổ điển Đức cực nhạy trong điều kiện thiếu sáng.",
+    "photoAssetIds": [
+      "mkt-gossen-luna-pro-lunasix-3-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/gossen-luna-pro-lunasix-3-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-162",
+    "slug": "pentax-digital-spotmeter-1",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Pentax",
+    "modelName": "Digital Spotmeter 1°",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 9800000,
+    "technicalSpecs": {
+      "meterType": "1° Spot",
+      "display": "LED",
+      "usage": "Zone System"
+    },
+    "descriptionVi": "Máy đo sáng điểm 1 độ huyền thoại cho người chụp Zone System.",
+    "photoAssetIds": [
+      "mkt-pentax-digital-spotmeter-1-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/pentax-digital-spotmeter-1-1.jpg"
+    ],
+    "matchType": "brand_fallback"
+  },
+  {
+    "id": "model-163",
+    "slug": "weston-master-v-light-meter",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Weston",
+    "modelName": "Master V Light Meter",
+    "priceMinVnd": 1200000,
+    "priceMaxVnd": 2100000,
+    "technicalSpecs": {
+      "meterType": "Selenium không pin",
+      "accessory": "Invercone",
+      "condition": "Kim nhảy tốt"
+    },
+    "descriptionVi": "Máy đo sáng kim Selenium cổ điển kèm nắp đo sáng tới Invercone.",
+    "photoAssetIds": [
+      "mkt-weston-master-v-light-meter-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/weston-master-v-light-meter-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-164",
+    "slug": "voigtlander-vc-meter-ii",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Voigtländer",
+    "modelName": "VC Meter II",
+    "priceMinVnd": 3600000,
+    "priceMaxVnd": 4900000,
+    "technicalSpecs": {
+      "mount": "Hot-shoe",
+      "material": "Hợp kim",
+      "color": "Bạc / Đen"
+    },
+    "descriptionVi": "Đo sáng gắn hot-shoe thiết kế riêng cho Leica M2/M3/M4 và máy L39.",
+    "photoAssetIds": [
+      "mkt-voigtlander-vc-meter-ii-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/voigtlander-vc-meter-ii-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-165",
+    "slug": "contax-tla-200-flash",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Contax",
+    "modelName": "TLA 200 Flash",
+    "priceMinVnd": 3200000,
+    "priceMaxVnd": 4800000,
+    "technicalSpecs": {
+      "guideNumber": "GN 20",
+      "compatibility": "Contax G1/G2",
+      "finish": "Titanium"
+    },
+    "descriptionVi": "Đèn flash Titanium nhỏ gọn đồng bộ hoàn hảo với Contax G1/G2.",
+    "photoAssetIds": [
+      "mkt-contax-tla-200-flash-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/contax-tla-200-flash-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-166",
+    "slug": "nikon-sb-24-speedlight",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Nikon",
+    "modelName": "SB-24 Speedlight",
+    "priceMinVnd": 1100000,
+    "priceMaxVnd": 1800000,
+    "technicalSpecs": {
+      "guideNumber": "GN 36",
+      "head": "Xoay gật gù bounce",
+      "compatibility": "Nikon F3/F4/FM2"
+    },
+    "descriptionVi": "Đèn flash TTL mạnh mẽ bền bỉ cho các máy SLR Nikon.",
+    "photoAssetIds": [
+      "mkt-nikon-sb-24-speedlight-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-sb-24-speedlight-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-167",
+    "slug": "nikon-sb-28-speedlight",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Nikon",
+    "modelName": "SB-28 Speedlight",
+    "priceMinVnd": 1400000,
+    "priceMaxVnd": 2200000,
+    "technicalSpecs": {
+      "guideNumber": "GN 36",
+      "head": "Zoom 24-85mm",
+      "compatibility": "Nikon F100/F5/FM2"
+    },
+    "descriptionVi": "Đèn flash nhỏ gọn hỗ trợ đầy đủ chế độ Auto/Manual.",
+    "photoAssetIds": [
+      "mkt-nikon-sb-28-speedlight-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-sb-28-speedlight-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-168",
+    "slug": "olympus-t20-t32-electronic-flash",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Olympus",
+    "modelName": "T20 / T32 Electronic Flash",
+    "priceMinVnd": 850000,
+    "priceMaxVnd": 1500000,
+    "technicalSpecs": {
+      "guideNumber": "GN 20 / 32",
+      "compatibility": "Olympus OM-2/OM-4",
+      "condition": "Đánh đều"
+    },
+    "descriptionVi": "Đèn flash TTL zin thiết kế riêng cho dòng Olympus OM.",
+    "photoAssetIds": [
+      "mkt-olympus-t20-t32-electronic-flash-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/olympus-t20-t32-electronic-flash-1.jpg"
+    ],
+    "matchType": "wikimedia_brand_model"
+  },
+  {
+    "id": "model-169",
+    "slug": "leica-sf-20-flash",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Leica",
+    "modelName": "SF 20 Flash",
+    "priceMinVnd": 3600000,
+    "priceMaxVnd": 5200000,
+    "technicalSpecs": {
+      "guideNumber": "GN 20",
+      "compatibility": "Leica M6 TTL / M7",
+      "condition": "Đẹp"
+    },
+    "descriptionVi": "Đèn flash mỏng nhẹ chính hãng Leica hỗ trợ TTL cho M6 TTL và M7.",
+    "photoAssetIds": [
+      "mkt-leica-sf-20-flash-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/leica-sf-20-flash-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-170",
+    "slug": "metz-mecablitz-45-ct-1-hammerhead",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Metz",
+    "modelName": "Mecablitz 45 CT-1 Hammerhead",
+    "priceMinVnd": 1600000,
+    "priceMaxVnd": 2600000,
+    "technicalSpecs": {
+      "guideNumber": "GN 45",
+      "style": "Tay cầm đèn búa",
+      "usage": "Medium Format"
+    },
+    "descriptionVi": "Đèn flash tay cầm cổ điển công suất lớn cho Hasselblad và Mamiya.",
+    "photoAssetIds": [
+      "mkt-metz-mecablitz-45-ct-1-hammerhead-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/metz-mecablitz-45-ct-1-hammerhead-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-171",
+    "slug": "b-w-filter-uv-haze-mrc-39mm-49mm-52mm",
+    "category": "FLASH_ACCESSORY",
+    "brand": "B+W",
+    "modelName": "Filter UV-Haze MRC 39mm / 49mm / 52mm",
+    "priceMinVnd": 550000,
+    "priceMaxVnd": 950000,
+    "technicalSpecs": {
+      "coating": "MRC đa lớp",
+      "mount": "Vành đồng thau",
+      "origin": "Đức"
+    },
+    "descriptionVi": "Kính lọc bảo vệ thấu kính vành đồng Schneider-Kreuznach.",
+    "photoAssetIds": [
+      "mkt-b-w-filter-uv-haze-mrc-39mm-49mm-52mm-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/b-w-filter-uv-haze-mrc-39mm-49mm-52mm-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-172",
+    "slug": "hoya-bo-3-filter-den-trang-vang-y2-cam-o-do-25a-52mm",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Hoya",
+    "modelName": "Bộ 3 Filter Đen Trắng (Vàng Y2 / Cam O / Đỏ 25A) 52mm",
+    "priceMinVnd": 750000,
+    "priceMaxVnd": 1200000,
+    "technicalSpecs": {
+      "filterThread": "52mm",
+      "purpose": "Tăng tương phản trời mây B&W",
+      "origin": "Nhật Bản"
+    },
+    "descriptionVi": "Bộ 3 kính lọc tương phản chuyên dụng cho chụp phim đen trắng.",
+    "photoAssetIds": [
+      "mkt-hoya-bo-3-filter-den-trang-vang-y2-cam-o-do-25a-52mm-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/hoya-bo-3-filter-den-trang-vang-y2-cam-o-do-25a-52mm-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-173",
+    "slug": "billingham-tui-may-anh-hadley-pro-canvas",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Billingham",
+    "modelName": "Túi máy ảnh Hadley Pro Canvas",
+    "priceMinVnd": 4800000,
+    "priceMaxVnd": 6800000,
+    "technicalSpecs": {
+      "material": "Vải chống nước 3 lớp + da bò",
+      "capacity": "1 Body Leica/SLR + 2-3 lens",
+      "origin": "Anh"
+    },
+    "descriptionVi": "Túi máy ảnh thủ công Anh Quốc bảo vệ thiết bị khỏi mưa ẩm.",
+    "photoAssetIds": [
+      "mkt-billingham-tui-may-anh-hadley-pro-canvas-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/billingham-tui-may-anh-hadley-pro-canvas-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-174",
+    "slug": "nikon-day-bam-mem-co-ar-3-nut-bam",
+    "category": "FLASH_ACCESSORY",
+    "brand": "Nikon",
+    "modelName": "Dây bấm mềm cơ AR-3 & Nút bấm",
+    "priceMinVnd": 350000,
+    "priceMaxVnd": 650000,
+    "technicalSpecs": {
+      "length": "30cm",
+      "lock": "Khóa phơi sáng Bulb",
+      "compatibility": "Ren chuẩn cơ khí"
+    },
+    "descriptionVi": "Dây bấm mềm chống rung khi phơi sáng đêm chế độ B.",
+    "photoAssetIds": [
+      "mkt-nikon-day-bam-mem-co-ar-3-nut-bam-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-day-bam-mem-co-ar-3-nut-bam-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-175",
+    "slug": "paterson-super-system-4-tank-2-reel",
+    "category": "DARKROOM_GEAR",
+    "brand": "Paterson",
+    "modelName": "Super System 4 Tank (2 Reel)",
+    "priceMinVnd": 850000,
+    "priceMaxVnd": 1250000,
+    "technicalSpecs": {
+      "capacity": "2 cuộn 135 hoặc 1 cuộn 120",
+      "reels": "2x Auto Load Reel",
+      "material": "Nhựa chịu hóa chất"
+    },
+    "descriptionVi": "Tank tráng thủ công phổ biến nhất thế giới kèm 2 reel tự cuộn film.",
+    "photoAssetIds": [
+      "mkt-paterson-super-system-4-tank-2-reel-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/paterson-super-system-4-tank-2-reel-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-176",
+    "slug": "jobo-1520-unitank-1501-reels",
+    "category": "DARKROOM_GEAR",
+    "brand": "Jobo",
+    "modelName": "1520 UniTank + 1501 Reels",
+    "priceMinVnd": 1450000,
+    "priceMaxVnd": 2100000,
+    "technicalSpecs": {
+      "capacity": "2 cuộn 135 hoặc 2 cuộn 120",
+      "compatibility": "Xoay tay / máy Jobo CPE",
+      "origin": "Đức"
+    },
+    "descriptionVi": "Tank tráng chuẩn Đức dùng ít hóa chất, hỗ trợ nâng cấp nối tầng.",
+    "photoAssetIds": [
+      "mkt-jobo-1520-unitank-1501-reels-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/jobo-1520-unitank-1501-reels-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-177",
+    "slug": "jobo-cpe-2-cpp-2-film-processor",
+    "category": "DARKROOM_GEAR",
+    "brand": "Jobo",
+    "modelName": "CPE-2 / CPP-2 Film Processor",
+    "priceMinVnd": 14500000,
+    "priceMaxVnd": 24000000,
+    "technicalSpecs": {
+      "tempControl": "Ổn định nhiệt 20°C–40°C",
+      "process": "C-41 / E-6 / B&W",
+      "origin": "Đức"
+    },
+    "descriptionVi": "Máy tráng xoay ổn nhiệt bán tự động cho màu C-41 và Slide E-6 cực chuẩn.",
+    "photoAssetIds": [
+      "mkt-jobo-cpe-2-cpp-2-film-processor-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/jobo-cpe-2-cpp-2-film-processor-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-178",
+    "slug": "epson-perfection-v850-pro-scanner",
+    "category": "DARKROOM_GEAR",
+    "brand": "Epson",
+    "modelName": "Perfection V850 Pro Scanner",
+    "priceMinVnd": 16500000,
+    "priceMaxVnd": 23500000,
+    "technicalSpecs": {
+      "resolution": "6400 dpi quang học",
+      "formats": "35mm, 120, 4x5, 8x10",
+      "holders": "Đủ khay anti-Newton"
+    },
+    "descriptionVi": "Máy scan phẳng đầu bảng cho cả khổ 120 và phim tờ Large Format.",
+    "photoAssetIds": [
+      "mkt-epson-perfection-v850-pro-scanner-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/epson-perfection-v850-pro-scanner-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-179",
+    "slug": "epson-perfection-v600-photo-scanner",
+    "category": "DARKROOM_GEAR",
+    "brand": "Epson",
+    "modelName": "Perfection V600 Photo Scanner",
+    "priceMinVnd": 5500000,
+    "priceMaxVnd": 8200000,
+    "technicalSpecs": {
+      "resolution": "6400 dpi",
+      "formats": "35mm, 120",
+      "feature": "Digital ICE khử bụi"
+    },
+    "descriptionVi": "Máy scan phẳng phổ biến cho người chơi film 35mm và 120 tại nhà.",
+    "photoAssetIds": [
+      "mkt-epson-perfection-v600-photo-scanner-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/epson-perfection-v600-photo-scanner-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-180",
+    "slug": "plustek-opticfilm-8200i-ai-scanner",
+    "category": "DARKROOM_GEAR",
+    "brand": "Plustek",
+    "modelName": "OpticFilm 8200i Ai Scanner",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 12500000,
+    "technicalSpecs": {
+      "resolution": "7200 dpi",
+      "formats": "35mm âm bản & slide",
+      "software": "SilverFast Ai"
+    },
+    "descriptionVi": "Máy scan chuyên dụng 35mm với kênh hồng ngoại khử bụi trầy tự động.",
+    "photoAssetIds": [
+      "mkt-plustek-opticfilm-8200i-ai-scanner-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/plustek-opticfilm-8200i-ai-scanner-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-181",
+    "slug": "nikon-coolscan-v-ed-ls-50-film-scanner",
+    "category": "DARKROOM_GEAR",
+    "brand": "Nikon",
+    "modelName": "Coolscan V ED (LS-50) Film Scanner",
+    "priceMinVnd": 18000000,
+    "priceMaxVnd": 26000000,
+    "technicalSpecs": {
+      "resolution": "4000 dpi thực",
+      "formats": "35mm strip & slide",
+      "feature": "Digital ICE4"
+    },
+    "descriptionVi": "Huyền thoại máy scan phim 35mm tốc độ nhanh, độ chi tiết siêu hạng.",
+    "photoAssetIds": [
+      "mkt-nikon-coolscan-v-ed-ls-50-film-scanner-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/nikon-coolscan-v-ed-ls-50-film-scanner-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-182",
+    "slug": "minolta-dimage-scan-dual-iv",
+    "category": "DARKROOM_GEAR",
+    "brand": "Minolta",
+    "modelName": "DiMAGE Scan Dual IV",
+    "priceMinVnd": 6500000,
+    "priceMaxVnd": 9800000,
+    "technicalSpecs": {
+      "resolution": "3200 dpi",
+      "formats": "35mm",
+      "bitDepth": "16-bit"
+    },
+    "descriptionVi": "Máy scan phim 35mm chuyên dụng gọn nhẹ chất lượng cao.",
+    "photoAssetIds": [
+      "mkt-minolta-dimage-scan-dual-iv-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/minolta-dimage-scan-dual-iv-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-183",
+    "slug": "beseler-23c-ii-iii-xl-enlarger",
+    "category": "DARKROOM_GEAR",
+    "brand": "Beseler",
+    "modelName": "23C II / III XL Enlarger",
+    "priceMinVnd": 9500000,
+    "priceMaxVnd": 16500000,
+    "technicalSpecs": {
+      "formats": "35mm đến 6x9cm",
+      "head": "Condenser / Dichroic",
+      "origin": "Mỹ"
+    },
+    "descriptionVi": "Máy rọi ảnh buồng tối khung đôi siêu vững cho khổ 35mm và 120.",
+    "photoAssetIds": [
+      "mkt-beseler-23c-ii-iii-xl-enlarger-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/beseler-23c-ii-iii-xl-enlarger-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-184",
+    "slug": "durst-m605-color-b-w-enlarger",
+    "category": "DARKROOM_GEAR",
+    "brand": "Durst",
+    "modelName": "M605 Color / B&W Enlarger",
+    "priceMinVnd": 8500000,
+    "priceMaxVnd": 14000000,
+    "technicalSpecs": {
+      "formats": "35mm & 6x6cm",
+      "head": "Dichroic lọc màu",
+      "origin": "Ý"
+    },
+    "descriptionVi": "Máy rọi ảnh Ý nhỏ gọn kèm bộ lọc màu đa cấp độ giấy Ilford Multigrade.",
+    "photoAssetIds": [
+      "mkt-durst-m605-color-b-w-enlarger-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/durst-m605-color-b-w-enlarger-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-185",
+    "slug": "meopta-opemus-6-enlarger",
+    "category": "DARKROOM_GEAR",
+    "brand": "Meopta",
+    "modelName": "Opemus 6 Enlarger",
+    "priceMinVnd": 4500000,
+    "priceMaxVnd": 7500000,
+    "technicalSpecs": {
+      "formats": "35mm & 6x6cm",
+      "lens": "Belar / Meogon 50mm",
+      "origin": "Tiệp Khắc"
+    },
+    "descriptionVi": "Máy rọi ảnh cơ bản bền bỉ rất dễ làm quen trong phòng tối gia đình.",
+    "photoAssetIds": [
+      "mkt-meopta-opemus-6-enlarger-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/meopta-opemus-6-enlarger-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-186",
+    "slug": "gralab-300-darkroom-timer",
+    "category": "DARKROOM_GEAR",
+    "brand": "GraLab",
+    "modelName": "300 Darkroom Timer",
+    "priceMinVnd": 1800000,
+    "priceMaxVnd": 2800000,
+    "technicalSpecs": {
+      "range": "1 giây – 60 phút",
+      "display": "Kim dạ quang lớn",
+      "sockets": "2 ổ cắm đèn/máy rọi"
+    },
+    "descriptionVi": "Đồng hồ bấm giờ buồng tối kinh điển kim phát sáng không làm lọt sáng giấy.",
+    "photoAssetIds": [
+      "mkt-gralab-300-darkroom-timer-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/gralab-300-darkroom-timer-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-187",
+    "slug": "kodak-thuoc-trang-d-76-goi-pha-3-8l",
+    "category": "DARKROOM_GEAR",
+    "brand": "Kodak",
+    "modelName": "Thuốc tráng D-76 (Gói pha 3.8L)",
+    "priceMinVnd": 320000,
+    "priceMaxVnd": 420000,
+    "technicalSpecs": {
+      "type": "B&W Film Developer",
+      "capacity": "Pha 3.8 lít stock",
+      "stock": "Còn nguyên gói"
+    },
+    "descriptionVi": "Thuốc hiện phim đen trắng tiêu chuẩn vàng từ năm 1927.",
+    "photoAssetIds": [
+      "mkt-kodak-thuoc-trang-d-76-goi-pha-3-8l-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kodak-thuoc-trang-d-76-goi-pha-3-8l-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-188",
+    "slug": "adox-rodinal-r09-500ml",
+    "category": "DARKROOM_GEAR",
+    "brand": "Adox",
+    "modelName": "Rodinal (R09) 500ml",
+    "priceMinVnd": 420000,
+    "priceMaxVnd": 560000,
+    "technicalSpecs": {
+      "type": "B&W Developer",
+      "dilution": "1+25 / 1+50 / 1+100",
+      "feature": "Bền hàng chục năm"
+    },
+    "descriptionVi": "Thuốc hiện cổ điển nhất thế giới cho độ nét biên cạnh sắc bén.",
+    "photoAssetIds": [
+      "mkt-adox-rodinal-r09-500ml-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/adox-rodinal-r09-500ml-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-189",
+    "slug": "cinestill-cs41-color-simplified-2-bath-kit",
+    "category": "DARKROOM_GEAR",
+    "brand": "CineStill",
+    "modelName": "Cs41 Color Simplified 2-Bath Kit",
+    "priceMinVnd": 780000,
+    "priceMaxVnd": 980000,
+    "technicalSpecs": {
+      "type": "C-41 Home Kit",
+      "capacity": "Tráng ~24 cuộn",
+      "steps": "2 bước hóa chất"
+    },
+    "descriptionVi": "Bộ hóa chất pha sẵn tráng film màu C-41 tại nhà chỉ với 2 bể thuốc.",
+    "photoAssetIds": [
+      "mkt-cinestill-cs41-color-simplified-2-bath-kit-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/cinestill-cs41-color-simplified-2-bath-kit-1.jpg"
+    ],
+    "matchType": "brand_fallback"
+  },
+  {
+    "id": "model-190",
+    "slug": "paterson-micro-focus-finder-grain-loupe",
+    "category": "DARKROOM_GEAR",
+    "brand": "Paterson",
+    "modelName": "Micro Focus Finder & Grain Loupe",
+    "priceMinVnd": 750000,
+    "priceMaxVnd": 1200000,
+    "technicalSpecs": {
+      "purpose": "Lấy nét hạt phim trên bàn rọi",
+      "mirror": "Gương phản xạ trước",
+      "condition": "Mới đẹp"
+    },
+    "descriptionVi": "Kính lúp soi hạt giúp căn nét chính xác tuyệt đối khi rọi ảnh buồng tối.",
+    "photoAssetIds": [
+      "mkt-paterson-micro-focus-finder-grain-loupe-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/paterson-micro-focus-finder-grain-loupe-1.jpg"
+    ],
+    "matchType": "brand_fallback"
+  },
+  {
+    "id": "model-191",
+    "slug": "kalt-paterson-tui-thay-phim-changing-bag-2-lop",
+    "category": "DARKROOM_GEAR",
+    "brand": "Kalt / Paterson",
+    "modelName": "Túi thay phim Changing Bag 2 lớp",
+    "priceMinVnd": 420000,
+    "priceMaxVnd": 680000,
+    "technicalSpecs": {
+      "size": "60x70cm",
+      "layers": "2 lớp chống sáng tuyệt đối",
+      "zipper": "Khóa kép"
+    },
+    "descriptionVi": "Túi vải đen kín sáng giúp lắp phim vào tank tráng ở bất kỳ đâu.",
+    "photoAssetIds": [
+      "mkt-kalt-paterson-tui-thay-phim-changing-bag-2-lop-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kalt-paterson-tui-thay-phim-changing-bag-2-lop-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-192",
+    "slug": "kaiser-bo-3-khay-roi-anh-kep-gap-buong-toi",
+    "category": "DARKROOM_GEAR",
+    "brand": "Kaiser",
+    "modelName": "Bộ 3 Khay Rọi Ảnh & Kẹp Gắp Buồng Tối",
+    "priceMinVnd": 650000,
+    "priceMaxVnd": 1100000,
+    "technicalSpecs": {
+      "size": "8x10 / 11x14 inch",
+      "colors": "3 màu phân biệt Dev/Stop/Fix",
+      "material": "Nhựa ABS dày"
+    },
+    "descriptionVi": "Bộ 3 khay ngâm hóa chất rọi ảnh buồng tối kèm kẹp tre/nhựa đầu bọc.",
+    "photoAssetIds": [
+      "mkt-kaiser-bo-3-khay-roi-anh-kep-gap-buong-toi-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kaiser-bo-3-khay-roi-anh-kep-gap-buong-toi-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-193",
+    "slug": "kaiser-den-do-an-toan-buong-toi-safelight",
+    "category": "DARKROOM_GEAR",
+    "brand": "Kaiser",
+    "modelName": "Đèn Đỏ An Toàn Buồng Tối Safelight",
+    "priceMinVnd": 850000,
+    "priceMaxVnd": 1450000,
+    "technicalSpecs": {
+      "wavelength": "Đỏ sẫm an toàn cho giấy Multigrade",
+      "power": "LED / E27",
+      "mount": "Treo tường hoặc để bàn"
+    },
+    "descriptionVi": "Đèn đỏ buồng tối không làm xám giấy rọi đen trắng.",
+    "photoAssetIds": [
+      "mkt-kaiser-den-do-an-toan-buong-toi-safelight-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/kaiser-den-do-an-toan-buong-toi-safelight-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  },
+  {
+    "id": "model-194",
+    "slug": "ilford-hop-giay-roi-multigrade-v-rc-pearl-8x10-25-to",
+    "category": "DARKROOM_GEAR",
+    "brand": "Ilford",
+    "modelName": "Hộp Giấy Rọi Multigrade V RC Pearl 8x10 (25 tờ)",
+    "priceMinVnd": 950000,
+    "priceMaxVnd": 1250000,
+    "technicalSpecs": {
+      "surface": "Pearl bán bóng",
+      "size": "8x10 inch",
+      "grade": "Variable Contrast 00-5"
+    },
+    "descriptionVi": "Giấy rọi đen trắng độ tương phản biến thiên đa cấp chính hãng Ilford.",
+    "photoAssetIds": [
+      "mkt-ilford-hop-giay-roi-multigrade-v-rc-pearl-8x10-25-to-1"
+    ],
+    "photoObjectKeys": [
+      "public/marketplace/models/ilford-hop-giay-roi-multigrade-v-rc-pearl-8x10-25-to-1.jpg"
+    ],
+    "matchType": "wikimedia_exact_query"
+  }
+]

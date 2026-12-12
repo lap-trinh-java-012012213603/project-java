@@ -93,6 +93,14 @@ URL sau khi chạy:
 - Actuator Health: `http://localhost:8080/actuator/health`
 - MinIO Console: `http://localhost:9001`
 
+### Bước 2.5 (tùy chọn): Nạp dữ liệu thật vào DB, MinIO & Elasticsearch
+
+```bash
+node scripts/seed/seed_all.mjs
+```
+
+Chỉ cần Node.js (không cần Java); mặc định kiểm tra `HEAD` trước khi `PUT` để giữ nguyên ảnh đã tồn tại trên MinIO. Xem chi tiết các cờ (`--fresh`, `--reset-minio`, `--force-upload`, `--skip-es`, `--embed-ollama`, `--sql-only`) và danh sách 6 tài khoản demo tại [`02-database-and-seeding.md`](./02-database-and-seeding.md).
+
 ### Bước 3: Frontend (React Router SSR)
 
 ```bash

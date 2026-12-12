@@ -1,0 +1,1685 @@
+{
+  "communityPhotos": [
+    {
+      "id": "comm-001",
+      "objectKey": "public/community/seed/comm-001.jpg",
+      "localRelPath": "assets/community/comm-001.jpg"
+    },
+    {
+      "id": "comm-002",
+      "objectKey": "public/community/seed/comm-002.jpg",
+      "localRelPath": "assets/community/comm-002.jpg"
+    },
+    {
+      "id": "comm-003",
+      "objectKey": "public/community/seed/comm-003.jpg",
+      "localRelPath": "assets/community/comm-003.jpg"
+    },
+    {
+      "id": "comm-004",
+      "objectKey": "public/community/seed/comm-004.jpg",
+      "localRelPath": "assets/community/comm-004.jpg"
+    },
+    {
+      "id": "comm-005",
+      "objectKey": "public/community/seed/comm-005.jpg",
+      "localRelPath": "assets/community/comm-005.jpg"
+    },
+    {
+      "id": "comm-006",
+      "objectKey": "public/community/seed/comm-006.jpg",
+      "localRelPath": "assets/community/comm-006.jpg"
+    },
+    {
+      "id": "comm-007",
+      "objectKey": "public/community/seed/comm-007.jpg",
+      "localRelPath": "assets/community/comm-007.jpg"
+    },
+    {
+      "id": "comm-008",
+      "objectKey": "public/community/seed/comm-008.jpg",
+      "localRelPath": "assets/community/comm-008.jpg"
+    },
+    {
+      "id": "comm-009",
+      "objectKey": "public/community/seed/comm-009.jpg",
+      "localRelPath": "assets/community/comm-009.jpg"
+    },
+    {
+      "id": "comm-010",
+      "objectKey": "public/community/seed/comm-010.jpg",
+      "localRelPath": "assets/community/comm-010.jpg"
+    },
+    {
+      "id": "comm-011",
+      "objectKey": "public/community/seed/comm-011.jpg",
+      "localRelPath": "assets/community/comm-011.jpg"
+    },
+    {
+      "id": "comm-012",
+      "objectKey": "public/community/seed/comm-012.jpg",
+      "localRelPath": "assets/community/comm-012.jpg"
+    },
+    {
+      "id": "comm-013",
+      "objectKey": "public/community/seed/comm-013.jpg",
+      "localRelPath": "assets/community/comm-013.jpg"
+    },
+    {
+      "id": "comm-014",
+      "objectKey": "public/community/seed/comm-014.jpg",
+      "localRelPath": "assets/community/comm-014.jpg"
+    },
+    {
+      "id": "comm-015",
+      "objectKey": "public/community/seed/comm-015.jpg",
+      "localRelPath": "assets/community/comm-015.jpg"
+    },
+    {
+      "id": "comm-016",
+      "objectKey": "public/community/seed/comm-016.jpg",
+      "localRelPath": "assets/community/comm-016.jpg"
+    },
+    {
+      "id": "comm-017",
+      "objectKey": "public/community/seed/comm-017.jpg",
+      "localRelPath": "assets/community/comm-017.jpg"
+    },
+    {
+      "id": "comm-018",
+      "objectKey": "public/community/seed/comm-018.jpg",
+      "localRelPath": "assets/community/comm-018.jpg"
+    },
+    {
+      "id": "comm-019",
+      "objectKey": "public/community/seed/comm-019.jpg",
+      "localRelPath": "assets/community/comm-019.jpg"
+    },
+    {
+      "id": "comm-020",
+      "objectKey": "public/community/seed/comm-020.jpg",
+      "localRelPath": "assets/community/comm-020.jpg"
+    },
+    {
+      "id": "comm-021",
+      "objectKey": "public/community/seed/comm-021.jpg",
+      "localRelPath": "assets/community/comm-021.jpg"
+    },
+    {
+      "id": "comm-022",
+      "objectKey": "public/community/seed/comm-022.jpg",
+      "localRelPath": "assets/community/comm-022.jpg"
+    },
+    {
+      "id": "comm-023",
+      "objectKey": "public/community/seed/comm-023.jpg",
+      "localRelPath": "assets/community/comm-023.jpg"
+    },
+    {
+      "id": "comm-024",
+      "objectKey": "public/community/seed/comm-024.jpg",
+      "localRelPath": "assets/community/comm-024.jpg"
+    },
+    {
+      "id": "comm-025",
+      "objectKey": "public/community/seed/comm-025.jpg",
+      "localRelPath": "assets/community/comm-025.jpg"
+    },
+    {
+      "id": "comm-026",
+      "objectKey": "public/community/seed/comm-026.jpg",
+      "localRelPath": "assets/community/comm-026.jpg"
+    },
+    {
+      "id": "comm-027",
+      "objectKey": "public/community/seed/comm-027.jpg",
+      "localRelPath": "assets/community/comm-027.jpg"
+    },
+    {
+      "id": "comm-028",
+      "objectKey": "public/community/seed/comm-028.jpg",
+      "localRelPath": "assets/community/comm-028.jpg"
+    },
+    {
+      "id": "comm-029",
+      "objectKey": "public/community/seed/comm-029.jpg",
+      "localRelPath": "assets/community/comm-029.jpg"
+    },
+    {
+      "id": "comm-030",
+      "objectKey": "public/community/seed/comm-030.jpg",
+      "localRelPath": "assets/community/comm-030.jpg"
+    },
+    {
+      "id": "comm-031",
+      "objectKey": "public/community/seed/comm-031.jpg",
+      "localRelPath": "assets/community/comm-031.jpg"
+    },
+    {
+      "id": "comm-032",
+      "objectKey": "public/community/seed/comm-032.jpg",
+      "localRelPath": "assets/community/comm-032.jpg"
+    },
+    {
+      "id": "comm-033",
+      "objectKey": "public/community/seed/comm-033.jpg",
+      "localRelPath": "assets/community/comm-033.jpg"
+    }
+  ],
+  "articles": [
+    {
+      "id": "art-001",
+      "category": "FILM_REVIEW",
+      "slug": "danh-gia-chi-tiet-kodak-portra-400-vi-sao-van-la-chuan-muc-chan-dung",
+      "title": "Đánh giá chi tiết Kodak Portra 400: Vì sao vẫn là chuẩn mực chân dung",
+      "contentMarkdown": "# Đánh giá chi tiết Kodak Portra 400: Vì sao vẫn là chuẩn mực chân dung\n\nPortra 400 có dải latitude rộng tới hơn 13 stop, giữ màu da trung thực ngay cả khi chụp dư sáng +1 đến +2 stop và cho độ chuyển mượt trên cả máy scan Noritsu lẫn Frontier.\n\n![Đánh giá chi tiết Kodak Portra 400: Vì sao vẫn là chuẩn mực chân dung]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-001.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-001.jpg"
+    },
+    {
+      "id": "art-002",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-gold-200-o-kho-135-vs-120-chat-vang-am-duoi-nang-viet-nam",
+      "title": "Kodak Gold 200 ở khổ 135 vs 120: Chất vàng ấm dưới nắng Việt Nam",
+      "contentMarkdown": "# Kodak Gold 200 ở khổ 135 vs 120: Chất vàng ấm dưới nắng Việt Nam\n\nGold 200 mang sắc vàng hổ phách dễ chịu vào khung giờ 15h-17h. Phiên bản khổ 120 giảm hẳn độ hạt và cho độ nổi khối ấn tượng trên Rolleiflex hoặc Mamiya.\n\n![Kodak Gold 200 ở khổ 135 vs 120: Chất vàng ấm dưới nắng Việt Nam]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-002.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-002.jpg"
+    },
+    {
+      "id": "art-003",
+      "category": "FILM_REVIEW",
+      "slug": "cinestill-800t-va-quang-halation-do-bi-quyet-chup-dem-khong-bi-chay",
+      "title": "CineStill 800T và quầng Halation đỏ: Bí quyết chụp đêm không bị cháy",
+      "contentMarkdown": "# CineStill 800T và quầng Halation đỏ: Bí quyết chụp đêm không bị cháy\n\nVì lớp than remjet đã được loại bỏ trước khi đóng vỏ, ánh sáng đèn neon và đèn xe đi xuyên qua đế phim phản xạ ngược tạo viền đỏ đặc trưng. Nên đo sáng vào vùng bóng tối hoặc bù +0.5 stop.\n\n![CineStill 800T và quầng Halation đỏ: Bí quyết chụp đêm không bị cháy]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-003.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-003.jpg"
+    },
+    {
+      "id": "art-004",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-vision3-250d-ecn-2-lua-chon-tiet-kiem-cho-phim-dien-anh-ban-ngay",
+      "title": "Kodak Vision3 250D (ECN-2): Lựa chọn tiết kiệm cho phim điện ảnh ban ngày",
+      "contentMarkdown": "# Kodak Vision3 250D (ECN-2): Lựa chọn tiết kiệm cho phim điện ảnh ban ngày\n\nVision3 250D có dải động tương đương Portra nhưng giá thành dễ tiếp cận hơn nhiều. Khi tráng đúng quy trình ECN-2 ở 41.1°C, ảnh giữ màu trung tính rất dễ hậu kỳ.\n\n![Kodak Vision3 250D (ECN-2): Lựa chọn tiết kiệm cho phim điện ảnh ban ngày]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-004.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-004.jpg"
+    },
+    {
+      "id": "art-005",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-vision3-500t-vs-cinestill-800t-co-can-tra-them-tien",
+      "title": "Kodak Vision3 500T vs CineStill 800T: Có cần trả thêm tiền?",
+      "contentMarkdown": "# Kodak Vision3 500T vs CineStill 800T: Có cần trả thêm tiền?\n\nVision3 500T vẫn giữ lớp chống lóa remjet nên kiểm soát đèn đêm sạch sẽ không bị halo đỏ. Nếu thích sự trung thực điện ảnh sạch hạt, 500T tráng ECN-2 là lựa chọn hàng đầu.\n\n![Kodak Vision3 500T vs CineStill 800T: Có cần trả thêm tiền?]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-005.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-005.jpg"
+    },
+    {
+      "id": "art-006",
+      "category": "FILM_REVIEW",
+      "slug": "ilford-hp5-plus-400-kha-nang-day-sang-push-1-2-va-3-stop",
+      "title": "Ilford HP5 Plus 400: Khả năng đẩy sáng Push +1, +2 và +3 stop",
+      "contentMarkdown": "# Ilford HP5 Plus 400: Khả năng đẩy sáng Push +1, +2 và +3 stop\n\nHP5 Plus là cuộn phim đen trắng linh hoạt nhất thế giới. Ở ISO 1600 khi tráng trong Microphen hoặc D-76 (1+1), hạt phim vẫn gọn và chi tiết vùng tối giữ tốt.\n\n![Ilford HP5 Plus 400: Khả năng đẩy sáng Push +1, +2 và +3 stop]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-006.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-006.jpg"
+    },
+    {
+      "id": "art-007",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-tri-x-400-chat-hat-bao-chi-co-dien-tu-1954-den-nay",
+      "title": "Kodak Tri-X 400: Chất hạt báo chí cổ điển từ 1954 đến nay",
+      "contentMarkdown": "# Kodak Tri-X 400: Chất hạt báo chí cổ điển từ 1954 đến nay\n\nTri-X 400 cho độ tương phản gắt ở midtone và vùng đen sâu thẳm. Khi tráng bằng Kodak D-76 (20°C, 6 phút 45 giây – 7 phút 30 giây), hạt phim hiện rõ đầy cá tính.\n\n![Kodak Tri-X 400: Chất hạt báo chí cổ điển từ 1954 đến nay]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-007.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-007.jpg"
+    },
+    {
+      "id": "art-008",
+      "category": "FILM_REVIEW",
+      "slug": "fujicolor-c200-va-fujifilm-200-khac-biet-thuc-te-giua-hai-the-he",
+      "title": "Fujicolor C200 và Fujifilm 200: Khác biệt thực tế giữa hai thế hệ",
+      "contentMarkdown": "# Fujicolor C200 và Fujifilm 200: Khác biệt thực tế giữa hai thế hệ\n\nFujicolor C200 đời cũ sản xuất tại Nhật nổi bật với sắc xanh lục dịu và tím nhẹ ở vùng tối, trong khi Fuji 200 đời mới mang xu hướng vàng ấm gần với Kodak Gold.\n\n![Fujicolor C200 và Fujifilm 200: Khác biệt thực tế giữa hai thế hệ]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-008.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-008.jpg"
+    },
+    {
+      "id": "art-009",
+      "category": "FILM_REVIEW",
+      "slug": "fujifilm-superia-x-tra-400-suc-hut-lop-mau-thu-4-duoi-den-huynh-quang",
+      "title": "Fujifilm Superia X-TRA 400: Sức hút lớp màu thứ 4 dưới đèn huỳnh quang",
+      "contentMarkdown": "# Fujifilm Superia X-TRA 400: Sức hút lớp màu thứ 4 dưới đèn huỳnh quang\n\nNhờ lớp nhạy xanh cyan bổ sung, Superia 400 cân bằng rất tốt ánh sáng hỗn hợp trong quán cà phê hoặc chợ đêm Việt Nam.\n\n![Fujifilm Superia X-TRA 400: Sức hút lớp màu thứ 4 dưới đèn huỳnh quang]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-009.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-009.jpg"
+    },
+    {
+      "id": "art-010",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-ektar-100-bao-hoa-mau-toi-da-cho-phong-canh-va-kien-truc",
+      "title": "Kodak Ektar 100: Bão hòa màu tối đa cho phong cảnh và kiến trúc",
+      "contentMarkdown": "# Kodak Ektar 100: Bão hòa màu tối đa cho phong cảnh và kiến trúc\n\nEktar 100 là phim âm bản màu có hạt mịn nhất hiện nay, cực hợp chụp biển, núi và kiến trúc nắng gắt, nhưng cần tránh chụp chân dung cận mặt dễ ngả đỏ.\n\n![Kodak Ektar 100: Bão hòa màu tối đa cho phong cảnh và kiến trúc]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-010.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-010.jpg"
+    },
+    {
+      "id": "art-011",
+      "category": "FILM_REVIEW",
+      "slug": "kodak-ektachrome-e100-e-6-cam-giac-ngam-phim-duong-ban-tren-ban-den",
+      "title": "Kodak Ektachrome E100 (E-6): Cảm giác ngắm phim dương bản trên bàn đèn",
+      "contentMarkdown": "# Kodak Ektachrome E100 (E-6): Cảm giác ngắm phim dương bản trên bàn đèn\n\nPhim slide E-6 có dải động hẹp khoảng 5–6 stop, đòi hỏi đo sáng cực kỳ chính xác vào vùng sáng, bù lại màu trắng tinh khiết và độ sâu màu không phim âm bản nào sánh kịp.\n\n![Kodak Ektachrome E100 (E-6): Cảm giác ngắm phim dương bản trên bàn đèn]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-011.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-011.jpg"
+    },
+    {
+      "id": "art-012",
+      "category": "FILM_REVIEW",
+      "slug": "fujifilm-velvia-50-vs-provia-100f-chon-slide-nao-cho-chuyen-di-da-lat",
+      "title": "Fujifilm Velvia 50 vs Provia 100F: Chọn slide nào cho chuyến đi Đà Lạt",
+      "contentMarkdown": "# Fujifilm Velvia 50 vs Provia 100F: Chọn slide nào cho chuyến đi Đà Lạt\n\nVelvia 50 đẩy bão hòa màu rực rỡ cực mạnh hợp bình minh sương mù, còn Provia 100F giữ màu sắc trung thực tự nhiên và dễ phơi sáng hơn.\n\n![Fujifilm Velvia 50 vs Provia 100F: Chọn slide nào cho chuyến đi Đà Lạt]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-012.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-012.jpg"
+    },
+    {
+      "id": "art-013",
+      "category": "FILM_REVIEW",
+      "slug": "ilford-xp2-super-400-phim-den-trang-trang-thuoc-mau-c-41-sieu-tien",
+      "title": "Ilford XP2 Super 400: Phim đen trắng tráng thuốc màu C-41 siêu tiện",
+      "contentMarkdown": "# Ilford XP2 Super 400: Phim đen trắng tráng thuốc màu C-41 siêu tiện\n\nXP2 Super dùng thuốc nhuộm thay cho hạt bạc cuối cùng nên gần như không thấy hạt ở scan, đồng thời có thể gửi bất kỳ lab màu C-41 nào gần nhà.\n\n![Ilford XP2 Super 400: Phim đen trắng tráng thuốc màu C-41 siêu tiện]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-013.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-013.jpg"
+    },
+    {
+      "id": "art-014",
+      "category": "FILM_REVIEW",
+      "slug": "harman-phoenix-200-trai-nghiem-nhu-tuong-mau-hoan-toan-moi-tu-anh",
+      "title": "Harman Phoenix 200: Trải nghiệm nhũ tương màu hoàn toàn mới từ Anh",
+      "contentMarkdown": "# Harman Phoenix 200: Trải nghiệm nhũ tương màu hoàn toàn mới từ Anh\n\nPhoenix 200 cho độ tương phản cao, màu đỏ cam rực và hiệu ứng halation nhẹ, rất hợp chụp nắng đẹp ở tốc độ đúng ISO 200 hoặc 160.\n\n![Harman Phoenix 200: Trải nghiệm nhũ tương màu hoàn toàn mới từ Anh]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-014.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-014.jpg"
+    },
+    {
+      "id": "art-015",
+      "category": "FILM_REVIEW",
+      "slug": "kentmere-pan-400-va-fomapan-100-cap-doi-den-trang-tiet-kiem-cho-sinh-vien",
+      "title": "Kentmere Pan 400 và Fomapan 100: Cặp đôi đen trắng tiết kiệm cho sinh viên",
+      "contentMarkdown": "# Kentmere Pan 400 và Fomapan 100: Cặp đôi đen trắng tiết kiệm cho sinh viên\n\nCả hai dòng phim đều có giá chỉ bằng một nửa Tri-X/Delta, rất phù hợp để luyện tập đo sáng bằng mắt và tự tráng tại nhà.\n\n![Kentmere Pan 400 và Fomapan 100: Cặp đôi đen trắng tiết kiệm cho sinh viên]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-015.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-015.jpg"
+    },
+    {
+      "id": "art-016",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "quy-trinh-chuan-c-41-o-37-8-c-100-f-kiem-soat-nhiet-do-va-thoi-gian-3-phut-15-giay",
+      "title": "Quy trình chuẩn C-41 ở 37.8°C (100°F): Kiểm soát nhiệt độ và thời gian 3 phút 15 giây",
+      "contentMarkdown": "# Quy trình chuẩn C-41 ở 37.8°C (100°F): Kiểm soát nhiệt độ và thời gian 3 phút 15 giây\n\nHóa chất màu C-41 nhạy cảm trực tiếp với nhiệt độ dung dịch Developer (±0.3°C). Nhiệt độ quá cao gây lệch cân bằng màu đỏ/lục và tăng base fog.\n\n![Quy trình chuẩn C-41 ở 37.8°C (100°F): Kiểm soát nhiệt độ và thời gian 3 phút 15 giây]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-016.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-016.jpg"
+    },
+    {
+      "id": "art-017",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "quy-trinh-trang-phim-dien-anh-ecn-2-o-41-1-c-va-cach-tay-lop-than-remjet",
+      "title": "Quy trình tráng phim điện ảnh ECN-2 ở 41.1°C và cách tẩy lớp than Remjet",
+      "contentMarkdown": "# Quy trình tráng phim điện ảnh ECN-2 ở 41.1°C và cách tẩy lớp than Remjet\n\nLớp than remjet bảo vệ phim khỏi trầy xước và tĩnh điện trong máy quay. Trong quy trình ECN-2 chuẩn, dung dịch kiềm pre-bath giúp làm mềm và rửa sạch hoàn toàn lớp than trước khi vào bể hiện.\n\n![Quy trình tráng phim điện ảnh ECN-2 ở 41.1°C và cách tẩy lớp than Remjet]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-017.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-017.jpg"
+    },
+    {
+      "id": "art-018",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "huong-dan-tu-trang-den-trang-voi-kodak-d-76-stock-vs-1-1-tai-nha",
+      "title": "Hướng dẫn tự tráng đen trắng với Kodak D-76 (Stock vs 1+1) tại nhà",
+      "contentMarkdown": "# Hướng dẫn tự tráng đen trắng với Kodak D-76 (Stock vs 1+1) tại nhà\n\nPha D-76 ở 20°C: với Ilford HP5 Plus 400, thời gian tiêu chuẩn ở Stock là 7 phút 30 giây và pha loãng 1+1 là 11 phút cho độ nét biên tốt hơn.\n\n![Hướng dẫn tự tráng đen trắng với Kodak D-76 (Stock vs 1+1) tại nhà]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-018.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-018.jpg"
+    },
+    {
+      "id": "art-019",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "so-sanh-thuoc-hien-rodinal-r09-pha-1-25-1-50-va-stand-development-1-100",
+      "title": "So sánh thuốc hiện Rodinal (R09) pha 1+25, 1+50 và Stand Development 1+100",
+      "contentMarkdown": "# So sánh thuốc hiện Rodinal (R09) pha 1+25, 1+50 và Stand Development 1+100\n\nRodinal là thuốc hiện cổ điển nhất còn sản xuất. Pha 1+50 hoặc Stand 1+100 (60 phút) giúp tiết kiệm hóa chất tối đa và giữ chi tiết vùng sáng cực tốt.\n\n![So sánh thuốc hiện Rodinal (R09) pha 1+25, 1+50 và Stand Development 1+100]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-019.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-019.jpg"
+    },
+    {
+      "id": "art-020",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "trang-phim-duong-ban-e-6-tai-nha-kiem-soat-first-developer-6-phut",
+      "title": "Tráng phim dương bản E-6 tại nhà: Kiểm soát First Developer 6 phút",
+      "contentMarkdown": "# Tráng phim dương bản E-6 tại nhà: Kiểm soát First Developer 6 phút\n\nE-6 đòi hỏi hai bước hiện: hiện đen trắng lần đầu trong 6 phút ở 37.8°C để quyết định độ sáng toàn khung hình, sau đó mới hiện màu tạo dương bản.\n\n![Tráng phim dương bản E-6 tại nhà: Kiểm soát First Developer 6 phút]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-020.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-020.jpg"
+    },
+    {
+      "id": "art-021",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "so-sanh-may-scan-noritsu-hs-1800-va-fujifilm-frontier-sp-3000",
+      "title": "So sánh máy scan Noritsu HS-1800 và Fujifilm Frontier SP-3000",
+      "contentMarkdown": "# So sánh máy scan Noritsu HS-1800 và Fujifilm Frontier SP-3000\n\nNoritsu HS-1800 cho file sắc nét, dải động rộng, xuất TIFF 16-bit sạch và xử lý đen trắng chuẩn; trong khi Frontier SP-3000 nổi bật với sắc xanh mint nhẹ và độ tương phản hoài cổ.\n\n![So sánh máy scan Noritsu HS-1800 và Fujifilm Frontier SP-3000]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-021.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-021.jpg"
+    },
+    {
+      "id": "art-022",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "ky-thuat-so-hoa-phim-am-ban-bang-may-anh-dslr-mirrorless-va-ong-kinh-macro",
+      "title": "Kỹ thuật số hóa phim âm bản bằng máy ảnh DSLR/Mirrorless và ống kính Macro",
+      "contentMarkdown": "# Kỹ thuật số hóa phim âm bản bằng máy ảnh DSLR/Mirrorless và ống kính Macro\n\nĐể đạt kết quả ngang ngửa lab, cần nguồn đèn bàn CRI >= 95, giữ phim phẳng tuyệt đối bằng holder kính, khẩu tối ưu f/5.6–f/8 và đảo màu bằng Negative Lab Pro.\n\n![Kỹ thuật số hóa phim âm bản bằng máy ảnh DSLR/Mirrorless và ống kính Macro]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-022.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-022.jpg"
+    },
+    {
+      "id": "art-023",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "roi-anh-thu-cong-silver-gelatin-tren-giay-ilford-multigrade-v",
+      "title": "Rọi ảnh thủ công Silver Gelatin trên giấy Ilford Multigrade V",
+      "contentMarkdown": "# Rọi ảnh thủ công Silver Gelatin trên giấy Ilford Multigrade V\n\nSử dụng bộ lọc đa cấp từ Grade 00 đến Grade 5 giúp kiểm soát độ tương phản cục bộ (dodge & burn) trực tiếp dưới ánh đèn đỏ an toàn buồng tối.\n\n![Rọi ảnh thủ công Silver Gelatin trên giấy Ilford Multigrade V]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-023.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-023.jpg"
+    },
+    {
+      "id": "art-024",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "cach-tranh-vet-nuoc-water-spot-va-bui-xuoc-khi-phoi-kho-cuon-phim",
+      "title": "Cách tránh vệt nước (Water Spot) và bụi xước khi phơi khô cuộn phim",
+      "contentMarkdown": "# Cách tránh vệt nước (Water Spot) và bụi xước khi phơi khô cuộn phim\n\nSau khi rửa sạch với nước khử ion, ngâm phim 30 giây trong dung dịch Photo-Flo pha loãng cực nhẹ (2ml/lít) và treo nơi kín gió.\n\n![Cách tránh vệt nước (Water Spot) và bụi xước khi phơi khô cuộn phim]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-024.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-024.jpg"
+    },
+    {
+      "id": "art-025",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "an-toan-hoa-chat-phong-toi-thong-gio-xu-ly-thuoc-dinh-hinh-bac-fixer-va-gang-tay",
+      "title": "An toàn hóa chất phòng tối: Thông gió, xử lý thuốc định hình bạc (Fixer) và găng tay",
+      "contentMarkdown": "# An toàn hóa chất phòng tối: Thông gió, xử lý thuốc định hình bạc (Fixer) và găng tay\n\nKhông đổ thuốc Fixer đã qua sử dụng nhiều lần chứa bạc hòa tan bừa bãi; luôn đeo găng tay nitrile và mở quạt thông gió khi pha thuốc màu C-41/ECN-2.\n\n![An toàn hóa chất phòng tối: Thông gió, xử lý thuốc định hình bạc (Fixer) và găng tay]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-025.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-025.jpg"
+    },
+    {
+      "id": "art-026",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "push-va-pull-phim-trong-buong-toi-khi-nao-nen-tang-thoi-gian-ngam-thuoc",
+      "title": "Push và Pull phim trong buồng tối: Khi nào nên tăng thời gian ngâm thuốc?",
+      "contentMarkdown": "# Push và Pull phim trong buồng tối: Khi nào nên tăng thời gian ngâm thuốc?\n\nKhi chụp thiếu sáng ở ISO cao hơn định mức (Push +1/+2), tăng thời gian ngâm trong Developer khoảng 25–40% mỗi stop để kéo mật độ vùng midtone lên.\n\n![Push và Pull phim trong buồng tối: Khi nào nên tăng thời gian ngâm thuốc?]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-026.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-026.jpg"
+    },
+    {
+      "id": "art-027",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "doc-mat-do-am-ban-negative-density-de-phan-biet-loi-chup-voi-loi-trang",
+      "title": "Đọc mật độ âm bản (Negative Density) để phân biệt lỗi chụp với lỗi tráng",
+      "contentMarkdown": "# Đọc mật độ âm bản (Negative Density) để phân biệt lỗi chụp với lỗi tráng\n\nKiểm tra dòng chữ ký hiệu cạnh biên phim (edge markings): nếu chữ viền mờ nhạt là lỗi tráng yếu; nếu chữ viền đậm nét mà khung ảnh trống là lỗi chụp thiếu sáng hoặc kẹt màn trập.\n\n![Đọc mật độ âm bản (Negative Density) để phân biệt lỗi chụp với lỗi tráng]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-027.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-027.jpg"
+    },
+    {
+      "id": "art-028",
+      "category": "DARKROOM_TECHNIQUE",
+      "slug": "luu-tru-am-ban-lau-dai-boc-bao-quan-archival-printfile-va-do-am-35-45-rh",
+      "title": "Lưu trữ âm bản lâu dài: Bọc bảo quản Archival (PrintFile) và độ ẩm 35–45% RH",
+      "contentMarkdown": "# Lưu trữ âm bản lâu dài: Bọc bảo quản Archival (PrintFile) và độ ẩm 35–45% RH\n\nTránh dùng bọc nhựa PVC giá rẻ dễ tiết axit làm phai màu thuốc nhuộm. Dùng sleeve polypropylene/polyester và hộp chống ẩm ổn định.\n\n![Lưu trữ âm bản lâu dài: Bọc bảo quản Archival (PrintFile) và độ ẩm 35–45% RH]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-028.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-028.jpg"
+    },
+    {
+      "id": "art-029",
+      "category": "CAMERA_REPAIR",
+      "slug": "nhan-biet-dau-hieu-ho-sang-light-leak-va-tu-thay-mut-chan-sang-nap-lung-slr",
+      "title": "Nhận biết dấu hiệu hở sáng (Light Leak) và tự thay mút chắn sáng nắp lưng SLR",
+      "contentMarkdown": "# Nhận biết dấu hiệu hở sáng (Light Leak) và tự thay mút chắn sáng nắp lưng SLR\n\nVệt sáng cam/đỏ chạy ngang khung hình thường đến từ mút xốp nắp lưng bị bở mục sau 30-40 năm. Dùng cồn isopropyl cạo sạch mút cũ và dán xốp 1.5mm–2mm mới.\n\n![Nhận biết dấu hiệu hở sáng (Light Leak) và tự thay mút chắn sáng nắp lưng SLR]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-029.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-029.jpg"
+    },
+    {
+      "id": "art-030",
+      "category": "CAMERA_REPAIR",
+      "slug": "kiem-tra-sai-toc-do-man-trap-cham-1s-1-15s-tren-may-co-truoc-khi-mua",
+      "title": "Kiểm tra sai tốc độ màn trập chậm (1s – 1/15s) trên máy cơ trước khi mua",
+      "contentMarkdown": "# Kiểm tra sai tốc độ màn trập chậm (1s – 1/15s) trên máy cơ trước khi mua\n\nBánh răng hồi chậm (slow-speed escapement) thường bị khô dầu dẫn đến kẹt màn trập ở tốc 1s và 1/2s. Lắng nghe tiếng rít đều của bộ đếm cơ khí khi thử máy.\n\n![Kiểm tra sai tốc độ màn trập chậm (1s – 1/15s) trên máy cơ trước khi mua]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-030.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-030.jpg"
+    },
+    {
+      "id": "art-031",
+      "category": "CAMERA_REPAIR",
+      "slug": "ve-sinh-chan-tiep-xuc-pin-va-do-sang-cds-bi-oxy-hoa-tren-nikon-fm2-canon-ae-1",
+      "title": "Vệ sinh chân tiếp xúc pin và đo sáng CDS bị oxy hóa trên Nikon FM2 / Canon AE-1",
+      "contentMarkdown": "# Vệ sinh chân tiếp xúc pin và đo sáng CDS bị oxy hóa trên Nikon FM2 / Canon AE-1\n\nPin cúc áo cũ chảy axit gây xanh chân đồng làm kim đo sáng nhảy loạn hoặc chết nguồn. Dùng giấm trắng/cồn IPA làm sạch cẩn thận trước khi lắp pin SR44 mới.\n\n![Vệ sinh chân tiếp xúc pin và đo sáng CDS bị oxy hóa trên Nikon FM2 / Canon AE-1]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-031.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-031.jpg"
+    },
+    {
+      "id": "art-032",
+      "category": "CAMERA_REPAIR",
+      "slug": "can-chinh-diem-vang-rangefinder-alignment-ngang-va-doc-tren-leica-m-canonet",
+      "title": "Căn chỉnh điểm vàng (Rangefinder Alignment) ngang và dọc trên Leica M & Canonet",
+      "contentMarkdown": "# Căn chỉnh điểm vàng (Rangefinder Alignment) ngang và dọc trên Leica M & Canonet\n\nKhi lấy nét vô cực mà hai bóng hình trong điểm vàng chưa chập làm một theo chiều ngang hoặc lệch chiều dọc, cần căn lại vít chỉnh gương lật trong hốc chỉnh.\n\n![Căn chỉnh điểm vàng (Rangefinder Alignment) ngang và dọc trên Leica M & Canonet]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-032.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-032.jpg"
+    },
+    {
+      "id": "art-033",
+      "category": "CAMERA_REPAIR",
+      "slug": "phan-biet-nam-moc-fungus-mu-thau-kinh-haze-va-tach-keo-balsam-separation",
+      "title": "Phân biệt nấm mốc (Fungus), mù thấu kính (Haze) và tách keo (Balsam Separation)",
+      "contentMarkdown": "# Phân biệt nấm mốc (Fungus), mù thấu kính (Haze) và tách keo (Balsam Separation)\n\nMốc có dạng sợi rễ tre ăn dần lớp coat; haze tạo màn sương mờ làm giảm tương phản; còn balsam separation hiện viền cầu vồng ở rìa kính không thể lau sạch bằng dung dịch thường.\n\n![Phân biệt nấm mốc (Fungus), mù thấu kính (Haze) và tách keo (Balsam Separation)]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-033.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-033.jpg"
+    },
+    {
+      "id": "art-034",
+      "category": "CAMERA_REPAIR",
+      "slug": "xu-ly-benh-rit-vong-net-stiff-focus-helicoid-tren-ong-kinh-mf-takumar-va-helios",
+      "title": "Xử lý bệnh rít vòng nét (Stiff Focus Helicoid) trên ống kính MF Takumar và Helios",
+      "contentMarkdown": "# Xử lý bệnh rít vòng nét (Stiff Focus Helicoid) trên ống kính MF Takumar và Helios\n\nMỡ bôi trơn cũ sau 40 năm bị đông cứng hoặc chảy dầu vào lá khẩu. Cần tháo vòng helicoid vệ sinh dầu cũ và tra mỡ chuyên dụng Helimax-XP.\n\n![Xử lý bệnh rít vòng nét (Stiff Focus Helicoid) trên ống kính MF Takumar và Helios]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-001.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-001.jpg"
+    },
+    {
+      "id": "art-035",
+      "category": "CAMERA_REPAIR",
+      "slug": "la-khau-dinh-dau-oily-aperture-blades-va-cach-khac-phuc-triet-de",
+      "title": "Lá khẩu dính dầu (Oily Aperture Blades) và cách khắc phục triệt để",
+      "contentMarkdown": "# Lá khẩu dính dầu (Oily Aperture Blades) và cách khắc phục triệt để\n\nDầu từ vòng nét thấm vào lá khẩu khiến ống kính khép khẩu chậm, gây cháy sáng khi chụp tốc cao. Giải pháp duy nhất là tháo rời từng lá khẩu để tẩy dầu bằng xăng thơm hoặc IPA.\n\n![Lá khẩu dính dầu (Oily Aperture Blades) và cách khắc phục triệt để]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-002.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-002.jpg"
+    },
+    {
+      "id": "art-036",
+      "category": "CAMERA_REPAIR",
+      "slug": "loi-rit-man-trap-canon-squeak-tren-canon-ae-1-a-1-va-cach-tra-dau-chuan",
+      "title": "Lỗi rít màn trập 'Canon Squeak' trên Canon AE-1 / A-1 và cách tra dầu chuẩn",
+      "contentMarkdown": "# Lỗi rít màn trập 'Canon Squeak' trên Canon AE-1 / A-1 và cách tra dầu chuẩn\n\nTiếng kêu rít khi bấm cò trên dòng Canon A-series xuất phát từ bộ truyền động gương bị khô dầu. Cần tra đúng 1 giọt dầu máy nhẹ vào bánh răng đồng ở phía dưới cụm cò.\n\n![Lỗi rít màn trập 'Canon Squeak' trên Canon AE-1 / A-1 và cách tra dầu chuẩn]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-003.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-003.jpg"
+    },
+    {
+      "id": "art-037",
+      "category": "CAMERA_REPAIR",
+      "slug": "kiem-tra-rach-rem-vai-shutter-curtain-pinholes-tren-leica-m-va-fed-zorki",
+      "title": "Kiểm tra rách rèm vải (Shutter Curtain Pinholes) trên Leica M và Fed/Zorki",
+      "contentMarkdown": "# Kiểm tra rách rèm vải (Shutter Curtain Pinholes) trên Leica M và Fed/Zorki\n\nTháo ống kính và rọi đèn pin trực tiếp vào rèm màn trập vải trong phòng tối để phát hiện lỗ thủng nhỏ li ti do bị mặt trời đốt cháy qua ống kính.\n\n![Kiểm tra rách rèm vải (Shutter Curtain Pinholes) trên Leica M và Fed/Zorki]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-004.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-004.jpg"
+    },
+    {
+      "id": "art-038",
+      "category": "CAMERA_REPAIR",
+      "slug": "bao-quan-may-anh-co-trong-khi-hau-nong-am-viet-nam-tu-chong-am-40-45-rh",
+      "title": "Bảo quản máy ảnh cơ trong khí hậu nóng ẩm Việt Nam: Tủ chống ẩm 40–45% RH",
+      "contentMarkdown": "# Bảo quản máy ảnh cơ trong khí hậu nóng ẩm Việt Nam: Tủ chống ẩm 40–45% RH\n\nĐộ ẩm trên 65% tại Sài Gòn và Hà Nội khiến nấm mốc phát triển nhanh chỉ trong vài tuần. Duy trì tủ chống ẩm 40–45% RH (không hạ quá 30% làm khô dầu cơ khí).\n\n![Bảo quản máy ảnh cơ trong khí hậu nóng ẩm Việt Nam: Tủ chống ẩm 40–45% RH]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-005.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-005.jpg"
+    },
+    {
+      "id": "art-039",
+      "category": "CAMERA_REPAIR",
+      "slug": "khi-nao-can-dem-may-di-cla-clean-lubricate-adjust-toan-phan",
+      "title": "Khi nào cần đem máy đi CLA (Clean, Lubricate, Adjust) toàn phần?",
+      "contentMarkdown": "# Khi nào cần đem máy đi CLA (Clean, Lubricate, Adjust) toàn phần?\n\nNếu máy vừa mua lại từ kho lâu năm chưa dùng, tốc độ chậm sai lệch hoặc cơ lên phim nặng tay, một gói CLA tại thợ uy tín giúp máy hoạt động ổn định thêm 10–15 năm.\n\n![Khi nào cần đem máy đi CLA (Clean, Lubricate, Adjust) toàn phần?]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-006.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-006.jpg"
+    },
+    {
+      "id": "art-040",
+      "category": "CAMERA_REPAIR",
+      "slug": "che-nguon-thay-the-pin-thuy-ngan-px625-1-35v-bang-pin-kem-khi-675-hoac-diode",
+      "title": "Chế nguồn thay thế pin thủy ngân PX625 1.35V bằng pin kẽm-khí 675 hoặc diode",
+      "contentMarkdown": "# Chế nguồn thay thế pin thủy ngân PX625 1.35V bằng pin kẽm-khí 675 hoặc diode\n\nCác máy cổ như Olympus OM-1, Pentax Spotmatic, Canonet QL17 thiết kế cho pin 1.35V; lắp pin kiềm 1.5V sẽ làm đo sáng sai lệch 1–2 stop.\n\n![Chế nguồn thay thế pin thủy ngân PX625 1.35V bằng pin kẽm-khí 675 hoặc diode]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-007.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-007.jpg"
+    },
+    {
+      "id": "art-041",
+      "category": "BEGINNER_GUIDE",
+      "slug": "huong-dan-chon-may-anh-film-dau-tien-slr-co-hoan-toan-vs-ban-tu-dong-vs-point-shoot",
+      "title": "Hướng dẫn chọn máy ảnh film đầu tiên: SLR cơ hoàn toàn vs Bán tự động vs Point & Shoot",
+      "contentMarkdown": "# Hướng dẫn chọn máy ảnh film đầu tiên: SLR cơ hoàn toàn vs Bán tự động vs Point & Shoot\n\nNếu muốn học nắm vững khẩu độ–tốc độ, hãy chọn Pentax K1000, Nikon FM2n hoặc Canon AE-1. Nếu ưu tiên gọn nhẹ du lịch bấm là có ảnh, Olympus XA hoặc Point & Shoot là lựa chọn hợp lý.\n\n![Hướng dẫn chọn máy ảnh film đầu tiên: SLR cơ hoàn toàn vs Bán tự động vs Point & Shoot]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-008.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-008.jpg"
+    },
+    {
+      "id": "art-042",
+      "category": "BEGINNER_GUIDE",
+      "slug": "quy-tac-sunny-16-do-sang-chinh-xac-khong-can-may-anh-co-pin",
+      "title": "Quy tắc Sunny 16: Đo sáng chính xác không cần máy ảnh có pin",
+      "contentMarkdown": "# Quy tắc Sunny 16: Đo sáng chính xác không cần máy ảnh có pin\n\nỞ khẩu f/16 dưới trời nắng gắt, tốc độ màn trập bằng 1/ISO (ví dụ ISO 400 -> 1/500s). Giảm dần xuống f/11 khi nắng nhẹ, f/8 khi râm mát và f/5.6 khi trời nhiều mây.\n\n![Quy tắc Sunny 16: Đo sáng chính xác không cần máy ảnh có pin]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-009.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-009.jpg"
+    },
+    {
+      "id": "art-043",
+      "category": "BEGINNER_GUIDE",
+      "slug": "cach-doc-vo-hop-film-dx-code-han-su-dung-expiry-date-va-chon-iso-phu-hop",
+      "title": "Cách đọc vỏ hộp film (DX Code), hạn sử dụng (Expiry Date) và chọn ISO phù hợp",
+      "contentMarkdown": "# Cách đọc vỏ hộp film (DX Code), hạn sử dụng (Expiry Date) và chọn ISO phù hợp\n\nISO 100–200 hợp trời nắng ban ngày, ISO 400 đa dụng cho cả trong nhà và ngoài trời, ISO 800–3200 dành riêng cho ban đêm hoặc sân khấu.\n\n![Cách đọc vỏ hộp film (DX Code), hạn sử dụng (Expiry Date) và chọn ISO phù hợp]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-010.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-010.jpg"
+    },
+    {
+      "id": "art-044",
+      "category": "BEGINNER_GUIDE",
+      "slug": "cach-lap-cuon-phim-35mm-dung-ky-thuat-de-tranh-tuot-phim-chup-36-tam-khong-co-anh",
+      "title": "Cách lắp cuộn phim 35mm đúng kỹ thuật để tránh tuột phim (chụp 36 tấm không có ảnh)",
+      "contentMarkdown": "# Cách lắp cuộn phim 35mm đúng kỹ thuật để tránh tuột phim (chụp 36 tấm không có ảnh)\n\nSau khi gài đầu phim vào trục cuốn và đóng nắp lưng, khi lên cần gạt phim phải quan sát núm tua phim bên trái xoay ngược chiều kim đồng hồ.\n\n![Cách lắp cuộn phim 35mm đúng kỹ thuật để tránh tuột phim (chụp 36 tấm không có ảnh)]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-011.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-011.jpg"
+    },
+    {
+      "id": "art-045",
+      "category": "BEGINNER_GUIDE",
+      "slug": "tai-sao-cuon-phim-bi-trang-blank-roll-sau-khi-trang-va-cach-phong-tranh",
+      "title": "Tại sao cuộn phim bị trắng (Blank Roll) sau khi tráng và cách phòng tránh?",
+      "contentMarkdown": "# Tại sao cuộn phim bị trắng (Blank Roll) sau khi tráng và cách phòng tránh?\n\nNguyên nhân phổ biến nhất là tuột đầu phim khỏi trục cuốn, quên tháo nắp ống kính trên máy rangefinder, hoặc màn trập bị kẹt không mở.\n\n![Tại sao cuộn phim bị trắng (Blank Roll) sau khi tráng và cách phòng tránh?]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-012.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-012.jpg"
+    },
+    {
+      "id": "art-046",
+      "category": "BEGINNER_GUIDE",
+      "slug": "phan-biet-cac-kho-phim-thong-dung-35mm-135-half-frame-120-medium-format-va-4x5",
+      "title": "Phân biệt các khổ phim thông dụng: 35mm (135), Half-frame, 120 Medium Format và 4x5",
+      "contentMarkdown": "# Phân biệt các khổ phim thông dụng: 35mm (135), Half-frame, 120 Medium Format và 4x5\n\nCuộn 135 cho 36 kiểu (24x36mm), Half-frame cho 72 kiểu dọc tiết kiệm gấp đôi, còn khổ 120 cho khung 6x4.5, 6x6 hoặc 6x7cm với độ chi tiết vượt trội.\n\n![Phân biệt các khổ phim thông dụng: 35mm (135), Half-frame, 120 Medium Format và 4x5]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-013.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-013.jpg"
+    },
+    {
+      "id": "art-047",
+      "category": "BEGINNER_GUIDE",
+      "slug": "kinh-nghiem-gui-phim-di-trang-tai-lab-ghi-chu-push-pull-chon-may-scan-va-giu-lai-am-ban",
+      "title": "Kinh nghiệm gửi phim đi tráng tại Lab: Ghi chú Push/Pull, chọn máy scan và giữ lại âm bản",
+      "contentMarkdown": "# Kinh nghiệm gửi phim đi tráng tại Lab: Ghi chú Push/Pull, chọn máy scan và giữ lại âm bản\n\nLuôn ghi rõ ngoài vỏ cuộn nếu bạn đã chụp lệch ISO để lab điều chỉnh thời gian tráng, và đừng quên lấy lại phim gốc (negative) để lưu trữ lâu dài.\n\n![Kinh nghiệm gửi phim đi tráng tại Lab: Ghi chú Push/Pull, chọn máy scan và giữ lại âm bản]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-014.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-014.jpg"
+    },
+    {
+      "id": "art-048",
+      "category": "BEGINNER_GUIDE",
+      "slug": "bi-quyet-bao-quan-phim-khi-di-du-lich-qua-may-soi-x-ray-ct-tai-san-bay",
+      "title": "Bí quyết bảo quản phim khi đi du lịch qua máy soi X-ray / CT tại sân bay",
+      "contentMarkdown": "# Bí quyết bảo quản phim khi đi du lịch qua máy soi X-ray / CT tại sân bay\n\nMáy soi hành lý ký gửi và máy CT đời mới tại cổng an ninh có thể làm sọc mù (fog) phim ISO từ 400 trở lên. Luôn để phim trong túi trong suốt xách tay và xin kiểm tra thủ công (hand-check).\n\n![Bí quyết bảo quản phim khi đi du lịch qua máy soi X-ray / CT tại sân bay]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-015.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-015.jpg"
+    },
+    {
+      "id": "art-049",
+      "category": "BEGINNER_GUIDE",
+      "slug": "tim-hieu-dinh-dang-file-jpeg-vs-tiff-16-bit-khi-nhan-anh-scan-tu-lab",
+      "title": "Tìm hiểu định dạng file JPEG vs TIFF 16-bit khi nhận ảnh scan từ Lab",
+      "contentMarkdown": "# Tìm hiểu định dạng file JPEG vs TIFF 16-bit khi nhận ảnh scan từ Lab\n\nJPEG nhẹ và tiện đăng mạng xã hội ngay; file TIFF 16-bit giữ nguyên thông tin màu để bạn kéo sáng tối hoặc chỉnh cân bằng trắng sâu hơn trong Lightroom.\n\n![Tìm hiểu định dạng file JPEG vs TIFF 16-bit khi nhận ảnh scan từ Lab]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-016.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-016.jpg"
+    },
+    {
+      "id": "art-050",
+      "category": "BEGINNER_GUIDE",
+      "slug": "tai-sao-chup-phim-nen-do-sang-vao-vung-toi-meter-for-the-shadows",
+      "title": "Tại sao chụp phim nên 'đo sáng vào vùng tối' (Meter for the Shadows)?",
+      "contentMarkdown": "# Tại sao chụp phim nên 'đo sáng vào vùng tối' (Meter for the Shadows)?\n\nKhác với cảm biến số dễ cháy vùng sáng, phim âm bản chịu quá sáng cực tốt nhưng mất chi tiết rất nhanh ở vùng tối thiếu sáng. Khi phân vân, hãy bù thêm +0.5 đến +1 stop.\n\n![Tại sao chụp phim nên 'đo sáng vào vùng tối' (Meter for the Shadows)?]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-017.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-017.jpg"
+    },
+    {
+      "id": "art-051",
+      "category": "BEGINNER_GUIDE",
+      "slug": "chup-phim-het-han-outdate-quy-tac-giam-1-stop-moi-10-nam-tuoi",
+      "title": "Chụp phim hết hạn (Outdate): Quy tắc giảm 1 stop mỗi 10 năm tuổi",
+      "contentMarkdown": "# Chụp phim hết hạn (Outdate): Quy tắc giảm 1 stop mỗi 10 năm tuổi\n\nNhũ tương phim giảm độ nhạy theo thời gian và tăng độ nhiễu nền. Một cuộn Kodak Gold ISO 200 hết hạn 10 năm nên set máy ở ISO 100 để ảnh đủ sáng và giữ màu tốt.\n\n![Chụp phim hết hạn (Outdate): Quy tắc giảm 1 stop mỗi 10 năm tuổi]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-018.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-018.jpg"
+    },
+    {
+      "id": "art-052",
+      "category": "BEGINNER_GUIDE",
+      "slug": "chup-chong-phim-double-exposure-tren-may-co-luu-y-canh-khung-va-giam-sang",
+      "title": "Chụp chồng phim (Double Exposure) trên máy cơ: Lưu ý canh khung và giảm sáng",
+      "contentMarkdown": "# Chụp chồng phim (Double Exposure) trên máy cơ: Lưu ý canh khung và giảm sáng\n\nKhi chụp 2 lớp lên cùng 1 khung hình, giảm phơi sáng mỗi lần chụp khoảng -1 stop (hoặc đặt chủ thể tối màu trước, họa tiết sáng sau) để tránh cháy trắng tổng thể.\n\n![Chụp chồng phim (Double Exposure) trên máy cơ: Lưu ý canh khung và giảm sáng]({{STORAGE_PUBLIC_BASE_URL}}/public/community/seed/comm-019.jpg)\n\n## Lưu ý thực tế tại Việt Nam\n\n- Kiểm tra kỹ hạn sử dụng, điều kiện bảo quản nhiệt độ/độ ẩm (khuyến nghị 10–15°C cho cuộn phim và 40–45% RH cho thiết bị cơ khí).\n- Luôn ghi chú rõ nếu có đẩy/hạ sáng (Push/Pull) hoặc yêu cầu độ phân giải TIFF 16-bit khi đặt đơn tráng scan tại các Lab đối tác trên AnalogHub.\n",
+      "photoObjectKey": "public/community/seed/comm-019.jpg"
+    }
+  ],
+  "discussions": [
+    {
+      "id": "disc-001",
+      "postType": "QUESTION_QA",
+      "title": "Nikon FM2n đo sáng chập chờn khi trời ẩm, xử lý thế nào ạ?",
+      "bodyMarkdown": "Mình mới lấy lại một chiếc Nikon FM2n ngoại hình đẹp, nhưng hôm nay trời mưa ẩm thấy đèn LED trong kính ngắm lúc sáng lúc tắt. Có phải bị pin yếu hay tiếp xúc pin bị oxy hóa không?",
+      "acceptedAnswer": "Bạn mở nắp ngăn pin phía đáy máy, dùng tăm bông thấm cồn IPA lau sạch mặt tiếp xúc đồng và lắp thử cặp pin SR44 mới. Nếu vẫn chập chờn có thể vòng điện trở FRE dưới vòng ISO bị bẩn, nên mang ra thợ vệ sinh nhẹ."
+    },
+    {
+      "id": "disc-002",
+      "postType": "QUESTION_QA",
+      "title": "Chụp Kodak Vision3 500T ban ngày không gắn filter 85B có bị ám xanh nặng không?",
+      "bodyMarkdown": "Mình lỡ lắp cuộn 500T vào máy đi Đà Lạt ban ngày mà không có kính lọc cam 85B. Nhờ anh em tư vấn có cần set lại ISO hay báo lab chỉnh màu khi scan không?",
+      "acceptedAnswer": "Không cần lo lắng đâu bạn! 500T cân bằng tungsten 3200K nên chụp nắng sẽ hơi ngả xanh dương nhẹ, nhưng lúc scan trên Noritsu/Frontier kỹ thuật viên hoặc bạn kéo Temperature sang vàng ấm là cân bằng lại hoàn toàn. Cứ chụp đúng ISO 500 hoặc 400 là đẹp."
+    },
+    {
+      "id": "disc-003",
+      "postType": "QUESTION_QA",
+      "title": "Gửi phim chụp ở Sài Gòn đi tráng ở Lab Huế hoặc Đà Lạt mất bao lâu?",
+      "bodyMarkdown": "Cuối tuần mình đi công tác, muốn hỏi anh em thường mất bao lâu từ lúc gửi chuyển phát nhanh đến khi nhận được link tải ảnh scan?",
+      "acceptedAnswer": "Thông thường gửi chuyển phát nhanh mất 1-2 ngày tới lab, lab xử lý và trả file sau 24 giờ kể từ lúc nhận phim. Tổng khoảng 3-4 ngày bạn đã có ảnh trong Kho ảnh số."
+    },
+    {
+      "id": "disc-004",
+      "postType": "QUESTION_QA",
+      "title": "Nên chọn máy scan Noritsu HS-1800 hay Fujifilm Frontier SP-3000 cho cuộn Portra 400?",
+      "bodyMarkdown": "Mình chụp một cuộn Portra 400 chân dung ngoại cảnh, thấy nhiều lab cho chọn giữa 2 dòng máy scan này mà phân vân quá.",
+      "acceptedAnswer": "Nếu bạn thích màu da tự nhiên, trung thực, chi tiết vùng sáng tối giữ tốt để tự chỉnh thêm thì chọn Noritsu HS-1800. Nếu thích tông xanh lá dịu, hơi rực tương phản vintage kiểu Nhật ăn ngay không cần chỉnh nhiều thì chọn Frontier SP-3000."
+    },
+    {
+      "id": "disc-005",
+      "postType": "QUESTION_QA",
+      "title": "Cuộn đầu tiên chụp Pentax K1000 bị kẹt cần lên phim ở tấm 34, có nên cố kéo tiếp không?",
+      "bodyMarkdown": "Mình chụp đến kiểu 34 thấy cần lên phim cứng lại không gạt thêm được nữa. Mình sợ kéo mạnh sẽ đứt phim.",
+      "acceptedAnswer": "Tuyệt đối KHÔNG kéo mạnh nhé! Cuộn 36 kiểu đôi lúc chỉ chụp được 34-35 kiểu tùy đoạn bạn kéo lúc lắp phim. Hãy nhấn nút nhả trục (nút nhỏ dưới đáy máy) và tua phim ngược lại vào vỏ ngay."
+    },
+    {
+      "id": "disc-006",
+      "postType": "QUESTION_QA",
+      "title": "Tư vấn giúp mình ống kính 35mm giá dưới 4 triệu cho Canon AE-1 Program?",
+      "bodyMarkdown": "Mình đang dùng lens kit 50mm f/1.8 thấy hơi hẹp khi đi cà phê và chụp đường phố, muốn tìm thêm góc rộng 35mm ngàm FD.",
+      "acceptedAnswer": "Trong tầm dưới 4 triệu bạn tìm Canon FD 35mm f/2.8 hoặc FD 35mm f/3.5 S.C. rất nhỏ gọn, sắc nét và giá chỉ khoảng 1.8 - 3.2 triệu. Nếu tăng ngân sách lên tầm 6-8 triệu có thể săn bản FD 35mm f/2."
+    },
+    {
+      "id": "disc-007",
+      "postType": "QUESTION_QA",
+      "title": "Phim đen trắng Ilford HP5 Plus tự tráng bằng D-76 pha 1+1 cần lắc tank bao lâu?",
+      "bodyMarkdown": "Lần đầu mình tự tráng tại nhà với tank Paterson 2 reel và thuốc Kodak D-76 1+1 ở 20°C.",
+      "acceptedAnswer": "Theo bảng Massive Dev Chart, HP5 Plus ở ISO 400 với D-76 (1+1) ở 20°C là 11 phút. Lắc nhẹ đảo tank liên tục 30 giây đầu, sau đó mỗi phút đảo 4 vòng trong 10 giây."
+    },
+    {
+      "id": "disc-008",
+      "postType": "QUESTION_QA",
+      "title": "Làm sao phân biệt lens bị mù haze với nấm mốc rễ tre khi đi xem máy cũ?",
+      "bodyMarkdown": "Cuối tuần mình đi xem một chiếc Olympus OM-1 kèm Zuiko 50mm f/1.4 trên chợ AnalogHub.",
+      "acceptedAnswer": "Bạn dùng đèn flash điện thoại soi chếch qua đít lens: nấm mốc sẽ thấy rõ các sợi tơ tỏa nhánh như mạng nhện hoặc đốm bông trắng; còn haze là lớp sương mờ đều như hơi nước đọng bên trong."
+    },
+    {
+      "id": "disc-009",
+      "postType": "QUESTION_QA",
+      "title": "Chụp phim Slide Ektachrome E100 bằng máy cơ đo sáng kim có khó lắm không?",
+      "bodyMarkdown": "Nghe nói slide cực kỳ kén sáng, lệch nửa stop là cháy hoặc tối thui.",
+      "acceptedAnswer": "Đúng là E100 có dải động hẹp hơn phim âm bản, nhưng nếu bạn đo sáng bằng điểm/trung bình vào vùng trung tính (tránh đo vào bầu trời hay áo đen) và chụp ở ánh sáng thuận/dịu thì hoàn toàn đẹp mỹ mãn."
+    },
+    {
+      "id": "disc-010",
+      "postType": "QUESTION_QA",
+      "title": "Máy ảnh Leica M6 của mình khi chụp ở tốc 1/1000s bị một dải đen ở mép ảnh?",
+      "bodyMarkdown": "Gần đây mấy tấm chụp ngoài nắng gắt tốc 1/1000s bị đen mất 1/4 cạnh bên khung hình, còn chụp tốc 1/250s trở xuống lại bình thường.",
+      "acceptedAnswer": "Đây là hiện tượng Shutter Capping (màn trập đóng mở không đồng tốc ở tốc độ cao) do lò xo hoặc dầu mỡ rèm màn trập bị khô không đều. Bạn chỉ cần mang máy đi căn chỉnh bảo dưỡng (CLA) là hết."
+    },
+    {
+      "id": "disc-011",
+      "postType": "DISCUSSION",
+      "title": "Góc chia sẻ kinh nghiệm chụp phim trời mưa và sương mù tại Đà Lạt",
+      "bodyMarkdown": "Lên Đà Lạt mùa mưa sương ẩm cao dễ làm đọng hơi nước trên thấu kính và chậm màn trập. Anh em nhớ mang theo túi chống ẩm mini và khăn lau kính microfiber, ưu tiên phim ISO 400 hoặc 800 như Portra 800 / Superia 400 để giữ tốc độ an toàn khi cầm tay.",
+      "acceptedAnswer": "Kinh nghiệm rất chuẩn, mình bổ sung thêm là buổi sáng sớm nếu để máy trong phòng ấm mang ra ngoài trời lạnh nên cho vào túi zip trước 10 phút để tránh sốc nhiệt gây đọng sương bên trong kính."
+    },
+    {
+      "id": "disc-012",
+      "postType": "DISCUSSION",
+      "title": "Thảo luận: Xu hướng chơi máy ảnh Half-frame tiết kiệm phim trong năm nay",
+      "bodyMarkdown": "Với giá phim ngày càng tăng, các máy Half-frame như Olympus Pen EE-3, Pen FT hay Canon Demi cho phép chụp 72 tấm trên 1 cuộn 36 kiểu đang hot trở lại. Anh em thích ghép cặp 2 ảnh (diptych) khi scan không?",
+      "acceptedAnswer": "Rất thích! Scan kiểu cặp 2 khung hình cạnh nhau kể chuyện rất hay mà chi phí mỗi tấm giảm một nửa."
+    },
+    {
+      "id": "disc-013",
+      "postType": "DISCUSSION",
+      "title": "So sánh cảm giác xoay nét giữa ống kính Takumar M42 và Carl Zeiss C/Y",
+      "bodyMarkdown": "Đã từng cầm qua hàng chục dòng ống kính MF, nhưng vòng nét bằng kim loại mượt như bơ của Super-Takumar và độ nảy khẩu half-stop của Carl Zeiss T* vẫn là trải nghiệm cơ khí không máy số nào thay thế được.",
+      "acceptedAnswer": "Đồng ý 100%, nhất là bản Super-Takumar 50mm f/1.4 8 lá kính hoặc Zeiss Planar 50mm f/1.4 C/Y."
+    },
+    {
+      "id": "disc-014",
+      "postType": "DISCUSSION",
+      "title": "Tổng hợp các điểm chụp street photography ánh sáng xiên đẹp nhất ở Sài Gòn",
+      "bodyMarkdown": "Từ 7h00–8h30 sáng ở khu Chợ Cũ Tôn Thất Đạm, Chung cư Tôn Thất Đạm, và 16h00–17h15 ở cầu Mống / Bến Bạch Đằng luôn có ánh nắng xiên vàng tuyệt đẹp cho Kodak Gold 200.",
+      "acceptedAnswer": "Thêm khu hẻm Hào Sĩ Phường (Quận 5) vào tầm 9h sáng nữa bạn nhé, ánh nắng rọi qua khe mái tôn cực kỳ điện ảnh."
+    },
+    {
+      "id": "disc-015",
+      "postType": "DISCUSSION",
+      "title": "Trải nghiệm lần đầu tự tráng cuộn phim màu C-41 tại nhà với bộ CineStill Cs41",
+      "bodyMarkdown": "Ban đầu khá run vì sợ sai nhiệt độ 38°C, nhưng dùng máy giữ nhiệt nước sous-vide nấu ăn để ủ 2 chai hóa chất thì kết quả ra màu đẹp bất ngờ, tiết kiệm được kha khá nếu chụp nhiều.",
+      "acceptedAnswer": "Sous-vide đúng là chân ái cho C-41 và ECN-2 tại nhà, giữ nhiệt ổn định ±0.1°C luôn."
+    },
+    {
+      "id": "disc-016",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Bộ ảnh sáng sớm Phố Cổ Hà Nội trên cuộn Ilford HP5 Plus 400",
+      "bodyMarkdown": "Lần đầu vác Leica M3 cùng Summicron 50mm dạo quanh Hàng Bạc – Ô Quan Chưởng lúc 6h sáng, tráng D-76 1+1 và scan Noritsu giữ nguyên độ hạt cổ điển.",
+      "acceptedAnswer": "Tương phản giữa nắng sớm và bóng đổ mái ngói quá đẹp!"
+    },
+    {
+      "id": "disc-017",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Chiều vàng Đà Lạt qua lăng kính Rolleiflex 3.5F và Kodak Portra 160",
+      "bodyMarkdown": "Khổ vuông 6x6 luôn mang lại cảm giác tĩnh lặng kỳ lạ khi đứng trước hồ Xuân Hương và đồi thông.",
+      "acceptedAnswer": "Độ chuyển sắc vùng tối của kính Zeiss Planar trên khổ 120 đúng là không chê vào đâu được."
+    },
+    {
+      "id": "disc-018",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Đêm neon Sài Gòn với CineStill 800T & Contax T2",
+      "bodyMarkdown": "Dạo quanh Bùi Viện và Nguyễn Huệ sau cơn mưa, quầng sáng đỏ của CineStill 800T phản chiếu xuống mặt đường ướt tạo cảm giác như phim Wong Kar-wai.",
+      "acceptedAnswer": "Đo sáng chuẩn quá, bảng hiệu neon không bị cháy gắt mà vùng tối vẫn lên chi tiết."
+    },
+    {
+      "id": "disc-019",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Hội An mùa đèn lồng trên cuộn Fujifilm Velvia 50",
+      "bodyMarkdown": "Phải dùng chân máy mini để phơi 1/4s cho cuộn slide ISO 50, bù lại sắc vàng đỏ đèn lồng in xuống sông Hoài rực rỡ đến ngỡ ngàng.",
+      "acceptedAnswer": "Velvia 50 chụp hoàng hôn sông Hoài đúng là đỉnh cao của phim dương bản!"
+    },
+    {
+      "id": "disc-020",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Chợ nổi Cái Răng bình minh trên Kodak Ektar 100",
+      "bodyMarkdown": "Chụp từ 5h30 sáng trên ghe máy bằng Nikon FM2n + Nikkor 35mm f/1.4, màu sắc trái cây và sóng nước sông Hậu lên tươi rực đặc trưng Ektar.",
+      "acceptedAnswer": "Màu sắc rất sống động, đúng chất miền Tây sông nước."
+    },
+    {
+      "id": "disc-021",
+      "postType": "QUESTION_QA",
+      "title": "Máy film không có chế độ Bulb có phơi sáng đêm trên 1 giây được không?",
+      "bodyMarkdown": "Mình dùng Olympus Trip 35 và Pen EE-3 chỉ có tốc độ 1/40s và 1/200s, muốn hỏi có cách nào chụp đêm ngoài trời không?",
+      "acceptedAnswer": "Với tốc cố định 1/40s bạn buộc phải dùng film ISO 800 hoặc 1600 như Portra 800 / CineStill 800T / Delta 3200 và chụp ở nơi có ánh sáng đèn đường mạnh, hoặc gắn flash."
+    },
+    {
+      "id": "disc-022",
+      "postType": "QUESTION_QA",
+      "title": "Nên chọn dây bấm mềm ren chuẩn nào cho Nikon FM2n và Leica M6?",
+      "bodyMarkdown": "Mình muốn mua dây bấm mềm chụp phơi đêm và giữ tốc B mà không bị rung máy.",
+      "acceptedAnswer": "Nikon FM2n và Leica M6 đều dùng ren côn chuẩn cơ khí (tapered cable release thread), bạn có thể dùng Nikon AR-3 hoặc bất kỳ dây bấm cơ có khóa vặn nào."
+    },
+    {
+      "id": "disc-023",
+      "postType": "QUESTION_QA",
+      "title": "Bảo quản cuộn phim đã chụp chưa kịp đi tráng trong tủ lạnh có bị đọng sương không?",
+      "bodyMarkdown": "Mình hay chụp xong vài cuộn rồi gom đi tráng một lần, có nên cho vào ngăn mát tủ lạnh không?",
+      "acceptedAnswer": "Có thể để ngăn mát 4–10°C trong hộp nhựa kín (canister), khi lấy ra nhớ để ở nhiệt độ phòng 1–2 giờ cho cân bằng nhiệt trước khi mở hộp để tránh đọng hơi ẩm."
+    },
+    {
+      "id": "disc-024",
+      "postType": "QUESTION_QA",
+      "title": "Tại sao ảnh chụp từ Canonet QL17 GIII bị tối một góc trên cuộn đầu tiên?",
+      "bodyMarkdown": "Không phải bị tối góc ống kính đâu, mép ảnh bên phải bị hụt sáng đều ở vài tấm tốc cao.",
+      "acceptedAnswer": "Hãy kiểm tra lại gioăng mút chắn sáng nắp lưng và tốc độ lá màn trập Copal. Nếu chỉ bị ở tốc 1/500s có thể lá màn trập hơi dính dầu nhẹ."
+    },
+    {
+      "id": "disc-025",
+      "postType": "QUESTION_QA",
+      "title": "Có nên dùng máy scan phẳng Epson V600 để scan phim 35mm không?",
+      "bodyMarkdown": "Mình định đầu tư máy scan ở nhà thay vì gửi lab, phân vân giữa Epson V600 và Plustek 8200i.",
+      "acceptedAnswer": "Epson V600 tiện nếu bạn chụp cả 120 và 35mm nhưng độ nét thực tế ở 35mm chỉ đạt khoảng 1500-1800 dpi. Nếu chỉ chụp 35mm, Plustek 8200i hoặc scan DSLR macro sắc nét hơn rất nhiều."
+    },
+    {
+      "id": "disc-026",
+      "postType": "QUESTION_QA",
+      "title": "Phim Kodak ColorPlus 200 và Kodak Gold 200 khác nhau điểm nào dễ nhận biết nhất?",
+      "bodyMarkdown": "Hai cuộn đều ISO 200 và giá chênh nhau không nhiều, nên chọn cuộn nào cho chuyến đi biển?",
+      "acceptedAnswer": "Gold 200 có độ mịn tốt hơn nhẹ, sắc vàng đồng ấm mượt và chịu quá sáng tốt hơn; ColorPlus 200 cho hạt rõ hơn, tương phản hơi gắt và mang sắc vàng vintage đậm hơn."
+    },
+    {
+      "id": "disc-027",
+      "postType": "QUESTION_QA",
+      "title": "Cách sử dụng bộ lọc màu vàng Y2 và đỏ 25A khi chụp phim đen trắng phong cảnh?",
+      "bodyMarkdown": "Mình mới mua bộ filter Hoya 52mm cho ống Nikkor, chưa rõ phải bù trừ phơi sáng bao nhiêu stop.",
+      "acceptedAnswer": "Filter vàng Y2 cắt tia xanh làm nổi mây nhẹ (bù +1 stop); filter cam O56 tăng tương phản rõ (bù +1.5 đến +2 stop); filter đỏ 25A biến bầu trời thành đen kịch tính (bù +3 stop)."
+    },
+    {
+      "id": "disc-028",
+      "postType": "QUESTION_QA",
+      "title": "Khi nào nên tráng Push +1 stop cho cuộn Kodak Portra 400?",
+      "bodyMarkdown": "Mình đi chụp buổi tối trong quán cà phê ánh sáng vàng yếu, để ISO 800 trên máy.",
+      "acceptedAnswer": "Khi đã set máy ở ISO 800 suốt cả cuộn Portra 400, bạn hãy ghi chú 'Push +1 (shoot @800)' ngoài vỏ hộp để lab tăng thời gian trong bể Developer lên ~30 giây giúp cứu chi tiết vùng tối."
+    },
+    {
+      "id": "disc-029",
+      "postType": "QUESTION_QA",
+      "title": "Màn trập vải trên Leica M3 bị nhăn nhẹ có ảnh hưởng tới chất lượng ảnh không?",
+      "bodyMarkdown": "Mình xem một máy M3 cũ thấy rèm vải có vài nếp gợn nhỏ khi nhìn từ ngoài.",
+      "acceptedAnswer": "Nếu chỉ gợn nhẹ nhưng rọi đèn pin trong phòng tối không thấy lỗ sáng lọt qua và tốc 1/1000s không bị đen mép ảnh thì vẫn chụp tốt, nhưng nên lên lịch bảo dưỡng CLA trong tương lai."
+    },
+    {
+      "id": "disc-030",
+      "postType": "QUESTION_QA",
+      "title": "Ống kính Helios 44-2 58mm f/2 dùng ngàm gì và gắn được lên máy film nào?",
+      "bodyMarkdown": "Mình thấy nhiều bạn chụp bokeh xoáy bằng Helios rất đẹp nhưng không biết lắp vào máy Nikon hay Pentax được không.",
+      "acceptedAnswer": "Helios 44-2 bản phổ thông dùng ngàm xoáy M42, lắp trực tiếp lên Pentax Spotmatic, Zenit, Praktica. Nếu dùng trên Canon FD có ngàm chuyển không kính, còn trên Nikon F sẽ bị cận thị mất nét vô cực."
+    },
+    {
+      "id": "disc-031",
+      "postType": "QUESTION_QA",
+      "title": "Đo sáng trên máy cơ hết pin thì dùng app đo sáng trên điện thoại có chuẩn không?",
+      "bodyMarkdown": "Máy Yashica của mình chết đo sáng, dùng app LightMate hoặc Lux trên điện thoại có tin cậy được không?",
+      "acceptedAnswer": "Hoàn toàn dùng tốt! Hầu hết app đo sáng hiện đại trên smartphone đo phản xạ khá chính xác cho phim âm bản (dải rộng), chỉ cần chọn góc đo tương đương tiêu cự ống kính bạn đang gắn."
+    },
+    {
+      "id": "disc-032",
+      "postType": "QUESTION_QA",
+      "title": "Làm sao nhận biết phim điện ảnh Kodak Vision3 đã bị hết hạn lâu chưa bảo quản?",
+      "bodyMarkdown": "Mình thấy có shop bán cuộn 250D giá rất rẻ nhưng không ghi ngày chiết.",
+      "acceptedAnswer": "Phim cine Vision3 không bảo quản lạnh sau 1-2 năm thường tăng base fog và bị rít hoặc bong lớp remjet yếu hơn. Nên ưu tiên mua tại các lab uy tín có tủ bảo quản lạnh ghi rõ ngày chiết."
+    },
+    {
+      "id": "disc-033",
+      "postType": "QUESTION_QA",
+      "title": "Lần đầu tự pha thuốc hiện Kodak D-76 dạng bột 3.8 lít: bảo quản sao cho lâu hỏng?",
+      "bodyMarkdown": "Mình chụp khoảng 2 cuộn/tháng, pha hết 1 gói 3.8L sợ dùng không kịp bị oxy hóa.",
+      "acceptedAnswer": "Hãy chia nhỏ nước thuốc stock ra nhiều chai thủy tinh sẫm màu hoặc chai nhựa bóp hết không khí (500ml/chai) đậy kín nắp để nơi mát; thuốc giữ được 4–6 tháng ngon lành."
+    },
+    {
+      "id": "disc-034",
+      "postType": "QUESTION_QA",
+      "title": "Ảnh scan trả về bị viền xanh dọc mép khung hình có phải do máy scan không?",
+      "bodyMarkdown": "Mình vừa nhận link ảnh từ một tiệm nhỏ, thấy vài tấm bị sọc xanh mảnh chạy dọc suốt cả cuộn.",
+      "acceptedAnswer": "Sọc mảnh chạy thẳng dọc suốt chiều dài cuộn phim thường do bụi bám trên khe đọc cảm biến (CCD calibration dust) của máy scan hoặc vệt xước nhẹ trên đế phim khi tráng."
+    },
+    {
+      "id": "disc-035",
+      "postType": "QUESTION_QA",
+      "title": "Chụp chân dung ngược sáng bằng máy SLR cơ nên đo sáng ở đâu?",
+      "bodyMarkdown": "Nếu hướng máy thẳng về phía mặt trời thì kim đo sáng báo dư sáng mạnh làm mặt mẫu bị tối đen.",
+      "acceptedAnswer": "Hãy bước lại gần mặt mẫu (hoặc đo vào lòng bàn tay cùng hướng ánh sáng với mặt mẫu), khóa giá trị khẩu-tốc đó lại rồi lùi ra lấy bố cục và bấm máy."
+    },
+    {
+      "id": "disc-036",
+      "postType": "QUESTION_QA",
+      "title": "Giữa Contax T2 và Nikon 35Ti, máy nào bền mạch điện hơn ở thời điểm hiện tại?",
+      "bodyMarkdown": "Cả hai đều là máy compact cao cấp từ thập niên 90 và giá ngang tầm 20 triệu.",
+      "acceptedAnswer": "Cả hai đều có linh kiện điện tử tuổi đời ~30 năm. Nikon 35Ti có hệ thống cơ đồng hồ kim và lens 35mm rất sắc nét, còn Contax T2 nổi trội ở màu Zeiss T* 38mm và độ sáng viewfinder."
+    },
+    {
+      "id": "disc-037",
+      "postType": "QUESTION_QA",
+      "title": "Tại sao không nên để cuộn phim qua máy quét hành lý CT tại sân bay?",
+      "bodyMarkdown": "Sắp tới mình bay từ Tân Sơn Nhất ra Hà Nội mang theo 8 cuộn Portra và CineStill 800T.",
+      "acceptedAnswer": "Máy quét CT 3D thế hệ mới phát liều tia X mạnh hơn nhiều lần máy soi cũ, có thể làm sọc sóng hoặc đục nền ngay cả với phim ISO 100-400. Hãy để phim vào túi zip trong suốt và xin hand-check."
+    },
+    {
+      "id": "disc-038",
+      "postType": "QUESTION_QA",
+      "title": "Nên cắt âm bản thành từng dải 4 tấm hay 6 tấm để bỏ vào bọc bảo quản PrintFile?",
+      "bodyMarkdown": "Mình chuẩn bị đặt dịch vụ chỉ tráng cắt sleeve tại lab.",
+      "acceptedAnswer": "Với phim 35mm, chuẩn bọc Archival PrintFile phổ biến nhất chứa 7 dải x 5 hoặc 6 khung hình (dải 6 frame rất phẳng và dễ scan bằng holder). Với phim 120 khổ 6x6 thường cắt dải 3 hoặc 4 tấm."
+    },
+    {
+      "id": "disc-039",
+      "postType": "QUESTION_QA",
+      "title": "Phơi sáng dài ban đêm trên máy film (Reciprocity Failure) tính bù giờ thế nào?",
+      "bodyMarkdown": "Mình dùng Ilford HP5 Plus phơi cầu Sài Gòn ban đêm, máy đo báo 8 giây ở f/11.",
+      "acceptedAnswer": "Hầu hết phim bị giảm độ nhạy khi phơi trên 1 giây (hiệu ứng Schwarzschild). Với HP5 Plus, 8 giây theo máy đo cần bù lên khoảng 18–20 giây; riêng Fujifilm Acros 100 II hầu như không cần bù dưới 2 phút!"
+    },
+    {
+      "id": "disc-040",
+      "postType": "DISCUSSION",
+      "title": "Kinh nghiệm săn máy ảnh film cũ không bị hớ trên chợ C2C",
+      "bodyMarkdown": "Khi mua máy film online qua hệ thống ký quỹ Escrow, hãy yêu cầu người bán quay video test đủ tốc độ chậm 1s–1/8s, chụp cận cảnh buồng phim xem mút chắn sáng và rọi đèn pin qua thấu kính trước khi chốt giao dịch.",
+      "acceptedAnswer": "Rất hữu ích! Thêm một bước nữa là kiểm tra số serial và đối chiếu ảnh thực tế dưới ánh sáng ban ngày."
+    },
+    {
+      "id": "disc-041",
+      "postType": "DISCUSSION",
+      "title": "So sánh chi phí tự tráng đen trắng tại nhà vs gửi Lab chuyên nghiệp",
+      "bodyMarkdown": "Một bộ tank Paterson + nhiệt kế + 1 gói D-76 + Fixer chi phí ban đầu khoảng 1.8 triệu, tính ra mỗi cuộn tự tráng chỉ tốn ~15.000₫ hóa chất nếu bạn chụp đều 3–4 cuộn/tháng.",
+      "acceptedAnswer": "Nếu tự tráng rồi kết hợp scan tại lab hoặc DSLR macro thì vừa chủ động độ tương phản vừa tiết kiệm dài lâu."
+    },
+    {
+      "id": "disc-042",
+      "postType": "DISCUSSION",
+      "title": "Chia sẻ preset và cách cân màu nhẹ file TIFF 16-bit sau khi nhận từ Lab",
+      "bodyMarkdown": "Với file TIFF quét phẳng từ Noritsu HS-1800, chỉ cần kéo nhẹ Curves hình chữ S, cân lại Tint vùng tối và giữ nguyên độ hạt tự nhiên là ảnh đã rất có chiều sâu.",
+      "acceptedAnswer": "Đừng kéo Clarity hay Sharpening quá tay trên ảnh film vì dễ làm hạt bạc bị vỡ giả tạo."
+    },
+    {
+      "id": "disc-043",
+      "postType": "DISCUSSION",
+      "title": "Tủ chống ẩm điện tử vs Hộp kín kèm hạt hút ẩm Silica Gel cho người mới",
+      "bodyMarkdown": "Nếu bạn chỉ có 1 body và 2 lens, hộp nhựa SuperLock kèm ẩm kế và túi silica gel có thể tái sinh dùng tạm rất ổn; nhưng từ 3 máy trở lên nên đầu tư tủ chống ẩm điện tử 30–40L giữ ổn định 42% RH.",
+      "acceptedAnswer": "Chính xác, hạt silica gel nếu quên sấy lại khi đổi màu sẽ không còn tác dụng hút ẩm."
+    },
+    {
+      "id": "disc-044",
+      "postType": "DISCUSSION",
+      "title": "Trải nghiệm cầm Medium Format 6x7 (Mamiya RB67 / Pentax 67) đi du lịch",
+      "bodyMarkdown": "Dù nặng gần 2.5kg nhưng cảm giác ngắm qua Waist-Level Finder khổ lớn và nhận về 10 khung hình 6x7 sắc nét đến từng sợi tóc thực sự gây nghiện.",
+      "acceptedAnswer": "Nên chuẩn bị dây đeo bản rộng có đệm vai để đi bộ cả ngày không bị mỏi cổ."
+    },
+    {
+      "id": "disc-045",
+      "postType": "DISCUSSION",
+      "title": "Những địa điểm chụp ảnh phim miễn phí ánh sáng đẹp tại Hà Nội cuối tuần",
+      "bodyMarkdown": "Ngoài khu Phố Cổ và Cầu Long Biên, khu tập thể cũ Kim Liên, Nghĩa Tân hay ga Long Biên vào sáng Chủ Nhật có nhịp sống chậm rãi rất hợp với Kodak Gold và Tri-X.",
+      "acceptedAnswer": "Đừng quên ngõ nhỏ quanh phố Tạ Hiện – Lương Ngọc Quyến tầm 7 giờ sáng trước giờ hàng quán mở."
+    },
+    {
+      "id": "disc-046",
+      "postType": "DISCUSSION",
+      "title": "Bàn luận về phim tái chế/chiết vỏ (Vision3, Double-X) cho cộng đồng sinh viên",
+      "bodyMarkdown": "Phim điện ảnh chiết vỏ có ưu điểm giá rẻ bằng 1/2 phim thương mại nhưng cần lưu ý chọn vỏ có mã DX hoặc tự nhớ set đúng ISO trên thân máy.",
+      "acceptedAnswer": "Đúng vậy, nhiều vỏ chiết dùng lại vỏ cũ ghi ISO 200 trong khi ruột là 500T nên máy P&S tự đọc DX dễ đo sai."
+    },
+    {
+      "id": "disc-047",
+      "postType": "DISCUSSION",
+      "title": "Cách lập nhật ký chụp phim (Film Log) để rút kinh nghiệm nhanh hơn",
+      "bodyMarkdown": "Ghi nhanh tiêu cự, khẩu độ, tốc độ và điều kiện sáng của các tấm quan trọng giúp bạn sau khi nhận file scan biết ngay tấm nào thiếu sáng hay rung tay để cải thiện cuộn sau.",
+      "acceptedAnswer": "Có thể ghi chú ngắn gọn vào điện thoại theo số thứ tự khung hình 01–36."
+    },
+    {
+      "id": "disc-048",
+      "postType": "DISCUSSION",
+      "title": "Vai trò của Contact Sheet trong việc chọn lọc ảnh triển lãm",
+      "bodyMarkdown": "Xem toàn bộ 36 khung hình trên một tờ Contact Sheet giúp nhận ra mạch kể chuyện và nhịp điệu bộ ảnh mà việc lướt từng file rời trên điện thoại dễ bỏ sót.",
+      "acceptedAnswer": "Đặt kèm Contact Sheet ngay trên Kho ảnh số AnalogHub tiện lắm, in ra treo tường cũng rất đẹp."
+    },
+    {
+      "id": "disc-049",
+      "postType": "DISCUSSION",
+      "title": "Lựa chọn lens 50mm hay 35mm làm ống kính duy nhất cho chuyến đi 5 ngày?",
+      "bodyMarkdown": "50mm gọn nhẹ, ít méo hình và tách chủ thể chân dung tốt; 35mm linh hoạt hơn trong quán cà phê chật và ghi lại bối cảnh đường phố rộng rãi.",
+      "acceptedAnswer": "Nếu chỉ mang 1 lens đi du lịch thành phố, 35mm f/2 hoặc f/2.8 thường cho tỷ lệ ảnh dùng được cao hơn."
+    },
+    {
+      "id": "disc-050",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Chiều muộn bên cầu Long Biên trên cuộn Kodak Vision3 250D",
+      "bodyMarkdown": "Tia nắng cuối ngày xuyên qua nhịp cầu thép trăm tuổi với tông điện ảnh ấm dịu từ máy scan Noritsu HS-1800.",
+      "acceptedAnswer": "Ánh sáng xuyên khe sắt đẹp xuất sắc, dải highlight giữ rất êm."
+    },
+    {
+      "id": "disc-051",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Sắc xanh yên bình của Huế mùa mưa trên Fujicolor C200",
+      "bodyMarkdown": "Dạo quanh Đại Nội và chùa Thiên Mụ với Olympus OM-1 và Zuiko 50mm f/1.4, màu xanh rêu và mái ngói lên rất dịu mắt.",
+      "acceptedAnswer": "Tông màu hoài niệm đặc trưng của Fuji C200 hợp cảnh Huế vô cùng."
+    },
+    {
+      "id": "disc-052",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Nắng sớm trên bãi biển Mỹ Khê Đà Nẵng cùng Kodak Gold 200",
+      "bodyMarkdown": "Những chiếc thuyền thúng ra khơi lúc 5h45 sáng, màu vàng nắng và xanh biển hòa quyện tự nhiên.",
+      "acceptedAnswer": "Bố cục tối giản mà rất có sức sống!"
+    },
+    {
+      "id": "disc-053",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Ký ức ga Đà Lạt qua ống kính Hasselblad 500C/M & Ilford FP4 Plus",
+      "bodyMarkdown": "Tòa nhà ga cổ kính dưới ánh nắng nhẹ buổi trưa trên phim đen trắng ISO 125 hạt siêu mịn.",
+      "acceptedAnswer": "Chi tiết gạch ngói và độ chuyển vùng xám của khổ 120 quá đã mắt."
+    },
+    {
+      "id": "disc-054",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Nhịp sống bến Bình Đông & Chợ Lớn trên Kodak UltraMax 400",
+      "bodyMarkdown": "Ghi lại sắc đỏ đèn lồng và những ghe hoa sớm mai tại Quận 8 bằng Canon AE-1 Program.",
+      "acceptedAnswer": "Màu đỏ vàng của UltraMax lên rất rực và nịnh mắt."
+    },
+    {
+      "id": "disc-055",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Hồ Tây chiều lộng gió qua kính Zeiss Planar 50mm f/1.4",
+      "bodyMarkdown": "Độ nổi khối và chuyển sắc dịu ở vùng trời hoàng hôn khiến khung cảnh trở nên tĩnh lặng lạ thường.",
+      "acceptedAnswer": "Bokeh của Zeiss C/Y luôn có chiều sâu rất riêng."
+    },
+    {
+      "id": "disc-056",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Chân dung đường phố Sài Gòn bằng Helios 44-2 trên Pentax Spotmatic",
+      "bodyMarkdown": "Hiệu ứng bokeh xoáy nhẹ phía sau tán cây công viên 30/4 mang lại nét cổ điển thú vị.",
+      "acceptedAnswer": "Đo sáng và lấy nét tay ở f/2 rất chuẩn xác!"
+    },
+    {
+      "id": "disc-057",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Sa Pa mùa nước đổ trên cuộn slide Kodak Ektachrome E100",
+      "bodyMarkdown": "Những thửa ruộng bậc thang phản chiếu mây trời Tây Bắc trong veo không một chút bệt màu.",
+      "acceptedAnswer": "Ngắm ảnh slide E-6 trên bàn đèn chắc chắn còn rực rỡ hơn gấp bội."
+    },
+    {
+      "id": "disc-058",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Hải Phòng phố cũ và Nhà hát Lớn trên Fujifilm Pro 400H (120)",
+      "bodyMarkdown": "Góc kiến trúc Pháp cổ dịu dàng dưới bầu trời nhiều mây với tông pastel xanh ngọc trứ danh.",
+      "acceptedAnswer": "Sắc pastel của Pro 400H không lẫn vào đâu được."
+    },
+    {
+      "id": "disc-059",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Đêm mưa phố đi bộ Nguyễn Huệ qua Contax G2 & Kodak Vision3 500T",
+      "bodyMarkdown": "Ánh đèn bảng hiệu phản chiếu trên mặt đường ướt được giữ nguyên chi tiết mà không bị cháy halo quá gắt.",
+      "acceptedAnswer": "500T tráng ECN-2 kiểm soát vùng sáng mạnh sạch hơn hẳn."
+    },
+    {
+      "id": "disc-060",
+      "postType": "QUESTION_QA",
+      "title": "Phim đen trắng bị ngả tím nhẹ sau khi tráng xong là do lỗi gì?",
+      "bodyMarkdown": "Mình tự tráng Ilford HP5 xong thấy đế phim hơi ánh tím hồng chứ không trong xám hoàn toàn.",
+      "acceptedAnswer": "Đó là lớp thuốc nhuộm chống lóa (anti-halation dye) chưa tan hết hoàn toàn. Bạn chỉ cần ngâm Fixer thêm 1–2 phút và rửa nước (wash) kỹ hơn theo phương pháp Ilford Wash."
+    },
+    {
+      "id": "disc-061",
+      "postType": "QUESTION_QA",
+      "title": "Dùng nước máy trực tiếp pha thuốc C-41 hay phải mua nước cất/nước tinh khiết?",
+      "bodyMarkdown": "Nước máy ở khu vực nhà mình hơi cứng và có mùi clo nhẹ.",
+      "acceptedAnswer": "Với thuốc tráng hiện đại, nước lọc RO/tinh khiết đóng bình sạch là đủ dùng và tránh cặn canxi bám lên bề mặt film lúc phơi khô (water spots)."
+    },
+    {
+      "id": "disc-062",
+      "postType": "QUESTION_QA",
+      "title": "Vì sao cuộn phim lắp vào máy Point & Shoot không tự động tua phim khi chụp hết?",
+      "bodyMarkdown": "Mình dùng Olympus Mju II chụp tới tấm 36 rồi bấm thêm nhưng máy không tua ngược lại.",
+      "acceptedAnswer": "Kiểm tra ngay xem pin CR123A còn đủ áp không (pin yếu máy vẫn chụp được nhưng không đủ tải mô-tơ tua), hoặc dùng đầu tăm nhấn nhẹ nút tua cưỡng bức (rewind button) dưới đáy máy."
+    },
+    {
+      "id": "disc-063",
+      "postType": "QUESTION_QA",
+      "title": "Gắn kính lọc ND để chụp khẩu f/1.4 giữa trời nắng trên máy cơ tốc tối đa 1/1000s?",
+      "bodyMarkdown": "Máy Pentax K1000 tốc cao nhất 1/1000s mà mình muốn xóa phông f/1.4 với film ISO 400 vào buổi trưa.",
+      "acceptedAnswer": "Bắt buộc phải dùng filter ND8 (giảm 3 stop) hoặc đổi sang phim ISO 50–100; theo Sunny 16 thì ở f/1.4 với ISO 400 giữa trưa cần tốc tới 1/32000s mới đúng sáng!"
+    },
+    {
+      "id": "disc-064",
+      "postType": "QUESTION_QA",
+      "title": "Giá bảo dưỡng CLA một máy SLR cơ phổ thông ở Việt Nam hiện nay khoảng bao nhiêu?",
+      "bodyMarkdown": "Mình có chiếc Nikon FM cần thay mút chắn sáng, cân lại tốc chậm và vệ sinh viewfinder.",
+      "acceptedAnswer": "Tùy thợ và tình trạng máy, gói bảo dưỡng toàn phần (thay mút, cân tốc màn trập, vệ sinh lăng kính, tra dầu) thường dao động khoảng 450.000 – 850.000 VNĐ."
+    },
+    {
+      "id": "disc-065",
+      "postType": "QUESTION_QA",
+      "title": "Scan file RAW DNG từ máy DSLR có cần chụp qua kính giữ phim Anti-Newton không?",
+      "bodyMarkdown": "Mình tự chế bàn đèn chụp âm bản tại nhà bằng ống kính macro 55mm.",
+      "acceptedAnswer": "Nếu film bị cong vênh (đặc biệt film 120), holder có kính Anti-Newton (ANR glass) giúp ép phẳng hoàn toàn mà không tạo vòng nhiễu sắc Newton Rings."
+    },
+    {
+      "id": "disc-066",
+      "postType": "DISCUSSION",
+      "title": "Tổng kết 1 năm chuyển từ chụp số sang máy ảnh film: Chụp ít đi nhưng nhớ lâu hơn",
+      "bodyMarkdown": "Thay vì bấm 500 tấm một buổi rồi bỏ xó trong ổ cứng, 36 tấm một cuộn giúp mình quan sát ánh sáng kỹ hơn và trân trọng từng khoảnh khắc.",
+      "acceptedAnswer": "Cảm giác hồi hộp chờ lab trả file scan và mở xem từng khung hình thực sự rất đáng giá."
+    },
+    {
+      "id": "disc-067",
+      "postType": "DISCUSSION",
+      "title": "Chia sẻ mẹo giữ ấm máy ảnh cơ và pin khi đi săn mây vùng núi lạnh",
+      "bodyMarkdown": "Nhiệt độ dưới 10°C làm pin cúc áo sụt áp nhanh và mỡ cơ khí đặc lại ở tốc chậm 1s. Luôn bỏ máy trong áo khoác giữa các lần chụp và mang pin dự phòng trong túi quần.",
+      "acceptedAnswer": "Kinh nghiệm quá chuẩn cho anh em đi Sa Pa, Mù Cang Chải mùa đông!"
+    },
+    {
+      "id": "disc-068",
+      "postType": "DISCUSSION",
+      "title": "Tầm quan trọng của việc đọc sách hướng dẫn gốc (Manual) trước khi dùng máy mới",
+      "bodyMarkdown": "Nhiều lỗi kẹt cò hay hỏng cần hẹn giờ trên máy cổ xảy ra chỉ vì người dùng xoay sai thứ tự lên phim hoặc bấm nhầm chốt khóa.",
+      "acceptedAnswer": "Hầu hết manual máy cổ đều có sẵn bản PDF chi tiết giúp nắm rõ từng nút gạt."
+    },
+    {
+      "id": "disc-069",
+      "postType": "PHOTO_SHOWCASE",
+      "title": "Một buổi sáng bình yên ở Hội An với Kodak Portra 160 (120)",
+      "bodyMarkdown": "Tường vàng rêu phong dưới ánh nắng sớm 7 giờ sáng qua ống kính Rolleiflex 3.5F Planar.",
+      "acceptedAnswer": "Màu vàng tường Hội An trên Portra 160 khổ 120 lên mềm mại và sang trọng tuyệt đối."
+    }
+  ],
+  "workshops": [
+    {
+      "id": "ws-001",
+      "workshopType": "PHOTOWALK",
+      "title": "Photowalk Sáng Sớm Kiến Trúc Pháp Cổ Quận 1",
+      "description": "Photowalk Sáng Sớm Kiến Trúc Pháp Cổ Quận 1. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 02 Công xã Paris, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "02 Công xã Paris, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.780093,
+      "longitude": 106.699481,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 28,
+      "photoObjectKey": "public/community/seed/comm-017.jpg"
+    },
+    {
+      "id": "ws-002",
+      "workshopType": "PHOTOWALK",
+      "title": "Dạo Phim Cuối Tuần Bảo Tàng Mỹ Thuật & Chợ Cũ",
+      "description": "Dạo Phim Cuối Tuần Bảo Tàng Mỹ Thuật & Chợ Cũ. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 97A Phó Đức Chính, Phường Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "97A Phó Đức Chính, Phường Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.775394,
+      "longitude": 106.699626,
+      "ticketPriceVnd": 50000,
+      "maxParticipants": 25,
+      "photoObjectKey": "public/community/seed/comm-018.jpg"
+    },
+    {
+      "id": "ws-003",
+      "workshopType": "PHOTOWALK",
+      "title": "Săn Ánh Nắng Chiều Chung Cư Tôn Thất Đạm",
+      "description": "Săn Ánh Nắng Chiều Chung Cư Tôn Thất Đạm. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 14 Tôn Thất Đạm, Phường Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "14 Tôn Thất Đạm, Phường Nguyễn Thái Bình, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.775394,
+      "longitude": 106.699626,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-019.jpg"
+    },
+    {
+      "id": "ws-004",
+      "workshopType": "PHOTOWALK",
+      "title": "Lang Thang Phim Chợ Bình Tây & Chợ Lớn",
+      "description": "Lang Thang Phim Chợ Bình Tây & Chợ Lớn. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 57A Tháp Mười, Phường 2, Quận 6, TP. Hồ Chí Minh.",
+      "locationAddress": "57A Tháp Mười, Phường 2, Quận 6, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "775",
+      "latitude": 10.749296,
+      "longitude": 106.650728,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 25,
+      "photoObjectKey": "public/community/seed/comm-020.jpg"
+    },
+    {
+      "id": "ws-005",
+      "workshopType": "PHOTOWALK",
+      "title": "Hoàng Hôn Trên Bến Bạch Đằng & Phà Thủ Thiêm",
+      "description": "Hoàng Hôn Trên Bến Bạch Đằng & Phà Thủ Thiêm. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 02 Tôn Đức Thắng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "02 Tôn Đức Thắng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.775394,
+      "longitude": 106.699626,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 30,
+      "photoObjectKey": "public/community/seed/comm-021.jpg"
+    },
+    {
+      "id": "ws-006",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Tráng Phim Đen Trắng Thủ Công Bằng D-76",
+      "description": "Workshop Tráng Phim Đen Trắng Thủ Công Bằng D-76. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 199bis Nguyễn Văn Hưởng, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh.",
+      "locationAddress": "199bis Nguyễn Văn Hưởng, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "769",
+      "latitude": 10.779746,
+      "longitude": 106.757413,
+      "ticketPriceVnd": 320000,
+      "maxParticipants": 14,
+      "photoObjectKey": "public/community/seed/comm-022.jpg"
+    },
+    {
+      "id": "ws-007",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Kiểm Tra & Thay Mút Chắn Sáng Máy SLR",
+      "description": "Workshop Kiểm Tra & Thay Mút Chắn Sáng Máy SLR. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 193/8 Nam Kỳ Khởi Nghĩa, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh.",
+      "locationAddress": "193/8 Nam Kỳ Khởi Nghĩa, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "770",
+      "latitude": 10.779019,
+      "longitude": 106.686951,
+      "ticketPriceVnd": 250000,
+      "maxParticipants": 16,
+      "photoObjectKey": "public/community/seed/comm-023.jpg"
+    },
+    {
+      "id": "ws-008",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Đọc Contact Sheet & Biên Tập Bộ Ảnh Phim",
+      "description": "Workshop Đọc Contact Sheet & Biên Tập Bộ Ảnh Phim. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 525/74 Huỳnh Văn Bánh, Phường 14, Quận Phú Nhuận, TP. Hồ Chí Minh.",
+      "locationAddress": "525/74 Huỳnh Văn Bánh, Phường 14, Quận Phú Nhuận, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "768",
+      "latitude": 10.801006,
+      "longitude": 106.68,
+      "ticketPriceVnd": 180000,
+      "maxParticipants": 18,
+      "photoObjectKey": "public/community/seed/comm-024.jpg"
+    },
+    {
+      "id": "ws-009",
+      "workshopType": "WORKSHOP",
+      "title": "Thực Hành Đo Sáng Zone System & Phim Khổ Trung 120",
+      "description": "Thực Hành Đo Sáng Zone System & Phim Khổ Trung 120. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: 8B Hồ Hảo Hớn, Phường Cô Giang, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "8B Hồ Hảo Hớn, Phường Cô Giang, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.775394,
+      "longitude": 106.699626,
+      "ticketPriceVnd": 290000,
+      "maxParticipants": 15,
+      "photoObjectKey": "public/community/seed/comm-025.jpg"
+    },
+    {
+      "id": "ws-010",
+      "workshopType": "PHOTOWALK",
+      "title": "Sài Gòn Đêm Với CineStill 800T & Đèn Neon",
+      "description": "Sài Gòn Đêm Với CineStill 800T & Đèn Neon. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại TP. Hồ Chí Minh. Địa điểm tập trung: Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, TP. Hồ Chí Minh.",
+      "locationAddress": "Bùi Viện, Phường Phạm Ngũ Lão, Quận 1, TP. Hồ Chí Minh",
+      "provinceCode": "79",
+      "districtCode": "760",
+      "latitude": 10.775394,
+      "longitude": 106.699626,
+      "ticketPriceVnd": 80000,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-026.jpg"
+    },
+    {
+      "id": "ws-011",
+      "workshopType": "PHOTOWALK",
+      "title": "Photowalk Phố Cổ Hà Nội & Bờ Hồ Hoàn Kiếm",
+      "description": "Photowalk Phố Cổ Hà Nội & Bờ Hồ Hoàn Kiếm. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: Đinh Tiên Hoàng, Phường Hàng Trống, Quận Hoàn Kiếm, Hà Nội.",
+      "locationAddress": "Đinh Tiên Hoàng, Phường Hàng Trống, Quận Hoàn Kiếm, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "002",
+      "latitude": 21.030873,
+      "longitude": 105.854051,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 30,
+      "photoObjectKey": "public/community/seed/comm-027.jpg"
+    },
+    {
+      "id": "ws-012",
+      "workshopType": "PHOTOWALK",
+      "title": "Chụp Phim Sớm Trên Cầu Long Biên & Bãi Giữa",
+      "description": "Chụp Phim Sớm Trên Cầu Long Biên & Bãi Giữa. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: Cầu Long Biên, Phường Ngọc Thụy, Quận Long Biên, Hà Nội.",
+      "locationAddress": "Cầu Long Biên, Phường Ngọc Thụy, Quận Long Biên, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "004",
+      "latitude": 21.04314,
+      "longitude": 105.858175,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 25,
+      "photoObjectKey": "public/community/seed/comm-028.jpg"
+    },
+    {
+      "id": "ws-013",
+      "workshopType": "PHOTOWALK",
+      "title": "Chuyến Tàu Sớm Phố Đường Tàu & Ga Hà Nội",
+      "description": "Chuyến Tàu Sớm Phố Đường Tàu & Ga Hà Nội. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 120 Lê Duẩn, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội.",
+      "locationAddress": "120 Lê Duẩn, Phường Cửa Nam, Quận Hoàn Kiếm, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "002",
+      "latitude": 21.030873,
+      "longitude": 105.854051,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-029.jpg"
+    },
+    {
+      "id": "ws-014",
+      "workshopType": "PHOTOWALK",
+      "title": "Nét Cổ Kính Văn Miếu Quốc Tử Giám Trên Film Đen Trắng",
+      "description": "Nét Cổ Kính Văn Miếu Quốc Tử Giám Trên Film Đen Trắng. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 58 Quốc Tử Giám, Phường Văn Miếu, Quận Đống Đa, Hà Nội.",
+      "locationAddress": "58 Quốc Tử Giám, Phường Văn Miếu, Quận Đống Đa, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "006",
+      "latitude": 21.01451,
+      "longitude": 105.823409,
+      "ticketPriceVnd": 50000,
+      "maxParticipants": 24,
+      "photoObjectKey": "public/community/seed/comm-030.jpg"
+    },
+    {
+      "id": "ws-015",
+      "workshopType": "PHOTOWALK",
+      "title": "Hoàng Hôn Hồ Tây & Chùa Trấn Quốc",
+      "description": "Hoàng Hôn Hồ Tây & Chùa Trấn Quốc. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: Thanh Niên, Phường Yên Phụ, Quận Tây Hồ, Hà Nội.",
+      "locationAddress": "Thanh Niên, Phường Yên Phụ, Quận Tây Hồ, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "003",
+      "latitude": 21.06827,
+      "longitude": 105.823961,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 28,
+      "photoObjectKey": "public/community/seed/comm-031.jpg"
+    },
+    {
+      "id": "ws-016",
+      "workshopType": "PHOTOWALK",
+      "title": "Làng Cổ Đường Lâm Một Ngày Film 120",
+      "description": "Làng Cổ Đường Lâm Một Ngày Film 120. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: Đường Lâm, Thị xã Sơn Tây, Hà Nội.",
+      "locationAddress": "Đường Lâm, Thị xã Sơn Tây, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "269",
+      "latitude": 21.141637,
+      "longitude": 105.507663,
+      "ticketPriceVnd": 150000,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-032.jpg"
+    },
+    {
+      "id": "ws-017",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Tráng Scan ECN-2 & Xử Lý Lớp Than Remjet",
+      "description": "Workshop Tráng Scan ECN-2 & Xử Lý Lớp Than Remjet. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 1B Lê Phụng Hiểu, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội.",
+      "locationAddress": "1B Lê Phụng Hiểu, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "002",
+      "latitude": 21.030873,
+      "longitude": 105.854051,
+      "ticketPriceVnd": 280000,
+      "maxParticipants": 16,
+      "photoObjectKey": "public/community/seed/comm-033.jpg"
+    },
+    {
+      "id": "ws-018",
+      "workshopType": "WORKSHOP",
+      "title": "Gặp Gỡ Cộng Đồng & Soi Kính Rangefinder Leica/Canon",
+      "description": "Gặp Gỡ Cộng Đồng & Soi Kính Rangefinder Leica/Canon. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 67 Trần Hưng Đạo, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội.",
+      "locationAddress": "67 Trần Hưng Đạo, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "002",
+      "latitude": 21.030873,
+      "longitude": 105.854051,
+      "ticketPriceVnd": 100000,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-001.jpg"
+    },
+    {
+      "id": "ws-019",
+      "workshopType": "WORKSHOP",
+      "title": "Nhập Môn Chụp Phim Cho Người Mới: Chọn Máy & Cuộn Phim Đầu",
+      "description": "Nhập Môn Chụp Phim Cho Người Mới: Chọn Máy & Cuộn Phim Đầu. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 102A3 Ngõ 72 Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội.",
+      "locationAddress": "102A3 Ngõ 72 Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "006",
+      "latitude": 21.01451,
+      "longitude": 105.823409,
+      "ticketPriceVnd": 120000,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-002.jpg"
+    },
+    {
+      "id": "ws-020",
+      "workshopType": "WORKSHOP",
+      "title": "Tự Bảo Dưỡng Lau Nấm Mốc Cơ Bản Cho Ống Kính MF",
+      "description": "Tự Bảo Dưỡng Lau Nấm Mốc Cơ Bản Cho Ống Kính MF. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hà Nội. Địa điểm tập trung: 418 Bạch Mai, Phường Trương Định, Quận Hai Bà Trưng, Hà Nội.",
+      "locationAddress": "418 Bạch Mai, Phường Trương Định, Quận Hai Bà Trưng, Hà Nội",
+      "provinceCode": "01",
+      "districtCode": "007",
+      "latitude": 21.005453,
+      "longitude": 105.860623,
+      "ticketPriceVnd": 220000,
+      "maxParticipants": 14,
+      "photoObjectKey": "public/community/seed/comm-003.jpg"
+    },
+    {
+      "id": "ws-021",
+      "workshopType": "PHOTOWALK",
+      "title": "Hội An Chiều Đèn Lồng & Chùa Cầu Trên Kodak Portra",
+      "description": "Hội An Chiều Đèn Lồng & Chùa Cầu Trên Kodak Portra. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Quảng Nam. Địa điểm tập trung: Chùa Cầu, Nguyễn Thị Minh Khai, TP. Hội An, Quảng Nam.",
+      "locationAddress": "Chùa Cầu, Nguyễn Thị Minh Khai, TP. Hội An, Quảng Nam",
+      "provinceCode": "49",
+      "districtCode": "503",
+      "latitude": 15.879662,
+      "longitude": 108.326534,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 25,
+      "photoObjectKey": "public/community/seed/comm-004.jpg"
+    },
+    {
+      "id": "ws-022",
+      "workshopType": "PHOTOWALK",
+      "title": "Bình Minh Biển Mỹ Khê & Bán Đảo Sơn Trà",
+      "description": "Bình Minh Biển Mỹ Khê & Bán Đảo Sơn Trà. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Đà Nẵng. Địa điểm tập trung: Hoàng Sa, Phường Thọ Quang, Quận Sơn Trà, Đà Nẵng.",
+      "locationAddress": "Hoàng Sa, Phường Thọ Quang, Quận Sơn Trà, Đà Nẵng",
+      "provinceCode": "48",
+      "districtCode": "493",
+      "latitude": 16.103337,
+      "longitude": 108.263814,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 24,
+      "photoObjectKey": "public/community/seed/comm-005.jpg"
+    },
+    {
+      "id": "ws-023",
+      "workshopType": "PHOTOWALK",
+      "title": "Nhịp Sống Sông Hàn & Cầu Rồng Đêm",
+      "description": "Nhịp Sống Sông Hàn & Cầu Rồng Đêm. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Đà Nẵng. Địa điểm tập trung: Bạch Đằng, Phường Hải Châu 1, Quận Hải Châu, Đà Nẵng.",
+      "locationAddress": "Bạch Đằng, Phường Hải Châu 1, Quận Hải Châu, Đà Nẵng",
+      "provinceCode": "48",
+      "districtCode": "492",
+      "latitude": 16.062472,
+      "longitude": 108.220441,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 26,
+      "photoObjectKey": "public/community/seed/comm-006.jpg"
+    },
+    {
+      "id": "ws-024",
+      "workshopType": "WORKSHOP",
+      "title": "Giao Lưu Analog Miền Trung: Scan Noritsu vs Frontier",
+      "description": "Giao Lưu Analog Miền Trung: Scan Noritsu vs Frontier. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Đà Nẵng. Địa điểm tập trung: 31 Nguyễn Quang Bích, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng.",
+      "locationAddress": "31 Nguyễn Quang Bích, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng",
+      "provinceCode": "48",
+      "districtCode": "492",
+      "latitude": 16.062472,
+      "longitude": 108.220441,
+      "ticketPriceVnd": 120000,
+      "maxParticipants": 18,
+      "photoObjectKey": "public/community/seed/comm-007.jpg"
+    },
+    {
+      "id": "ws-025",
+      "workshopType": "PHOTOWALK",
+      "title": "Kinh Thành Huế & Phố Cổ Bao Vinh Qua Lăng Kính Film",
+      "description": "Kinh Thành Huế & Phố Cổ Bao Vinh Qua Lăng Kính Film. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Thừa Thiên Huế. Địa điểm tập trung: Đại Nội Huế, Đường 23 Tháng 8, Phường Thuận Hòa, TP. Huế, Thừa Thiên Huế.",
+      "locationAddress": "Đại Nội Huế, Đường 23 Tháng 8, Phường Thuận Hòa, TP. Huế, Thừa Thiên Huế",
+      "provinceCode": "46",
+      "districtCode": "474",
+      "latitude": 16.468973,
+      "longitude": 107.578127,
+      "ticketPriceVnd": 50000,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-008.jpg"
+    },
+    {
+      "id": "ws-026",
+      "workshopType": "PHOTOWALK",
+      "title": "Sương Sớm Đồi Vọng Cảnh & Sông Hương",
+      "description": "Sương Sớm Đồi Vọng Cảnh & Sông Hương. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Thừa Thiên Huế. Địa điểm tập trung: Huyền Trân Công Chúa, Phường Thủy Biều, TP. Huế, Thừa Thiên Huế.",
+      "locationAddress": "Huyền Trân Công Chúa, Phường Thủy Biều, TP. Huế, Thừa Thiên Huế",
+      "provinceCode": "46",
+      "districtCode": "474",
+      "latitude": 16.443168,
+      "longitude": 107.558723,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-009.jpg"
+    },
+    {
+      "id": "ws-027",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Dương Bản Slide E-6 & Bàn Đèn Ngắm Phim",
+      "description": "Workshop Dương Bản Slide E-6 & Bàn Đèn Ngắm Phim. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Thừa Thiên Huế. Địa điểm tập trung: Số 3 Kiệt 62 Phan Chu Trinh, Phường Trường An, TP. Huế, Thừa Thiên Huế.",
+      "locationAddress": "Số 3 Kiệt 62 Phan Chu Trinh, Phường Trường An, TP. Huế, Thừa Thiên Huế",
+      "provinceCode": "46",
+      "districtCode": "474",
+      "latitude": 16.454748,
+      "longitude": 107.582303,
+      "ticketPriceVnd": 260000,
+      "maxParticipants": 14,
+      "photoObjectKey": "public/community/seed/comm-010.jpg"
+    },
+    {
+      "id": "ws-028",
+      "workshopType": "PHOTOWALK",
+      "title": "Sương Mù Sớm Mai Tại Ga Đà Lạt Cổ",
+      "description": "Sương Mù Sớm Mai Tại Ga Đà Lạt Cổ. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Lâm Đồng. Địa điểm tập trung: 01 Quang Trung, Phường 10, TP. Đà Lạt, Lâm Đồng.",
+      "locationAddress": "01 Quang Trung, Phường 10, TP. Đà Lạt, Lâm Đồng",
+      "provinceCode": "68",
+      "districtCode": "672",
+      "latitude": 11.908263,
+      "longitude": 108.457209,
+      "ticketPriceVnd": 50000,
+      "maxParticipants": 25,
+      "photoObjectKey": "public/community/seed/comm-011.jpg"
+    },
+    {
+      "id": "ws-029",
+      "workshopType": "PHOTOWALK",
+      "title": "Dạo Quanh Hồ Xuân Hương & Nhà Thờ Con Gà",
+      "description": "Dạo Quanh Hồ Xuân Hương & Nhà Thờ Con Gà. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Lâm Đồng. Địa điểm tập trung: 15 Trần Phú, Phường 3, TP. Đà Lạt, Lâm Đồng.",
+      "locationAddress": "15 Trần Phú, Phường 3, TP. Đà Lạt, Lâm Đồng",
+      "provinceCode": "68",
+      "districtCode": "672",
+      "latitude": 11.908263,
+      "longitude": 108.457209,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 30,
+      "photoObjectKey": "public/community/seed/comm-012.jpg"
+    },
+    {
+      "id": "ws-030",
+      "workshopType": "WORKSHOP",
+      "title": "Workshop Tráng Phim Đen Trắng & Rửa Khô Tại Đà Lạt",
+      "description": "Workshop Tráng Phim Đen Trắng & Rửa Khô Tại Đà Lạt. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Lâm Đồng. Địa điểm tập trung: Số 2 Hà Huy Tập, Phường 3, TP. Đà Lạt, Lâm Đồng.",
+      "locationAddress": "Số 2 Hà Huy Tập, Phường 3, TP. Đà Lạt, Lâm Đồng",
+      "provinceCode": "68",
+      "districtCode": "672",
+      "latitude": 11.908263,
+      "longitude": 108.457209,
+      "ticketPriceVnd": 250000,
+      "maxParticipants": 15,
+      "photoObjectKey": "public/community/seed/comm-013.jpg"
+    },
+    {
+      "id": "ws-031",
+      "workshopType": "PHOTOWALK",
+      "title": "Bình Minh Chợ Nổi Cái Răng & Bến Ninh Kiều",
+      "description": "Bình Minh Chợ Nổi Cái Răng & Bến Ninh Kiều. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Cần Thơ. Địa điểm tập trung: Hai Bà Trưng, Phường Tân An, Quận Ninh Kiều, Cần Thơ.",
+      "locationAddress": "Hai Bà Trưng, Phường Tân An, Quận Ninh Kiều, Cần Thơ",
+      "provinceCode": "92",
+      "districtCode": "916",
+      "latitude": 10.032148,
+      "longitude": 105.766436,
+      "ticketPriceVnd": 80000,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-014.jpg"
+    },
+    {
+      "id": "ws-032",
+      "workshopType": "PHOTOWALK",
+      "title": "Kiến Trúc Phố Cảng & Nhà Hát Lớn Hải Phòng",
+      "description": "Kiến Trúc Phố Cảng & Nhà Hát Lớn Hải Phòng. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Hải Phòng. Địa điểm tập trung: 28 Trần Hưng Đạo, Phường Hoàng Văn Thụ, Quận Hồng Bàng, Hải Phòng.",
+      "locationAddress": "28 Trần Hưng Đạo, Phường Hoàng Văn Thụ, Quận Hồng Bàng, Hải Phòng",
+      "provinceCode": "31",
+      "districtCode": "303",
+      "latitude": 20.902426,
+      "longitude": 106.600104,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 24,
+      "photoObjectKey": "public/community/seed/comm-015.jpg"
+    },
+    {
+      "id": "ws-033",
+      "workshopType": "PHOTOWALK",
+      "title": "Nắng Biển Nha Trang & Tháp Bà Ponagar",
+      "description": "Nắng Biển Nha Trang & Tháp Bà Ponagar. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Khánh Hòa. Địa điểm tập trung: Đường 2 Tháng 4, Phường Vĩnh Phước, TP. Nha Trang, Khánh Hòa.",
+      "locationAddress": "Đường 2 Tháng 4, Phường Vĩnh Phước, TP. Nha Trang, Khánh Hòa",
+      "provinceCode": "56",
+      "districtCode": "568",
+      "latitude": 12.304932,
+      "longitude": 109.186025,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-016.jpg"
+    },
+    {
+      "id": "ws-034",
+      "workshopType": "PHOTOWALK",
+      "title": "Hoàng Hôn Hải Đăng Vũng Tàu Trên Phim Slide",
+      "description": "Hoàng Hôn Hải Đăng Vũng Tàu Trên Phim Slide. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Bà Rịa - Vũng Tàu. Địa điểm tập trung: Hải Đăng, Phường 2, TP. Vũng Tàu, Bà Rịa - Vũng Tàu.",
+      "locationAddress": "Hải Đăng, Phường 2, TP. Vũng Tàu, Bà Rịa - Vũng Tàu",
+      "provinceCode": "77",
+      "districtCode": "747",
+      "latitude": 10.490851,
+      "longitude": 107.184284,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 24,
+      "photoObjectKey": "public/community/seed/comm-017.jpg"
+    },
+    {
+      "id": "ws-035",
+      "workshopType": "PHOTOWALK",
+      "title": "Sa Pa Mùa Mây & Bản Cát Cát Bằng Máy Cơ",
+      "description": "Sa Pa Mùa Mây & Bản Cát Cát Bằng Máy Cơ. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Lào Cai. Địa điểm tập trung: Cầu Mây, Thị xã Sa Pa, Lào Cai.",
+      "locationAddress": "Cầu Mây, Thị xã Sa Pa, Lào Cai",
+      "provinceCode": "10",
+      "districtCode": "088",
+      "latitude": 22.315388,
+      "longitude": 103.839979,
+      "ticketPriceVnd": 100000,
+      "maxParticipants": 18,
+      "photoObjectKey": "public/community/seed/comm-018.jpg"
+    },
+    {
+      "id": "ws-036",
+      "workshopType": "PHOTOWALK",
+      "title": "Khám Phá Vịnh Hạ Long & Làng Chài Trên Ektar 100",
+      "description": "Khám Phá Vịnh Hạ Long & Làng Chài Trên Ektar 100. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Quảng Ninh. Địa điểm tập trung: Trần Quốc Nghiễn, Phường Hồng Gai, TP. Hạ Long, Quảng Ninh.",
+      "locationAddress": "Trần Quốc Nghiễn, Phường Hồng Gai, TP. Hạ Long, Quảng Ninh",
+      "provinceCode": "22",
+      "districtCode": "193",
+      "latitude": 20.93851,
+      "longitude": 107.11254,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-019.jpg"
+    },
+    {
+      "id": "ws-037",
+      "workshopType": "PHOTOWALK",
+      "title": "Buôn Ma Thuột Phố Cà Phê & Bảo Tàng Thế Giới Cà Phê",
+      "description": "Buôn Ma Thuột Phố Cà Phê & Bảo Tàng Thế Giới Cà Phê. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Đắk Lắk. Địa điểm tập trung: Nguyễn Đình Chiểu, Phường Tân Lợi, TP. Buôn Ma Thuột, Đắk Lắk.",
+      "locationAddress": "Nguyễn Đình Chiểu, Phường Tân Lợi, TP. Buôn Ma Thuột, Đắk Lắk",
+      "provinceCode": "66",
+      "districtCode": "643",
+      "latitude": 12.691621,
+      "longitude": 108.047865,
+      "ticketPriceVnd": 50000,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-020.jpg"
+    },
+    {
+      "id": "ws-038",
+      "workshopType": "PHOTOWALK",
+      "title": "Phố Biển Quy Nhơn & Tháp Đôi Chăm Pa",
+      "description": "Phố Biển Quy Nhơn & Tháp Đôi Chăm Pa. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Bình Định. Địa điểm tập trung: Trần Hưng Đạo, Phường Đống Đa, TP. Quy Nhơn, Bình Định.",
+      "locationAddress": "Trần Hưng Đạo, Phường Đống Đa, TP. Quy Nhơn, Bình Định",
+      "provinceCode": "52",
+      "districtCode": "540",
+      "latitude": 13.770105,
+      "longitude": 109.23242,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-021.jpg"
+    },
+    {
+      "id": "ws-039",
+      "workshopType": "PHOTOWALK",
+      "title": "Mỹ Tho Phố Sông Tiền & Chùa Vĩnh Tràng",
+      "description": "Mỹ Tho Phố Sông Tiền & Chùa Vĩnh Tràng. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Tiền Giang. Địa điểm tập trung: Nguyễn Trung Trực, Phường 8, TP. Mỹ Tho, Tiền Giang.",
+      "locationAddress": "Nguyễn Trung Trực, Phường 8, TP. Mỹ Tho, Tiền Giang",
+      "provinceCode": "82",
+      "districtCode": "815",
+      "latitude": 10.358256,
+      "longitude": 106.359556,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 20,
+      "photoObjectKey": "public/community/seed/comm-022.jpg"
+    },
+    {
+      "id": "ws-040",
+      "workshopType": "PHOTOWALK",
+      "title": "Chợ Đêm Phan Thiết & Mũi Né Hoàng Hôn",
+      "description": "Chợ Đêm Phan Thiết & Mũi Né Hoàng Hôn. Hoạt động thực hành trực tiếp dành cho cộng đồng nhiếp ảnh phim tại Bình Thuận. Địa điểm tập trung: Nguyễn Đình Chiểu, Phường Hàm Tiến, TP. Phan Thiết, Bình Thuận.",
+      "locationAddress": "Nguyễn Đình Chiểu, Phường Hàm Tiến, TP. Phan Thiết, Bình Thuận",
+      "provinceCode": "60",
+      "districtCode": "593",
+      "latitude": 11.034787,
+      "longitude": 108.063842,
+      "ticketPriceVnd": 0,
+      "maxParticipants": 22,
+      "photoObjectKey": "public/community/seed/comm-023.jpg"
+    }
+  ],
+  "labReviewComments": [
+    "Lab tráng rất sạch, không một hạt bụi hay vết xước. File scan Noritsu trả về màu da tự nhiên, giữ chi tiết vùng tối rất tốt.",
+    "Thời gian trả ảnh nhanh hơn cam kết, gửi buổi sáng thì chiều tối đã có link tải trên Kho ảnh số. Rất hài lòng!",
+    "Xử lý lớp remjet phim ECN-2 cực sạch, không bị loang vệt than. Nhân viên tư vấn push/pull rất có tâm.",
+    "Màu scan Frontier SP-3000 rất hợp gu hoài cổ, giữ được sắc xanh dịu nhẹ đặc trưng mà không bị bệt màu.",
+    "Đóng gói âm bản trả về cực kỳ cẩn thận trong sleeve chống trầy, giao nhận hai chiều qua đối tác ship rất tiện.",
+    "Giá cả minh bạch rõ ràng, cuộn film bị tuột màn trập được lab báo lại ngay và hoàn 100% tiền công scan rất uy tín.",
+    "Lần đầu gửi tráng phim Slide E-6 mà ảnh lên bàn đèn trong veo, màu chuẩn không bị ám lệch chút nào.",
+    "Chất lượng scan TIFF 16-bit độ phân giải cao tuyệt vời, về kéo sáng tối thoải mái mà không bị vỡ hạt."
+  ],
+  "sellerReviewComments": [
+    "Máy đẹp như mô tả, tốc độ chậm 1s-1/4s chạy êm chính xác, test xong 1 cuộn film ảnh ra đều tăm tắp.",
+    "Người bán đóng gói cực kỳ kỹ với nhiều lớp xốp chống sốc, kính ống kính trong veo không bụi mốc.",
+    "Giao dịch qua ký quỹ Escrow rất yên tâm, hàng giao tới nơi kiểm tra đúng tình trạng mới xác nhận thanh toán.",
+    "Anh chủ nhiệt tình hướng dẫn cách lắp film và đo sáng cho người mới, tặng kèm thêm pin và dây đeo zin.",
+    "Đã nhận máy đúng hẹn, đo sáng chuẩn khớp với máy đo sáng cầm tay Sekonic, rất đáng tin cậy."
+  ],
+  "aiQaPairs": [
+    {
+      "q": "Nhiệt độ chuẩn để tráng phim màu C-41 là bao nhiêu?",
+      "a": "Nhiệt độ tiêu chuẩn của quy trình C-41 là 37.8°C (100°F), thường được giữ ổn định quanh mức 38°C ± 0.3°C với thời gian bể hiện màu (Color Developer) là 3 phút 15 giây."
+    },
+    {
+      "q": "Phim điện ảnh Kodak Vision3 khác gì với CineStill 800T?",
+      "a": "Kodak Vision3 (250D/500T) vẫn còn lớp chống lóa carbon đen (remjet) ở mặt sau nên phải tráng quy trình ECN-2 ở 41.1°C; còn CineStill đã tẩy sẵn lớp remjet để tráng bằng C-41 thông thường và tạo quầng halation đỏ quanh nguồn sáng mạnh."
+    },
+    {
+      "q": "Nên set ISO và thời gian tráng D-76 cho Ilford HP5 Plus 400 thế nào?",
+      "a": "Ở ISO 400 tiêu chuẩn tại 20°C, thời gian tráng Ilford HP5 Plus trong Kodak D-76 là 7 phút 30 giây (Stock) hoặc 11 phút (pha loãng 1+1)."
+    },
+    {
+      "q": "Tại sao cuộn phim vừa chụp xong đem tráng lại bị trắng trơn (blank roll)?",
+      "a": "Các nguyên nhân phổ biến nhất gồm: đầu phim bị tuột khỏi trục cuốn nên phim không chạy (núm tua phim không xoay khi lên cò), quên tháo nắp ống kính trên máy rangefinder, hoặc màn trập bị kẹt đóng."
+    },
+    {
+      "q": "Nên chọn Noritsu HS-1800 hay Fujifilm Frontier SP-3000 khi đặt tráng?",
+      "a": "Noritsu HS-1800 nổi bật với độ nét cao, dải động rộng và cân bằng màu trung tính dễ hậu kỳ; còn Frontier SP-3000 cho độ tương phản dịu mắt và sắc xanh hoài cổ đặc trưng."
+    },
+    {
+      "q": "Bảo quản phim chưa chụp và phim đã chụp khi qua máy soi sân bay thế nào?",
+      "a": "Phim có ISO từ 400 trở lên (hoặc phim điện ảnh) rất dễ bị sọc mờ khi qua máy soi hành lý ký gửi hoặc máy quét CT đời mới. Hãy mang phim theo hành lý xách tay trong túi trong suốt và đề nghị nhân viên an ninh kiểm tra thủ công (hand-check)."
+    },
+    {
+      "q": "Lá khẩu ống kính cũ bị dính dầu có ảnh hưởng gì không?",
+      "a": "Dầu bám trên lá khẩu làm lá khẩu đóng chậm hơn tốc độ màn trập, khiến ảnh bị cháy sáng (dư sáng) khi chụp ở khẩu độ khép như f/8 hoặc f/11. Cần tháo vệ sinh sạch dầu trước khi chụp nghiêm túc."
+    },
+    {
+      "q": "Quy tắc Sunny 16 dùng thế nào khi máy ảnh bị hỏng đo sáng?",
+      "a": "Đặt tốc độ màn trập gần nhất với 1/ISO (vd ISO 400 chọn 1/500s), rồi chỉnh khẩu độ theo điều kiện trời: f/16 khi nắng gắt có bóng đổ sắc, f/11 khi nắng nhẹ, f/8 khi râm mây, và f/5.6 khi trời u ám."
+    }
+  ]
+}

@@ -38,13 +38,20 @@ Sau đó chạy lại Backend để Flyway áp V1–V6 từ đầu.
 
 ---
 
-## 2. Nạp dữ liệu mẫu quy mô lớn (`scripts/seed/seed_all.mjs`)
+## 2. Nạp dữ liệu thật quy mô lớn (`scripts/seed/seed_all.mjs`)
+
+### Cấu trúc bộ dữ liệu (`scripts/seed/`)
+
+- `collectors/part1..part7_*.py`: Các script Python thu thập & chuẩn hóa dữ liệu thật theo từng phần (tùy chọn khi muốn làm mới dữ liệu; chỉ chạy `seed_all.mjs` không cần Python hay Java).
+- `data/` (`01_geo_addresses.json` .. `07_media_manifest.json`): Bộ dữ liệu JSON đã chuẩn hóa sẵn gồm `270` địa chỉ thật chuẩn GSO, `94` lab/minilab tại Việt Nam, `116` cuộn film, `194` mẫu máy ảnh/ống kính/phụ kiện buồng tối, `132` bộ ảnh scan film thật (`orig`/`preview`/`thumb`) + `22` contact sheet ghép thật.
+- `assets/`: `1.001` file ảnh JPEG CC/PD hợp lệ (`61.02 MB`, mỗi ảnh `<= 250 KB`). Bản quyền và nguồn ảnh được ghi đầy đủ tại `scripts/seed/ATTRIBUTIONS.md`.
+- `lib/` (`s3_client.mjs`, `sql_builder.mjs`) & `validate_seed.mjs`: Sinh SQL/ES NDJSON, ký AWS Signature V4 cho MinIO và kiểm tra toàn vẹn offline.
 
 ### Điều kiện trước khi chạy
 
 - Các container `postgres`, `minio`, `elasticsearch` đang chạy (`docker compose up -d`).
 - Backend đã khởi động ít nhất 1 lần để Flyway tạo xong bảng và `ElasticsearchIndexInitializer` tạo xong mapping (`analoghub_labs_v1`, `analoghub_listings_v1`).
-- Có `java` trên `PATH` hoặc `JAVA_HOME` (script dùng `GenerateSeedJpegs.java` chạy trực tiếp bằng single-file source launcher của JDK; có fallback trỏ tới đường dẫn Windows cục bộ).
+- Chỉ cần Node.js (không cần Java/JDK để seed).
 
 ### Lệnh chạy (từ thư mục gốc repo)
 
@@ -52,12 +59,29 @@ Sau đó chạy lại Backend để Flyway áp V1–V6 từ đầu.
 node scripts/seed/seed_all.mjs
 ```
 
-### Quy trình 4 bước của script
+Các cờ hỗ trợ:
 
-1. **Sinh ảnh JPEG hợp lệ (`GenerateSeedJpegs.java`):** Tạo ảnh bìa Lab, avatar, ảnh máy ảnh/film, ảnh cuộn film (`roll1`, `roll2` gồm original/preview/thumb/contact sheet) và pool ảnh mẫu vào `scripts/seed/.generated-assets/`.
-2. **Upload lên MinIO (`http://127.0.0.1:9000`):** Tự ký AWS Signature V4, đảm bảo bucket `analoghub-media` và policy `public/*`, upload 52 ảnh demo + pool ảnh (concurrency 16).
-3. **Seed PostgreSQL (`docker exec -i analoghub-postgres psql ...`):** Chạy `scripts/seed/seed_data.sql` và file sinh tự động `seed_bulk.sql` (idempotent bằng `ON CONFLICT`) gồm ~300 user, 100 Lab, ~500 đơn tráng film, ~200 album, ~450 listing chợ C2C, giao dịch ví/escrow, bài viết cộng đồng, thông báo, vector nhúng mẫu 768 chiều, tranh chấp và audit log.
-4. **Đồng bộ Elasticsearch (`_bulk`):** Đẩy toàn bộ Lab và Listing vào `analoghub_labs_v1` và `analoghub_listings_v1` theo từng batch 200 documents, rồi gọi `_refresh`.
+| Cờ | Tác dụng |
+|---|---|
+| `--fresh` | Truncate các bảng đã seed và tạo lại dữ liệu + recreate ES index trước khi nạp |
+| `--reset-minio` | Xóa toàn bộ object trong bucket MinIO đích trước khi upload |
+| `--force-upload` | Upload ghi đè lên MinIO kể cả khi `objectKey` đã tồn tại (mặc định giữ nguyên ảnh cũ) |
+| `--skip-es` | Bỏ qua bước đánh chỉ mục Elasticsearch |
+| `--embed-ollama` | Sinh embedding 768 chiều thật qua Ollama `nomic-embed-text` (chậm hơn vector chuẩn hóa mặc định) |
+| `--sql-only` | Sinh `scripts/seed/.build/seed_all.sql` và ES NDJSON offline, không đụng Docker |
+
+### Quy trình 4 bước của `seed_all.mjs`
+
+1. **Build SQL & ES NDJSON (`lib/sql_builder.mjs`):** Sinh `scripts/seed/.build/seed_all.sql` (`65` bảng, `36.424` dòng) cùng `es_labs.ndjson` (`94` lab) và `es_listings.ndjson` (`650` listing).
+2. **Đồng bộ ảnh lên MinIO (`http://127.0.0.1:9000`):** Tự ký AWS Signature V4, đảm bảo bucket `analoghub-media` và policy `public/*`. Mặc định kiểm tra `HEAD` trước khi `PUT` để **giữ nguyên ảnh đã có** trên MinIO nếu `objectKey` đã tồn tại (chỉ ghi đè khi truyền `--force-upload` hoặc `--reset-minio`).
+3. **Seed PostgreSQL (`docker exec -i analoghub-postgres psql ...`):** Chạy `scripts/seed/.build/seed_all.sql` (idempotent bằng `ON CONFLICT`, hoặc làm sạch trước với `--fresh`).
+4. **Đồng bộ Elasticsearch (`_bulk`):** Đẩy `94` lab và `650` listing vào `analoghub_labs_v1` và `analoghub_listings_v1`, rồi gọi `_refresh`.
+
+Kiểm tra toàn vẹn dữ liệu & ảnh offline trước khi nạp:
+
+```bash
+node scripts/seed/validate_seed.mjs
+```
 
 ### Tài khoản Demo (mật khẩu chung dev: `Analog@123`)
 
@@ -68,6 +92,7 @@ node scripts/seed/seed_all.mjs
 | Lab Owner | `labowner@analoghub.vn` |
 | Expert | `chuyengia@analoghub.vn` |
 | Admin | `admin@analoghub.vn` |
+| Shipper (`DELIVERY_PARTNER`) | `shipper@analoghub.vn` |
 
 ---
 
