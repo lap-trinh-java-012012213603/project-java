@@ -110,6 +110,46 @@ function execSqlBuffer(pgContainer, pgUser, pgDb, sqlBuffer) {
   }
 }
 
+const DEMO_ASSET_MAPPINGS = [
+  { objectKey: "public/marketplace/models/nikon-fm2n-1.jpg", destRel: "1-customer-marketplace/nikon-fm2n-front.jpg" },
+  { objectKey: "public/marketplace/models/nikon-fm2n-2.jpg", destRel: "1-customer-marketplace/nikon-fm2n-back.jpg" },
+  { objectKey: "public/community/seed/comm-001.jpg", destRel: "2-lab-scan-frames/frame-01-analog.jpg" },
+  { objectKey: "public/community/seed/comm-002.jpg", destRel: "2-lab-scan-frames/frame-02-analog.jpg" },
+  { objectKey: "public/community/seed/comm-003.jpg", destRel: "2-lab-scan-frames/frame-03-analog.jpg" },
+  { objectKey: "public/community/seed/comm-004.jpg", destRel: "2-lab-scan-frames/frame-04-analog.jpg" },
+  { objectKey: "public/labs/36-lab-coffee-zone5/cover.jpg", destRel: "3-expert-article/darkroom-lab-cover.jpg" },
+  { objectKey: "public/community/seed/comm-005.jpg", destRel: "3-expert-article/film-sample-guide.jpg" },
+];
+
+function exportDemoAssets(datasets) {
+  const byKey = new Map((datasets.manifest.assets || []).map((a) => [a.objectKey, a]));
+  const outRoot = path.join(ROOT_DIR, "uploads", "demo-assets");
+  let exported = 0;
+  for (const item of DEMO_ASSET_MAPPINGS) {
+    const asset = byKey.get(item.objectKey);
+    if (!asset) {
+      throw new Error(`Demo asset key missing in manifest: ${item.objectKey}`);
+    }
+    const srcAbs = path.join(__dirname, asset.localRelPath);
+    const destAbs = path.join(outRoot, item.destRel);
+    fs.mkdirSync(path.dirname(destAbs), { recursive: true });
+    fs.copyFileSync(srcAbs, destAbs);
+    exported++;
+  }
+  return { outRoot, exported };
+}
+
+function flushRedisBestEffort(redisContainer) {
+  const res = spawnSync("docker", ["exec", redisContainer, "redis-cli", "FLUSHDB"], {
+    encoding: "utf8",
+  });
+  if (res.status === 0) {
+    console.log(`   Redis cache flushed (${redisContainer}).`);
+  } else {
+    console.warn(`   Warning: Redis FLUSHDB skipped (${res.stderr || res.stdout || "container unavailable"}).`);
+  }
+}
+
 async function computeOllamaEmbeddings(ollamaUrl, model, built) {
   const out = { knowledge: {}, labs: {}, listings: {} };
   const tasks = [];
@@ -181,6 +221,7 @@ async function main() {
   const PG_USER = env.POSTGRES_USER || "analoghub";
   const PG_DB = env.POSTGRES_DB || "analoghub";
   const PG_CONTAINER = env.POSTGRES_CONTAINER_NAME || "analoghub-postgres";
+  const REDIS_CONTAINER = env.REDIS_CONTAINER_NAME || "analoghub-redis";
   const ES_BASE_URL = (env.ES_URIS || "http://127.0.0.1:9200").replace("localhost", "127.0.0.1");
   const STORAGE_ENDPOINT = (env.STORAGE_ENDPOINT || "http://127.0.0.1:9000").replace("localhost", "127.0.0.1");
   const STORAGE_PUBLIC_BASE_URL = env.STORAGE_PUBLIC_BASE_URL || "http://localhost:9000/analoghub-media";
@@ -286,6 +327,9 @@ async function main() {
   fs.writeFileSync(sqlPath, prebuilt.sqlText, "utf8");
   execSqlBuffer(PG_CONTAINER, PG_USER, PG_DB, Buffer.from(prebuilt.sqlText, "utf8"));
   console.log("   PostgreSQL seeded successfully.");
+  if (flags.fresh) {
+    flushRedisBestEffort(REDIS_CONTAINER);
+  }
 
   if (!flags.skipEs) {
     console.log(`4/4 Indexing Elasticsearch (${ES_BASE_URL})...`);
@@ -328,16 +372,20 @@ async function main() {
     console.log("4/4 Skipped Elasticsearch (--skip-es).");
   }
 
+  const demoExport = exportDemoAssets(datasets);
   const totalRows = Object.values(prebuilt.summaryCounts).reduce((a, b) => a + b, 0);
   console.log("\n✅ AnalogHub real-world seed completed!");
   console.log(`   - Total rows emitted across ${Object.keys(prebuilt.summaryCounts).length} tables: ${totalRows}`);
-  console.log("   - Demo accounts (password: Analog@123):");
-  console.log("     * Customer : khachhang@analoghub.vn");
-  console.log("     * Seller   : nguoiban@analoghub.vn");
-  console.log("     * Lab Owner: labowner@analoghub.vn");
-  console.log("     * Expert   : chuyengia@analoghub.vn");
-  console.log("     * Shipper  : shipper@analoghub.vn");
-  console.log("     * Admin    : admin@analoghub.vn");
+  console.log(`   - Demo assets exported (${demoExport.exported} files): ${demoExport.outRoot}`);
+  console.log("   - Demo accounts:");
+  console.log("     * Customer (Google): phangiahuy10072006@gmail.com (Google OAuth2 — Gia Huy Phan)");
+  console.log("     * Customer (Backup): khachhang@analoghub.vn (Password: Analog@123 — không cần Google)");
+  console.log("     * Seller           : nguoiban@analoghub.vn (Password: Analog@123)");
+  console.log("     * Lab Owner: labowner@analoghub.vn (Password: Analog@123)");
+  console.log("     * Expert   : chuyengia@analoghub.vn (Password: Analog@123)");
+  console.log("     * Shipper  : shipper@analoghub.vn (Password: Analog@123)");
+  console.log("     * Admin    : admin@analoghub.vn (Password: Analog@123)");
+  console.log("   - Reset & re-seed anytime: node scripts/seed/seed_all.mjs --fresh");
 }
 
 main().catch((err) => {

@@ -118,7 +118,8 @@ export function loadSeedDatasets(dataDir) {
 }
 
 export const DEMO_IDS = {
-  customerUser: "a0000001-0000-4000-8000-000000000001",
+  customerUser: "5d9aa37a-9f7f-4ea6-a97d-13f7d16ddec3",
+  backupCustomerUser: "a0000001-0000-4000-8000-000000000007",
   sellerUser: "a0000001-0000-4000-8000-000000000002",
   labOwnerUser: "a0000001-0000-4000-8000-000000000003",
   expertUser: "a0000001-0000-4000-8000-000000000004",
@@ -136,7 +137,7 @@ function getActiveLabUuids(labs) {
 }
 
 export function getDemoTenantUploads(datasets) {
-  // First 6 archive rolls belong to khachhang@analoghub.vn with dedicated tenant keys
+  // First 6 archive rolls belong to phangiahuy10072006@gmail.com with dedicated tenant keys
   const uploads = [];
   const scans = datasets.archive.scans;
   const sheets = datasets.archive.contactSheets;
@@ -190,6 +191,10 @@ export function buildSqlAndEsDocs({
     sqlChunks.push(`
 -- Fresh reset (preserves flyway_schema_history, iam_roles, cfg_fee_configurations, SYSTEM_ESCROW/SYSTEM_REVENUE wallets)
 TRUNCATE TABLE
+  sys_idempotency_keys,
+  outbox_dead_letters,
+  event_publication_archive,
+  event_publication,
   adm_audit_logs,
   adm_moderation_tickets,
   adm_dispute_evidences,
@@ -255,6 +260,7 @@ TRUNCATE TABLE
   cfg_system_configurations
 CASCADE;
 DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVENUE');
+UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE wallet_type IN ('SYSTEM_ESCROW', 'SYSTEM_REVENUE');
 `);
   }
 
@@ -347,10 +353,13 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
   const demoUsers = [
     {
       id: DEMO_IDS.customerUser,
-      email: "khachhang@analoghub.vn",
+      email: "phangiahuy10072006@gmail.com",
       phone: "+84901000101",
-      name: "Nguyễn Gia Huy",
+      name: "Gia Huy Phan",
       roles: ["CUSTOMER"],
+      authProvider: "GOOGLE",
+      providerId: "117768774766804366124",
+      passwordHash: null,
       avatarKey: avatars[0].objectKey,
       prefs: {
         favoriteFormats: ["FMT_135", "FMT_120"],
@@ -464,15 +473,37 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     });
   }
 
+  const backupCustomer = {
+    id: DEMO_IDS.backupCustomerUser,
+    email: "khachhang@analoghub.vn",
+    phone: "+84901000107",
+    name: "Nguyễn Gia Huy (Dự phòng)",
+    roles: ["CUSTOMER"],
+    authProvider: "LOCAL",
+    providerId: null,
+    avatarKey: avatars[6 % avatars.length].objectKey,
+    prefs: {
+      favoriteFormats: ["FMT_135", "FMT_120"],
+      favoriteProcesses: ["C41", "ECN2"],
+      preferredColorTones: ["WARM_PASTEL", "CINEMATIC_TUNGSTEN"],
+      favoriteCameras: ["Nikon FM2n", "Contax T2"],
+      shootingLevel: "ENTHUSIAST",
+    },
+    isDemo: true,
+    addr: addresses[0],
+  };
+  users.push(backupCustomer);
+
   const userRows = users.map((u) => [
     sqlStr(u.id),
     sqlStr(u.email),
     sqlStr(u.phone),
-    sqlStr(BCRYPT_ANALOG_123),
+    u.passwordHash === null ? "NULL" : sqlStr(BCRYPT_ANALOG_123),
     sqlStr(u.name),
     sqlStr(u.avatarKey),
     "'ACTIVE'",
-    "'LOCAL'",
+    sqlStr(u.authProvider || "LOCAL"),
+    u.providerId ? sqlStr(u.providerId) : "NULL",
     sqlJson(u.prefs),
     "NULL",
     0,
@@ -480,7 +511,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
   sqlChunks.push(
     ...buildBatchInserts(
       "iam_users",
-      ["id", "email", "phone_number", "password_hash", "full_name", "avatar_key", "account_status", "auth_provider", "style_preferences", "deleted_at", "version"],
+      ["id", "email", "phone_number", "password_hash", "full_name", "avatar_key", "account_status", "auth_provider", "provider_id", "style_preferences", "deleted_at", "version"],
       userRows,
       `ON CONFLICT (id) DO UPDATE SET
         email = EXCLUDED.email,
@@ -489,6 +520,8 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
         full_name = EXCLUDED.full_name,
         avatar_key = EXCLUDED.avatar_key,
         account_status = 'ACTIVE',
+        auth_provider = EXCLUDED.auth_provider,
+        provider_id = EXCLUDED.provider_id,
         deleted_at = NULL,
         style_preferences = EXCLUDED.style_preferences`
     )
@@ -536,7 +569,7 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
       "true",
       0,
     ]);
-    if (i < 250) {
+    if (i < 250 || u.isDemo) {
       const a2 = addresses[(i * 7 + 13) % addresses.length];
       addressRows.push([
         sqlStr(makeUuid("a0000003", addressRows.length + 1)),
@@ -867,7 +900,11 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
   for (let i = 1; i <= totalLabOrders; i++) {
     const orderId = makeUuid("c0000001", i);
     const isDemoOrder = i <= 12;
-    const customer = isDemoOrder ? users[0] : users[6 + (i % (users.length - 6))];
+    const customer = isDemoOrder
+      ? users[0]
+      : i >= 13 && i <= 16
+      ? backupCustomer
+      : users[6 + (i % (users.length - 6))];
     const lab = activeLabs[(i - 1) % activeLabs.length];
     const pkgs = packagesByLab.get(lab.uuid);
 
@@ -1846,6 +1883,41 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
   const discRows = [];
   const commentRows = [];
   const reactionRows = [];
+
+  const articleCommentTemplates = [
+    "Bài viết giải thích rất rõ ràng, đặc biệt phần kiểm soát nhiệt độ và thời gian ngâm thuốc thực tế.",
+    "Mình đã áp dụng đúng thông số này cho cuộn vừa rồi và màu da ra rất ổn định, cảm ơn chuyên gia!",
+    "Thông tin về độ phơi sáng và dải tương phản cực kỳ hữu ích cho người mới chuyển sang chụp khổ 120.",
+    "Rất thích cách phân tích chi tiết ưu nhược điểm giữa các loại hóa chất và máy scan Noritsu/Frontier.",
+  ];
+  for (let idx = 0; idx < datasets.community.articles.length; idx++) {
+    const artId = makeUuid("f1000001", idx + 1);
+    for (let c = 0; c < 2; c++) {
+      const cmtUser = users[(idx * 5 + c * 3 + 1) % users.length];
+      commentRows.push([
+        sqlStr(makeUuid("f3200001", idx * 2 + c + 1)),
+        "'EXPERT_ARTICLE'",
+        sqlStr(artId),
+        "NULL",
+        sqlStr(cmtUser.id),
+        sqlStr(articleCommentTemplates[(idx + c) % articleCommentTemplates.length]),
+        sqlTs(randInt(1, 25)),
+        0,
+      ]);
+    }
+    const rxTypes = ["LIKE", "LIKE", "LIKE", "BOOKMARK", "HELPFUL"];
+    for (let r = 0; r < rxTypes.length; r++) {
+      const rxUser = users[(idx * 11 + r * 7 + 2) % users.length];
+      reactionRows.push([
+        sqlStr(makeUuid("f3300001", idx * rxTypes.length + r + 1)),
+        "'EXPERT_ARTICLE'",
+        sqlStr(artId),
+        sqlStr(rxUser.id),
+        sqlStr(rxTypes[r]),
+        sqlTs(randInt(1, 20)),
+      ]);
+    }
+  }
   const baseDiscs = datasets.community.discussions;
   for (let i = 1; i <= 220; i++) {
     const tpl = baseDiscs[(i - 1) % baseDiscs.length];
@@ -1934,7 +2006,12 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
     ]);
 
     for (let r = 0; r < regCount; r++) {
-      const regUser = r === 0 && i < 3 ? users[0] : users[6 + ((i * 9 + r) % (users.length - 6))];
+      const regUser =
+        r === 0 && i < 3
+          ? users[0]
+          : r === 1 && i === 0
+          ? backupCustomer
+          : users[6 + ((i * 9 + r) % (users.length - 6))];
       wsRegRows.push([
         sqlStr(makeUuid("f4100001", wsRegRows.length + 1)),
         sqlStr(wsId),
@@ -2220,6 +2297,138 @@ DELETE FROM pay_wallets WHERE wallet_type NOT IN ('SYSTEM_ESCROW', 'SYSTEM_REVEN
   summaryCounts.adm_dispute_evidences = evidenceRows.length;
   summaryCounts.adm_moderation_tickets = ticketRows.length;
   summaryCounts.adm_audit_logs = auditRows.length;
+
+  // 15. Outbox Archive, Dead-Letter Queue & API Idempotency Keys
+  const eventArchiveRows = [];
+  const deadLetterRows = [];
+  for (let i = 1; i <= 24; i++) {
+    const pubId = makeUuid("70a00000", i);
+    let listenerId;
+    let eventType;
+    let payloadObj;
+    if (i <= 10) {
+      const art = datasets.community.articles[i - 1];
+      listenerId =
+        "com.analoghub.platform.aiassistant.listener.RagKnowledgeSyncListener.onArticleApprovedForRag(com.analoghub.platform.community.event.ArticleApprovedForRagEvent)";
+      eventType = "com.analoghub.platform.community.event.ArticleApprovedForRagEvent";
+      payloadObj = {
+        articleId: makeUuid("f1000001", i),
+        slug: art.slug,
+        title: art.title,
+        category: art.category,
+      };
+    } else if (i <= 18) {
+      const lo = labOrdersMeta[(i - 11) % labOrdersMeta.length];
+      listenerId =
+        "com.analoghub.platform.booking.listener.BookingPaymentAndDeliveryListener.onPaymentSucceeded(com.analoghub.platform.payment.event.PaymentSucceededEvent)";
+      eventType = "com.analoghub.platform.payment.event.PaymentSucceededEvent";
+      payloadObj = {
+        orderId: lo.id,
+        orderCode: lo.code,
+        customerId: lo.customer.id,
+        amountVnd: lo.totalAmount,
+      };
+    } else {
+      const lo = labOrdersMeta[(i - 1) % labOrdersMeta.length];
+      listenerId =
+        "com.analoghub.platform.booking.listener.BookingPaymentAndDeliveryListener.onFilmBagDeliveredToLab(com.analoghub.platform.delivery.event.FilmBagDeliveredToLabEvent)";
+      eventType = "com.analoghub.platform.delivery.event.FilmBagDeliveredToLabEvent";
+      payloadObj = {
+        orderId: lo.id,
+        labId: lo.lab.uuid,
+        deliveredAt: new Date(Date.now() - i * 3600 * 1000).toISOString(),
+      };
+    }
+    const serialized = JSON.stringify(payloadObj);
+    const hoursAgo = 4 + i * 2;
+    eventArchiveRows.push([
+      sqlStr(pubId),
+      sqlStr(listenerId),
+      sqlStr(eventType),
+      sqlStr(serialized),
+      `now() - interval '${hoursAgo} hours'`,
+      `now() - interval '${hoursAgo} hours' + interval '2 seconds'`,
+      "'COMPLETED'",
+      1,
+      "NULL",
+    ]);
+
+    if (i <= 6) {
+      const isReplayed = i <= 4;
+      deadLetterRows.push([
+        sqlStr(makeUuid("70a10000", i)),
+        sqlStr(pubId),
+        sqlStr(eventType),
+        sqlStr(listenerId),
+        sqlStr(serialized),
+        sqlStr(
+          isReplayed
+            ? "Exceeded max outbox retry attempts (5/5): Transient Ollama nomic-embed-text connection timeout"
+            : "Exceeded max outbox retry attempts (5/5): Ollama embedding service returned HTTP 503"
+        ),
+        5,
+        sqlStr(isReplayed ? "REPLAYED" : "DEAD"),
+        `now() - interval '${hoursAgo} hours'`,
+        isReplayed ? `now() - interval '${Math.max(1, hoursAgo - 2)} hours'` : "NULL",
+      ]);
+    }
+  }
+
+  const idemRows = [];
+  for (let i = 1; i <= 10; i++) {
+    const lo = labOrdersMeta[i - 1];
+    const key = `idem-seed-bkg-${String(i).padStart(3, "0")}`;
+    idemRows.push([
+      sqlStr(key),
+      sqlStr(lo.customer.id),
+      "'/api/v1/bookings/lab-orders'",
+      sqlStr(sha256Hex(`bkg:${lo.id}:${lo.code}`)),
+      "'COMPLETED'",
+      201,
+      sqlJson({ success: true, data: { orderId: lo.id, orderCode: lo.code, totalAmountVnd: lo.totalAmount } }),
+      sqlTs(randInt(1, 5)),
+      `now() + interval '30 days'`,
+    ]);
+  }
+  for (let i = 1; i <= 5; i++) {
+    const mo = mktOrdersMeta[i - 1];
+    const key = `idem-seed-mkt-${String(i).padStart(3, "0")}`;
+    idemRows.push([
+      sqlStr(key),
+      sqlStr(mo.buyer.id),
+      "'/api/v1/marketplace/orders'",
+      sqlStr(sha256Hex(`mkt:${mo.id}:${mo.code}`)),
+      "'COMPLETED'",
+      201,
+      sqlJson({ success: true, data: { orderId: mo.id, orderCode: mo.code, totalPayableVnd: mo.totalPayable } }),
+      sqlTs(randInt(1, 5)),
+      `now() + interval '30 days'`,
+    ]);
+  }
+  for (let i = 1; i <= 3; i++) {
+    const wsId = makeUuid("f4000001", i);
+    const regUser = users[6 + i];
+    const key = `idem-seed-ws-${String(i).padStart(3, "0")}`;
+    idemRows.push([
+      sqlStr(key),
+      sqlStr(regUser.id),
+      sqlStr(`/api/v1/community/workshops/${wsId}/register`),
+      sqlStr(sha256Hex(`ws:${wsId}:${regUser.id}`)),
+      "'COMPLETED'",
+      201,
+      sqlJson({ success: true, data: { workshopId: wsId, status: "CONFIRMED" } }),
+      sqlTs(randInt(1, 3)),
+      `now() + interval '30 days'`,
+    ]);
+  }
+
+  sqlChunks.push(...buildBatchInserts("event_publication_archive", ["id", "listener_id", "event_type", "serialized_event", "publication_date", "completion_date", "status", "completion_attempts", "last_resubmission_date"], eventArchiveRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("outbox_dead_letters", ["id", "publication_id", "event_type", "listener_id", "serialized_event", "failure_reason", "retry_count", "status", "created_at", "replayed_at"], deadLetterRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("sys_idempotency_keys", ["idempotency_key", "user_id", "request_path", "request_hash", "status", "response_status", "response_body", "created_at", "expires_at"], idemRows, "ON CONFLICT DO NOTHING"));
+
+  summaryCounts.event_publication_archive = eventArchiveRows.length;
+  summaryCounts.outbox_dead_letters = deadLetterRows.length;
+  summaryCounts.sys_idempotency_keys = idemRows.length;
 
   sqlChunks.push("COMMIT;");
 
