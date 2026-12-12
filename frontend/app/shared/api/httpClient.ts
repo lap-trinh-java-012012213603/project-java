@@ -41,7 +41,7 @@ export const httpClient = axios.create({
   withCredentials: true, // Cho phép trình duyệt gửi Cookie chứa refreshToken (nếu dùng HttpOnly Cookie)
 });
 
-// 1. Request Interceptor: Tự động đính kèm Bearer Token, X-User-Id và Idempotency-Key chuẩn UUIDv7
+// 1. Request Interceptor: Tự động đính kèm Bearer Token và Idempotency-Key chuẩn UUIDv7
 httpClient.interceptors.request.use(
   (config: InternalAxiosRequestConfig) => {
     const headers = AxiosHeaders.from(config.headers);
@@ -50,15 +50,6 @@ httpClient.interceptors.request.use(
     const token = authState.accessToken;
     if (token) {
       headers.set("Authorization", `Bearer ${token}`);
-    }
-
-    const currentUserId = authState.user?.id;
-    if (
-      currentUserId &&
-      config.url?.includes("/archive") &&
-      !headers.get("X-User-Id")
-    ) {
-      headers.set("X-User-Id", currentUserId);
     }
 
     const method = config.method?.toLowerCase() || "get";

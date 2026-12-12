@@ -156,4 +156,32 @@ describe("VNPay Payment Callback Page", () => {
     expect(statusSpy).not.toHaveBeenCalled();
     expect(screen.getByText("200.000 ₫")).toBeTruthy();
   });
+
+  it("completes verification and exits loading spinner under React.StrictMode remounts", async () => {
+    const ipnSpy = vi.spyOn(bookingApi, "confirmVnpayIpn").mockImplementation(
+      () =>
+        new Promise((resolve) =>
+          setTimeout(() => resolve({ RspCode: "00", Message: "Confirm Success" }), 10)
+        )
+    );
+
+    render(
+      <React.StrictMode>
+        <MemoryRouter
+          initialEntries={[
+            "/orders/payment-callback?vnp_Amount=7000000&vnp_BankCode=NCB&vnp_ResponseCode=00&vnp_TransactionStatus=00&vnp_TxnRef=PAY202612122349147726&vnp_SecureHash=sig7726",
+          ]}
+        >
+          <PaymentCallbackPage />
+        </MemoryRouter>
+      </React.StrictMode>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByText(/Giao dịch VNPay đã được xác nhận/i)).toBeTruthy();
+    });
+
+    expect(ipnSpy).toHaveBeenCalledTimes(1);
+    expect(screen.getByText("70.000 ₫")).toBeTruthy();
+  });
 });

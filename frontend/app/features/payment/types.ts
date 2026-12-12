@@ -52,6 +52,7 @@ export interface PayoutSummaryItem {
 export interface WalletTopUpInput {
   amountVnd: number;
   gatewayProvider: "VNPAY";
+  returnUrlOverride?: string;
 }
 
 export interface WalletTopUpResult {

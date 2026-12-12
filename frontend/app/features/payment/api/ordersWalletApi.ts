@@ -256,10 +256,20 @@ export const ordersWalletApi = {
 
   async topUpWallet(input: WalletTopUpInput): Promise<WalletTopUpResult> {
     // TODO(backend-phase): Wire to dedicated wallet top-up checkout endpoint when PaymentController adds WALLET_TOPUP purpose
+    const defaultReturnUrl =
+      typeof window !== "undefined" && /^https?:\/\//i.test(window.location.origin)
+        ? `${window.location.origin}/orders/payment-callback`
+        : undefined;
+    const requestBody: WalletTopUpInput = {
+      ...input,
+      ...(input.returnUrlOverride || !defaultReturnUrl
+        ? {}
+        : { returnUrlOverride: defaultReturnUrl }),
+    };
     try {
       const { data } = await httpClient.post<ApiResponse<WalletTopUpResult>>(
         "/api/v1/wallets/me/topup",
-        input
+        requestBody
       );
       return unwrapApiData(data);
     } catch (err) {

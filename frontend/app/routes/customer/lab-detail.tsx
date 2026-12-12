@@ -490,8 +490,8 @@ export default function LabDetailPage() {
       </div>
 
       {/* Hero Photo Gallery — 12-Col Editorial Grid (Stitch UI-03) */}
-      <section aria-label="Không gian và thiết bị Phòng Lab" className="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:h-[400px]">
-        <div className="lg:col-span-8 relative rounded-[var(--radius-card)] overflow-hidden border border-border bg-surface h-64 sm:h-80 lg:h-full group">
+      <section aria-label="Không gian và thiết bị Phòng Lab" className="grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-1 gap-3 lg:h-[400px]">
+        <div className="lg:col-span-8 min-h-0 relative rounded-[var(--radius-card)] overflow-hidden border border-border bg-surface h-64 sm:h-80 lg:h-full group">
           <img
             src={LAB_GALLERY_PHOTOS[heroPhotoIdx].src}
             alt={LAB_GALLERY_PHOTOS[heroPhotoIdx].caption}
@@ -516,7 +516,7 @@ export default function LabDetailPage() {
           </div>
         </div>
 
-        <div className="lg:col-span-4 grid grid-cols-2 lg:grid-cols-1 gap-3 h-40 sm:h-48 lg:h-full">
+        <div className="lg:col-span-4 min-h-0 grid grid-cols-2 lg:grid-cols-1 lg:grid-rows-2 gap-3 h-40 sm:h-48 lg:h-full">
           {LAB_GALLERY_PHOTOS.slice(1).map((photo, offset) => {
             const targetIdx = offset + 1;
             const active = heroPhotoIdx === targetIdx;
@@ -526,7 +526,7 @@ export default function LabDetailPage() {
                 type="button"
                 onClick={() => setHeroPhotoIdx(targetIdx)}
                 className={cn(
-                  "relative rounded-[var(--radius-card)] overflow-hidden border text-left group cursor-pointer h-full",
+                  "relative rounded-[var(--radius-card)] overflow-hidden border text-left group cursor-pointer h-full min-h-0 w-full",
                   active ? "border-terracotta ring-2 ring-terracotta/30" : "border-border"
                 )}
               >

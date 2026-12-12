@@ -89,7 +89,7 @@ type CallbackPhase =
 
 export default function PaymentCallbackPage() {
   const [searchParams] = useSearchParams();
-  const processedRef = useRef(false);
+  const inFlightRef = useRef<{ key: string; promise: Promise<CallbackPhase> } | null>(null);
   const [phase, setPhase] = useState<CallbackPhase>({ status: "loading" });
 
   const vnpParams = useMemo(() => {
@@ -103,9 +103,6 @@ export default function PaymentCallbackPage() {
   }, [searchParams]);
 
   useEffect(() => {
-    if (processedRef.current) return;
-    processedRef.current = true;
-
     const txnRef = vnpParams.vnp_TxnRef?.trim();
     const amountRaw = vnpParams.vnp_Amount?.trim();
     const responseCode = vnpParams.vnp_ResponseCode?.trim();
@@ -116,57 +113,60 @@ export default function PaymentCallbackPage() {
       return;
     }
 
-    let cancelled = false;
+    const requestKey = `${txnRef}:${amountRaw}:${responseCode}:${secureHash}`;
+    if (inFlightRef.current?.key !== requestKey) {
+      const verifyPayment = async (): Promise<CallbackPhase> => {
+        try {
+          const ipn = await bookingApi.confirmVnpayIpn(vnpParams);
 
-    const verifyPayment = async () => {
-      try {
-        const ipn = await bookingApi.confirmVnpayIpn(vnpParams);
-        if (cancelled) return;
-
-        if (ipn.RspCode !== "00" && ipn.RspCode !== "02") {
-          setPhase({
-            status: "verification_error",
-            message: getIpnVerificationErrorMessage(ipn.RspCode),
-          });
-          return;
-        }
-
-        let txn: TransactionStatusResponse | null = null;
-        if (useAuthStore.getState().isAuthenticated && txnRef) {
-          try {
-            txn = await bookingApi.getTransactionStatus(txnRef);
-            if (txn.status === "SUCCEEDED" && txn.paymentPurpose === "LAB_ORDER") {
-              useLabOrderHistoryStore
-                .getState()
-                .updateOrderStatus(txn.referenceId, "PAID_WAITING_FILM");
-            }
-          } catch {
-            // Không chặn hiển thị kết quả xác nhận VNPay nếu API tra cứu trạng thái gặp lỗi tạm thời
+          if (ipn.RspCode !== "00" && ipn.RspCode !== "02") {
+            return {
+              status: "verification_error",
+              message: getIpnVerificationErrorMessage(ipn.RspCode),
+            };
           }
+
+          let txn: TransactionStatusResponse | null = null;
+          if (useAuthStore.getState().isAuthenticated && txnRef) {
+            try {
+              txn = await bookingApi.getTransactionStatus(txnRef);
+              if (txn.status === "SUCCEEDED" && txn.paymentPurpose === "LAB_ORDER") {
+                useLabOrderHistoryStore
+                  .getState()
+                  .updateOrderStatus(txn.referenceId, "PAID_WAITING_FILM");
+              }
+            } catch {
+              // Không chặn hiển thị kết quả xác nhận VNPay nếu API tra cứu trạng thái gặp lỗi tạm thời
+            }
+          }
+
+          const txnStatusParam = vnpParams.vnp_TransactionStatus?.trim();
+          const paymentSucceeded =
+            responseCode === "00" && (!txnStatusParam || txnStatusParam === "00");
+
+          return {
+            status: "completed",
+            ipn,
+            txn,
+            paymentSucceeded,
+          };
+        } catch (err) {
+          return {
+            status: "verification_error",
+            message: parseApiError(err),
+          };
         }
+      };
 
-        if (cancelled) return;
+      inFlightRef.current = { key: requestKey, promise: verifyPayment() };
+    }
 
-        const txnStatusParam = vnpParams.vnp_TransactionStatus?.trim();
-        const paymentSucceeded =
-          responseCode === "00" && (!txnStatusParam || txnStatusParam === "00");
-
-        setPhase({
-          status: "completed",
-          ipn,
-          txn,
-          paymentSucceeded,
-        });
-      } catch (err) {
-        if (cancelled) return;
-        setPhase({
-          status: "verification_error",
-          message: parseApiError(err),
-        });
+    let cancelled = false;
+    void inFlightRef.current.promise.then((nextPhase) => {
+      if (!cancelled) {
+        setPhase(nextPhase);
       }
-    };
-
-    void verifyPayment();
+    });
 
     return () => {
       cancelled = true;

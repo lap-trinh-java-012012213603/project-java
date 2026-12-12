@@ -58,9 +58,19 @@ export const bookingApi = {
   },
 
   async createCheckout(payload: CreateCheckoutRequest): Promise<CheckoutResponse> {
+    const defaultReturnUrl =
+      typeof window !== "undefined" && /^https?:\/\//i.test(window.location.origin)
+        ? `${window.location.origin}/orders/payment-callback`
+        : undefined;
+    const requestBody: CreateCheckoutRequest = {
+      ...payload,
+      ...(payload.returnUrlOverride || !defaultReturnUrl
+        ? {}
+        : { returnUrlOverride: defaultReturnUrl }),
+    };
     const { data } = await httpClient.post<ApiResponse<CheckoutResponse>>(
       "/api/v1/payments/checkout-url",
-      payload
+      requestBody
     );
     return unwrapApiData(data);
   },
