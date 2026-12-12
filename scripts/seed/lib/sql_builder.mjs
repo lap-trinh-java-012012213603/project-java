@@ -494,6 +494,12 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   };
   users.push(backupCustomer);
 
+  const demoCustomerUser = users.find((u) => u.id === DEMO_IDS.customerUser);
+  const demoSellerUser = users.find((u) => u.id === DEMO_IDS.sellerUser);
+  const demoLabOwnerUser = users.find((u) => u.id === DEMO_IDS.labOwnerUser);
+  const demoExpertUser = users.find((u) => u.id === DEMO_IDS.expertUser);
+  const syntheticUsers = users.filter((u) => !u.isDemo);
+
   const userRows = users.map((u) => [
     sqlStr(u.id),
     sqlStr(u.email),
@@ -663,9 +669,13 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   summaryCounts.iam_role_applications = roleAppRows.length;
 
   // 4. Film Labs (all real collected labs) + Lab Members + Packages + Capacity Rules + Daily Analytics
+  const DEMO_LAB_INDICES = new Set([0, 1, 2, 3, 4, 5, 26, 27]);
   const labOwners = users.filter((u) => u.roles.includes("LAB_OWNER"));
+  const nonDemoLabOwners = labOwners.filter((u) => u.id !== DEMO_IDS.labOwnerUser);
   const labsMeta = datasets.labs.map((lab, idx) => {
-    const owner = idx < 3 ? users.find((u) => u.id === DEMO_IDS.labOwnerUser) : labOwners[idx % labOwners.length];
+    const owner = DEMO_LAB_INDICES.has(idx)
+      ? demoLabOwnerUser
+      : nonDemoLabOwners[idx % nonDemoLabOwners.length];
     return {
       ...lab,
       uuid: getLabUuidForIndex(idx),
@@ -698,6 +708,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       ["id", "owner_user_id", "slug", "name", "bio", "phone", "full_address", "district_code", "province_code", "latitude", "longitude", "operating_hours", "status", "avg_rating", "review_count", "version"],
       labRows,
       `ON CONFLICT (id) DO UPDATE SET
+        owner_user_id = EXCLUDED.owner_user_id,
         name = EXCLUDED.name,
         bio = EXCLUDED.bio,
         full_address = EXCLUDED.full_address,
@@ -719,7 +730,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       seenLabMember.add(keyOwner);
       labMemberRows.push([sqlStr(makeUuid("b0100001", labMemberRows.length + 1)), sqlStr(l.uuid), sqlStr(l.ownerUserId), "'OWNER'", "true", 0]);
     }
-    const tech = users[(20 + i) % users.length];
+    const tech = syntheticUsers[(20 + i) % syntheticUsers.length];
     const keyTech = `${l.uuid}|${tech.id}`;
     if (!seenLabMember.has(keyTech)) {
       seenLabMember.add(keyTech);
@@ -856,22 +867,26 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   summaryCounts.lab_daily_analytics = analyticsRows.length;
 
   // 5. Wallets for all users
-  const walletRows = users.map((u, idx) => [
-    sqlStr(makeUuid("a5000001", idx + 1)),
-    sqlStr(u.id),
-    u.roles.includes("LAB_OWNER") ? "'LAB_WALLET'" : "'USER_WALLET'",
-    (u.isDemo ? 18500000 : randInt(250, 8500) * 1000).toFixed(2),
-    (u.isDemo ? 350000 : 0).toFixed(2),
-    "'VND'",
-    0,
-  ]);
+  const walletRows = users.map((u, idx) => {
+    const lockedVnd =
+      u.id === DEMO_IDS.labOwnerUser ? 1500000 : u.isDemo ? 350000 : 0;
+    return [
+      sqlStr(makeUuid("a5000001", idx + 1)),
+      sqlStr(u.id),
+      u.roles.includes("LAB_OWNER") ? "'LAB_WALLET'" : "'USER_WALLET'",
+      (u.isDemo ? 18500000 : randInt(250, 8500) * 1000).toFixed(2),
+      lockedVnd.toFixed(2),
+      "'VND'",
+      0,
+    ];
+  });
   const walletIdByUserId = new Map(users.map((u, idx) => [u.id, makeUuid("a5000001", idx + 1)]));
   sqlChunks.push(
     ...buildBatchInserts(
       "pay_wallets",
       ["id", "owner_user_id", "wallet_type", "available_balance_vnd", "locked_balance_vnd", "currency", "version"],
       walletRows,
-      "ON CONFLICT (owner_user_id) DO UPDATE SET available_balance_vnd = EXCLUDED.available_balance_vnd"
+      "ON CONFLICT (owner_user_id) DO UPDATE SET available_balance_vnd = EXCLUDED.available_balance_vnd, locked_balance_vnd = EXCLUDED.locked_balance_vnd"
     )
   );
   summaryCounts.pay_wallets = walletRows.length;
@@ -899,13 +914,16 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   const totalLabOrders = 900;
   for (let i = 1; i <= totalLabOrders; i++) {
     const orderId = makeUuid("c0000001", i);
-    const isDemoOrder = i <= 12;
-    const customer = isDemoOrder
-      ? users[0]
-      : i >= 13 && i <= 16
-      ? backupCustomer
-      : users[6 + (i % (users.length - 6))];
-    const lab = activeLabs[(i - 1) % activeLabs.length];
+    const isDemoOrder = i <= 16;
+    const customer =
+      i <= 12
+        ? demoCustomerUser
+        : i <= 16
+        ? backupCustomer
+        : syntheticUsers[i % syntheticUsers.length];
+    const lab = isDemoOrder
+      ? activeLabs[(i - 1) % 6]
+      : activeLabs[(i - 1) % activeLabs.length];
     const pkgs = packagesByLab.get(lab.uuid);
 
     let status = "COMPLETED";
@@ -1179,9 +1197,15 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       }
     }
 
-    // Lab Review for COMPLETED orders
-    if (status === "COMPLETED" && (i <= 10 || i % 2 === 0)) {
-      const rating = i % 11 === 0 ? 4 : 5;
+    // Lab Review for COMPLETED orders (5.00 for all 8 demo labs, <5.00 for others so Page 1 belongs to labowner)
+    const isDemoLab = lab.ownerUserId === DEMO_IDS.labOwnerUser;
+    if (status === "COMPLETED" && (isDemoLab || i <= 10 || i % 2 === 0)) {
+      const existingAgg = reviewAggByLab.get(lab.uuid) || { sum: 0, count: 0 };
+      const rating = isDemoLab
+        ? 5
+        : existingAgg.count === 0 || i % 6 === 0
+        ? 4
+        : 5;
       labReviewRows.push([
         sqlStr(makeUuid("b3000001", labReviewRows.length + 1)),
         sqlStr(lab.uuid),
@@ -1193,10 +1217,9 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
         sqlTs(Math.max(1, daysAgo - 1)),
         0,
       ]);
-      const agg = reviewAggByLab.get(lab.uuid) || { sum: 0, count: 0 };
-      agg.sum += rating;
-      agg.count += 1;
-      reviewAggByLab.set(lab.uuid, agg);
+      existingAgg.sum += rating;
+      existingAgg.count += 1;
+      reviewAggByLab.set(lab.uuid, existingAgg);
     }
   }
 
@@ -1327,8 +1350,25 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   for (let i = 1; i <= totalListings; i++) {
     const model = models[(i - 1) % models.length];
     const listingId = makeUuid("e0000001", i);
-    const seller = i === 9 ? users[0] : i <= 12 ? users[1] : users[6 + ((i * 3) % (users.length - 6))];
-    const addr = seller.addr;
+    let seller;
+    let status;
+    if (i <= 576) {
+      seller = demoLabOwnerUser;
+      status = "PUBLISHED";
+    } else if (i === 577 || i === 578) {
+      seller = demoCustomerUser;
+      status = "PUBLISHED";
+    } else if (i === 579 || i === 580) {
+      seller = backupCustomer;
+      status = "PUBLISHED";
+    } else if (i <= 590) {
+      seller = demoLabOwnerUser;
+      status = i <= 586 ? "SOLD" : "RESERVED";
+    } else {
+      seller = i <= 610 ? demoSellerUser : syntheticUsers[(i * 3) % syntheticUsers.length];
+      status = i <= 625 ? "SOLD" : "RESERVED";
+    }
+    const addr = i <= 24 ? seller.addr : addresses[(i + 6) % addresses.length];
     const cond = i <= 12 ? "EXCELLENT" : conditionGrades[i % 4];
     const condFactor = cond === "MINT" ? 1.0 : cond === "NEAR_MINT" ? 0.92 : cond === "EXCELLENT" ? 0.85 : 0.72;
     const rawPrice = model.priceMinVnd + (model.priceMaxVnd - model.priceMinVnd) * condFactor;
@@ -1336,7 +1376,14 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
     const batchTag = Math.ceil(i / models.length);
     const title = batchTag === 1 ? `${model.brand} ${model.modelName}` : `${model.brand} ${model.modelName} (${cond === "MINT" ? "Sưu tầm đẹp" : cond === "NEAR_MINT" ? "Đẹp 98%" : "Hoạt động chuẩn"} #${batchTag})`;
     const slug = `${model.slug}-${String(i).padStart(4, "0")}`;
-    const status = i <= 580 ? "PUBLISHED" : i <= 625 ? "SOLD" : "RESERVED";
+    const hoursAgo =
+      i <= 12
+        ? i
+        : i <= 576
+        ? (1 + ((i - 13) % 24)) * 24
+        : i <= 580
+        ? (15 + (i - 577)) * 24
+        : (6 + ((i - 581) % 20)) * 24;
 
     mktListingRows.push([
       sqlStr(listingId),
@@ -1358,6 +1405,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       sqlStr(status),
       sqlTs(-25),
       "NULL",
+      sqlTs(0, hoursAgo),
       0,
     ]);
 
@@ -1388,14 +1436,14 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       provinceCode: addr.provinceCode,
       districtCode: addr.districtCode,
       status,
-      daysAgo: randInt(0, 25),
+      hoursAgo,
     });
   }
 
   sqlChunks.push(
     ...buildBatchInserts(
       "mkt_listings",
-      ["id", "seller_user_id", "slug", "title", "description", "category", "brand", "model_name", "condition_grade", "technical_specs", "price_vnd", "allow_price_offer", "allow_swap", "preferred_swap_items", "province_code", "district_code", "status", "expires_at", "deleted_at", "version"],
+      ["id", "seller_user_id", "slug", "title", "description", "category", "brand", "model_name", "condition_grade", "technical_specs", "price_vnd", "allow_price_offer", "allow_swap", "preferred_swap_items", "province_code", "district_code", "status", "expires_at", "deleted_at", "created_at", "version"],
       mktListingRows,
       "ON CONFLICT DO NOTHING"
     )
@@ -1419,10 +1467,23 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   const mktOrdersMeta = [];
 
   for (let i = 1; i <= 320; i++) {
-    const lst = listingsMeta[(i - 1) % 500];
-    const buyer = i <= 3 ? users[0] : users[6 + ((i * 5 + 1) % (users.length - 6))];
+    let lst;
+    let buyer;
+    let status;
+    if (i <= 2) {
+      lst = listingsMeta[11 + i]; // page-2 PUBLISHED listings 12, 13 (labowner@analoghub.vn)
+      buyer = demoCustomerUser;
+      status = i === 1 ? "ACCEPTED" : "COUNTERED";
+    } else if (i === 3) {
+      lst = listingsMeta[14];
+      buyer = backupCustomer;
+      status = "PENDING";
+    } else {
+      lst = listingsMeta[590 + ((i - 4) % 60)];
+      buyer = syntheticUsers[(i * 5 + 1) % syntheticUsers.length];
+      status = i <= 30 ? "PENDING" : i <= 100 ? "ACCEPTED" : offerStatuses[i % offerStatuses.length];
+    }
     if (buyer.id === lst.seller.id) continue;
-    const status = i <= 30 ? "PENDING" : i <= 100 ? "ACCEPTED" : offerStatuses[i % offerStatuses.length];
     const offeredPrice = Math.round((lst.priceVnd * 0.92) / 50000) * 50000;
     const offerId = makeUuid("e1000001", mktOfferRows.length + 1);
     mktOfferRows.push([
@@ -1443,26 +1504,35 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   }
 
   for (let i = 1; i <= 260; i++) {
-    const lst = listingsMeta[400 + (i % 240)];
-    const buyer = i <= 4 ? users[0] : users[6 + ((i * 7 + 2) % (users.length - 6))];
+    let lst;
+    let buyer;
+    let status;
+    if (i <= 3) {
+      lst = listingsMeta[579 + i]; // listingsMeta[580..582] owned by labowner@analoghub.vn
+      buyer = demoCustomerUser;
+      status = i === 1 ? "DELIVERED_INSPECTING" : i === 2 ? "COMPLETED" : "DISPUTED";
+    } else if (i <= 5) {
+      lst = listingsMeta[579 + i]; // listingsMeta[583..584] owned by labowner@analoghub.vn
+      buyer = backupCustomer;
+      status = i === 4 ? "DELIVERED_INSPECTING" : "COMPLETED";
+    } else {
+      lst = listingsMeta[590 + ((i - 6) % 60)];
+      buyer = syntheticUsers[(i * 7 + 2) % syntheticUsers.length];
+      status =
+        i <= 190
+          ? "COMPLETED"
+          : i <= 225
+          ? "DELIVERED_INSPECTING"
+          : i <= 245
+          ? "SHIPPED"
+          : "DISPUTED";
+    }
     if (buyer.id === lst.seller.id) continue;
     const orderId = makeUuid("e2000001", i);
     const orderCode = `AH-MKT-${String(i).padStart(5, "0")}`;
     const shippingFee = 35000;
     const itemTotal = lst.priceVnd;
     const totalPayable = itemTotal + shippingFee;
-    const status =
-      i === 1
-        ? "DELIVERED_INSPECTING"
-        : i === 2
-        ? "COMPLETED"
-        : i <= 190
-        ? "COMPLETED"
-        : i <= 225
-        ? "DELIVERED_INSPECTING"
-        : i <= 245
-        ? "SHIPPED"
-        : "DISPUTED";
     const daysAgo = status === "COMPLETED" ? randInt(4, 50) : randInt(0, 3);
 
     mktOrderRows.push([
@@ -1680,18 +1750,22 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   }
   const bankCodes = ["VCB", "TCB", "ACB", "MB", "BIDV", "VPB"];
   for (let i = 0; i < 60; i++) {
-    const owner = labOwners[i % labOwners.length];
+    const isDemoPayout = i === 0;
+    const owner = isDemoPayout
+      ? demoLabOwnerUser
+      : nonDemoLabOwners[i % nonDemoLabOwners.length];
     payoutRows.push([
       sqlStr(makeUuid("a8300001", i + 1)),
       sqlStr(walletIdByUserId.get(owner.id)),
       sqlStr(owner.id),
-      (500000 + (i % 8) * 350000).toFixed(2),
-      sqlStr(bankCodes[i % bankCodes.length]),
-      sqlStr(`19030000${String(1000 + i)}`),
-      sqlStr(owner.name.toUpperCase()),
+      isDemoPayout ? "1500000.00" : (500000 + (i % 8) * 350000).toFixed(2),
+      sqlStr(isDemoPayout ? "VCB" : bankCodes[i % bankCodes.length]),
+      sqlStr(isDemoPayout ? "0071001234567" : `19030000${String(1000 + i)}`),
+      sqlStr(isDemoPayout ? "LE HOANG NAM" : owner.name.toUpperCase()),
       i < 15 ? "'PENDING_APPROVAL'" : "'COMPLETED'",
       i < 15 ? "NULL" : sqlStr(`FT2612${String(100000 + i)}`),
       i < 15 ? "NULL" : sqlTs(randInt(1, 20)),
+      isDemoPayout ? sqlTs(0, 1) : sqlTs(randInt(1, 20)),
       0,
     ]);
   }
@@ -1712,7 +1786,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   sqlChunks.push(...buildBatchInserts("pay_escrow_holds", ["id", "payment_txn_id", "reference_type", "reference_id", "payer_user_id", "payee_user_id", "gross_amount_vnd", "refunded_amount_vnd", "commission_fee_vnd", "net_payout_amount_vnd", "status", "auto_release_at", "settled_at", "version"], escrowRows, "ON CONFLICT DO NOTHING"));
   sqlChunks.push(...buildBatchInserts("pay_wallet_ledger_entries", ["id", "journal_group_id", "wallet_id", "payment_txn_id", "entry_direction", "entry_type", "amount_vnd", "balance_after_vnd", "reference_type", "reference_id", "created_at"], ledgerRows, "ON CONFLICT DO NOTHING"));
   sqlChunks.push(...buildBatchInserts("pay_refund_requests", ["id", "escrow_id", "refund_reason", "refund_amount_vnd", "status", "processed_at", "version"], refundRows, "ON CONFLICT DO NOTHING"));
-  sqlChunks.push(...buildBatchInserts("pay_payout_requests", ["id", "wallet_id", "requester_user_id", "amount_vnd", "bank_code", "bank_account_no", "bank_account_name", "status", "bank_transfer_ref", "completed_at", "version"], payoutRows, "ON CONFLICT DO NOTHING"));
+  sqlChunks.push(...buildBatchInserts("pay_payout_requests", ["id", "wallet_id", "requester_user_id", "amount_vnd", "bank_code", "bank_account_no", "bank_account_name", "status", "bank_transfer_ref", "completed_at", "created_at", "version"], payoutRows, "ON CONFLICT DO NOTHING"));
   sqlChunks.push(...buildBatchInserts("pay_webhook_logs", ["id", "provider", "event_idempotency_key", "raw_payload", "signature_valid", "processing_status", "error_message", "received_at"], payWebhookRows, "ON CONFLICT DO NOTHING"));
 
   summaryCounts.pay_transactions = txnRows.length;
@@ -1803,13 +1877,30 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   const convRows = [];
   const partRows = [];
   const msgRows = [];
+  const nonDemoLabOrders = labOrdersMeta.filter((o) => o.lab.ownerUserId !== DEMO_IDS.labOwnerUser);
   for (let i = 1; i <= 240; i++) {
     const isMarket = i % 2 === 1;
     const convId = makeUuid("f0000001", i);
-    const lst = listingsMeta[(i - 1) % listingsMeta.length];
-    const lo = labOrdersMeta[(i - 1) % labOrdersMeta.length];
-    const u1 = i <= 4 ? users[0] : (isMarket ? users[6 + (i % 80)] : lo.customer);
-    const u2 = isMarket ? lst.seller : users.find((u) => u.id === lo.lab.ownerUserId);
+    let lst;
+    let lo;
+    let u1;
+    let u2;
+    if (i <= 4) {
+      u1 = demoCustomerUser;
+      u2 = demoLabOwnerUser;
+      lst = i === 1 ? listingsMeta[12] : listingsMeta[13];
+      lo = i === 2 ? labOrdersMeta[6] : labOrdersMeta[8];
+    } else if (i <= 6) {
+      u1 = backupCustomer;
+      u2 = demoLabOwnerUser;
+      lst = listingsMeta[14];
+      lo = labOrdersMeta[12];
+    } else {
+      lst = listingsMeta[590 + ((i - 7) % 60)];
+      lo = nonDemoLabOrders[(i - 7) % nonDemoLabOrders.length];
+      u1 = isMarket ? syntheticUsers[i % syntheticUsers.length] : lo.customer;
+      u2 = isMarket ? lst.seller : users.find((u) => u.id === lo.lab.ownerUserId);
+    }
     if (u1.id === u2.id) continue;
 
     convRows.push([
@@ -1862,7 +1953,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   // 11. Community: Expert Articles, Discussion Posts, Workshops, Registrations, Comments, Reactions, Reports
   const experts = users.filter((u) => u.roles.includes("EXPERT"));
   const articleRows = datasets.community.articles.map((art, idx) => {
-    const author = idx < 8 ? users.find((u) => u.id === DEMO_IDS.expertUser) : experts[idx % experts.length];
+    const author = demoExpertUser;
     return [
       sqlStr(makeUuid("f1000001", idx + 1)),
       sqlStr(author.id),
@@ -1873,7 +1964,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       "'PUBLISHED'",
       "true",
       "NULL",
-      sqlTs(randInt(1, 60)),
+      sqlTs(idx + 1),
       0,
     ];
   });
@@ -1922,11 +2013,17 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   for (let i = 1; i <= 220; i++) {
     const tpl = baseDiscs[(i - 1) % baseDiscs.length];
     const discId = makeUuid("f2000001", i);
-    const author = i <= 4 ? users[0] : users[6 + ((i * 3) % (users.length - 6))];
+    const author =
+      i <= 4
+        ? demoCustomerUser
+        : i <= 6
+        ? backupCustomer
+        : syntheticUsers[(i * 3) % syntheticUsers.length];
+    const daysAgo = i <= 6 ? i - 1 : randInt(7, 45);
     const frameId = tpl.postType === "PHOTO_SHOWCASE" ? makeUuid("d2000001", ((i - 1) % arcFrameRows.length) + 1) : null;
     const title = i <= baseDiscs.length ? tpl.title : `${tpl.title} [Trao đổi #${Math.ceil(i / baseDiscs.length)}]`;
     const cmtId = makeUuid("f3000001", commentRows.length + 1);
-    const ansAuthor = experts[i % experts.length];
+    const ansAuthor = i <= 6 ? demoExpertUser : experts[i % experts.length];
 
     commentRows.push([
       sqlStr(cmtId),
@@ -1962,7 +2059,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       tpl.postType === "QUESTION_QA" ? sqlStr(cmtId) : "NULL",
       "'APPROVED'",
       "NULL",
-      sqlTs(randInt(2, 45)),
+      sqlTs(daysAgo),
       0,
     ]);
 
@@ -1984,9 +2081,9 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   for (let i = 0; i < datasets.community.workshops.length; i++) {
     const ws = datasets.community.workshops[i];
     const wsId = makeUuid("f4000001", i + 1);
-    const org = i < 4 ? users.find((u) => u.id === DEMO_IDS.expertUser) : experts[i % experts.length];
+    const org = demoExpertUser;
     const regCount = Math.min(ws.maxParticipants - 2, 4 + (i % 7));
-    const startOffsetDays = -(3 + (i % 25)); // upcoming workshops in next 3..27 days
+    const startOffsetDays = -(3 + i); // monotonically upcoming so WS-01..03 always lead
 
     wsRows.push([
       sqlStr(wsId),
@@ -2001,17 +2098,17 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       regCount,
       ws.ticketPriceVnd.toFixed(2),
       "'OPEN'",
-      sqlTs(randInt(2, 20)),
+      sqlTs(i + 1),
       0,
     ]);
 
     for (let r = 0; r < regCount; r++) {
       const regUser =
         r === 0 && i < 3
-          ? users[0]
-          : r === 1 && i === 0
+          ? demoCustomerUser
+          : r === 1 && i < 3
           ? backupCustomer
-          : users[6 + ((i * 9 + r) % (users.length - 6))];
+          : syntheticUsers[(i * 9 + r) % syntheticUsers.length];
       wsRegRows.push([
         sqlStr(makeUuid("f4100001", wsRegRows.length + 1)),
         sqlStr(wsId),
@@ -2206,12 +2303,26 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
   const auditRows = [];
   const admins = users.filter((u) => u.roles.includes("ADMIN"));
 
-  const disputedOrders = allPaidOrders.filter((o) => o.status === "DISPUTED").concat(allPaidOrders.slice(0, 45));
+  const priorityDemoDisputes = [
+    allPaidOrders.find((o) => o.type === "LAB_ORDER" && o.id === labOrdersMeta[11].id),
+    allPaidOrders.find((o) => o.type === "MARKETPLACE_ORDER" && o.id === mktOrdersMeta[2].id),
+  ].filter(Boolean);
+  const seenDisputeOrderIds = new Set(priorityDemoDisputes.map((o) => o.id));
+  const disputedOrders = [
+    ...priorityDemoDisputes,
+    ...allPaidOrders.filter((o) => o.status === "DISPUTED" && !seenDisputeOrderIds.has(o.id)),
+    ...allPaidOrders.filter((o) => o.status !== "DISPUTED" && !seenDisputeOrderIds.has(o.id)).slice(0, 45),
+  ];
   for (let i = 0; i < Math.min(disputedOrders.length, 65); i++) {
     const ord = disputedOrders[i];
     const disputeId = makeUuid("70900000", i + 1);
     const isLab = ord.type === "LAB_ORDER";
-    const status = disputeStatuses[i % disputeStatuses.length];
+    const status =
+      i === 0
+        ? "OPENED"
+        : i === 1
+        ? "UNDER_ADMIN_REVIEW"
+        : disputeStatuses[i % disputeStatuses.length];
     const reasonMeta = {
       _meta: true,
       disputeType: isLab ? "LAB_ORDER_DISPUTE" : "MARKETPLACE_ORDER_DISPUTE",
@@ -2242,7 +2353,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       sqlStr(JSON.stringify(reasonMeta)),
       sqlStr(status),
       sqlStr(resNotes),
-      sqlTs(randInt(1, 25)),
+      i === 0 ? sqlTs(0, 2) : i === 1 ? sqlTs(0, 1) : sqlTs(randInt(1, 25)),
       sqlTs(0),
     ]);
 
@@ -2480,7 +2591,7 @@ UPDATE pay_wallets SET available_balance_vnd = 0, locked_balance_vnd = 0 WHERE w
       provinceCode: m.provinceCode,
       districtCode: m.districtCode,
       status: m.status,
-      createdAt: new Date(Date.now() - m.daysAgo * 86400 * 1000).toISOString(),
+      createdAt: new Date(Date.now() - m.hoursAgo * 3600 * 1000).toISOString(),
     },
   }));
 

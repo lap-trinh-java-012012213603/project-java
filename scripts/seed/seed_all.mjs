@@ -377,14 +377,13 @@ async function main() {
   console.log("\n✅ AnalogHub real-world seed completed!");
   console.log(`   - Total rows emitted across ${Object.keys(prebuilt.summaryCounts).length} tables: ${totalRows}`);
   console.log(`   - Demo assets exported (${demoExport.exported} files): ${demoExport.outRoot}`);
-  console.log("   - Demo accounts:");
+  console.log("   - Demo accounts (đã gộp toàn bộ đầu mối demo về 4 role chính):");
   console.log("     * Customer (Google): phangiahuy10072006@gmail.com (Google OAuth2 — Gia Huy Phan)");
   console.log("     * Customer (Backup): khachhang@analoghub.vn (Password: Analog@123 — không cần Google)");
-  console.log("     * Seller           : nguoiban@analoghub.vn (Password: Analog@123)");
-  console.log("     * Lab Owner: labowner@analoghub.vn (Password: Analog@123)");
-  console.log("     * Expert   : chuyengia@analoghub.vn (Password: Analog@123)");
-  console.log("     * Shipper  : shipper@analoghub.vn (Password: Analog@123)");
+  console.log("     * Lab Owner & Seller: labowner@analoghub.vn (Password: Analog@123 — 8 Lab đầu bảng & 576 tin Chợ máy ảnh)");
+  console.log("     * Expert   : chuyengia@analoghub.vn (Password: Analog@123 — toàn bộ Cẩm nang & Workshop)");
   console.log("     * Admin    : admin@analoghub.vn (Password: Analog@123)");
+  console.log("     * (Phụ trợ) Shipper: shipper@analoghub.vn | Seller phụ: nguoiban@analoghub.vn (Analog@123)");
   console.log("   - Reset & re-seed anytime: node scripts/seed/seed_all.mjs --fresh");
 }
 
