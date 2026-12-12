@@ -130,6 +130,10 @@ void main() {
     testWidgets('renders natural 3:2 aspect ratio grid and toggles to darkroom Contact Sheet mode', (
       tester,
     ) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(tester.view.reset);
+
       final apiDio = createAnalogDio(
         baseUrl: 'http://localhost:8080',
         tokenStorage: _InMemoryStorage(),

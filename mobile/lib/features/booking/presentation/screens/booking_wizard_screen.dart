@@ -45,6 +45,7 @@ class _BookingWizardScreenState extends ConsumerState<BookingWizardScreen> {
     if (_hydratedLab) return;
     _hydratedLab = true;
     Future.microtask(() {
+      if (!mounted) return;
       final devPkgs = detail.packages.where((p) => !p.isPrintingPackage);
       final firstDevPkg = devPkgs.isNotEmpty ? devPkgs.first : null;
       ref
@@ -144,6 +145,7 @@ class _BookingWizardScreenState extends ConsumerState<BookingWizardScreen> {
         final defaults = list.where((a) => a.isDefault);
         final defaultAddr = defaults.isNotEmpty ? defaults.first : list.first;
         Future.microtask(() {
+          if (!mounted) return;
           if (ref.read(bookingWizardControllerProvider).selectedAddress ==
               null) {
             notifier.setAddress(defaultAddr);

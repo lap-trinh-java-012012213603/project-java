@@ -360,7 +360,9 @@ class _LabDetailScreenState extends ConsumerState<LabDetailScreen> {
       data: (detail) {
         final lab = detail.lab;
         if (_loadedReviewsLabId != lab.id && !_loadingReviews) {
-          Future.microtask(() => _loadReviews(lab.id));
+          Future.microtask(() {
+            if (mounted) _loadReviews(lab.id);
+          });
         }
 
         final gallery = lab.galleryImageUrls.isNotEmpty

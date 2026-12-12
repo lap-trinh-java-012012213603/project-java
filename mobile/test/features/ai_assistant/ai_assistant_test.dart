@@ -89,6 +89,10 @@ void main() {
     testWidgets('switches across 3 modes and displays RAG Markdown, KG badge, Amber safety banner and Abstention CTA', (
       tester,
     ) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(tester.view.reset);
+
       final dio = createAnalogDio(
         baseUrl: 'http://localhost:8080',
         tokenStorage: _InMemoryStorage(),

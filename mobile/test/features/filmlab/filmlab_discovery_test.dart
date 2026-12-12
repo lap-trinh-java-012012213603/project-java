@@ -189,6 +189,10 @@ void main() {
     testWidgets('renders 3-context search bar, compact map card, quick filter chips and compare bar', (
       tester,
     ) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(tester.view.reset);
+
       final dio = createAnalogDio(
         baseUrl: 'http://localhost:8080',
         tokenStorage: _InMemoryStorage(),
