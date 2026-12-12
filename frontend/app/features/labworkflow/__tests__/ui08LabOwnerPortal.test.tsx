@@ -3,6 +3,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { iamApi } from "@/features/iam/api/iamApi";
 import {
   labWorkflowApi,
   PREVIEW_INCOMING_ORDERS,
@@ -10,9 +11,11 @@ import {
   PREVIEW_KPI_SUMMARY,
 } from "@/features/labworkflow/api/labWorkflowApi";
 import { notificationApi } from "@/features/notification/api/notificationApi";
+import { useActiveLabStore } from "@/features/labworkflow/hooks/useActiveLab";
 import LabOwnerLayout from "@/layouts/LabOwnerLayout";
 import LabPortalDashboardPage from "@/routes/lab-portal/dashboard";
 import LabPortalOrdersPage from "@/routes/lab-portal/orders";
+import { httpClient } from "@/shared/api/httpClient";
 import { useAuthStore, type RoleCode } from "@/shared/stores/useAuthStore";
 
 vi.mock("@/shared/hooks/useStompTopic", () => ({
@@ -46,7 +49,9 @@ describe("UI-08 Film Lab Owner Portal — Layout, KPI, Darkroom Kanban, QR Check
   beforeEach(() => {
     window.localStorage.clear();
     useAuthStore.getState().logout();
+    useActiveLabStore.setState({ selectedLabId: null });
     vi.restoreAllMocks();
+    vi.spyOn(iamApi, "getMyProfile").mockRejectedValue(new Error("mocked-in-unit-test"));
     vi.spyOn(notificationApi, "listMyNotifications").mockResolvedValue({
       unreadCount: 0,
       items: [],
@@ -188,6 +193,76 @@ describe("UI-08 Film Lab Owner Portal — Layout, KPI, Darkroom Kanban, QR Check
         "ord-202",
         "Bể hóa chất đang bảo trì đột xuất hôm nay."
       );
+    });
+  });
+
+  it("uses real lab UUID from user.labMemberships, allows switching branches, and posts qrTokenOrRollCode", async () => {
+    const lab1 = "b0000001-0000-4000-8000-000000000002";
+    const lab2 = "b0000001-0000-4000-8000-000000000017";
+    useAuthStore.getState().setAuth("jwt-lab-real", {
+      id: "a0000002-0000-4000-8000-000000000016",
+      email: "thanhvien.0016@analoghub.vn",
+      fullName: "Trịnh Anh Sơn",
+      roles: ["CUSTOMER", "LAB_OWNER"],
+      labMemberships: [
+        { labId: lab1, labName: "LLab — Cơ sở Trần Hưng Đạo", memberRole: "TECHNICIAN" },
+        { labId: lab2, labName: "Ảnh Màu Thảo Vy — Quận 6", memberRole: "OWNER" },
+      ],
+    });
+
+    vi.spyOn(labWorkflowApi, "getKpiSummary").mockResolvedValue({
+      ...PREVIEW_KPI_SUMMARY,
+      labId: lab1,
+      labName: "LLab — Cơ sở Trần Hưng Đạo",
+    });
+    const kanbanSpy = vi.spyOn(labWorkflowApi, "getKanbanRolls").mockResolvedValue([]);
+    const postSpy = vi.spyOn(httpClient, "post").mockResolvedValue({
+      data: {
+        success: true,
+        code: "SUCCESS",
+        message: "OK",
+        data: {
+          id: "8f4be2f6-97fa-49cf-aaf7-01454fa2d60b",
+          orderId: "0bf0147d-eca2-4758-9536-c277ed1a9550",
+          labId: lab1,
+          rollCode: "ROLL-0BF0147D-01",
+          status: "CHECKED_IN",
+        },
+      },
+    } as never);
+
+    renderWithRouter(
+      <Routes>
+        <Route element={<LabOwnerLayout />}>
+          <Route path="/lab-portal" element={<LabPortalDashboardPage />} />
+        </Route>
+      </Routes>
+    );
+
+    await waitFor(() => {
+      expect(kanbanSpy).toHaveBeenCalledWith(lab1);
+      expect(screen.getByText(/LLab — Cơ sở Trần Hưng Đạo — Ca làm việc hôm nay/i)).toBeTruthy();
+    });
+
+    fireEvent.click(screen.getByRole("button", { name: /Quét QR Check-in cuộn phim/i }));
+    fireEvent.change(screen.getByLabelText(/Nhập mã QR \/ mã cuộn phim thủ công/i), {
+      target: { value: "ORD-1797093695132-5A2B" },
+    });
+    fireEvent.click(screen.getByRole("button", { name: "Xác nhận Check-in cuộn phim" }));
+
+    await waitFor(() => {
+      expect(postSpy).toHaveBeenCalledWith(
+        `/api/v1/my-labs/${lab1}/rolls/qr-checkin`,
+        { qrTokenOrRollCode: "ORD-1797093695132-5A2B" }
+      );
+    });
+
+    fireEvent.change(screen.getByLabelText("Chọn cơ sở Phòng Lab"), {
+      target: { value: lab2 },
+    });
+
+    await waitFor(() => {
+      expect(kanbanSpy).toHaveBeenCalledWith(lab2);
     });
   });
 });

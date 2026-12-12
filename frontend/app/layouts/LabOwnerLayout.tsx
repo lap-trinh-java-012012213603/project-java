@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import {
   ArrowLeftRight,
   BarChart3,
@@ -13,7 +13,9 @@ import {
   X,
 } from "lucide-react";
 import { Link, NavLink, Outlet } from "react-router";
-import { DEFAULT_DEMO_LAB_ID, labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { iamApi, mapProfileToAuthUser } from "@/features/iam/api/iamApi";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import { NotificationBellPopover } from "@/features/notification/components/NotificationBellPopover";
 import { RoleGuard } from "@/shared/components/auth/RoleGuard";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
@@ -63,15 +65,37 @@ const LAB_PORTAL_NAV_ITEMS = [
 
 export default function LabOwnerLayout() {
   const user = useAuthStore((s) => s.user);
+  const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
+  const { labId, memberships, setSelectedLabId } = useActiveLab();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [isAcceptingOrders, setIsAcceptingOrders] = useState(true);
   const [togglingAccept, setTogglingAccept] = useState(false);
+
+  useEffect(() => {
+    if (!isAuthenticated || !user || user.labMemberships !== undefined) {
+      return;
+    }
+    let cancelled = false;
+    void iamApi
+      .getMyProfile()
+      .then((profile) => {
+        if (cancelled) return;
+        const mapped = mapProfileToAuthUser(profile);
+        useAuthStore.getState().updateUser({
+          labMemberships: mapped.labMemberships ?? [],
+        });
+      })
+      .catch(() => undefined);
+    return () => {
+      cancelled = true;
+    };
+  }, [isAuthenticated, user]);
 
   const handleToggleAccepting = async () => {
     const next = !isAcceptingOrders;
     setTogglingAccept(true);
     try {
-      await labWorkflowApi.updateDailyCapacity(DEFAULT_DEMO_LAB_ID, 40, next);
+      await labWorkflowApi.updateDailyCapacity(labId, 40, next);
       setIsAcceptingOrders(next);
       if (next) {
         notifySuccess("Phòng Lab đang mở nhận cuộn phim", "Khách hàng có thể đặt lịch ngay.");
@@ -111,6 +135,31 @@ export default function LabOwnerLayout() {
             <X className="w-4 h-4" />
           </button>
         </div>
+
+        {/* Chọn cơ sở Phòng Lab đang vận hành */}
+        {memberships.length > 0 && (
+          <div className="rounded-xl bg-canvas border border-border p-3 space-y-1.5">
+            <label
+              htmlFor="lab-portal-branch-select"
+              className="block text-[11px] font-semibold text-ink-muted uppercase tracking-wide"
+            >
+              Cơ sở đang vận hành
+            </label>
+            <select
+              id="lab-portal-branch-select"
+              aria-label="Chọn cơ sở Phòng Lab"
+              value={labId}
+              onChange={(e) => setSelectedLabId(e.target.value)}
+              className="w-full rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs font-medium text-ink focus:outline-none focus:ring-2 focus:ring-terracotta/30"
+            >
+              {memberships.map((m) => (
+                <option key={m.labId} value={m.labId}>
+                  {(m.labName || m.labSlug || m.labId) + ` (${m.memberRole})`}
+                </option>
+              ))}
+            </select>
+          </div>
+        )}
 
         {/* Toggle Trạng thái đang nhận cuộn phim (Stitch UI-08) */}
         <div className="rounded-xl bg-canvas border border-border p-3 space-y-2">

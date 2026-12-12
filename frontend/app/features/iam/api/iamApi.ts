@@ -50,6 +50,7 @@ export function mapProfileToAuthUser(dto: AuthUserDto | UserProfileDto): AuthUse
     avatarUrl: resolveAvatarUrl(dto.avatarUrl),
     stylePreferences: dto.stylePreferences || undefined,
     roles: normalizedRoles.length > 0 ? normalizedRoles : ["CUSTOMER"],
+    labMemberships: dto.labMemberships ?? undefined,
   };
 }
 

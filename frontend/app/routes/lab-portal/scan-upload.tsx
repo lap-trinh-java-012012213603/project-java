@@ -1,11 +1,9 @@
-import React, { useMemo, useState } from "react";
-import { useQuery } from "@tanstack/react-query";
+import React, { useEffect, useMemo, useRef, useState } from "react";
+import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { CheckCircle2, Film } from "lucide-react";
-import { Link, useSearchParams } from "react-router";
-import {
-  DEFAULT_DEMO_LAB_ID,
-  labWorkflowApi,
-} from "@/features/labworkflow/api/labWorkflowApi";
+import { Link, useNavigate, useSearchParams } from "react-router";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import { AiScanQcPanel } from "@/features/labworkflow/components/AiScanQcPanel";
 import {
   BatchScanDropzone,
@@ -30,9 +28,31 @@ export function meta() {
   ];
 }
 
+const ALLOWED_SCAN_CONTENT_TYPES = new Set([
+  "image/jpeg",
+  "image/png",
+  "image/webp",
+  "image/tiff",
+]);
+
+function resolveScanContentType(file: File): string {
+  const raw = file.type.trim().toLowerCase();
+  if (raw === "image/jpg") return "image/jpeg";
+  if (ALLOWED_SCAN_CONTENT_TYPES.has(raw)) return raw;
+
+  const lowerName = file.name.toLowerCase();
+  if (lowerName.endsWith(".png")) return "image/png";
+  if (lowerName.endsWith(".webp")) return "image/webp";
+  if (lowerName.endsWith(".tif") || lowerName.endsWith(".tiff")) return "image/tiff";
+  return "image/jpeg";
+}
+
 export default function LabPortalScanUploadPage() {
-  const labId = DEFAULT_DEMO_LAB_ID;
+  const { labId } = useActiveLab();
+  const queryClient = useQueryClient();
+  const navigate = useNavigate();
   const [searchParams] = useSearchParams();
+  const redirectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const initialRollId = searchParams.get("rollId") || "";
 
   const kanbanQuery = useQuery({
@@ -48,6 +68,14 @@ export default function LabPortalScanUploadPage() {
   const [qcReport, setQcReport] = useState<ScanBatchQcReport | null>(null);
   const [isDelivering, setIsDelivering] = useState(false);
   const [deliveredSuccess, setDeliveredSuccess] = useState(false);
+
+  useEffect(() => {
+    return () => {
+      if (redirectTimerRef.current) {
+        clearTimeout(redirectTimerRef.current);
+      }
+    };
+  }, []);
 
   const effectiveRollId = useMemo(() => {
     if (selectedRollId && rolls.some((r) => r.rollId === selectedRollId)) {
@@ -92,13 +120,18 @@ export default function LabPortalScanUploadPage() {
     setDeliveredSuccess(false);
 
     try {
+      const preparedFiles = queuedFiles.map((item) => ({
+        item,
+        contentType: resolveScanContentType(item.file),
+      }));
+
       // Bước 1: Xin Presigned PUT URLs từ ScanBatchUploadController
       const presigned = await labWorkflowApi.presignScanBatch(
         labId,
         effectiveRollId,
-        queuedFiles.map((item) => ({
+        preparedFiles.map(({ item, contentType }) => ({
           fileName: item.file.name,
-          contentType: item.file.type || "image/jpeg",
+          contentType,
           sizeBytes: item.file.size,
           frameNumber: item.frameNumber,
         })),
@@ -106,7 +139,7 @@ export default function LabPortalScanUploadPage() {
       );
 
       // Bước 2: Đẩy từng ảnh trực tiếp lên S3/MinIO qua fetch thuần (uploadFileToPresignedUrl)
-      for (const queued of queuedFiles) {
+      for (const { item: queued, contentType } of preparedFiles) {
         setQueuedFiles((prev) =>
           prev.map((item) =>
             item.id === queued.id
@@ -117,7 +150,19 @@ export default function LabPortalScanUploadPage() {
 
         const match = presigned.items.find((p) => p.frameNumber === queued.frameNumber);
         if (match?.uploadUrl) {
-          await uploadFileToPresignedUrl(match.uploadUrl, queued.file);
+          try {
+            await uploadFileToPresignedUrl(match.uploadUrl, queued.file, contentType);
+          } catch (putErr) {
+            const errorMessage = parseApiError(putErr);
+            setQueuedFiles((prev) =>
+              prev.map((item) =>
+                item.id === queued.id
+                  ? { ...item, status: "error", progressPct: 0, errorMessage }
+                  : item
+              )
+            );
+            throw putErr;
+          }
         }
 
         setQueuedFiles((prev) =>
@@ -133,14 +178,20 @@ export default function LabPortalScanUploadPage() {
         effectiveRollId,
         presigned.batchId,
         scannerModel,
-        queuedFiles.map((item) => ({
-          frameNumber: item.frameNumber,
-          fileName: item.file.name,
-          previewUrl: item.previewUrl,
-        }))
+        queuedFiles.map((item) => {
+          const match = presigned.items.find((p) => p.frameNumber === item.frameNumber);
+          return {
+            frameNumber: item.frameNumber,
+            fileName: item.file.name,
+            previewUrl: item.previewUrl,
+            objectKey: match?.objectKey,
+            sizeBytes: item.file.size,
+          };
+        })
       );
 
       setQcReport(report);
+      void queryClient.invalidateQueries({ queryKey: queryKeys.labPortal.kanban(labId) });
       notifySuccess(
         "Đã tải lên S3 & hoàn tất AI QC 2 tầng",
         `${report.passedFrames}/${report.totalFrames} khung đạt chuẩn (${report.overallScore}/100).`
@@ -181,14 +232,23 @@ export default function LabPortalScanUploadPage() {
   };
 
   const handleConfirmDeliver = async () => {
+    if (isDelivering || deliveredSuccess) return;
     setIsDelivering(true);
     try {
-      await labWorkflowApi.updateRollStage(labId, effectiveRollId, "QC_READY");
+      await labWorkflowApi.completeRollDelivery(labId, effectiveRollId);
       setDeliveredSuccess(true);
+      void queryClient.invalidateQueries({ queryKey: queryKeys.labPortal.kanban(labId) });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.labPortal.orders(labId) });
       notifySuccess(
         "Đã bàn giao vào Kho ảnh số khách hàng",
-        "Khách hàng sẽ nhận được thông báo tải ảnh gốc ngay lập tức."
+        "Đang chuyển về bảng Kanban buồng tối..."
       );
+      if (redirectTimerRef.current) {
+        clearTimeout(redirectTimerRef.current);
+      }
+      redirectTimerRef.current = setTimeout(() => {
+        navigate("/lab-portal");
+      }, 1200);
     } catch (err) {
       notifyError("Không thể hoàn tất bàn giao", parseApiError(err));
     } finally {
@@ -304,6 +364,7 @@ export default function LabPortalScanUploadPage() {
         <AiScanQcPanel
           report={qcReport}
           isDelivering={isDelivering}
+          isDelivered={deliveredSuccess}
           onRescanFrame={handleRescanFrame}
           onConfirmDeliverToCustomer={() => void handleConfirmDeliver()}
         />

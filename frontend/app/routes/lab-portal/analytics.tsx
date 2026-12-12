@@ -1,10 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Banknote, Building2, Save, ShieldCheck, TrendingUp, Wallet } from "lucide-react";
-import {
-  DEFAULT_DEMO_LAB_ID,
-  labWorkflowApi,
-} from "@/features/labworkflow/api/labWorkflowApi";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import { RevenueChartSvg } from "@/features/labworkflow/components/RevenueChartSvg";
 import { ordersWalletApi } from "@/features/payment/api/ordersWalletApi";
 import { parseApiError } from "@/shared/api/handleApiError";
@@ -39,7 +37,7 @@ const BANK_OPTIONS = [
 ];
 
 export default function LabPortalAnalyticsPage() {
-  const labId = DEFAULT_DEMO_LAB_ID;
+  const { labId } = useActiveLab();
   const queryClient = useQueryClient();
 
   const analyticsQuery = useQuery({

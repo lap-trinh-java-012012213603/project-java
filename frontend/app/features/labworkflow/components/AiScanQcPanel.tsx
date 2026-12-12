@@ -16,6 +16,7 @@ import type { ScanBatchQcReport, ScanQcFrameResult } from "../types";
 export interface AiScanQcPanelProps {
   report: ScanBatchQcReport;
   isDelivering?: boolean;
+  isDelivered?: boolean;
   onRescanFrame: (frame: ScanQcFrameResult) => void;
   onConfirmDeliverToCustomer: () => void;
 }
@@ -23,6 +24,7 @@ export interface AiScanQcPanelProps {
 export const AiScanQcPanel: React.FC<AiScanQcPanelProps> = ({
   report,
   isDelivering = false,
+  isDelivered = false,
   onRescanFrame,
   onConfirmDeliverToCustomer,
 }) => {
@@ -54,16 +56,29 @@ export const AiScanQcPanel: React.FC<AiScanQcPanelProps> = ({
           </p>
         </div>
 
-        <Button
-          type="button"
-          variant="primary"
-          size="lg"
-          isLoading={isDelivering}
-          leftIcon={<Send className="w-4 h-4" />}
-          onClick={onConfirmDeliverToCustomer}
-        >
-          Xác nhận bàn giao vào Kho ảnh khách
-        </Button>
+        {isDelivered ? (
+          <Button
+            type="button"
+            variant="outline"
+            size="lg"
+            disabled
+            className="bg-sage-bg text-sage-text border-sage-text/25 disabled:opacity-100"
+            leftIcon={<CheckCircle2 className="w-4 h-4" />}
+          >
+            Đã bàn giao vào Kho ảnh khách
+          </Button>
+        ) : (
+          <Button
+            type="button"
+            variant="primary"
+            size="lg"
+            isLoading={isDelivering}
+            leftIcon={<Send className="w-4 h-4" />}
+            onClick={onConfirmDeliverToCustomer}
+          >
+            Xác nhận bàn giao vào Kho ảnh khách
+          </Button>
+        )}
       </div>
 
       {/* Attribution Legend */}

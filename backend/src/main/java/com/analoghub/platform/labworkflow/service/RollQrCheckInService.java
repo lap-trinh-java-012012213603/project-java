@@ -3,6 +3,7 @@ package com.analoghub.platform.labworkflow.service;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.exception.ResourceNotFoundException;
+import com.analoghub.platform.common.spi.LabOrderCodeLookup;
 import com.analoghub.platform.filmlab.facade.FilmLabFacade;
 import com.analoghub.platform.labworkflow.domain.FilmRoll;
 import com.analoghub.platform.labworkflow.domain.FilmRollStatusLog;
@@ -11,7 +12,8 @@ import com.analoghub.platform.labworkflow.dto.QrCheckInRequest;
 import com.analoghub.platform.labworkflow.event.FilmRollStatusChangedEvent;
 import com.analoghub.platform.labworkflow.repository.FilmRollRepository;
 import com.analoghub.platform.labworkflow.repository.FilmRollStatusLogRepository;
-import lombok.RequiredArgsConstructor;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -20,26 +22,58 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.time.OffsetDateTime;
 import java.util.HexFormat;
+import java.util.List;
+import java.util.Locale;
+import java.util.Optional;
 import java.util.UUID;
 
 @Service
-@RequiredArgsConstructor
 public class RollQrCheckInService {
+
+    private static final String ORDER_QR_PREFIX = "ANALOGHUB:LAB_ORDER:";
 
     private final FilmRollRepository filmRollRepository;
     private final FilmRollStatusLogRepository statusLogRepository;
     private final FilmLabFacade filmLabFacade;
     private final ApplicationEventPublisher eventPublisher;
+    private final @Nullable LabOrderCodeLookup labOrderCodeLookup;
+
+    public RollQrCheckInService(
+            FilmRollRepository filmRollRepository,
+            FilmRollStatusLogRepository statusLogRepository,
+            FilmLabFacade filmLabFacade,
+            ApplicationEventPublisher eventPublisher
+    ) {
+        this(filmRollRepository, statusLogRepository, filmLabFacade, eventPublisher, null);
+    }
+
+    @Autowired
+    public RollQrCheckInService(
+            FilmRollRepository filmRollRepository,
+            FilmRollStatusLogRepository statusLogRepository,
+            FilmLabFacade filmLabFacade,
+            ApplicationEventPublisher eventPublisher,
+            @Nullable LabOrderCodeLookup labOrderCodeLookup
+    ) {
+        this.filmRollRepository = filmRollRepository;
+        this.statusLogRepository = statusLogRepository;
+        this.filmLabFacade = filmLabFacade;
+        this.eventPublisher = eventPublisher;
+        this.labOrderCodeLookup = labOrderCodeLookup;
+    }
 
     @Transactional
     public FilmRollResponse checkInRollByQr(UUID labId, UUID operatorUserId, QrCheckInRequest request) {
-        String tokenOrCode = request.qrTokenOrRollCode().trim();
-        String hashedInput = sha256Hex(tokenOrCode);
+        String rawInput = request.qrTokenOrRollCode().trim();
+        String normalizedCode = stripOrderQrPrefix(rawInput);
+        String hashedInput = sha256Hex(rawInput);
 
-        FilmRoll roll = filmRollRepository.findByQrCheckinTokenHash(tokenOrCode)
+        FilmRoll roll = filmRollRepository.findByQrCheckinTokenHash(rawInput)
                 .or(() -> filmRollRepository.findByQrCheckinTokenHash(hashedInput))
-                .or(() -> filmRollRepository.findByRollCode(tokenOrCode))
-                .orElseThrow(() -> ResourceNotFoundException.roll(tokenOrCode));
+                .or(() -> filmRollRepository.findByRollCode(normalizedCode))
+                .or(() -> filmRollRepository.findByRollCode(rawInput))
+                .or(() -> resolveRollByOrderCode(labId, normalizedCode))
+                .orElseThrow(() -> ResourceNotFoundException.roll(rawInput));
 
         if (!roll.getLabId().equals(labId)) {
             throw new BusinessException(ErrorCode.ACCESS_DENIED, "Cuộn film này không thuộc Lab của bạn");
@@ -97,6 +131,36 @@ public class RollQrCheckInService {
                 Boolean.TRUE.equals(saved.getSlaBreachNotified()),
                 saved.getCompletedAt()
         );
+    }
+
+    private Optional<FilmRoll> resolveRollByOrderCode(UUID labId, String normalizedCode) {
+        if (labOrderCodeLookup == null || normalizedCode.isBlank()) {
+            return Optional.empty();
+        }
+        Optional<UUID> orderIdOpt = labOrderCodeLookup.findOrderIdByLabIdAndOrderCode(labId, normalizedCode);
+        if (orderIdOpt.isEmpty()) {
+            return Optional.empty();
+        }
+        List<FilmRoll> orderRolls = filmRollRepository.findByOrderId(orderIdOpt.get()).stream()
+                .filter(r -> labId.equals(r.getLabId()))
+                .toList();
+        if (orderRolls.isEmpty()) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Đơn hàng " + normalizedCode + " chưa thanh toán hoặc chưa có cuộn film chờ check-in"
+            );
+        }
+        return Optional.of(orderRolls.stream()
+                .filter(r -> "AWAITING_CHECKIN".equals(r.getStatus()))
+                .findFirst()
+                .orElseGet(orderRolls::getFirst));
+    }
+
+    private static String stripOrderQrPrefix(String rawInput) {
+        if (rawInput.toUpperCase(Locale.ROOT).startsWith(ORDER_QR_PREFIX)) {
+            return rawInput.substring(ORDER_QR_PREFIX.length()).trim();
+        }
+        return rawInput;
     }
 
     private String sha256Hex(String input) {

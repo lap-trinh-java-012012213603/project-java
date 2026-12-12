@@ -1,10 +1,8 @@
 import React, { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Clock, Gauge, Plus, Printer, Save } from "lucide-react";
-import {
-  DEFAULT_DEMO_LAB_ID,
-  labWorkflowApi,
-} from "@/features/labworkflow/api/labWorkflowApi";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import type { LabOwnerPackageDto, SaveLabPackageInput } from "@/features/labworkflow/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
@@ -38,7 +36,7 @@ function formatCategoryBadge(categoryCode: string): { label: string; variant: "s
 }
 
 export default function LabPortalPackagesPage() {
-  const labId = DEFAULT_DEMO_LAB_ID;
+  const { labId } = useActiveLab();
   const queryClient = useQueryClient();
 
   const [dailyCapacity, setDailyCapacity] = useState(40);

@@ -24,6 +24,13 @@ export interface UserStylePreferences {
   shootingLevel?: string;
 }
 
+export interface LabMembership {
+  labId: string;
+  labName?: string | null;
+  labSlug?: string | null;
+  memberRole: string;
+}
+
 export interface AuthUser {
   id: string;
   email: string;
@@ -32,6 +39,7 @@ export interface AuthUser {
   avatarUrl?: string;
   stylePreferences?: UserStylePreferences;
   roles: UserRole[];
+  labMemberships?: LabMembership[];
 }
 
 export interface AuthState {

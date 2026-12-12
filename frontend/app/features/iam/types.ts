@@ -6,6 +6,13 @@ export interface StylePreferencesDto {
   shootingLevel?: string;
 }
 
+export interface LabMembershipDto {
+  labId: string;
+  labName?: string | null;
+  labSlug?: string | null;
+  memberRole: string;
+}
+
 export interface AuthUserDto {
   id: string;
   email: string;
@@ -15,6 +22,7 @@ export interface AuthUserDto {
   accountStatus?: string;
   authProvider?: string;
   roles?: string[];
+  labMemberships?: LabMembershipDto[] | null;
   stylePreferences?: StylePreferencesDto | null;
   createdAt?: string;
 }

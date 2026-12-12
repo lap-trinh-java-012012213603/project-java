@@ -10,10 +10,8 @@ import {
   Wallet,
 } from "lucide-react";
 import { useSearchParams } from "react-router";
-import {
-  DEFAULT_DEMO_LAB_ID,
-  labWorkflowApi,
-} from "@/features/labworkflow/api/labWorkflowApi";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import { BlankRollModal } from "@/features/labworkflow/components/BlankRollModal";
 import { DarkroomKanbanBoard } from "@/features/labworkflow/components/DarkroomKanbanBoard";
 import { QrCheckInModal } from "@/features/labworkflow/components/QrCheckInModal";
@@ -41,7 +39,7 @@ export function meta() {
 }
 
 export default function LabPortalDashboardPage() {
-  const labId = DEFAULT_DEMO_LAB_ID;
+  const { labId, activeLab } = useActiveLab();
   const queryClient = useQueryClient();
   const [searchParams, setSearchParams] = useSearchParams();
 
@@ -133,6 +131,8 @@ export default function LabPortalDashboardPage() {
         ];
       });
       setQrModalOpen(false);
+      void queryClient.invalidateQueries({ queryKey: queryKeys.labPortal.kanban(labId) });
+      void queryClient.invalidateQueries({ queryKey: queryKeys.labPortal.orders(labId) });
       notifySuccess("Check-in cuộn phim thành công", res.message);
     },
     onError: (err) => {
@@ -192,7 +192,7 @@ export default function LabPortalDashboardPage() {
             <span className="text-xs text-ink-muted">Đồng bộ realtime qua STOMP</span>
           </div>
           <h1 className="font-serif text-2xl sm:text-3xl font-semibold text-ink">
-            {kpi?.labName || "Saigon Analog Lab"} — Ca làm việc hôm nay
+            {activeLab?.labName || kpi?.labName || "Saigon Analog Lab"} — Ca làm việc hôm nay
           </h1>
         </div>
 

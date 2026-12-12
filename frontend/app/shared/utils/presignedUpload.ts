@@ -1,11 +1,13 @@
 export async function uploadFileToPresignedUrl(
   uploadUrl: string,
-  file: File
+  file: File,
+  contentType?: string
 ): Promise<void> {
+  const resolvedContentType = contentType || file.type || "application/octet-stream";
   const response = await fetch(uploadUrl, {
     method: "PUT",
     headers: {
-      "Content-Type": file.type || "application/octet-stream",
+      "Content-Type": resolvedContentType,
     },
     body: file,
   });

@@ -1,10 +1,8 @@
 import React, { useMemo, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Check, ClipboardList, Phone, Search, XCircle } from "lucide-react";
-import {
-  DEFAULT_DEMO_LAB_ID,
-  labWorkflowApi,
-} from "@/features/labworkflow/api/labWorkflowApi";
+import { labWorkflowApi } from "@/features/labworkflow/api/labWorkflowApi";
+import { useActiveLab } from "@/features/labworkflow/hooks/useActiveLab";
 import type { LabIncomingOrderDto } from "@/features/labworkflow/types";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
@@ -49,7 +47,7 @@ function getOrderBadge(status: string): { label: string; variant: "amber" | "sag
 }
 
 export default function LabPortalOrdersPage() {
-  const labId = DEFAULT_DEMO_LAB_ID;
+  const { labId } = useActiveLab();
   const queryClient = useQueryClient();
 
   const [statusFilter, setStatusFilter] = useState("ALL");
