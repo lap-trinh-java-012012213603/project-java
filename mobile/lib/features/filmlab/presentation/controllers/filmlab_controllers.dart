@@ -100,16 +100,20 @@ class LabDiscoveryController extends Notifier<LabDiscoveryState> {
 
   @override
   LabDiscoveryState build() {
-    Future.microtask(loadInitial);
+    Future.microtask(() {
+      if (ref.mounted) loadInitial();
+    });
     return const LabDiscoveryState(isLoading: true);
   }
 
   Future<void> loadInitial() async {
+    if (!ref.mounted) return;
     state = state.copyWith(isLoading: true, clearError: true);
     try {
       final res = await ref
           .read(filmLabRepositoryProvider)
           .searchLabs(state.filter, page: 0, size: _pageSize);
+      if (!ref.mounted) return;
       state = state.copyWith(
         items: res.items,
         page: res.page,
@@ -120,6 +124,7 @@ class LabDiscoveryController extends Notifier<LabDiscoveryState> {
         selectedMapLabId: res.items.isNotEmpty ? res.items.first.labId : null,
       );
     } catch (error) {
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoading: false,
         errorMessage: parseApiError(error),
@@ -128,12 +133,15 @@ class LabDiscoveryController extends Notifier<LabDiscoveryState> {
   }
 
   Future<void> loadMore() async {
-    if (state.isLoading || state.isLoadingMore || !state.hasNext) return;
+    if (!ref.mounted || state.isLoading || state.isLoadingMore || !state.hasNext) {
+      return;
+    }
     state = state.copyWith(isLoadingMore: true);
     try {
       final res = await ref
           .read(filmLabRepositoryProvider)
           .searchLabs(state.filter, page: state.page + 1, size: _pageSize);
+      if (!ref.mounted) return;
       final seen = state.items.map((e) => e.labId).toSet();
       state = state.copyWith(
         items: [
@@ -146,6 +154,7 @@ class LabDiscoveryController extends Notifier<LabDiscoveryState> {
         isLoadingMore: false,
       );
     } catch (_) {
+      if (!ref.mounted) return;
       state = state.copyWith(isLoadingMore: false);
     }
   }

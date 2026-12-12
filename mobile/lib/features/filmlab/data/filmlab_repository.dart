@@ -200,7 +200,7 @@ class FilmLabRepository {
       final response = await dio.get<dynamic>(
         '/api/v1/labs/${Uri.encodeComponent(labId)}/reviews',
         queryParameters: {
-          if (rating != null) 'rating': rating,
+          'rating': ?rating,
           if (hasPhotos == true) 'hasPhotos': true,
           'page': page,
           'size': size,

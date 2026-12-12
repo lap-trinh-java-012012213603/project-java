@@ -1,4 +1,4 @@
-import 'archive_models.dart';
+import '../models/archive_models.dart';
 
 /// Dữ liệu Kho ảnh số mẫu giữ nguyên tỉ lệ gốc `3:2` và `1:1` dùng khi
 /// người dùng chưa có cuộn phim trả về hoặc backend đang offline.

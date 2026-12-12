@@ -75,11 +75,14 @@ class ArchiveHubController extends Notifier<ArchiveHubState> {
   @override
   ArchiveHubState build() {
     ref.watch(authSessionProvider.select((s) => s.isAuthenticated));
-    Future.microtask(load);
+    Future.microtask(() {
+      if (ref.mounted) load();
+    });
     return const ArchiveHubState(isLoading: true);
   }
 
   Future<void> load() async {
+    if (!ref.mounted) return;
     state = state.copyWith(isLoading: true, clearError: true);
     try {
       final repo = ref.read(archiveRepositoryProvider);
@@ -87,6 +90,7 @@ class ArchiveHubController extends Notifier<ArchiveHubState> {
       final rollsFuture = repo.listRolls();
       final albums = await albumsFuture;
       final rolls = await rollsFuture;
+      if (!ref.mounted) return;
       state = state.copyWith(
         albums: albums,
         rolls: rolls,
@@ -94,6 +98,7 @@ class ArchiveHubController extends Notifier<ArchiveHubState> {
         clearError: true,
       );
     } catch (error) {
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoading: false,
         errorMessage: parseApiError(error),
@@ -246,11 +251,14 @@ class ArchiveRollDetailController extends Notifier<ArchiveRollDetailState> {
 
   @override
   ArchiveRollDetailState build() {
-    Future.microtask(load);
+    Future.microtask(() {
+      if (ref.mounted) load();
+    });
     return ArchiveRollDetailState(rollId: rollId, isLoading: true);
   }
 
   Future<void> load({bool silent = false}) async {
+    if (!ref.mounted) return;
     if (!silent) {
       state = state.copyWith(isLoading: true, clearError: true);
     }
@@ -258,9 +266,11 @@ class ArchiveRollDetailController extends Notifier<ArchiveRollDetailState> {
       final roll = await ref
           .read(archiveRepositoryProvider)
           .getRollDetail(rollId);
+      if (!ref.mounted) return;
       state = state.copyWith(roll: roll, isLoading: false, clearError: true);
       ref.read(archiveHubControllerProvider.notifier).applyUpdatedRoll(roll);
     } catch (error) {
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoading: false,
         errorMessage: parseApiError(error),

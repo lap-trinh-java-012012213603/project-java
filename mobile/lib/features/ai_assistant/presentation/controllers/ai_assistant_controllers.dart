@@ -63,17 +63,21 @@ class AiAssistantController extends Notifier<AiAssistantState> {
       authSessionProvider.select((s) => s.isAuthenticated),
     );
     if (isAuth) {
-      Future.microtask(loadSessionsAndLatest);
+      Future.microtask(() {
+        if (ref.mounted) loadSessionsAndLatest();
+      });
     }
     return const AiAssistantState();
   }
 
   Future<void> loadSessionsAndLatest() async {
+    if (!ref.mounted) return;
     state = state.copyWith(isLoadingSessions: true, clearError: true);
     try {
       final sessions = await ref
           .read(aiAssistantRepositoryProvider)
           .listSessions();
+      if (!ref.mounted) return;
       state = state.copyWith(sessions: sessions, isLoadingSessions: false);
 
       // Giữ nguyên lịch sử chat khi thoát và mở lại app
@@ -83,11 +87,13 @@ class AiAssistantController extends Notifier<AiAssistantState> {
         await openSession(sessions.first.sessionId);
       }
     } catch (_) {
+      if (!ref.mounted) return;
       state = state.copyWith(isLoadingSessions: false);
     }
   }
 
   Future<void> openSession(String sessionId) async {
+    if (!ref.mounted) return;
     state = state.copyWith(
       activeSessionId: sessionId,
       mode: AiAssistantMode.darkroomRag,
@@ -98,11 +104,13 @@ class AiAssistantController extends Notifier<AiAssistantState> {
       final history = await ref
           .read(aiAssistantRepositoryProvider)
           .getSessionMessages(sessionId);
+      if (!ref.mounted) return;
       state = state.copyWith(
         messages: history,
         isLoadingMessages: false,
       );
     } catch (error) {
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoadingMessages: false,
         errorMessage: parseApiError(error),

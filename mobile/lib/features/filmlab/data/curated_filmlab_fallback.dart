@@ -1,4 +1,4 @@
-import 'filmlab_models.dart';
+import '../models/filmlab_models.dart';
 
 /// Dữ liệu phòng Lab, dòng phim và đánh giá chuẩn tiếng Việt dùng khi máy chủ
 /// đang offline hoặc chỉ mục tìm kiếm chưa khởi tạo.

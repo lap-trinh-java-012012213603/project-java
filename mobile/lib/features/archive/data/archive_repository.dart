@@ -89,7 +89,7 @@ class ArchiveRepository {
           'visibility': visibility.toUpperCase(),
         },
       );
-      return unwrapApiData(
+      return unwrapApiData<ArchiveAlbum>(
         response.data,
         (raw) => ArchiveAlbum.fromJson(Map<String, dynamic>.from(raw as Map)),
       );
@@ -140,7 +140,7 @@ class ArchiveRepository {
       final response = await dio.get<dynamic>(
         '/api/v1/archive/rolls/${Uri.encodeComponent(rollId)}',
       );
-      return unwrapApiData(
+      return unwrapApiData<ArchiveRoll>(
         response.data,
         (raw) => ArchiveRoll.fromJson(Map<String, dynamic>.from(raw as Map)),
       );
@@ -171,7 +171,7 @@ class ArchiveRepository {
           'rollTitle': rollTitle.trim(),
         if (cameraModel != null) 'cameraModel': cameraModel.trim(),
         if (lensModel != null) 'lensModel': lensModel.trim(),
-        if (shotIso != null) 'shotIso': shotIso,
+        'shotIso': ?shotIso,
         if (shotDate != null && shotDate.trim().isNotEmpty)
           'shotDate': shotDate.trim(),
         if (scanScannerModel != null && scanScannerModel.trim().isNotEmpty)

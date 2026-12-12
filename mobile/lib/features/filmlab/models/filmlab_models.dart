@@ -1,7 +1,7 @@
-/// Các model dữ liệu cho phân hệ Khám phá Phòng Lab & Chi tiết Lab (`MOB-03`, `MOB-04`).
-///
-/// Đồng bộ trực tiếp với Backend `SearchController`, `FilmLabPublicController`,
-/// `FilmStockCatalogController` và `LabReviewController`.
+// Các model dữ liệu cho phân hệ Khám phá Phòng Lab & Chi tiết Lab (`MOB-03`, `MOB-04`).
+//
+// Đồng bộ trực tiếp với Backend `SearchController`, `FilmLabPublicController`,
+// `FilmStockCatalogController` và `LabReviewController`.
 
 enum LabSortBy {
   rating('RATING', 'Đánh giá cao'),
