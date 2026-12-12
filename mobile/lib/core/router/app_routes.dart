@@ -12,6 +12,22 @@ abstract final class AppRoutes {
   static const String aiAssistant = '/ai';
   static const String profile = '/profile';
 
+  // Khám phá Phòng Lab, Bản đồ & Đặt lịch tráng phim (MOB-03, MOB-04)
+  static const String labMap = '/explore/map';
+  static const String labDetail = '/labs/:slugOrId';
+  static const String bookingWizard = '/labs/:slugOrId/book';
+
+  static String labDetailPath(String slugOrId) =>
+      '/labs/${Uri.encodeComponent(slugOrId)}';
+  static String bookingWizardPath(String slugOrId) =>
+      '/labs/${Uri.encodeComponent(slugOrId)}/book';
+
+  // Kho ảnh số & Chi tiết cuộn phim (MOB-06)
+  static const String archiveRollDetail = '/archive/rolls/:rollId';
+
+  static String archiveRollDetailPath(String rollId) =>
+      '/archive/rolls/${Uri.encodeComponent(rollId)}';
+
   // Màn hình phụ thuộc Hồ sơ & Thông báo (MOB-02)
   static const String addresses = '/profile/addresses';
   static const String roleApplications = '/profile/role-applications';
