@@ -2,13 +2,20 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../features/ai_assistant/presentation/screens/ai_assistant_screen.dart';
+import '../../features/archive/presentation/screens/archive_hub_screen.dart';
+import '../../features/archive/presentation/screens/archive_roll_detail_screen.dart';
 import '../../features/auth_profile/presentation/screens/address_book_screen.dart';
 import '../../features/auth_profile/presentation/screens/forgot_password_screen.dart';
 import '../../features/auth_profile/presentation/screens/login_screen.dart';
 import '../../features/auth_profile/presentation/screens/profile_screen.dart';
 import '../../features/auth_profile/presentation/screens/register_screen.dart';
 import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
+import '../../features/booking/presentation/screens/booking_wizard_screen.dart';
 import '../../features/delivery/presentation/screens/shipper_screens.dart';
+import '../../features/filmlab/presentation/screens/explore_labs_screen.dart';
+import '../../features/filmlab/presentation/screens/lab_detail_screen.dart';
+import '../../features/filmlab/presentation/screens/lab_map_fullscreen_screen.dart';
 import '../../features/marketplace/presentation/screens/listing_detail_screen.dart';
 import '../../features/marketplace/presentation/screens/marketplace_screen.dart';
 import '../../features/marketplace/presentation/screens/upsert_listing_screen.dart';
@@ -164,6 +171,25 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         ),
       ),
       GoRoute(
+        path: AppRoutes.labMap,
+        builder: (context, state) => const LabMapFullscreenScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.labDetail,
+        builder: (context, state) =>
+            LabDetailScreen(slugOrId: state.pathParameters['slugOrId']!),
+      ),
+      GoRoute(
+        path: AppRoutes.bookingWizard,
+        builder: (context, state) =>
+            BookingWizardScreen(labSlugOrId: state.pathParameters['slugOrId']!),
+      ),
+      GoRoute(
+        path: AppRoutes.archiveRollDetail,
+        builder: (context, state) =>
+            ArchiveRollDetailScreen(rollId: state.pathParameters['rollId']!),
+      ),
+      GoRoute(
         path: AppRoutes.messages,
         builder: (context, state) => const ConversationsInboxScreen(),
       ),
@@ -197,13 +223,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.explore,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Khám phá Phòng Lab',
-                  description:
-                      'Tìm phòng tráng và quét phim gần bạn, so sánh máy scan và đặt lịch chỉ trong vài bước.',
-                  icon: Icons.explore_outlined,
-                  badgeLabel: 'Phòng Lab uy tín',
-                ),
+                builder: (context, state) => const ExploreLabsScreen(),
               ),
             ],
           ),
@@ -219,13 +239,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.archive,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Kho ảnh số của tôi',
-                  description:
-                      'Lưu giữ trọn vẹn từng cuộn phim theo đúng tỉ lệ khung hình gốc và bảng Contact Sheet.',
-                  icon: Icons.photo_library_outlined,
-                  badgeLabel: 'Ảnh gốc sắc nét',
-                ),
+                builder: (context, state) => const ArchiveHubScreen(),
               ),
             ],
           ),
@@ -233,12 +247,8 @@ final appRouterProvider = Provider<GoRouter>((ref) {
             routes: [
               GoRoute(
                 path: AppRoutes.aiAssistant,
-                builder: (context, state) => const ShellPlaceholderScreen(
-                  title: 'Trợ lý Nhiếp ảnh AI',
-                  description:
-                      'Gợi ý chọn dòng phim theo ánh sáng, nhận xét ảnh scan và giải đáp kỹ thuật buồng tối.',
-                  icon: Icons.auto_awesome_outlined,
-                  badgeLabel: 'Tư vấn tức thì',
+                builder: (context, state) => AiAssistantScreen(
+                  initialQuery: state.uri.queryParameters['q'],
                 ),
               ),
             ],

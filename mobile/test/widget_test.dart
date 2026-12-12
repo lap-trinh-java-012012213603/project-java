@@ -9,7 +9,9 @@ import 'package:analoghub_mobile/core/router/app_routes.dart';
 import 'package:analoghub_mobile/core/storage/auth_session.dart';
 import 'package:analoghub_mobile/core/storage/token_storage.dart';
 import 'package:analoghub_mobile/core/widgets/widgets.dart';
+import 'package:analoghub_mobile/features/orders_wallet/presentation/controllers/orders_wallet_controllers.dart';
 import 'package:dio/dio.dart';
+import 'package:flutter_map/flutter_map.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -85,6 +87,32 @@ class _StubAdapter implements HttpClientAdapter {
       };
     } else if (options.path == '/api/v1/wallets/me') {
       data = {'availableBalanceVnd': 1450000};
+    } else if (options.path == '/api/v1/search/labs') {
+      data = {
+        'items': [
+          {
+            'labId': 'lab-test-1',
+            'slug': 'llab-saigon',
+            'name': 'Llab Saigon',
+            'fullAddress': '42 Nguyễn Văn Tráng, Quận 1, TP. Hồ Chí Minh',
+            'provinceCode': '79',
+            'latitude': 10.7712,
+            'longitude': 106.6924,
+            'supportedFormats': ['FMT_135'],
+            'supportedProcesses': ['C41'],
+            'scannerModels': ['NORITSU_HS1800'],
+            'minPriceVnd': 65000,
+            'estimatedTurnaroundHours': 12,
+            'isAcceptingOrders': true,
+            'avgRating': 4.9,
+            'reviewCount': 120,
+          },
+        ],
+        'page': 0,
+        'size': 10,
+        'totalElements': 1,
+        'totalPages': 1,
+      };
     }
     return ResponseBody.fromString(
       jsonEncode({'success': true, 'code': 'SUCCESS', 'data': data}),
@@ -105,6 +133,17 @@ class _SilentStompClient extends StompClient {
   void activate() {}
   @override
   void deactivate() {}
+}
+
+final Uint8List _transparentPng = base64Decode(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=',
+);
+
+class _MemoryTileProvider extends TileProvider {
+  @override
+  ImageProvider getImage(TileCoordinates coordinates, TileLayer options) {
+    return MemoryImage(_transparentPng);
+  }
 }
 
 void main() {
@@ -182,6 +221,7 @@ void main() {
             tokenStorageProvider.overrideWithValue(storage),
             dioProvider.overrideWithValue(dio),
             stompClientManagerProvider.overrideWithValue(stomp),
+            mapTileProviderProvider.overrideWithValue(_MemoryTileProvider()),
           ],
           child: const AnalogHubApp(autoHydrate: true),
         ),
