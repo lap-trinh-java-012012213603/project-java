@@ -55,6 +55,7 @@ public class SecurityConfig {
             "/api/v1/film-stocks/**",
             "/api/v1/marketplace/listings",
             "/api/v1/marketplace/listings/**",
+            "/api/v1/delivery/estimate",
             "/api/v1/community/articles/**",
             "/api/v1/community/discussions/**",
             "/api/v1/community/workshops/**"
