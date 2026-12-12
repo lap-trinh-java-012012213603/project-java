@@ -119,7 +119,8 @@ export const OfferCardBubble: React.FC<OfferCardBubbleProps> = ({
 
           {swapDesc && (
             <p className="text-sm text-ink leading-relaxed">
-              Thiết bị giao lưu: <span className="font-medium">{swapDesc}</span>
+              {offerType === "PRICE" ? "Lời nhắn:" : "Thiết bị giao lưu:"}{" "}
+              <span className="font-medium">{swapDesc}</span>
             </p>
           )}
 

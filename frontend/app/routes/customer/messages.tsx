@@ -211,30 +211,73 @@ function MessagesWorkspace() {
       byId.set(msg.messageId, msg);
     });
 
-    return Array.from(byId.values())
-      .map((msg) => {
-        const metaOfferId =
-          typeof msg.metadataPayload?.offerId === "string"
-            ? msg.metadataPayload.offerId
-            : "";
-        const override = metaOfferId ? offerStatusOverrides[metaOfferId] : undefined;
-        if (override && msg.metadataPayload) {
-          return {
+    const chronological = Array.from(byId.values()).sort(
+      (a, b) => new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime()
+    );
+
+    const collapsed: ChatMessage[] = [];
+    const offerIndexByOfferId = new Map<string, number>();
+
+    for (const msg of chronological) {
+      const metaOfferId =
+        msg.messageType === "OFFER_CARD" && typeof msg.metadataPayload?.offerId === "string"
+          ? msg.metadataPayload.offerId
+          : "";
+
+      if (metaOfferId) {
+        const existingIdx = offerIndexByOfferId.get(metaOfferId);
+        if (existingIdx !== undefined) {
+          const prev = collapsed[existingIdx];
+          const prevMeta = prev.metadataPayload || {};
+          const nextMeta = msg.metadataPayload || {};
+          const prevDesc =
+            typeof prevMeta.swapItemDescription === "string" && prevMeta.swapItemDescription.trim()
+              ? prevMeta.swapItemDescription
+              : typeof prevMeta.swapDescription === "string"
+                ? prevMeta.swapDescription
+                : undefined;
+          const nextDesc =
+            typeof nextMeta.swapItemDescription === "string" && nextMeta.swapItemDescription.trim()
+              ? nextMeta.swapItemDescription
+              : typeof nextMeta.swapDescription === "string" && nextMeta.swapDescription.trim()
+                ? nextMeta.swapDescription
+                : prevDesc;
+
+          collapsed[existingIdx] = {
+            ...prev,
             ...msg,
+            senderUserId: prev.senderUserId,
             metadataPayload: {
-              ...msg.metadataPayload,
-              offerStatus: override.status,
-              status: override.status,
-              ...(override.amount ? { offeredPriceVnd: override.amount } : {}),
+              ...prevMeta,
+              ...nextMeta,
+              ...(nextDesc ? { swapItemDescription: nextDesc } : {}),
             },
           };
+          continue;
         }
-        return msg;
-      })
-      .sort(
-        (a, b) =>
-          new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime()
-      );
+        offerIndexByOfferId.set(metaOfferId, collapsed.length);
+      }
+
+      collapsed.push(msg);
+    }
+
+    return collapsed.map((msg) => {
+      const metaOfferId =
+        typeof msg.metadataPayload?.offerId === "string" ? msg.metadataPayload.offerId : "";
+      const override = metaOfferId ? offerStatusOverrides[metaOfferId] : undefined;
+      if (override && msg.metadataPayload) {
+        return {
+          ...msg,
+          metadataPayload: {
+            ...msg.metadataPayload,
+            offerStatus: override.status,
+            status: override.status,
+            ...(override.amount ? { offeredPriceVnd: override.amount } : {}),
+          },
+        };
+      }
+      return msg;
+    });
   }, [
     messagesQuery.data?.items,
     realtimeExtraMessages,

@@ -410,4 +410,140 @@ describe("Part 5 — C2C Marketplace & Contextual Negotiation Messaging", () => 
     expect(screen.getByRole("button", { name: /Chia sẻ/i })).toBeTruthy();
     expect(screen.getByRole("button", { name: /Báo cáo tin vi phạm/i })).toBeTruthy();
   });
+
+  it("renders 'Lời nhắn:' for PRICE offers and 'Thiết bị giao lưu:' for SWAP offers", () => {
+    const priceMsg: ChatMessage = {
+      messageId: "0194f111-6666-7666-c777-eeeeeeeeeeee",
+      conversationId: SAMPLE_CONV_UUID,
+      senderUserId: SAMPLE_SELLER_UUID,
+      messageType: "OFFER_CARD",
+      content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (PENDING)",
+      metadataPayload: {
+        offerId: SAMPLE_OFFER_UUID,
+        listingId: SAMPLE_LISTING_UUID,
+        offerType: "PRICE",
+        offeredPriceVnd: 11250000,
+        swapItemDescription: "giảm tí đi anh ơi",
+        offerStatus: "PENDING",
+      },
+      createdAt: "2026-12-13T02:20:00Z",
+    };
+
+    const { rerender, container } = render(
+      <MemoryRouter>
+        <OfferCardBubble message={priceMsg} isOwnMessage={true} />
+      </MemoryRouter>
+    );
+    expect(container.textContent).toContain("Lời nhắn: giảm tí đi anh ơi");
+    expect(container.textContent).not.toContain("Thiết bị giao lưu:");
+
+    rerender(
+      <MemoryRouter>
+        <OfferCardBubble
+          message={{
+            ...priceMsg,
+            metadataPayload: { ...priceMsg.metadataPayload, offerType: "SWAP_WITH_CASH" },
+          }}
+          isOwnMessage={true}
+        />
+      </MemoryRouter>
+    );
+    expect(container.textContent).toContain("Thiết bị giao lưu: giảm tí đi anh ơi");
+  });
+
+  it("collapses duplicate OFFER_CARD messages sharing the same offerId into one card in MessagesPage", async () => {
+    const buyerId = "0194f111-9999-7888-8777-ffffffffffff";
+    useAuthStore.getState().setAuth("jwt-token", {
+      id: buyerId,
+      email: "buyer@analoghub.vn",
+      fullName: "Gia Huy Phan",
+      roles: ["CUSTOMER"],
+    });
+
+    vi.spyOn(messagingApi, "getMyConversations").mockResolvedValue({
+      totalUnreadConversations: 0,
+      totalUnreadMessages: 0,
+      pageData: {
+        items: [
+          {
+            conversationId: SAMPLE_CONV_UUID,
+            contextType: "MARKET_LISTING",
+            contextReferenceId: SAMPLE_LISTING_UUID,
+            contextTitle: "Nikon Nikkor 85mm f/1.4 AI-S",
+            lastMessageAt: "2026-12-13T02:20:05Z",
+            myUnreadCount: 0,
+            counterparty: {
+              userId: SAMPLE_SELLER_UUID,
+              fullName: "Hoàng Hoàng Tú",
+            },
+          },
+        ],
+        page: 0,
+        size: 30,
+        totalElements: 1,
+        totalPages: 1,
+        hasNext: false,
+      },
+    });
+
+    vi.spyOn(messagingApi, "getConversationMessages").mockResolvedValue({
+      conversationId: SAMPLE_CONV_UUID,
+      contextType: "MARKET_LISTING",
+      contextReferenceId: SAMPLE_LISTING_UUID,
+      items: [
+        {
+          messageId: "msg-offer-pending",
+          conversationId: SAMPLE_CONV_UUID,
+          senderUserId: buyerId,
+          messageType: "OFFER_CARD",
+          content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (PENDING)",
+          metadataPayload: {
+            offerId: SAMPLE_OFFER_UUID,
+            listingId: SAMPLE_LISTING_UUID,
+            offerType: "PRICE",
+            offeredPriceVnd: 11250000,
+            swapItemDescription: "giảm tí đi a zai",
+            offerStatus: "PENDING",
+          },
+          createdAt: "2026-12-13T02:20:00Z",
+        },
+        {
+          messageId: "msg-offer-cancelled",
+          conversationId: SAMPLE_CONV_UUID,
+          senderUserId: buyerId,
+          messageType: "OFFER_CARD",
+          content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (CANCELLED)",
+          metadataPayload: {
+            offerId: SAMPLE_OFFER_UUID,
+            listingId: SAMPLE_LISTING_UUID,
+            offerType: "PRICE",
+            offeredPriceVnd: 11250000,
+            swapItemDescription: null,
+            offerStatus: "CANCELLED",
+          },
+          createdAt: "2026-12-13T02:20:05Z",
+        },
+      ],
+      hasMore: false,
+    });
+
+    vi.spyOn(marketplaceApi, "getListingDetail").mockResolvedValue(sampleListingDetail);
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={[`/messages?conversation=${SAMPLE_CONV_UUID}`]}>
+          <MessagesPage />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.getAllByText("Đã rút đề nghị")).toHaveLength(1);
+    });
+    expect(screen.getByText(/giảm tí đi a zai/i)).toBeTruthy();
+  });
 });
