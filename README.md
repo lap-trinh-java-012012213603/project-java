@@ -2,20 +2,22 @@
 
 **AnalogHub** là nền tảng cho hệ sinh thái nhiếp ảnh phim tại Việt Nam: khám phá & đặt dịch vụ tráng/scan film tại các Lab, theo dõi quy trình buồng tối theo thời gian thực, lưu trữ kho ảnh số, chợ máy ảnh/film C2C có ký quỹ Escrow, cộng đồng chuyên gia và trợ lý AI tư vấn phòng tối.
 
-Hệ thống gồm **Backend Modular Monolith** (Spring Boot 4 / Spring Modulith) và **Frontend Feature-Driven** (React Router v8 SSR).
+Hệ thống gồm **Backend Modular Monolith** (Spring Boot 4 / Spring Modulith), **Frontend Web Feature-Driven** (React Router v8 SSR) và **Mobile App Flutter** (`mobile/` — Android & iOS).
 
-> **Trạng thái hiện tại:** Backend đã triển khai đủ **15 module nghiệp vụ + 2 module hạ tầng** (44 controller, 71 bảng PostgreSQL). Frontend (`frontend/`) hiện triển khai **cổng Khách hàng (Auth & Consumer)**; các cổng giao diện cho Lab Owner, Shipper và Admin chưa có trong repo (đã có API backend).
+> **Trạng thái hiện tại:** Backend đã triển khai đủ **15 module nghiệp vụ + 2 module hạ tầng** (`50` controller, `74` bảng PostgreSQL qua Flyway `V1`–`V9`, kèm hệ thống Backup & Recovery tự động cho PostgreSQL và MinIO). Frontend Web (`frontend/`) đã hoàn thiện đủ **5 cổng giao diện** (*Auth & Consumer Web, Film Lab Owner Portal, Expert Studio, Delivery Partner PWA, Admin Backoffice*). Ứng dụng di động Flutter (`mobile/`) triển khai đầy đủ **2 chế độ** (*Photographer & Shipper* — xem [`mobile/README.md`](./mobile/README.md)).
 
 ---
 
-## 👥 Nhóm thực hiện & Phân công Module
+## 👥 Nhóm thực hiện & Phân công Nhiệm vụ
 
-| Họ và tên | MSSV | Vai trò | Module / Phân hệ phụ trách |
+| Họ và tên | MSSV | Vai trò | Phạm vi công việc toàn dự án (Đợt 1 + Đợt 2) |
 |---|---|---|---|
-| **Phan Gia Huy** | `051206009318` | **Nhóm trưởng** | **Backend:** `common` (Outbox, Idempotency, RateLimit, ShedLock), `security`, `platformconfig`, `iam`, `payment`, `admin`, `aiassistant` (Thực nghiệm RBL Benchmark & kiểm thử tích hợp AI/kiến trúc)<br>**Frontend:** Toàn bộ phân hệ `frontend/` |
-| **Nguyễn Quốc Huy** | `089205020847` | Thành viên | **Backend:** `common.storage` (Imaging), `filmlab`, `booking`, `labworkflow`, `digitalarchive` |
-| **Tô Nguyễn Khải** | `080206006982` | Thành viên | **Backend:** `delivery`, `marketplace`, `messaging`, `community`, `notification` |
-| **Phan Quang Huy** | `051206013587` | Thành viên | **Backend:** `search` (Elasticsearch), `aiassistant` (Model Router, RAG Pipeline & Guardrails, Hybrid Search RRF, RecSys, Scan QC 2 tầng), Flyway `V4`/`V5` & `ModuleBoundaryTests` |
+| **Phan Gia Huy** | `051206009318` | **Nhóm trưởng (`TV1`)** | **Backend Đợt 1 (`23 commits`: `C01`–`C03`, `C13`–`C16`, `C29`–`C32`, `C45`–`C48`, `C61`–`C64` và tiếp nhận `C73`–`C76` từ `TV4`):** `common` (Outbox, Idempotency, RateLimit, ShedLock, OpenAPI, Actuator), `security` (JWT, Redis blacklist, `LabTenantGuard`, STOMP interceptor), `platformconfig`, `iam`, `payment` (sổ cái kép, VNPay, Escrow), `admin`, `aiassistant` (bộ dữ liệu chuẩn vàng & thực nghiệm RBL Benchmark + kiểm thử tích hợp AI/kiến trúc DAG).<br>**Frontend Web Đợt 1 (`100%` Consumer Web v1):** Toàn bộ cổng Auth & Consumer Web (`frontend/`, 10 feature modules, 19 routes, SSR React Router v8, Axios single-flight refresh mutex, STOMP, S3 presigned upload, MapTiler, Ollama RAG chat, seed pipeline, Docker & CI).<br>**Mobile Flutter Đợt 2 (`4 commits`: `MOB-01, 02, 05, 12`):** Khung lõi Flutter/Theme/Dio/STOMP/GoRouter, Auth/Hồ sơ/Sổ địa chỉ/Chuyển chế độ Shipper, Đơn hàng + Tracking 6 bước QR + Ví AnalogHub, tích hợp FCM Push, bộ widget/integration tests, build `.apk` & CI `mobile/`. |
+| **Nguyễn Quốc Huy** | `089205020847` | Thành viên (`TV2`) | **Backend Đợt 1 (`19 commits`):** `common.storage` (S3/Imaging WebP), `filmlab`, `booking`, `labworkflow` (Kanban, QR check-in, cuộn trắng, batch scan), `digitalarchive` (kho ảnh số, contact sheet, tải ZIP).<br>**Web UI Refactor Đợt 2 (`6 commits`: `UI-01, 03, 04, 07, 08, 09`):** `RoleGuard`/Portal Switcher, nâng cấp Khám phá/Chi tiết Lab, Booking 3 bước, Kho ảnh số & AI UX, và **xây mới toàn bộ Film Lab Owner Portal** (Dashboard KPI, QR Check-in, Kanban buồng tối, Batch Scan AI QC 2 tầng, Gói/Công suất/Doanh thu).<br>**Backend Fix & Backup Đợt 2 (`6 commits`: `BE-01, 03, 04, 07, 09, 11`):** Vá JWT `labIds`/SpEL/Archive IDOR, mở API Lab Review/Owner/Analytics, Flyway `V7` tùy chọn In ảnh & nối `Booking` → `Delivery`, Redis Bucket4j RateLimit & chuẩn hóa `ApiResponse`, Flyway `V9` Knowledge Graph RAG + Ollama Bulkhead/Cache + listener `ScanQualityAnalyzedEvent`, **Backup & Recovery tự động PostgreSQL + MinIO**.<br>**Mobile Flutter Đợt 2 (`4 commits`: `MOB-03, 04, 06, 09`):** Trang chủ & Khám phá/So sánh Lab trên bản đồ, Chi tiết Lab + Booking 3 bước + VNPay, Kho ảnh số Digital Archive & AI Scan QC, Trợ lý Nhiếp ảnh AI (Film Advisor, Scan Critique, RAG). |
+| **Tô Nguyễn Khải** | `080206006982` | Thành viên (`TV3`) | **Backend Đợt 1 (`19 commits`):** `delivery` (3PL/webhook HMAC/GPS), `marketplace` (C2C/Offer/Escrow 72h), `messaging` (STOMP chat & `OFFER_CARD`), `community` (bài viết chuyên gia, Q&A, Workshop QR), `notification` (In-App/Email/STOMP cho 33 domain events).<br>**Web UI Refactor Đợt 2 (`6 commits`: `UI-02, 05, 06, 10, 11, 12`):** Shared UI Primitives, nâng cấp Đơn hàng/Ví/Tracking & Chợ/Chat mobile, và **xây mới 3 cổng: Expert Studio, Delivery Partner PWA, Admin Backoffice**.<br>**Backend Fix & Backup Đợt 2 (`6 commits`: `BE-02, 05, 06, 08, 10, 12`):** Vá Google JWKS/Redis `user_revoked_after`/Webhook Secrets, Forgot Password/`WALLET_TOPUP`/Chat Image Presign, Admin Write APIs, dọn duplicate/dead listeners + Flyway `V8` Outbox DLQ + conditional 3PL/FCM, Community-based RecSys + RBL Ablation, ổn định Backend Test Suite & CD deploy workflow.<br>**Mobile Flutter Đợt 2 (`4 commits`: `MOB-07, 08, 10, 11`):** Chợ máy ảnh C2C & Escrow 72h, Hộp thư/Chat STOMP & `OFFER_CARD`, Cộng đồng & Vé Workshop QR, **Chế độ Delivery Partner (Shipper)**. |
+| **Phan Quang Huy** | `051206013587` | Thành viên (`TV4`) | **Backend Đợt 1 (`15 commits` — Chặng 0 → Chặng 3: `C10`–`C12`, `C25`–`C28`, `C41`–`C44`, `C57`–`C60`):** Flyway `V4`/`V5`, mapping Elasticsearch & `ModuleBoundaryTests`, phân hệ `search` (Elasticsearch geo/filter/tiếng Việt) và các phân hệ cốt lõi `aiassistant` (Model Router, RAG Pipeline & Guardrails hóa chất, Hybrid Search RRF `k=60`, Hybrid Lab Recommender & Film Stock Advisor, Scan QC 2 tầng CV + Vision LLM). *(Chặng 4 `C73`–`C76` chuyển giao cho Phan Gia Huy hoàn thiện; Đợt 2 không phát sinh commit mới.)* |
+
+> Xem bảng phân công chi tiết toàn bộ **112 commits roadmap + 100% Consumer Web v1** tại [`docs/team-task-assignment.md`](./docs/team-task-assignment.md).
 
 ---
 
@@ -77,8 +79,11 @@ project-java/
 │   └── diagrams/                  # Hệ thống sơ đồ Mermaid (DAG, ERD 71 bảng, Sequence, State)
 ├── backend/                       # Spring Boot Modular Monolith (17 packages)
 │   └── src/main/java/com/analoghub/platform/
-├── frontend/                      # React Router SSR app (cổng Auth & Consumer)
-├── scripts/seed/                  # Script sinh ảnh, nạp PostgreSQL, MinIO & Elasticsearch
+├── frontend/                      # React Router SSR app (5 cổng Web: Consumer, Lab Owner, Expert, Shipper, Admin)
+├── mobile/                        # Ứng dụng di động Flutter (Photographer & Shipper)
+├── scripts/
+│   ├── ops/                       # Script Backup & Recovery tự động PostgreSQL + MinIO
+│   └── seed/                      # Script sinh ảnh, nạp PostgreSQL, MinIO & Elasticsearch
 ├── docker-compose.yml             # 5 dịch vụ hạ tầng dev + 2 init container
 └── .env                           # Biến môi trường dùng chung (git-ignored)
 ```
@@ -210,6 +215,7 @@ Toàn bộ bộ tài liệu kỹ thuật được biên soạn trực tiếp t�
 3. **[Hướng dẫn phát triển (`docs/development/`)](./docs/development/README.md)** — Setup local, Flyway & seed, quy ước Backend/Frontend, trạng thái test
 4. **[Triển khai & Vận hành (`docs/deployment/`)](./docs/deployment/README.md)** — Build JAR/Docker, biến môi trường prod, S3/R2, Actuator/Outbox & giới hạn scale
 5. **[Hệ thống Sơ đồ (`docs/diagrams/`)](./docs/diagrams/README.md)** — Ngữ cảnh, DAG, ERD 71 bảng, sequence flows, state machines
+6. **[Phân công nhiệm vụ nhóm (`docs/team-task-assignment.md`)](./docs/team-task-assignment.md)** — Ma trận phân công 4 thành viên cho Đợt 1 (`C01`–`C76`, Consumer Web v1) và Đợt 2 (`UI-01`–`UI-12`, `BE-01`–`BE-12`, `MOB-01`–`MOB-12`)
 
 ---
 

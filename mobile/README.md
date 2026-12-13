@@ -7,6 +7,18 @@
 
 ---
 
+## 👥 Nhóm thực hiện & Phân công Mobile (`MOB-01` – `MOB-12`)
+
+| Thành viên | MSSV | Số commit | Danh sách Commit | Phân hệ phụ trách |
+|---|---|:-:|:---:|---|
+| **Phan Gia Huy** | `051206009318` | **4** | `MOB-01`, `MOB-02`, `MOB-05`, `MOB-12` | Core Foundation/Theme/Dio/STOMP/GoRouter, Auth/Hồ sơ/Sổ địa chỉ/Role Switcher, Đơn hàng + Tracking 6 bước QR & Ví AnalogHub, Push FCM + Tests + Build `.apk` & CI |
+| **Nguyễn Quốc Huy** | `089205020847` | **4** | `MOB-03`, `MOB-04`, `MOB-06`, `MOB-09` | Trang chủ & Bản đồ Khám phá/So sánh Lab, Chi tiết Lab + Booking 3 bước + VNPay, Kho ảnh số Digital Archive & AI Scan QC, Trợ lý Nhiếp ảnh AI |
+| **Tô Nguyễn Khải** | `080206006982` | **4** | `MOB-07`, `MOB-08`, `MOB-10`, `MOB-11` | Chợ máy ảnh C2C & Escrow 72h, Hộp thư/Chat STOMP & `OFFER_CARD`, Cộng đồng & Vé Workshop QR, Chế độ Delivery Partner (Shipper) |
+
+> Xem bảng phân công chi tiết toàn dự án tại [`../docs/team-task-assignment.md`](../docs/team-task-assignment.md).
+
+---
+
 ## 1. Cấu trúc thư mục chính
 
 ```text
