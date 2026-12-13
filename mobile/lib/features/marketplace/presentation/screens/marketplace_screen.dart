@@ -731,19 +731,21 @@ class _EditorialListingCard extends StatelessWidget {
                       fontWeight: FontWeight.w600,
                     ),
                   ),
+                  const SizedBox(height: 6),
+                  Text(
+                    formatVnd(item.priceVnd),
+                    style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                      fontSize: 20,
+                      fontWeight: FontWeight.w700,
+                      color: AnalogColors.ink,
+                    ),
+                  ),
                   const SizedBox(height: 8),
                   Wrap(
                     spacing: 8,
                     runSpacing: 6,
                     crossAxisAlignment: WrapCrossAlignment.center,
                     children: [
-                      Text(
-                        formatVnd(item.priceVnd),
-                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                          fontSize: 19,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      ),
                       AnalogBadge(
                         label: formatConditionGradeLabel(item.conditionGrade),
                         variant: AnalogBadgeVariant.sage,
@@ -870,6 +872,52 @@ class _EditorialListingCard extends StatelessWidget {
                       ),
                     ),
                   ],
+                  const SizedBox(height: 12),
+                  Row(
+                    children: [
+                      OutlinedButton(
+                        onPressed: onOpenDetail,
+                        style: OutlinedButton.styleFrom(
+                          padding: const EdgeInsets.all(10),
+                          minimumSize: const Size(42, 42),
+                          side: const BorderSide(color: AnalogColors.border),
+                          shape: RoundedRectangleBorder(
+                            borderRadius: BorderRadius.circular(
+                              AnalogRadii.control,
+                            ),
+                          ),
+                        ),
+                        child: const Icon(
+                          Icons.chat_bubble_outline_rounded,
+                          size: 18,
+                          color: AnalogColors.ink,
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: AnalogButton(
+                          label: item.allowSwap
+                              ? 'Trả giá / Đổi máy'
+                              : 'Trả giá',
+                          variant: AnalogButtonVariant.outline,
+                          onPressed: item.isAvailableForPurchase
+                              ? onOpenDetail
+                              : null,
+                        ),
+                      ),
+                      const SizedBox(width: 8),
+                      Expanded(
+                        child: AnalogButton(
+                          label: item.isAvailableForPurchase
+                              ? 'Mua ngay (72h)'
+                              : item.statusLabelVi,
+                          onPressed: item.isAvailableForPurchase
+                              ? onOpenDetail
+                              : null,
+                        ),
+                      ),
+                    ],
+                  ),
                 ],
               ),
             ),
