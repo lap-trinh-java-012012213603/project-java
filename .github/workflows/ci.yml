@@ -8,6 +8,12 @@ on:
   pull_request:
     branches: [main, dev]
   workflow_dispatch:
+    inputs:
+      mobile_api_base_url:
+        description: "API_BASE_URL dùng khi build APK release demo (tùy chọn)"
+        required: false
+        default: "https://api.analoghub.vn"
+        type: string
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -87,6 +93,84 @@ jobs:
 
       - name: Build SSR production bundle
         run: npm run build
+
+  mobile-changes:
+    name: Detect Mobile Changes
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      mobile: ${{ steps.filter.outputs.mobile }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check changes in mobile/**
+        id: filter
+        uses: dorny/paths-filter@v3
+        with:
+          filters: |
+            mobile:
+              - 'mobile/**'
+              - '.github/workflows/ci.yml'
+
+  mobile-ci:
+    name: Mobile Flutter Analyze, Test & Release APK
+    runs-on: ubuntu-latest
+    needs: [mobile-changes]
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.ref, 'refs/tags/v') || needs.mobile-changes.outputs.mobile == 'true'
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21 for Android Gradle
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+          cache: gradle
+
+      - name: Set up Flutter SDK
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - name: Tune Gradle JVM memory for GitHub runner
+        run: |
+          mkdir -p "$HOME/.gradle"
+          cat <<'EOF' >> "$HOME/.gradle/gradle.properties"
+          org.gradle.jvmargs=-Xmx4g -XX:MaxMetaspaceSize=2g -Dfile.encoding=UTF-8
+          EOF
+
+      - name: Install Flutter dependencies
+        run: flutter pub get
+
+      - name: Run Flutter static analysis
+        run: flutter analyze
+
+      - name: Run Flutter unit and widget tests
+        run: flutter test
+
+      - name: Accept Android SDK licenses
+        run: yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
+
+      - name: Build Android Release APK
+        run: |
+          API_URL="${{ inputs.mobile_api_base_url || vars.MOBILE_API_BASE_URL || 'https://api.analoghub.vn' }}"
+          flutter build apk --release --dart-define=API_BASE_URL="${API_URL}"
+
+      - name: Upload Release APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: analoghub-mobile-release-apk
+          path: mobile/build/app/outputs/flutter-apk/app-release.apk
+          if-no-files-found: error
+          retention-days: 30
 
   docker-build:
     name: Docker Images Build Check

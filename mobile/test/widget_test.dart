@@ -9,6 +9,9 @@ import 'package:analoghub_mobile/core/router/app_routes.dart';
 import 'package:analoghub_mobile/core/storage/auth_session.dart';
 import 'package:analoghub_mobile/core/storage/token_storage.dart';
 import 'package:analoghub_mobile/core/widgets/widgets.dart';
+import 'package:analoghub_mobile/features/delivery/data/delivery_partner_repository.dart';
+import 'package:analoghub_mobile/features/delivery/models/delivery_partner_models.dart';
+import 'package:analoghub_mobile/features/delivery/presentation/controllers/delivery_partner_controllers.dart';
 import 'package:analoghub_mobile/features/orders_wallet/presentation/controllers/orders_wallet_controllers.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter_map/flutter_map.dart';
@@ -87,6 +90,14 @@ class _StubAdapter implements HttpClientAdapter {
       };
     } else if (options.path == '/api/v1/wallets/me') {
       data = {'availableBalanceVnd': 1450000};
+    } else if (options.path == '/api/v1/delivery/tasks/available') {
+      data = {
+        'items': <Map<String, dynamic>>[],
+        'page': 0,
+        'size': 20,
+        'totalElements': 0,
+        'totalPages': 0,
+      };
     } else if (options.path == '/api/v1/search/labs') {
       data = {
         'items': [
@@ -222,6 +233,10 @@ void main() {
             dioProvider.overrideWithValue(dio),
             stompClientManagerProvider.overrideWithValue(stomp),
             mapTileProviderProvider.overrideWithValue(_MemoryTileProvider()),
+            shipperGpsIntervalProvider.overrideWithValue(null),
+            shipperGpsReaderProvider.overrideWithValue(
+              () async => ShipperGpsSnapshot.defaultSaigon,
+            ),
           ],
           child: const AnalogHubApp(autoHydrate: true),
         ),
@@ -258,12 +273,12 @@ void main() {
       // Chuyển sang tab Đang giao rồi quay về chế độ Nhiếp ảnh gia
       await tester.tap(find.text('Đang giao'));
       await tester.pumpAndSettle();
-      expect(find.text('Chuyến đang giao'), findsWidgets);
+      expect(find.text('Chưa có chuyến giao đang thực hiện'), findsOneWidget);
 
       await tester.tap(find.text('Tài khoản'));
       await tester.pumpAndSettle();
       final backToPhotoBtn = find.byKey(
-        const Key('shipper_back_to_photographer_btn'),
+        const Key('shipper_switch_to_photographer_btn'),
       );
       await tester.ensureVisible(backToPhotoBtn);
       await tester.pumpAndSettle();

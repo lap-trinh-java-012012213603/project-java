@@ -1,4 +1,5 @@
 import 'package:analoghub_mobile/core/network/api_envelope.dart';
+import 'package:analoghub_mobile/core/notifications/fcm_service.dart';
 import 'package:analoghub_mobile/core/router/app_routes.dart';
 import 'package:analoghub_mobile/core/storage/auth_session.dart';
 import 'package:analoghub_mobile/core/theme/analog_colors.dart';
@@ -84,7 +85,7 @@ class NotificationsScreen extends ConsumerWidget {
             ),
           ),
           Expanded(
-            child: _buildBody(context, state, notifier),
+            child: _buildBody(context, ref, session, state, notifier),
           ),
         ],
       ),
@@ -93,6 +94,8 @@ class NotificationsScreen extends ConsumerWidget {
 
   Widget _buildBody(
     BuildContext context,
+    WidgetRef ref,
+    AuthSessionState session,
     NotificationState state,
     NotificationController notifier,
   ) {
@@ -150,6 +153,31 @@ class NotificationsScreen extends ConsumerWidget {
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(content: Text(parseApiError(error))),
                     );
+                  }
+                }
+              }
+              final payload = item.actionPayload;
+              if (context.mounted && payload != null && payload.isNotEmpty) {
+                final target = resolveNotificationNavigationTarget(
+                  payload,
+                  notificationType: item.notificationType,
+                  canUseShipperMode: session.canUseShipperMode,
+                );
+                if (target.location != AppRoutes.notifications) {
+                  final router = GoRouter.maybeOf(context);
+                  if (router != null) {
+                    if (target.requiresShipperMode &&
+                        session.canUseShipperMode) {
+                      ref
+                          .read(authSessionProvider.notifier)
+                          .switchMode(AppMode.shipper);
+                    }
+                    if (target.requiresShipperMode ||
+                        isShellRootLocation(target.location)) {
+                      router.go(target.location);
+                    } else {
+                      router.push(target.location);
+                    }
                   }
                 }
               }

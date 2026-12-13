@@ -1,5 +1,6 @@
 import 'dart:typed_data';
 
+import 'package:analoghub_mobile/core/notifications/fcm_service.dart';
 import 'package:analoghub_mobile/core/storage/auth_session.dart';
 import 'package:analoghub_mobile/core/storage/token_storage.dart';
 import 'package:analoghub_mobile/features/auth_profile/data/auth_profile_repository.dart';
@@ -121,6 +122,11 @@ class ProfileController extends AsyncNotifier<ProfileViewState?> {
   }
 
   Future<void> logout() async {
+    try {
+      await ref.read(fcmServiceProvider).unregisterCurrentToken();
+    } catch (_) {
+      // Không chặn đăng xuất khi hủy FCM token thất bại.
+    }
     final repo = ref.read(authProfileRepositoryProvider);
     final refreshToken = await ref
         .read(tokenStorageProvider)

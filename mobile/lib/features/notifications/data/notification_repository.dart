@@ -37,6 +37,26 @@ class NotificationRepository {
   Future<void> markAllAsRead() async {
     await dio.patch<dynamic>('/api/v1/notifications/read-all');
   }
+
+  Future<void> registerDeviceToken({
+    required String devicePlatform,
+    required String fcmToken,
+  }) async {
+    await dio.post<dynamic>(
+      '/api/v1/notifications/device-tokens',
+      data: {
+        'devicePlatform': devicePlatform.trim().toUpperCase(),
+        'fcmToken': fcmToken.trim(),
+      },
+    );
+  }
+
+  Future<void> deactivateDeviceToken({required String fcmToken}) async {
+    await dio.delete<dynamic>(
+      '/api/v1/notifications/device-tokens',
+      data: {'fcmToken': fcmToken.trim()},
+    );
+  }
 }
 
 final notificationRepositoryProvider = Provider<NotificationRepository>((ref) {

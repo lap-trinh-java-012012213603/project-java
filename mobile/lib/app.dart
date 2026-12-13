@@ -1,6 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'core/notifications/fcm_service.dart';
 import 'core/realtime/stomp_client_manager.dart';
 import 'core/router/app_router.dart';
 import 'core/storage/auth_session.dart';
@@ -21,16 +24,23 @@ class _AnalogHubAppState extends ConsumerState<AnalogHubApp> {
   void initState() {
     super.initState();
     if (widget.autoHydrate) {
-      Future.microtask(
-        () => ref.read(authSessionProvider.notifier).hydrate(),
-      );
+      Future.microtask(() async {
+        await ref.read(authSessionProvider.notifier).hydrate();
+        if (!mounted) return;
+        await ref.read(fcmServiceProvider).initialize();
+      });
     }
   }
 
   @override
   Widget build(BuildContext context) {
-    // Đồng bộ vòng đời STOMP theo phiên đăng nhập (kết nối / làm mới JWT / ngắt kết nối).
+    // Đồng bộ vòng đời STOMP và FCM theo phiên đăng nhập.
     ref.listen<AuthSessionState>(authSessionProvider, (previous, next) {
+      unawaited(
+        ref
+            .read(fcmServiceProvider)
+            .syncWithAuthSession(previous: previous, next: next),
+      );
       final stomp = ref.read(stompClientManagerProvider);
       if (!next.isAuthenticated) {
         if (previous?.isAuthenticated == true) {
