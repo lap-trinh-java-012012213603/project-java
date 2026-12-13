@@ -364,6 +364,10 @@ void main() {
   testWidgets(
     'UpsertListingScreen enforces >=2 S3 photos and posts new listing payload',
     (tester) async {
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(tester.view.reset);
+
       final storage = _InMemoryStorage();
       Map<String, dynamic>? submittedPayload;
 
@@ -463,15 +467,22 @@ void main() {
         find.byKey(const Key('upsert_price_input')),
         '4500000',
       );
+      final descInput = find.byKey(const Key('upsert_desc_input'));
+      await tester.scrollUntilVisible(
+        descInput,
+        240,
+        scrollable: find.byType(Scrollable).first,
+      );
       await tester.enterText(
-        find.byKey(const Key('upsert_desc_input')),
+        descInput,
         'Máy đẹp không tiếng rít màn trập, đo sáng chuẩn kèm nắp cap zin.',
       );
 
       final submitBtn = find.byKey(const Key('upsert_submit_listing_btn'));
       await tester.ensureVisible(submitBtn);
+      await tester.pumpAndSettle();
       await tester.tap(submitBtn);
-      await tester.pump();
+      await tester.pumpAndSettle();
 
       expect(submittedPayload, isNotNull);
       expect(

@@ -326,10 +326,13 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
           ),
         ),
       );
+      final router = GoRouter.maybeOf(context);
       if (widget.isEditMode) {
-        context.pop();
+        if (router != null && router.canPop()) {
+          router.pop();
+        }
       } else {
-        context.pushReplacement(
+        router?.pushReplacement(
           AppRoutes.marketplaceDetailPath(targetSlugOrId),
         );
       }
@@ -363,9 +366,11 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
             )
           : Form(
               key: _formKey,
-              child: ListView(
+              child: SingleChildScrollView(
                 padding: const EdgeInsets.fromLTRB(16, 16, 16, 36),
-                children: [
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
                   // 1. Tải ảnh S3
                   Text(
                     'Ảnh thực tế thiết bị (${_photos.length}/8 — tối thiểu 2 ảnh)',
@@ -539,6 +544,7 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
                     children: [
                       Expanded(
                         child: DropdownButtonFormField<String>(
+                          isExpanded: true,
                           initialValue: _provinceCode,
                           decoration: const InputDecoration(
                             labelText: 'Tỉnh / Thành phố',
@@ -547,7 +553,10 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
                             for (final p in vnProvinces)
                               DropdownMenuItem(
                                 value: p.code,
-                                child: Text(p.shortName),
+                                child: Text(
+                                  p.shortName,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
                               ),
                           ],
                           onChanged: (v) {
@@ -566,6 +575,7 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
                       const SizedBox(width: 10),
                       Expanded(
                         child: DropdownButtonFormField<String>(
+                          isExpanded: true,
                           initialValue: _districtCode,
                           decoration: const InputDecoration(
                             labelText: 'Quận / Huyện',
@@ -574,7 +584,10 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
                             for (final d in selectedProvince.districts)
                               DropdownMenuItem(
                                 value: d.code,
-                                child: Text(d.name),
+                                child: Text(
+                                  d.name,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
                               ),
                           ],
                           onChanged: (v) {
@@ -646,6 +659,7 @@ class _UpsertListingScreenState extends ConsumerState<UpsertListingScreen> {
                     onPressed: _submitForm,
                   ),
                 ],
+                ),
               ),
             ),
     );
