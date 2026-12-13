@@ -62,6 +62,13 @@ Hệ thống gồm **Backend Modular Monolith** (Spring Boot 4 / Spring Modulith
 - **@stomp/stompjs** + SockJS, **Leaflet**, **@dnd-kit**, `html5-qrcode`, `yet-another-react-lightbox`
 - Test: Vitest 5.1, Testing Library (`@playwright/test` đã cài sẵn trong `devDependencies`)
 
+### Mobile App (`mobile/`)
+- **Flutter** (`>= 3.24`, phát triển trên `3.50.x`, **Dart `^3.14.2`**) — Android (`minSdk 24`, `compileSdk 37`) & iOS
+- **State & Routing**: `flutter_riverpod ^3.5.0`, `go_router ^18.1.5` (`RoleGuard` + 2 chế độ shell trong cùng một app: **Photographer 5 tab** *Khám phá, Chợ, Kho ảnh, Trợ lý AI, Cá nhân* & **Shipper 4 tab** *Đơn quanh đây, Đang giao, Thu nhập, Tài khoản*)
+- **Network & Realtime**: `dio ^5.11.1` (single-flight refresh mutex + auto `Idempotency-Key` UUIDv7 + S3 presigned PUT), `stomp_dart_client ^3.0.1` (`/ws`), `flutter_secure_storage ^11.2.0`, `google_sign_in ^7.2.0`
+- **Native, Media & Push**: `flutter_map` + `geolocator` (bản đồ & GPS), `qr_flutter` + `mobile_scanner` (QR gửi phim / Workshop / Shipper), `photo_view` + `cached_network_image` + `gal` + `image_picker` (Kho ảnh số & chụp POD), `webview_flutter` + `app_links` (VNPay deep-link `analoghub://payment-callback`), `firebase_messaging` + `flutter_local_notifications` (FCM Push chế độ conditional), `google_fonts` + `lucide_icons_flutter` + `flutter_markdown`
+- **Test**: `flutter_test` (Unit & Widget tests), `integration_test` (`app_flow_integration_test.dart`)
+
 ### Hạ tầng (`docker-compose.yml`)
 `postgres` (`pgvector/pgvector:pg16`) · `redis` (`redis:7-alpine`) · `elasticsearch` (`9.2.8` + `analysis-icu`) · `minio` (+ `minio-init`) · `ollama` (+ `ollama-init`)
 
@@ -81,6 +88,9 @@ project-java/
 │   └── src/main/java/com/analoghub/platform/
 ├── frontend/                      # React Router SSR app (5 cổng Web: Consumer, Lab Owner, Expert, Shipper, Admin)
 ├── mobile/                        # Ứng dụng di động Flutter (Photographer & Shipper)
+│   ├── lib/core/                  # AppEnv, Dio/STOMP, FCM conditional, GoRouter & Shells, Theme
+│   ├── lib/features/              # 11 feature modules (auth_profile, filmlab, booking, archive, marketplace, delivery...)
+│   └── test/ & integration_test/  # Unit, widget & end-to-end flow tests
 ├── scripts/
 │   ├── ops/                       # Script Backup & Recovery tự động PostgreSQL + MinIO
 │   └── seed/                      # Script sinh ảnh, nạp PostgreSQL, MinIO & Elasticsearch
@@ -95,6 +105,7 @@ project-java/
 - [JDK 21+](https://adoptium.net/)
 - [Node.js](https://nodejs.org/) **>= 22.22.0** *(khuyến nghị **24 LTS** theo `frontend/Dockerfile`; `react-router` cảnh báo nếu dưới `22.22.0`)*
 - [Docker](https://www.docker.com/) + Docker Compose
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) **>= 3.24** *(Dart `^3.14.2`)* + Android SDK (`compileSdk 37`, `minSdk 24`, Command-line Tools) *(chỉ cần khi chạy/build `mobile/`; thêm Xcode 16+ trên macOS nếu build iOS)*
 - RAM khuyến nghị **>= 16 GB** khi chạy cả Elasticsearch và Ollama cục bộ
 
 ---
@@ -174,6 +185,26 @@ npm run dev
 
 Truy cập `http://localhost:3000`.
 
+### 6. Chạy Mobile App (Flutter)
+
+```bash
+cd mobile
+flutter pub get
+
+# Android Emulator (10.0.2.2 trỏ về localhost máy host)
+flutter run --dart-define=API_BASE_URL=http://10.0.2.2:8080
+
+# Điện thoại Android thật qua cáp USB (chuyển tiếp Backend 8080 & MinIO 9000)
+adb reverse tcp:8080 tcp:8080
+adb reverse tcp:9000 tcp:9000
+flutter run --dart-define=API_BASE_URL=http://127.0.0.1:8080
+
+# Thiết bị thật qua Wi-Fi LAN hoặc iOS Simulator (macOS)
+flutter run --dart-define=API_BASE_URL=http://<LAN_IP>:8080   # iOS Simulator: http://localhost:8080
+```
+
+> Hỗ trợ chuyển chế độ **Photographer ↔ Shipper** ngay tại trang Hồ sơ (dùng tài khoản `shipper@analoghub.vn`). FCM Push chạy chế độ conditional (không crash khi chưa có cấu hình Firebase). Xem hướng dẫn đầy đủ tại [`mobile/README.md`](./mobile/README.md).
+
 ---
 
 ## 🧪 Kiểm thử & Build
@@ -190,6 +221,12 @@ cd backend
 cd frontend
 npm run typecheck     # react-router typegen && tsc --noEmit
 npm test              # Vitest
+
+# Mobile Flutter
+cd mobile
+flutter analyze
+flutter test
+flutter test -d flutter-tester integration_test/app_flow_integration_test.dart
 ```
 
 ### Build Production
@@ -200,9 +237,15 @@ cd backend && ./mvnw clean package -DskipTests
 
 # Frontend (hoặc dùng frontend/Dockerfile)
 cd frontend && npm run build && npm start
+
+# Mobile Android Release APK -> mobile/build/app/outputs/flutter-apk/app-release.apk
+cd mobile && flutter build apk --release --dart-define=API_BASE_URL=https://api.analoghub.vn
+
+# Mobile iOS IPA (yêu cầu macOS + Xcode)
+cd mobile && flutter build ipa --release --dart-define=API_BASE_URL=https://api.analoghub.vn
 ```
 
-> Khi triển khai production, bắt buộc bật `SPRING_PROFILES_ACTIVE=prod` để vô hiệu hóa mock logistics. Xem hướng dẫn đầy đủ tại [docs/deployment/](./docs/deployment/README.md).
+> Khi triển khai production, bắt buộc bật `SPRING_PROFILES_ACTIVE=prod` để vô hiệu hóa mock logistics. Xem hướng dẫn đầy đủ tại [docs/deployment/](./docs/deployment/README.md). Job `mobile-ci` trong [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) cũng tự động chạy `flutter analyze`, `flutter test`, build release APK và tải lên artifact `analoghub-mobile-release-apk`.
 
 ---
 
@@ -216,6 +259,7 @@ Toàn bộ bộ tài liệu kỹ thuật được biên soạn trực tiếp t�
 4. **[Triển khai & Vận hành (`docs/deployment/`)](./docs/deployment/README.md)** — Build JAR/Docker, biến môi trường prod, S3/R2, Actuator/Outbox & giới hạn scale
 5. **[Hệ thống Sơ đồ (`docs/diagrams/`)](./docs/diagrams/README.md)** — Ngữ cảnh, DAG, ERD 71 bảng, sequence flows, state machines
 6. **[Phân công nhiệm vụ nhóm (`docs/team-task-assignment.md`)](./docs/team-task-assignment.md)** — Ma trận phân công 4 thành viên cho Đợt 1 (`C01`–`C76`, Consumer Web v1) và Đợt 2 (`UI-01`–`UI-12`, `BE-01`–`BE-12`, `MOB-01`–`MOB-12`)
+7. **[Hướng dẫn Mobile App (`mobile/README.md`)](./mobile/README.md)** — Cài đặt Flutter/Android SDK, chạy thiết bị thật/`adb reverse`, FCM Push conditional, kiểm thử và đóng gói `.apk` / `.ipa`
 
 ---
 
@@ -223,7 +267,7 @@ Toàn bộ bộ tài liệu kỹ thuật được biên soạn trực tiếp t�
 
 1. Tạo nhánh tính năng từ `dev`: `git checkout -b feat/ten-tinh-nang`
 2. Tuân thủ Conventional Commits (`feat(<scope>): ...`, `fix(<scope>): ...`, `test(<scope>): ...`)
-3. Đảm bảo `ModuleBoundaryTests`, unit tests và `npm run typecheck` / `npx vitest run --testTimeout=15000` chạy ổn trước khi mở PR (workflow [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) tự động chạy kiểm tra trên nhánh `main` và `dev`)
+3. Đảm bảo `ModuleBoundaryTests`, unit tests, `npm run typecheck` / `npx vitest run --testTimeout=15000` (với `frontend/`) và `flutter analyze` / `flutter test` (khi sửa `mobile/`) chạy ổn trước khi mở PR (workflow [`.github/workflows/ci.yml`](./.github/workflows/ci.yml) tự động chạy kiểm tra trên nhánh `main` và `dev`)
 
 ## 📄 Giấy phép
 
