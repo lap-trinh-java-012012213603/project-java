@@ -6,7 +6,8 @@ plugins {
 
 android {
     namespace = "com.analoghub.analoghub_mobile"
-    compileSdk = flutter.compileSdkVersion
+    // Yêu cầu của flutter_local_notifications ^23.0.4 (tương thích ngược minSdk 24).
+    compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
     compileOptions {

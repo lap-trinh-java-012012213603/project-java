@@ -49,6 +49,9 @@
         <meta-data
             android:name="flutterEmbedding"
             android:value="2" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="analoghub_high_importance" />
     </application>
     <!-- Package visibility cho url_launcher (gọi điện, mở bản đồ) & text processing -->
     <queries>
