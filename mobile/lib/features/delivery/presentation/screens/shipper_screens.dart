@@ -562,28 +562,34 @@ class ShipperActiveDeliveryScreen extends ConsumerWidget {
                                 mainAxisAlignment:
                                     MainAxisAlignment.spaceBetween,
                                 children: [
-                                  Column(
-                                    crossAxisAlignment:
-                                        CrossAxisAlignment.start,
-                                    children: [
-                                      Text(
-                                        'Mã vận đơn',
-                                        style: Theme.of(
-                                          context,
-                                        ).textTheme.bodySmall,
-                                      ),
-                                      Text(
-                                        active.displayCode,
-                                        style: AnalogTheme.editorialStyle(
-                                          fontSize: 18,
-                                          fontWeight: FontWeight.w700,
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          'Mã vận đơn',
+                                          style: Theme.of(
+                                            context,
+                                          ).textTheme.bodySmall,
                                         ),
-                                      ),
-                                    ],
+                                        Text(
+                                          active.displayCode,
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: AnalogTheme.editorialStyle(
+                                            fontSize: 18,
+                                            fontWeight: FontWeight.w700,
+                                          ),
+                                        ),
+                                      ],
+                                    ),
                                   ),
+                                  const SizedBox(width: 8),
                                   AnalogBadge(
                                     label: active.statusBadgeLabelVi,
                                     variant: AnalogBadgeVariant.terracotta,
+                                    compact: true,
                                   ),
                                 ],
                               ),
@@ -712,6 +718,81 @@ class ShipperActiveDeliveryScreen extends ConsumerWidget {
                             ],
                           ),
                         ),
+
+                        // 3. Đơn lấy/trả phim gần bạn khớp Stitch b824106e
+                        if (state.availableTasks.isNotEmpty) ...[
+                          const SizedBox(height: 20),
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                            children: [
+                              Text(
+                                'Đơn lấy/trả phim gần bạn (${state.availableTasks.length})',
+                                style: AnalogTheme.editorialStyle(
+                                  fontSize: 17.5,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                              TextButton(
+                                onPressed: () =>
+                                    context.go(AppRoutes.shipperAvailable),
+                                child: const Text('Xem tất cả'),
+                              ),
+                            ],
+                          ),
+                          const SizedBox(height: 8),
+                          for (final nearby
+                              in state.availableTasks.take(2)) ...[
+                            Container(
+                              margin: const EdgeInsets.only(bottom: 10),
+                              padding: const EdgeInsets.all(14),
+                              decoration: BoxDecoration(
+                                color: AnalogColors.surface,
+                                borderRadius: BorderRadius.circular(14),
+                                border: Border.all(color: AnalogColors.border),
+                              ),
+                              child: Row(
+                                children: [
+                                  Expanded(
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Text(
+                                          '${nearby.pickupContactAddress.displayLine('Điểm lấy')} → ${nearby.dropoffContactAddress.displayLine('Điểm giao')}',
+                                          maxLines: 1,
+                                          overflow: TextOverflow.ellipsis,
+                                          style: Theme.of(
+                                            context,
+                                          ).textTheme.titleSmall,
+                                        ),
+                                        const SizedBox(height: 3),
+                                        Text(
+                                          '${nearby.routeDistanceKm.toStringAsFixed(1)} km · ${formatVnd(nearby.shippingFeeVnd)}',
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .bodySmall
+                                              ?.copyWith(
+                                                color:
+                                                    AnalogColors.terracottaCta,
+                                                fontWeight: FontWeight.w600,
+                                              ),
+                                        ),
+                                      ],
+                                    ),
+                                  ),
+                                  const SizedBox(width: 8),
+                                  AnalogButton(
+                                    label: 'Xem đơn',
+                                    variant: AnalogButtonVariant.outline,
+                                    size: AnalogButtonSize.sm,
+                                    onPressed: () =>
+                                        context.go(AppRoutes.shipperAvailable),
+                                  ),
+                                ],
+                              ),
+                            ),
+                          ],
+                        ],
                       ],
                     ),
             ),
