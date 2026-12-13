@@ -363,6 +363,37 @@ class _ChatRoomScreenState extends ConsumerState<ChatRoomScreen> {
             ),
           ],
         ),
+        actions: [
+          PopupMenuButton<String>(
+            key: const Key('chat_room_more_menu_btn'),
+            icon: const Icon(Icons.more_vert_rounded),
+            onSelected: (value) {
+              if (value == 'view_target' && resolvedContextRef.isNotEmpty) {
+                _navigateContextTarget(
+                  resolvedContextType,
+                  resolvedContextRef,
+                );
+              } else if (value == 'refresh') {
+                notifier.loadInitial();
+              }
+            },
+            itemBuilder: (_) => [
+              if (resolvedContextRef.isNotEmpty)
+                PopupMenuItem(
+                  value: 'view_target',
+                  child: Text(
+                    resolvedContextType.toUpperCase() == 'MARKET_LISTING'
+                        ? 'Xem chi tiết thiết bị'
+                        : 'Xem chi tiết đơn hàng',
+                  ),
+                ),
+              const PopupMenuItem(
+                value: 'refresh',
+                child: Text('Làm mới tin nhắn'),
+              ),
+            ],
+          ),
+        ],
       ),
       body: Column(
         children: [
@@ -488,15 +519,54 @@ class _ChatRoomScreenState extends ConsumerState<ChatRoomScreen> {
                       final isMine =
                           currentUserId.isNotEmpty &&
                           msg.senderUserId == currentUserId;
+                      final prevMsg = msgIdx > 0
+                          ? roomState.messages[msgIdx - 1]
+                          : null;
+                      final prevDate = prevMsg != null
+                          ? DateTime.tryParse(prevMsg.createdAt)
+                          : null;
+                      final currentDate = DateTime.tryParse(msg.createdAt);
+                      final showDatePill = _shouldShowDateDivider(
+                        prevDate,
+                        currentDate,
+                      );
 
-                      return Padding(
-                        padding: const EdgeInsets.only(bottom: 12),
-                        child: _buildMessageBubble(
-                          context,
-                          msg: msg,
-                          isMine: isMine,
-                          isRespondingOffer: roomState.isRespondingOffer,
-                        ),
+                      return Column(
+                        children: [
+                          if (showDatePill && currentDate != null)
+                            Padding(
+                              padding: const EdgeInsets.only(bottom: 12),
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 12,
+                                  vertical: 4,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: AnalogColors.pill,
+                                  borderRadius: BorderRadius.circular(
+                                    AnalogRadii.pill,
+                                  ),
+                                ),
+                                child: Text(
+                                  _formatChatDividerLabel(currentDate),
+                                  style: Theme.of(context).textTheme.labelSmall
+                                      ?.copyWith(
+                                        color: AnalogColors.inkMuted,
+                                        fontWeight: FontWeight.w500,
+                                      ),
+                                ),
+                              ),
+                            ),
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 12),
+                            child: _buildMessageBubble(
+                              context,
+                              msg: msg,
+                              isMine: isMine,
+                              isRespondingOffer: roomState.isRespondingOffer,
+                            ),
+                          ),
+                        ],
                       );
                     },
                   ),
@@ -843,4 +913,27 @@ class _ChatRoomScreenState extends ConsumerState<ChatRoomScreen> {
       ),
     );
   }
+}
+
+bool _shouldShowDateDivider(DateTime? previous, DateTime? current) {
+  if (current == null) return false;
+  if (previous == null) return true;
+  return previous.year != current.year ||
+      previous.month != current.month ||
+      previous.day != current.day;
+}
+
+String _formatChatDividerLabel(DateTime dt) {
+  final local = dt.toLocal();
+  final now = DateTime.now();
+  final hh = local.hour.toString().padLeft(2, '0');
+  final mm = local.minute.toString().padLeft(2, '0');
+  final isToday =
+      local.year == now.year &&
+      local.month == now.month &&
+      local.day == now.day;
+  if (isToday) return 'Hôm nay, $hh:$mm';
+  final dd = local.day.toString().padLeft(2, '0');
+  final mo = local.month.toString().padLeft(2, '0');
+  return '$dd/$mo, $hh:$mm';
 }

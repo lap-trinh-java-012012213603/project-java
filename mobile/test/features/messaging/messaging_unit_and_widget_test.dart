@@ -351,13 +351,15 @@ void main() {
       );
 
       // 5. Send image attachment via BE-05 presign -> S3 PUT -> STOMP IMAGE with attachmentS3Keys
-      await container
-          .read(chatRoomControllerProvider('conv-01').notifier)
-          .sendImageAttachment(
-            fileName: 'shutter.jpg',
-            contentType: 'image/jpeg',
-            bytes: _samplePhoto,
-          );
+      await tester.runAsync(() async {
+        await container
+            .read(chatRoomControllerProvider('conv-01').notifier)
+            .sendImageAttachment(
+              fileName: 'shutter.jpg',
+              contentType: 'image/jpeg',
+              bytes: _samplePhoto,
+            );
+      });
       await tester.pump();
 
       expect(fakeStomp!.sentFrames.length, 2);
