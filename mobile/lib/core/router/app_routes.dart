@@ -89,6 +89,18 @@ abstract final class AppRoutes {
     return Uri(path: base, queryParameters: query).toString();
   }
 
+  // Cộng đồng Phim, Cẩm nang Chuyên gia & Vé Workshop QR (MOB-10)
+  static const String community = '/community';
+  static const String communityArticleDetail = '/community/articles/:slugOrId';
+  static const String communityDiscussionDetail = '/community/discussions/:id';
+  static const String myWorkshopTickets = '/community/my-tickets';
+
+  static String communityTabPath(String tab) => '$community?tab=$tab';
+  static String communityArticleDetailPath(String slugOrId) =>
+      '/community/articles/${Uri.encodeComponent(slugOrId)}';
+  static String communityDiscussionDetailPath(String id) =>
+      '/community/discussions/${Uri.encodeComponent(id)}';
+
   // Shipper 4-tab Shell (yêu cầu role DELIVERY_PARTNER)
   static const String shipperPrefix = '/shipper';
   static const String shipperAvailable = '/shipper/available';

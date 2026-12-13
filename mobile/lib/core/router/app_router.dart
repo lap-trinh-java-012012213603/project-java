@@ -12,6 +12,11 @@ import '../../features/auth_profile/presentation/screens/profile_screen.dart';
 import '../../features/auth_profile/presentation/screens/register_screen.dart';
 import '../../features/auth_profile/presentation/screens/role_application_screen.dart';
 import '../../features/booking/presentation/screens/booking_wizard_screen.dart';
+import '../../features/community/models/community_models.dart';
+import '../../features/community/presentation/screens/article_detail_screen.dart';
+import '../../features/community/presentation/screens/community_hub_screen.dart';
+import '../../features/community/presentation/screens/discussion_detail_screen.dart';
+import '../../features/community/presentation/widgets/community_sheets.dart';
 import '../../features/delivery/presentation/screens/shipper_screens.dart';
 import '../../features/filmlab/presentation/screens/explore_labs_screen.dart';
 import '../../features/filmlab/presentation/screens/lab_detail_screen.dart';
@@ -41,6 +46,7 @@ const Set<String> _authenticatedOnlyPaths = {
   AppRoutes.roleApplications,
   AppRoutes.notifications,
   AppRoutes.marketplaceCreate,
+  AppRoutes.myWorkshopTickets,
 };
 
 /// Hàm kiểm tra RoleGuard thuần để dùng trong `GoRouter.redirect` và unit test.
@@ -192,6 +198,30 @@ final appRouterProvider = Provider<GoRouter>((ref) {
       GoRoute(
         path: AppRoutes.messages,
         builder: (context, state) => const ConversationsInboxScreen(),
+      ),
+      GoRoute(
+        path: AppRoutes.community,
+        builder: (context, state) => CommunityHubScreen(
+          initialTab: CommunityHubTab.fromQuery(
+            state.uri.queryParameters['tab'],
+          ),
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.communityArticleDetail,
+        builder: (context, state) => ArticleDetailScreen(
+          slugOrId: state.pathParameters['slugOrId']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.communityDiscussionDetail,
+        builder: (context, state) => DiscussionDetailScreen(
+          discussionId: state.pathParameters['id']!,
+        ),
+      ),
+      GoRoute(
+        path: AppRoutes.myWorkshopTickets,
+        builder: (context, state) => const MyWorkshopTicketsScreen(),
       ),
       GoRoute(
         path: AppRoutes.chatRoom,
