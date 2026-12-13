@@ -252,13 +252,20 @@ class _AiAssistantScreenState extends ConsumerState<AiAssistantScreen> {
                         onOpenLab: (slug) =>
                             context.push(AppRoutes.labDetailPath(slug)),
                         onAskCommunity: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            const SnackBar(
-                              content: Text(
-                                'Bạn có thể đăng câu hỏi chi tiết trong mục Cộng đồng để các chuyên gia buồng tối hỗ trợ.',
+                          final router = GoRouter.maybeOf(context);
+                          if (router != null) {
+                            router.push(
+                              AppRoutes.communityTabPath('discussions'),
+                            );
+                          } else {
+                            ScaffoldMessenger.of(context).showSnackBar(
+                              const SnackBar(
+                                content: Text(
+                                  'Bạn có thể đăng câu hỏi chi tiết trong mục Cộng đồng để các chuyên gia buồng tối hỗ trợ.',
+                                ),
                               ),
-                            ),
-                          );
+                            );
+                          }
                         },
                       );
                     },

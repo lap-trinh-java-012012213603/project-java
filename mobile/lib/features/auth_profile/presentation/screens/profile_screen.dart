@@ -10,6 +10,7 @@ import 'package:analoghub_mobile/features/auth_profile/models/auth_profile_model
 import 'package:analoghub_mobile/features/auth_profile/presentation/controllers/auth_profile_controllers.dart';
 import 'package:analoghub_mobile/features/auth_profile/presentation/screens/register_screen.dart';
 import 'package:analoghub_mobile/features/auth_profile/presentation/validators.dart';
+import 'package:analoghub_mobile/features/community/presentation/controllers/community_controllers.dart';
 import 'package:analoghub_mobile/features/messaging/presentation/controllers/messaging_controllers.dart';
 import 'package:analoghub_mobile/features/notifications/presentation/controllers/notification_controller.dart';
 import 'package:cached_network_image/cached_network_image.dart';
@@ -133,6 +134,9 @@ class ProfileScreen extends ConsumerWidget {
       conversationsInboxControllerProvider.select(
         (s) => s.totalUnreadMessages,
       ),
+    );
+    final workshopTicketCount = ref.watch(
+      workshopTicketsControllerProvider.select((m) => m.length),
     );
 
     if (!session.isAuthenticated) {
@@ -260,6 +264,7 @@ class ProfileScreen extends ConsumerWidget {
                 isUploadingAvatar: viewState?.isUploadingAvatar ?? false,
                 unreadCount: unreadCount,
                 unreadChatCount: unreadChatCount,
+                workshopTicketCount: workshopTicketCount,
               )
             : const Center(
                 child: CircularProgressIndicator(
@@ -275,6 +280,7 @@ class ProfileScreen extends ConsumerWidget {
                 isUploadingAvatar: false,
                 unreadCount: unreadCount,
                 unreadChatCount: unreadChatCount,
+                workshopTicketCount: workshopTicketCount,
               )
             : ErrorRetryView(
                 message: parseApiError(error),
@@ -298,6 +304,7 @@ class ProfileScreen extends ConsumerWidget {
             isUploadingAvatar: data?.isUploadingAvatar ?? false,
             unreadCount: unreadCount,
             unreadChatCount: unreadChatCount,
+            workshopTicketCount: workshopTicketCount,
           );
         },
       ),
@@ -312,6 +319,7 @@ class ProfileScreen extends ConsumerWidget {
     required bool isUploadingAvatar,
     required int unreadCount,
     int unreadChatCount = 0,
+    int workshopTicketCount = 0,
   }) {
     final tasteChips = <String>[
       ...profile.stylePreferences.favoriteFormats.map(formatFilmFormatLabel),
@@ -488,6 +496,31 @@ class ProfileScreen extends ConsumerWidget {
                         )
                       : null,
                   onTap: () => context.push(AppRoutes.messages),
+                ),
+                const Divider(height: 1),
+                _ProfileMenuItem(
+                  key: const Key('profile_community_hub_item'),
+                  icon: Icons.auto_stories_outlined,
+                  title: 'Cộng đồng Phim & Cẩm nang',
+                  subtitle: 'Cẩm nang buồng tối, hỏi đáp Q&A & Photowalk',
+                  onTap: () => context.push(AppRoutes.community),
+                ),
+                const Divider(height: 1),
+                _ProfileMenuItem(
+                  key: const Key('profile_workshop_tickets_item'),
+                  icon: Icons.confirmation_number_outlined,
+                  title: 'Vé Workshop đã đăng ký',
+                  subtitle: workshopTicketCount > 0
+                      ? 'Bạn đang giữ $workshopTicketCount vé QR Check-in'
+                      : 'Xem lại mã QR Check-in các Workshop đã giữ chỗ',
+                  trailing: workshopTicketCount > 0
+                      ? AnalogBadge(
+                          label: '$workshopTicketCount vé',
+                          variant: AnalogBadgeVariant.sage,
+                          compact: true,
+                        )
+                      : null,
+                  onTap: () => context.push(AppRoutes.myWorkshopTickets),
                 ),
                 const Divider(height: 1),
                 _ProfileMenuItem(
