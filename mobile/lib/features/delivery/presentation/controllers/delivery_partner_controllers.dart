@@ -140,8 +140,10 @@ class ShipperPartnerController extends Notifier<ShipperPartnerState> {
       return;
     }
 
+    if (!ref.mounted) return;
     state = state.copyWith(isLoadingAvailable: true, clearError: true);
     final gps = await _readGpsGracefully();
+    if (!ref.mounted) return;
 
     try {
       final tasks = await ref
@@ -153,6 +155,7 @@ class ShipperPartnerController extends Notifier<ShipperPartnerState> {
                 ? null
                 : state.directionFilter.wireValue,
           );
+      if (!ref.mounted) return;
       final activeId = state.activeTask?.taskId;
       final visible = activeId == null
           ? tasks
@@ -164,6 +167,7 @@ class ShipperPartnerController extends Notifier<ShipperPartnerState> {
         clearError: true,
       );
     } catch (error) {
+      if (!ref.mounted) return;
       state = state.copyWith(
         isLoadingAvailable: false,
         errorMessage: parseApiError(error),

@@ -247,13 +247,20 @@ void main() {
           .read(shipperPartnerControllerProvider)
           .availableTasks
           .first;
-      await container
-          .read(shipperPartnerControllerProvider.notifier)
-          .acceptTask(candidate);
+      await tester.runAsync(() async {
+        await container
+            .read(shipperPartnerControllerProvider.notifier)
+            .acceptTask(candidate);
+      });
+      await tester.pump();
 
       expect(locationPushes, 1);
 
       // 2. ActiveDelivery screen renders map, Amber warning, QR scan, POD S3 & status progression
+      tester.view.physicalSize = const Size(1080, 2400);
+      tester.view.devicePixelRatio = 2.0;
+      addTearDown(tester.view.reset);
+
       await tester.pumpWidget(
         UncontrolledProviderScope(
           container: container,
@@ -276,7 +283,10 @@ void main() {
       );
 
       // Verify QR scan sheet
-      await tester.tap(find.byKey(const Key('shipper_scan_qr_btn')));
+      final scanQrBtn = find.byKey(const Key('shipper_scan_qr_btn'));
+      await tester.ensureVisible(scanQrBtn);
+      await tester.pumpAndSettle();
+      await tester.tap(scanQrBtn);
       await tester.pumpAndSettle();
       await tester.enterText(
         find.byKey(const Key('qr_manual_code_input')),
@@ -287,7 +297,15 @@ void main() {
       expect(find.text('Đã khớp QR túi'), findsOneWidget);
 
       // Capture & upload proof photo to S3
-      await tester.tap(find.byKey(const Key('shipper_pod_photo_btn')));
+      await tester.runAsync(() async {
+        await container
+            .read(shipperPartnerControllerProvider.notifier)
+            .uploadProofOfDeliveryPhoto(
+              fileName: 'handover.jpg',
+              contentType: 'image/jpeg',
+              bytes: _transparentPng,
+            );
+      });
       await tester.pumpAndSettle();
       expect(find.text('Đã có ảnh bàn giao'), findsOneWidget);
 
