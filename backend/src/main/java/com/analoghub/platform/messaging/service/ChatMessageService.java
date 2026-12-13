@@ -248,25 +248,45 @@ public class ChatMessageService {
         Conversation conversation = conversationRepository.findById(conversationId)
                 .orElseThrow(() -> new BusinessException(ErrorCode.RESOURCE_NOT_FOUND, "Không tìm thấy cuộc hội thoại"));
 
+        Optional<Message> existingOpt = request.offerId() != null
+                ? messageRepository.findOfferCardMessage(conversationId, request.offerId().toString())
+                : Optional.empty();
+
+        String resolvedSwapDesc = request.swapDescription();
+        if ((resolvedSwapDesc == null || resolvedSwapDesc.isBlank()) && existingOpt.isPresent() && existingOpt.get().getMetadataPayload() != null) {
+            Object oldDesc = existingOpt.get().getMetadataPayload().get("swapItemDescription");
+            if (oldDesc instanceof String s && !s.isBlank()) {
+                resolvedSwapDesc = s;
+            }
+        }
+
         Map<String, Object> metadata = new LinkedHashMap<>();
         metadata.put("offerId", request.offerId());
         metadata.put("listingId", request.listingId());
         metadata.put("offerType", request.offerType());
         metadata.put("offeredPriceVnd", request.offeredPriceVnd());
-        metadata.put("swapItemDescription", request.swapDescription());
+        metadata.put("swapItemDescription", resolvedSwapDesc);
         metadata.put("offerStatus", request.status());
 
-        String content = buildOfferSummaryText(request);
+        String content = buildOfferSummaryText(request, resolvedSwapDesc);
         Instant now = Instant.now();
 
-        Message message = Message.builder()
-                .conversationId(conversationId)
-                .senderUserId(request.senderUserId())
-                .messageType(ChatMessageType.OFFER_CARD)
-                .content(content)
-                .metadataPayload(metadata)
-                .build();
-        message = messageRepository.save(message);
+        Message message;
+        if (existingOpt.isPresent()) {
+            Message existing = existingOpt.get();
+            existing.setContent(content);
+            existing.setMetadataPayload(metadata);
+            message = messageRepository.save(existing);
+        } else {
+            message = Message.builder()
+                    .conversationId(conversationId)
+                    .senderUserId(request.senderUserId())
+                    .messageType(ChatMessageType.OFFER_CARD)
+                    .content(content)
+                    .metadataPayload(metadata)
+                    .build();
+            message = messageRepository.save(message);
+        }
 
         conversation.setLastMessageAt(now);
         conversationRepository.save(conversation);
@@ -280,12 +300,12 @@ public class ChatMessageService {
         eventPublisher.publishEvent(new MessageSentEvent(
                 message.getId(),
                 conversationId,
-                request.senderUserId(),
+                message.getSenderUserId(),
                 List.of(request.recipientUserId()),
                 content
         ));
 
-        StompChatEventPayload outboundPayload = buildStompEventPayload(conversation, message, request.senderUserId(), null);
+        StompChatEventPayload outboundPayload = buildStompEventPayload(conversation, message, message.getSenderUserId(), null);
         runAfterCommit(() -> {
             stompPublisher.publishUserMessage(request.recipientUserId(), outboundPayload);
             stompPublisher.publishUserMessage(request.senderUserId(), outboundPayload);
@@ -419,16 +439,16 @@ public class ChatMessageService {
         }
     }
 
-    private String buildOfferSummaryText(OfferCardMessageRequest request) {
+    private String buildOfferSummaryText(OfferCardMessageRequest request, String resolvedSwapDesc) {
         if ("SWAP".equalsIgnoreCase(request.offerType()) || "SWAP_WITH_CASH".equalsIgnoreCase(request.offerType())) {
-            String desc = request.swapDescription() != null ? request.swapDescription() : "Thiết bị trao đổi";
+            String desc = resolvedSwapDesc != null && !resolvedSwapDesc.isBlank() ? resolvedSwapDesc : "Thiết bị trao đổi";
             if (request.offeredPriceVnd() != null && request.offeredPriceVnd().signum() > 0) {
                 return String.format("[Thẻ thương lượng] Đề nghị đổi %s bù thêm %sđ (%s)",
-                        desc, request.offeredPriceVnd().toPlainString(), request.status());
+                        desc, request.offeredPriceVnd().stripTrailingZeros().toPlainString(), request.status());
             }
             return String.format("[Thẻ thương lượng] Đề nghị trao đổi: %s (%s)", desc, request.status());
         }
-        String priceStr = request.offeredPriceVnd() != null ? request.offeredPriceVnd().toPlainString() : "0";
+        String priceStr = request.offeredPriceVnd() != null ? request.offeredPriceVnd().stripTrailingZeros().toPlainString() : "0";
         return String.format("[Thẻ thương lượng] Đề nghị mức giá %sđ (%s)", priceStr, request.status());
     }
 

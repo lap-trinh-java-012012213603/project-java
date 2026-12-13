@@ -1,0 +1,1919 @@
+{
+  "head": {
+    "vars": [
+      "itemLabel",
+      "img"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fuji%20GX680%20III%20%26%20300mm%20f6.3%20-%2003.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fuji GX680"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Faint%20Object%20Camera%20%28Dornier%20Museum%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Faint Object Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Berlin%20Glam%20on%20Tour%20Jagdschloss%20Grunewald%202018%20332.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "security camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Agfa%20Billy%20Record%20I.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Agfa Billy"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Advanced%20Camera%20for%20Surveys%202.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Advanced Camera for Surveys"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/ZeissBMK75.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "BMK 75"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Live%20Vision%20Cam.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Xbox Live Vision"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/HRSC%20-%20die%20Kamera%20an%20Bord%20von%20Mars%20Express%20%2816021403624%29.jpeg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "High Resolution Stereo Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/JWST%20MIRI.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "MIRI"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikkorex%2035.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nikkorex"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20F601%20D.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nikon F-601"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Argus%20C3.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Argus C3"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/XSane%200.998%20ru.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "XSane"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Agfa%20Optima-1535.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Agfa Optima 1535 Sensor"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20p01.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Canon P"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20img%201866.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Canon VT"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Yashica%20Electro%2035.JPG"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Yashica Electro 35"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mamiya%20C%20TLR%200960.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mamiya C"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/S3-400.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nikon S3"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20SP%20chrome%20with%20exposure%20meter%20and%20NIKKOR-S%201%2C4%20f%3D5cm.JPG"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nikon SP"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Noblex%20Camera.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Noblex"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Olympus%20Air%20A01%20with%20Lumix%2025mm%20F1.7.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Olympus Air"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fuji%20Fine%20Pix%20SL%201000.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fujifilm FinePix SL1000"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/V%C3%89DA%20ellen%C5%91rz%C5%91%20pont%20az%20%C3%BCzembe%20helyez%C3%A9s%20napj%C3%A1n%20a%2010-es%20f%C5%91%C3%BAt%20solym%C3%A1ri%20szakasz%C3%A1n.JPG"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q25460464"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/JWST%20Nircam1lwres.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "NIRCam"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20ScanMan%20Color-P4191192-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech ScanMan Color-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20ScanMan%2032-P4191186-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech ScanMan - Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20QuickCam%20Traveller-P4191212-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech QuickCam Traveller-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Casio%20Exilim%20EX-H15BN%20front%20view.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Casio Exilim EX-H15"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Europa%20Imaging%20System%20Narrow%20Angle%20Camera%202.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Europa Imaging System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Europa%20Imaging%20System%20Wide-Angle%20Camera%20%28cropped%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Europa Imaging System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Europa%20Thermal%20Emission%20Imaging%20System.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Europa Thermal Emission Imaging System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Escopette%20camera-CNAM%2016484-IMG%205250-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Escopette camera-CNAM 16484"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Chronophotographic%20gun-CnAM%2016955-IMG%205275-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Chronophotographic gun-CnAM 16955"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Foca-CNAM%2043090-IMG%205270-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "OPL Foca"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Jumelle%20de%20Nicour-CNAM%2016371-IMG%205242-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nicour binoculars"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Beaulieu%202008S-CnAM%2043134-IMG%205362-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Beaulieu 2008S-CnAM 43134"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photoret-CNAM%2016441-IMG%205225-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photoret spy camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20Instamatic%20M2-CnAM%2043574-IMG%205366-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kodak Instamatic M2"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20Disc%204000-CnAM%2043187-IMG%205348-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kodak Disc 4000"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Beaulieu%205008S-CnAM%2043173-IMG%205367-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Beaulieu 5008S-CnAM 43173"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Agfa%20Click%20BW%201.JPG"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Agfa Click"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/74%2B53%20German%20Army%20Eurocopter%20EC%20665%20Tiger%20Osiris%20Mast%20ILA%20Berlin%202016%2008.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sagem Osiris"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Patent%20for%20Akeley%20Motion%20Picture%20Camera%2C%201915.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Akeley motion picture camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/FujifilmInstaxWide300March52019.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fujifilm Instax Wide 300"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Chandra%20X-ray%20space%20observatory%20-%20HRCbox-150.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "High Resolution Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20iNSPiC%20REC%20%28Pink%29%20-%201.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q108329121"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Concord%20Le%20Clic%20LC17%20BV%20camera.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Concord Le Clic LC17"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Macchina%20fotografica%20della%20Missione%20Archeologica%20Italiana%20con%20cavalletto%20MEG%204983b.tif"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Camera of the Italian Archaeological Mission (with tripod)"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Canon%20EOS-1DX%20Mark%20III.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Canon camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/TOPDON%20TC001.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "TOPDON TC001"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Autokon%201000DE.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Autokon"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Peuple-Loup-2018-04-kit-boly.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Bolyguard SG2060-K"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20Pocket%20Digital-P4191208-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech Pocket Digital-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Camera%20obscura.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "camera obscura"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%20Contax%20II%20%D1%84%D0%BE%D1%82%D0%BE2.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "rangefinder camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/223038main%20WFC3%20FS%20img%20lg.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field Camera 3"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Replacing%20the%20Wide%20Field%20and%20Planetary%20Camera%20%281993%29%20%283823%29%20%28cropped%29.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field and Planetary Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Reconnaissance%20Orbiter%20HiRISE.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "HiRISE"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20STL-1%20with%20VOSS%20400mm%20lenz.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "photographic guns"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Themis-lg.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Thermal Emission Imaging System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubble%27s%20WFPC2%20%2812088153624%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field and Planetary Camera 2"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/HRSC%20-%20die%20Kamera%20an%20Bord%20von%20Mars%20Express%20%2816021403624%29.jpeg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "High Resolution Stereo Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/HRSC%20-%20die%20Kamera%20an%20Bord%20von%20Mars%20Express%20%2816021403624%29.jpeg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "High Resolution Stereo Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20Note%2010%20series.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "time-of-flight camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20AL-F.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Minolta AL-F"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20QuickSnap%20Flash.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "QuickSnap"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20giant%20camera.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q12035185"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Barra%20Skydive%20-%20panoramio.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "action camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20HDR%20AS5%20Action%20Cam%202%20%E2%80%94%20Sven%20Volkens.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "action camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20FotoMan%20Pixtura-Kodak%20DC-40-P4191201-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech FotoMan Pixtura-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20FotoMan-P4191197-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech FotoMan-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Aiglon-CnAM%2043095-IMG%205259-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Aiglon-CnAM 43095"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/JVC%20GR%20C1S%20camcorder-CnAM%2043196-IMG%205359-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "JVC GR C1S camcorder"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Cinematographe-MHS%201676-P5200215-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Cinematograph-MHS 1676"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/2020-10-18%20Openluchtmuseum%20Arnhem%20ZvD%2006.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mandel Photo Postcard Machine"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Stereo%20Block%20Notes%20-%20CnAM%2016941%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stereo Block Notes\" stereoscopic camera - CnAM 16941"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9r%C3%A9o-Panoramique%20camera%20-%20CnAM%2018454%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Automatic%20stereoscopic%20camera%20by%20Bertsch%20-%20CnAM%2016367.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Automatic stereoscopic camera\" by Auguste Adolphe Bertsch, 1860"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photosph%C3%A8re%20-%20CnAM%2020828%20-%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Photosphère\" stereoscopic camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Summum%20by%20Louis%20Leullier%20-%20CnAM%2043098.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Summum stereoscopic camera\" by Louis Leullier, 1925"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Physiographe%20by%20L%C3%A9on%20Bloch%20-%20CnAM%2013579-1.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q105064193"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9r%C3%A9lux%20by%20Lumi%C3%A8re%20%26%20Cie%20-%20CnAM%2043091.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stérélux\" stereoscopic camera, circa 1920"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica%20I%20A%201926%20-%20Mus%C3%A9e%20des%20arts%20et%20m%C3%A9tiers.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Leica I (A)\" camera, 1926"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/%22Carmen%22%20camera%20-%20CnAM%2020651.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Carmen\" camera, circa 1930"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Coral%20City%20Camera%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Coral City Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/DJI%20Pocket%202.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "DJI Pocket 2"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%20-%20Chambre%20%C3%A0%20tiroir%20pour%20daguerr%C3%A9otype.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Daguerreotype camera - CnAM 9553-7"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Netatmo%20Presence%20Security%20Camera%20%2823850605673%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Netatmo Presence Outdoor Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20DCZ%2010.4%2020230912%20HOF09106%20RAW-Export.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Praktica DCZ 10.4"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Withings%20Home.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Withings Home"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/LROC%20Cameras%20%28LROC139%29.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lunar Reconnaissance Orbiter Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Russian%20AFA%2039%20aerial%20camera%20with%20URAN%20lens%20-%2027%3B%202.5%20-%2010cm%3B%20used%20on%20MIG17F%3B%20MIG-19%3B%20MIG-21%3B%20Mil%20Mi-8%3B%20and%20others.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "AFA 39 aerial camera (Russia)"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%2035mm%20AF%20camera.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Polaroid 35mm AF"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fujifilm%20X-M5%2018%20oct%202024a.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Fujifilm X-M5"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Lumiere%20Super%20ELJY%20type3%20-%20LYPAR%2050mm%20f3.5.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lumière Super ELJY"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20Lumix%20DC-G100%2024%20Oct%202020b.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Panasonic Lumix DC-G100"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Right%20Front%20Body%20Black%20OM-5-II%2014-150mm%20Lens%20Jul26%20A7CR%2011368-71%20zsp.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "OM System OM-5 Mark II + M.Zuiko 14-150mm F4.0-5.6 II kit"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Leica II"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Contax Ia-CnAM 43086"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20CCD-V8AF%20camcorder-CnAM%2043583-IMG%205358-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sony CCD-V8AF camcorder"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Sony%20DVD%20DCR-PC7E%20camcorder-CnAM%2043799-IMG%205360-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Sony DCR-PC7E camcorder"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/JVC%20GR%20C1S%20camcorder-CnAM%2043196-IMG%205359-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "JVC GR C1S camcorder"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Hasselblad 500 EL/M at Cité de l'Espace"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Leica II"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Fotothek%20df%20n-35%200000052%20Facharbeiter%20f%C3%BCr%20Reproduktionstechnik.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Chromagraph DC 300"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Nikon%20Coolscan%20SF210.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Nikon Coolscan 5000 ED"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20XM%20img%201822.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Minolta X-1"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20LTL%202.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Praktica LTL2"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PAS-13%28V%291%20Light%20Weapon%20Thermal%20Sight%20%28LWTS%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "AN/PAS-13"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/CueCat%20barcode%20scanner.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "CueCat"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%20i-Zone%20instant%20camera%20and%20film%20cartridge.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "I-Zone"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Topcon%20RE-Super.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Topcon RE-Super"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/2015-05%20Polaroid%20P.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Polaroid Palette"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20QuickCam-P4191210-black.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech QuickCam-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Logitech%20VideoMan-P4191214-white.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Logitech VideoMan-Musée Bolo"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-revolver-CNAM%2016477-IMG%205218-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photo-revolver-CNAM 16477"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20DCS-CnAM%2043706-IMG%205344-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kodak F3 DCS-CnAM 43706"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photographic%20hat-CNAM%2043936-IMG%205234-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photographic hat-CNAM 43936"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo-Tie-CNAM%2016900-IMG%205222-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photo-Tie"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Secret%20camera-CNAM%2016896-IMG%205229-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Secret camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photoret-CNAM%2016441-IMG%205225-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photoret spy camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photo%20album%20camera-CNAM%2016483-IMG%205238-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Photo album camera-CNAM 16483"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Super%20Eljy-CnAM%2040831-IMG%205266-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Super Eljy-CnAM 40831"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL%2C%201968%2C%20identical%20to%20that%20used%20on%20Apollo%2011%20mission%20to%20moon%20-%20Mus%C3%A9e%20Nic%C3%A9phore%20Ni%C3%A9pce%20-%20DSC06009.JPG"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%20-%20Appareil%20photographique%20dit%20%C2%ABPhoto-Carnet%C2%BB%20de%20Rudolph%20Kr%C3%BCgener%2C%201888.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Photo-notebook\" camera by Rudolph Krügener, 1888"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Stylophot%20by%20Secam%20-%20CnAM%2043089.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stylophot Luxe\" camera, circa 1950"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20-%20CnAM%2043910.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Steineck ABC"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Kombi%20by%20Alfred%20Kemper%2C%201892%20-%20CnAM%2013254-8.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "The Kombi"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Franceville%2C%201907%20-%20CnAM%2018824.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Le Franceville"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/AN%20PAS-35%20closeup.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "AN/PAS-35"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/BAE%20FWS-I%20mounted%20on%20M4.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "AN/PAS-36"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Steineck%20ABC%20CNAM-IMG%200552.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Steineck ABC spy camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Zdj%C4%99cie%20Kerfusia%20%28crop%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kerfuś"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PENTAX%2017%3B%20October%202024%20%2802%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "PENTAX 17"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20SDR-S26.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Panasonic SDR-S26"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Rollei%20SLX%20open.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rolleiflex SLX"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Rolleiflex-6008-2-rr.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Rolleiflex 6000 System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Panasonic%20AG-HPX371%20E%20Bild%203.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Panasonic AG-HPX371 E"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/K-W%20Praktina%20FX%20%2813830459144%29.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q139730875"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Camera%20obscura.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "camera obscura"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/%D0%A4%D0%BE%D1%82%D0%BE%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%20Contax%20II%20%D1%84%D0%BE%D1%82%D0%BE2.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "rangefinder camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/223038main%20WFC3%20FS%20img%20lg.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field Camera 3"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Replacing%20the%20Wide%20Field%20and%20Planetary%20Camera%20%281993%29%20%283823%29%20%28cropped%29.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field and Planetary Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20Reconnaissance%20Orbiter%20HiRISE.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "HiRISE"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Praktica%20STL-1%20with%20VOSS%20400mm%20lenz.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "photographic guns"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Themis-lg.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Thermal Emission Imaging System"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hubble%27s%20WFPC2%20%2812088153624%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Wide Field and Planetary Camera 2"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/HRSC%20-%20die%20Kamera%20an%20Bord%20von%20Mars%20Express%20%2816021403624%29.jpeg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "High Resolution Stereo Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20XM%20img%201822.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Minolta X-1"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Polaroid%20i-Zone%20instant%20camera%20and%20film%20cartridge.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "I-Zone"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Minolta%20AL-F.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Minolta AL-F"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Topcon%20RE-Super.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Topcon RE-Super"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20giant%20camera.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q12035185"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/2015-05%20Polaroid%20P.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Polaroid Palette"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Aiglon-CnAM%2043095-IMG%205259-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Aiglon-CnAM 43095"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Kodak%20DCS-CnAM%2043706-IMG%205344-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Kodak F3 DCS-CnAM 43706"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/2020-10-18%20Openluchtmuseum%20Arnhem%20ZvD%2006.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Mandel Photo Postcard Machine"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Stereo%20Block%20Notes%20-%20CnAM%2016941%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stereo Block Notes\" stereoscopic camera - CnAM 16941"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9r%C3%A9o-Panoramique%20camera%20-%20CnAM%2018454%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stéréo-Panoramique\" stereoscopic camera - CnAM 18454"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Automatic%20stereoscopic%20camera%20by%20Bertsch%20-%20CnAM%2016367.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Automatic stereoscopic camera\" by Auguste Adolphe Bertsch, 1860"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Photosph%C3%A8re%20-%20CnAM%2020828%20-%2002.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Photosphère\" stereoscopic camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Summum%20by%20Louis%20Leullier%20-%20CnAM%2043098.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Summum stereoscopic camera\" by Louis Leullier, 1925"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Le%20Physiographe%20by%20L%C3%A9on%20Bloch%20-%20CnAM%2013579-1.jpg"
+        },
+        "itemLabel": {
+          "type": "literal",
+          "value": "Q105064193"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/St%C3%A9r%C3%A9lux%20by%20Lumi%C3%A8re%20%26%20Cie%20-%20CnAM%2043091.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Stérélux\" stereoscopic camera, circa 1920"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica%20I%20A%201926%20-%20Mus%C3%A9e%20des%20arts%20et%20m%C3%A9tiers.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Leica I (A)\" camera, 1926"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/%22Carmen%22%20camera%20-%20CnAM%2020651.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "\"Carmen\" camera, circa 1930"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mus%C3%A9e%20des%20Arts%20et%20M%C3%A9tiers%20-%20Chambre%20%C3%A0%20tiroir%20pour%20daguerr%C3%A9otype.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Daguerreotype camera - CnAM 9553-7"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/LROC%20Cameras%20%28LROC139%29.png"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Lunar Reconnaissance Orbiter Camera"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PENTAX%2017%3B%20October%202024%20%2802%29.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "PENTAX 17"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Leica-II-Camera-1932%20cropped.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Leica II"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Contax%20Ia-CnAM%2043086-IMG%205268-gradient.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Contax Ia-CnAM 43086"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL%2C%201968%2C%20identical%20to%20that%20used%20on%20Apollo%2011%20mission%20to%20moon%20-%20Mus%C3%A9e%20Nic%C3%A9phore%20Ni%C3%A9pce%20-%20DSC06009.JPG"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Hasselblad 500 EL, 1968 - Musée Nicéphore Niépce"
+        }
+      },
+      {
+        "img": {
+          "type": "uri",
+          "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Hasselblad%20500%20EL-M%20at%20Cit%C3%A9%20de%20l%C2%B4Espace-IMG%201776.jpg"
+        },
+        "itemLabel": {
+          "xml:lang": "en",
+          "type": "literal",
+          "value": "Hasselblad 500 EL/M at Cité de l'Espace"
+        }
+      }
+    ]
+  }
+}

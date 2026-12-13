@@ -1,0 +1,1807 @@
+{
+  "result_count": 70,
+  "page_count": 5,
+  "page_size": 15,
+  "page": 1,
+  "results": [
+    {
+      "id": "398960ac-b51c-4d2e-9133-39b0c6dcd99f",
+      "title": "Ca 1980 Monami darkroom enlarging easel",
+      "indexed_on": "2026-03-28T00:26:40.333444Z",
+      "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=187229636",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Ca_1980_Monami_darkroom_enlarging_easel.jpg",
+      "creator": "R. Henrik Nilsson",
+      "creator_url": "https://commons.wikimedia.org/wiki/User:R._Henrik_Nilsson",
+      "license": "by",
+      "license_version": "4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "provider": "wikimedia",
+      "source": "wikimedia",
+      "category": null,
+      "filesize": 1257136,
+      "filetype": "jpg",
+      "tags": [],
+      "attribution": "\"Ca 1980 Monami darkroom enlarging easel\" by R. Henrik Nilsson is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.",
+      "fields_matched": [
+        "title",
+        "description"
+      ],
+      "mature": false,
+      "height": 2860,
+      "width": 3196,
+      "thumbnail": "https://api.openverse.org/v1/images/398960ac-b51c-4d2e-9133-39b0c6dcd99f/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/398960ac-b51c-4d2e-9133-39b0c6dcd99f/",
+      "related_url": "https://api.openverse.org/v1/images/398960ac-b51c-4d2e-9133-39b0c6dcd99f/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "784ddee4-02df-432d-b361-c144bab02aea",
+      "title": "Playground climbing gym, Irvine, CA, 1981",
+      "indexed_on": "2020-05-06T09:22:26.610077Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/26209464@N00/284163967",
+      "url": "https://live.staticflickr.com/114/284163967_4134d4e02a_b.jpg",
+      "creator": "simonov",
+      "creator_url": "https://www.flickr.com/photos/26209464@N00",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1981",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "irvine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "masonpark",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mountain",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "posterization",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Playground climbing gym, Irvine, CA, 1981\" by simonov is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 776,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/784ddee4-02df-432d-b361-c144bab02aea/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/784ddee4-02df-432d-b361-c144bab02aea/",
+      "related_url": "https://api.openverse.org/v1/images/784ddee4-02df-432d-b361-c144bab02aea/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "65c50dc0-f9f5-4881-9f5b-478a263eb079",
+      "title": "darkroom under construction",
+      "indexed_on": "2019-01-09T15:50:09.407538Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/37089490@N06/4239382512",
+      "url": "https://live.staticflickr.com/2673/4239382512_3263026c80_b.jpg",
+      "creator": "thart2009",
+      "creator_url": "https://www.flickr.com/photos/37089490@N06",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tomhart",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"darkroom under construction\" by thart2009 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 833,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/65c50dc0-f9f5-4881-9f5b-478a263eb079/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/65c50dc0-f9f5-4881-9f5b-478a263eb079/",
+      "related_url": "https://api.openverse.org/v1/images/65c50dc0-f9f5-4881-9f5b-478a263eb079/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "2d302e03-6dc9-42c5-8fdf-176d2f77af03",
+      "title": "Adrian ii",
+      "indexed_on": "2016-11-16T21:14:20.107380Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/42345348@N00/10588951",
+      "url": "https://live.staticflickr.com/8/10588951_8bba4f5663_b.jpg",
+      "creator": "Bombardier",
+      "creator_url": "https://www.flickr.com/photos/42345348@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": 71878,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "adrian",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "blackandwhite",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "bw",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "difficult",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "experiments",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "light",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "lightpainting",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "longexposure",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "psfk",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "art",
+          "accuracy": 0.95285,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "body",
+          "accuracy": 0.95277,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "dark",
+          "accuracy": 0.94339,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "frame",
+          "accuracy": 0.91191,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "ghost",
+          "accuracy": 0.95123,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "Halloween",
+          "accuracy": 0.92937,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "horror",
+          "accuracy": 0.90351,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "monochrome",
+          "accuracy": 0.92611,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "smoke",
+          "accuracy": 0.91859,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "woman",
+          "accuracy": 0.90157,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Adrian ii\" by Bombardier is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 693,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/2d302e03-6dc9-42c5-8fdf-176d2f77af03/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/2d302e03-6dc9-42c5-8fdf-176d2f77af03/",
+      "related_url": "https://api.openverse.org/v1/images/2d302e03-6dc9-42c5-8fdf-176d2f77af03/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "6ca30035-b83a-4a69-9b92-65c03eb15c32",
+      "title": "Chloe's Kitten 1979",
+      "indexed_on": "2020-04-22T17:49:30.171841Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/10630857@N04/5055095764",
+      "url": "https://live.staticflickr.com/4149/5055095764_14bfd5bd7a.jpg",
+      "creator": "Roger Blackwell",
+      "creator_url": "https://www.flickr.com/photos/10630857@N04",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "enlargement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fp4film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "kitten",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "monochrome",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "negativecopy",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "reversingring",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "adorable",
+          "accuracy": 0.94136,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "animal",
+          "accuracy": 0.99009,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "cat",
+          "accuracy": 0.9985,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "cute",
+          "accuracy": 0.99454,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "domestic",
+          "accuracy": 0.94728,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "downy",
+          "accuracy": 0.95451,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "eye",
+          "accuracy": 0.97829,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "fur",
+          "accuracy": 0.9894,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "furry",
+          "accuracy": 0.90329,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "grey",
+          "accuracy": 0.91214,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "hair",
+          "accuracy": 0.93011,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "kitten",
+          "accuracy": 0.98921,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "little",
+          "accuracy": 0.96614,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "looking",
+          "accuracy": 0.93374,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "mammal",
+          "accuracy": 0.97349,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "pet",
+          "accuracy": 0.98893,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "portrait",
+          "accuracy": 0.95978,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "whisker",
+          "accuracy": 0.97438,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "young",
+          "accuracy": 0.96638,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Chloe's Kitten 1979\" by Roger Blackwell is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 363,
+      "width": 500,
+      "thumbnail": "https://api.openverse.org/v1/images/6ca30035-b83a-4a69-9b92-65c03eb15c32/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/6ca30035-b83a-4a69-9b92-65c03eb15c32/",
+      "related_url": "https://api.openverse.org/v1/images/6ca30035-b83a-4a69-9b92-65c03eb15c32/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "7ec400b0-3694-46c8-9a54-32254c4afc50",
+      "title": "prints",
+      "indexed_on": "2018-11-07T20:03:57.748699Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/97867688@N00/98204766",
+      "url": "https://live.staticflickr.com/21/98204766_eda68ef8a4_b.jpg",
+      "creator": "s2art",
+      "creator_url": "https://www.flickr.com/photos/97867688@N00",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "2006",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "6x6",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ansco120",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "art",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "australia",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "australiainpictures",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "beakers",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "chemistry",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "clothesline",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fan",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fibre",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "forte",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "funnel",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "jugs",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "melbswest",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "paper",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "pc3020",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "prints",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sink",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sinks",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sunshine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tmblrpc3020",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "trays",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "trove",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "troveaus",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "unfound",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "urbanlandscape",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "victoria",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"prints\" by s2art is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 768,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/7ec400b0-3694-46c8-9a54-32254c4afc50/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/7ec400b0-3694-46c8-9a54-32254c4afc50/",
+      "related_url": "https://api.openverse.org/v1/images/7ec400b0-3694-46c8-9a54-32254c4afc50/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "1364da08-9380-4baf-bd94-21bbb71f1d48",
+      "title": "47th St Photo camera mail order price list feb 76",
+      "indexed_on": "2020-04-16T11:18:18.781326Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/5715119151",
+      "url": "https://live.staticflickr.com/2586/5715119151_92a88bce51_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1976",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "47thstphoto",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "february",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "list",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mail",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "modern",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "order",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "phtography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "price",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "prices",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "street",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "business",
+          "accuracy": 0.91174,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.9104,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "text",
+          "accuracy": 0.90376,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"47th St Photo camera mail order price list feb 76\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description"
+      ],
+      "mature": false,
+      "height": 721,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/1364da08-9380-4baf-bd94-21bbb71f1d48/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/1364da08-9380-4baf-bd94-21bbb71f1d48/",
+      "related_url": "https://api.openverse.org/v1/images/1364da08-9380-4baf-bd94-21bbb71f1d48/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "05faa1fe-2869-4d5a-a231-b6004d863c78",
+      "title": "Omega Darkroom 1978",
+      "indexed_on": "2016-11-17T18:16:40.883074Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/3693943020",
+      "url": "https://live.staticflickr.com/3605/3693943020_07b3a7304a_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1978",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "omega",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "adult",
+          "accuracy": 0.94203,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "indoors",
+          "accuracy": 0.92608,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "people",
+          "accuracy": 0.9641,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "woman",
+          "accuracy": 0.90251,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Omega Darkroom 1978\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 749,
+      "thumbnail": "https://api.openverse.org/v1/images/05faa1fe-2869-4d5a-a231-b6004d863c78/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/05faa1fe-2869-4d5a-a231-b6004d863c78/",
+      "related_url": "https://api.openverse.org/v1/images/05faa1fe-2869-4d5a-a231-b6004d863c78/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "b87d4ee5-68a0-4237-802d-569fc9ee9daf",
+      "title": "Omega darkroom 1977",
+      "indexed_on": "2020-04-25T00:06:30.368557Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/3693943092",
+      "url": "https://live.staticflickr.com/2461/3693943092_14dacf94c5_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1977",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "omega",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "adult",
+          "accuracy": 0.95179,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "man",
+          "accuracy": 0.91764,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "music",
+          "accuracy": 0.91588,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "people",
+          "accuracy": 0.96566,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Omega darkroom 1977\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 747,
+      "thumbnail": "https://api.openverse.org/v1/images/b87d4ee5-68a0-4237-802d-569fc9ee9daf/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/b87d4ee5-68a0-4237-802d-569fc9ee9daf/",
+      "related_url": "https://api.openverse.org/v1/images/b87d4ee5-68a0-4237-802d-569fc9ee9daf/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "e2c1a4d8-714c-4d78-9e7f-a6d4f7f477a2",
+      "title": "Zeiss Ikon 1940",
+      "indexed_on": "2016-11-17T02:12:29.980684Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/4290411186",
+      "url": "https://live.staticflickr.com/2746/4290411186_2da9a28b8d_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1940",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "40s",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "bx",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "carl",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ikon",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ikonta",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "omega",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "simmon",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "zeiss",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "article",
+          "accuracy": 0.94936,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "information",
+          "accuracy": 0.92015,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "magazine",
+          "accuracy": 0.91412,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "newspaper",
+          "accuracy": 0.99114,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "page",
+          "accuracy": 0.94017,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.90531,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "print",
+          "accuracy": 0.90978,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "text",
+          "accuracy": 0.97161,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Zeiss Ikon 1940\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 759,
+      "thumbnail": "https://api.openverse.org/v1/images/e2c1a4d8-714c-4d78-9e7f-a6d4f7f477a2/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/e2c1a4d8-714c-4d78-9e7f-a6d4f7f477a2/",
+      "related_url": "https://api.openverse.org/v1/images/e2c1a4d8-714c-4d78-9e7f-a6d4f7f477a2/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "5a689177-f11d-444e-97a5-6063be72da83",
+      "title": "but first coffee",
+      "indexed_on": "2020-03-26T00:17:03.285910Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/55128416@N05/30015141381",
+      "url": "https://live.staticflickr.com/5041/30015141381_e30f797c3b_b.jpg",
+      "creator": "brenkee",
+      "creator_url": "https://www.flickr.com/photos/55128416@N05",
+      "license": "cc0",
+      "license_version": "1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "14",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "a1",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "analog",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "bokeh",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "bokehlicious",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "canon",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "coffeeshirt",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "dof",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fd",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "filmisnotdead",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fp4",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ilford",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "lc29",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magnifax",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "meopta",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "minolta",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rokkor",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tilt",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "wetprint",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"but first coffee\" by brenkee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 716,
+      "thumbnail": "https://api.openverse.org/v1/images/5a689177-f11d-444e-97a5-6063be72da83/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/5a689177-f11d-444e-97a5-6063be72da83/",
+      "related_url": "https://api.openverse.org/v1/images/5a689177-f11d-444e-97a5-6063be72da83/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "ed3a4e52-afd5-464f-937c-1d4f6a528a7d",
+      "title": "darkroom update (b)",
+      "indexed_on": "2016-11-16T20:19:46.505727Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/37089490@N06/4452298292",
+      "url": "https://live.staticflickr.com/4023/4452298292_44357ec5d9_b.jpg",
+      "creator": "thart2009",
+      "creator_url": "https://www.flickr.com/photos/37089490@N06",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "tomhart",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "cabinet",
+          "accuracy": 0.90777,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "chair",
+          "accuracy": 0.97544,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "contemporary",
+          "accuracy": 0.91391,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "desk",
+          "accuracy": 0.91288,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "family",
+          "accuracy": 0.91407,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "furniture",
+          "accuracy": 0.99811,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "home",
+          "accuracy": 0.97934,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "house",
+          "accuracy": 0.94518,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "indoors",
+          "accuracy": 0.99391,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "interior design",
+          "accuracy": 0.97937,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "lamp",
+          "accuracy": 0.90188,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "room",
+          "accuracy": 0.99607,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "seat",
+          "accuracy": 0.98415,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "shelf",
+          "accuracy": 0.90641,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "table",
+          "accuracy": 0.9851,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "trading floor",
+          "accuracy": 0.91679,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "window",
+          "accuracy": 0.91839,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"darkroom update (b)\" by thart2009 is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "description",
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 768,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/ed3a4e52-afd5-464f-937c-1d4f6a528a7d/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/ed3a4e52-afd5-464f-937c-1d4f6a528a7d/",
+      "related_url": "https://api.openverse.org/v1/images/ed3a4e52-afd5-464f-937c-1d4f6a528a7d/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "dcd6c118-a94a-4c94-9a66-78699c879e94",
+      "title": "Beseler 23C Enlarger & Darkroom Kit - 1960",
+      "indexed_on": "2020-04-15T13:43:31.229822Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/5338939720",
+      "url": "https://live.staticflickr.com/5245/5338939720_42fca0a594_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1960",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "23c",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "april",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "beseler",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photo",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "popularphotography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sixties",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "illustration",
+          "accuracy": 0.97934,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "old",
+          "accuracy": 0.90039,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.97595,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "post",
+          "accuracy": 0.91247,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "print",
+          "accuracy": 0.93472,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "retro",
+          "accuracy": 0.95943,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "symbol",
+          "accuracy": 0.91877,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "technology",
+          "accuracy": 0.92072,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "vectors",
+          "accuracy": 0.91356,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "vintage",
+          "accuracy": 0.97041,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Beseler 23C Enlarger & Darkroom Kit - 1960\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 738,
+      "thumbnail": "https://api.openverse.org/v1/images/dcd6c118-a94a-4c94-9a66-78699c879e94/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/dcd6c118-a94a-4c94-9a66-78699c879e94/",
+      "related_url": "https://api.openverse.org/v1/images/dcd6c118-a94a-4c94-9a66-78699c879e94/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "65bc3227-a02c-44e5-b375-c6a58ab73bc9",
+      "title": "broken wing",
+      "indexed_on": "2020-03-06T15:38:11.317530Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/55128416@N05/30321462682",
+      "url": "https://live.staticflickr.com/5559/30321462682_ca829438b0_b.jpg",
+      "creator": "brenkee",
+      "creator_url": "https://www.flickr.com/photos/55128416@N05",
+      "license": "cc0",
+      "license_version": "1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "10x15paper",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "broken",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "damselfly",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "dead",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlargement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "insect",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "macro",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magnifax",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "meopta",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "wing",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"broken wing\" by brenkee is marked with CC0 1.0. To view the terms, visit https://creativecommons.org/publicdomain/zero/1.0/.",
+      "fields_matched": [
+        "description",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 573,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/65bc3227-a02c-44e5-b375-c6a58ab73bc9/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/65bc3227-a02c-44e5-b375-c6a58ab73bc9/",
+      "related_url": "https://api.openverse.org/v1/images/65bc3227-a02c-44e5-b375-c6a58ab73bc9/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "44032773-c24e-4265-ba7d-769e69edfb6a",
+      "title": "Durst Darkroom 2001 (1976)",
+      "indexed_on": "2016-11-16T21:11:40.808662Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/3771956306",
+      "url": "https://live.staticflickr.com/2614/3771956306_61061eddf3_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1976",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "darkroom2001",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "durst",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "enlarger",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "f30",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "f60",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "future",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "booklet",
+          "accuracy": 0.93687,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "business",
+          "accuracy": 0.94343,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "data",
+          "accuracy": 0.93611,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "document",
+          "accuracy": 0.94012,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "facts",
+          "accuracy": 0.95604,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "form",
+          "accuracy": 0.91892,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "graph",
+          "accuracy": 0.91388,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "information",
+          "accuracy": 0.96295,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "label",
+          "accuracy": 0.9159,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "layout",
+          "accuracy": 0.92291,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "newspaper",
+          "accuracy": 0.949,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "page",
+          "accuracy": 0.98668,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "paper",
+          "accuracy": 0.97291,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "presentation",
+          "accuracy": 0.93816,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "template",
+          "accuracy": 0.93485,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "text",
+          "accuracy": 0.93067,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "vectors",
+          "accuracy": 0.94916,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "World Wide Web",
+          "accuracy": 0.93443,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "written report",
+          "accuracy": 0.95092,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Durst Darkroom 2001 (1976)\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 719,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/44032773-c24e-4265-ba7d-769e69edfb6a/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/44032773-c24e-4265-ba7d-769e69edfb6a/",
+      "related_url": "https://api.openverse.org/v1/images/44032773-c24e-4265-ba7d-769e69edfb6a/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}

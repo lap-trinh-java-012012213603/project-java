@@ -92,10 +92,10 @@ describe("FE-C02 httpClient, UUIDv7 Idempotency-Key & Single-Flight Refresh Mute
 
     expect(capturedConfigs).toHaveLength(3);
 
-    // 1. GET /archive/*: có Bearer token & X-User-Id, không sinh Idempotency-Key
+    // 1. GET /archive/*: có Bearer token, không đính X-User-Id (tránh lỗi CORS) và không sinh Idempotency-Key
     const getHeaders = AxiosHeaders.from(capturedConfigs[0].headers);
     expect(getHeaders.get("Authorization")).toBe("Bearer valid-jwt-token");
-    expect(getHeaders.get("X-User-Id")).toBe(mockUser.id);
+    expect(getHeaders.get("X-User-Id")).toBeUndefined();
     expect(getHeaders.get("Idempotency-Key")).toBeUndefined();
 
     // 2. POST ngoài /archive: tự động gắn Bearer token + Idempotency-Key chuẩn UUIDv7, không đính X-User-Id tránh lỗi CORS

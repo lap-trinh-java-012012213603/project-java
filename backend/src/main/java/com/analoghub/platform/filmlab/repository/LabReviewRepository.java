@@ -12,4 +12,6 @@ public interface LabReviewRepository extends JpaRepository<LabReview, UUID> {
     boolean existsByOrderId(UUID orderId);
 
     List<LabReview> findByLabIdAndModerationStatus(UUID labId, String moderationStatus);
+
+    List<LabReview> findByLabIdAndModerationStatusOrderByCreatedAtDesc(UUID labId, String moderationStatus);
 }

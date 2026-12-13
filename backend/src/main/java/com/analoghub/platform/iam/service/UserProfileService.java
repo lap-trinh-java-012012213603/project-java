@@ -2,6 +2,7 @@ package com.analoghub.platform.iam.service;
 
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
+import com.analoghub.platform.common.security.LabMembershipLookup;
 import com.analoghub.platform.common.storage.StorageCategory;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.iam.domain.User;
@@ -12,8 +13,9 @@ import com.analoghub.platform.iam.dto.UserProfileDto;
 import com.analoghub.platform.iam.repository.UserRepository;
 import com.analoghub.platform.iam.repository.UserRoleRepository;
 import com.analoghub.platform.security.SecurityContextUtils;
-import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -22,8 +24,10 @@ import tools.jackson.databind.ObjectMapper;
 
 import java.io.IOException;
 import java.time.Duration;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 
@@ -32,7 +36,6 @@ import java.util.UUID;
  */
 @Slf4j
 @Service
-@RequiredArgsConstructor
 public class UserProfileService {
 
     public static final String USER_PROFILE_CACHE_PREFIX = "iam:user_profile:";
@@ -44,6 +47,34 @@ public class UserProfileService {
     private final StorageService storageService;
     private final StringRedisTemplate stringRedisTemplate;
     private final ObjectMapper objectMapper;
+    private final @Nullable LabMembershipLookup labMembershipLookup;
+
+    public UserProfileService(
+            UserRepository userRepository,
+            UserRoleRepository userRoleRepository,
+            StorageService storageService,
+            StringRedisTemplate stringRedisTemplate,
+            ObjectMapper objectMapper
+    ) {
+        this(userRepository, userRoleRepository, storageService, stringRedisTemplate, objectMapper, null);
+    }
+
+    @Autowired
+    public UserProfileService(
+            UserRepository userRepository,
+            UserRoleRepository userRoleRepository,
+            StorageService storageService,
+            StringRedisTemplate stringRedisTemplate,
+            ObjectMapper objectMapper,
+            @Nullable LabMembershipLookup labMembershipLookup
+    ) {
+        this.userRepository = userRepository;
+        this.userRoleRepository = userRoleRepository;
+        this.storageService = storageService;
+        this.stringRedisTemplate = stringRedisTemplate;
+        this.objectMapper = objectMapper;
+        this.labMembershipLookup = labMembershipLookup;
+    }
 
     /**
      * API 4.7: Retrieves current user's profile and active roles, reading through Redis cache
@@ -255,11 +286,44 @@ public class UserProfileService {
                 .accountStatus(user.getAccountStatus())
                 .authProvider(user.getAuthProvider())
                 .roles(roles)
-                .labMemberships(List.of())
+                .labMemberships(resolveLabMemberships(user.getId()))
                 .stylePreferences(StylePreferencesDto.fromMap(user.getStylePreferences()))
                 .createdAt(user.getCreatedAt())
                 .updatedAt(user.getUpdatedAt())
                 .build();
+    }
+
+    private List<Map<String, Object>> resolveLabMemberships(UUID userId) {
+        if (labMembershipLookup == null || userId == null) {
+            return List.of();
+        }
+        try {
+            List<LabMembershipLookup.LabMembershipSummary> memberships =
+                    labMembershipLookup.findLabMembershipsByMemberUserId(userId);
+            if (memberships == null || memberships.isEmpty()) {
+                return List.of();
+            }
+            return memberships.stream()
+                    .filter(m -> m != null && m.labId() != null)
+                    .map(m -> {
+                        Map<String, Object> item = new LinkedHashMap<>();
+                        item.put("labId", m.labId());
+                        if (m.labName() != null) {
+                            item.put("labName", m.labName());
+                        }
+                        if (m.labSlug() != null) {
+                            item.put("labSlug", m.labSlug());
+                        }
+                        if (m.memberRole() != null) {
+                            item.put("memberRole", m.memberRole());
+                        }
+                        return item;
+                    })
+                    .toList();
+        } catch (Exception ex) {
+            log.warn("[UserProfileService] Failed to resolve lab memberships for userId={}: {}", userId, ex.getMessage());
+            return List.of();
+        }
     }
 
     private UserProfileDto readCachedProfile(UUID userId) {

@@ -1,0 +1,445 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "28138728": {
+        "pageid": 28138728,
+        "ns": 6,
+        "title": "File:Ilford PAN F Black & white film.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3338446,
+            "width": 1898,
+            "height": 2876,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ilford_PAN_F_Black_%26_white_film.jpg/960px-Ilford_PAN_F_Black_%26_white_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1212,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ilford_PAN_F_Black_%26_white_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ilford_PAN_F_Black_%26_white_film.jpg/960px-Ilford_PAN_F_Black_%26_white_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1212,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ilford_PAN_F_Black_%26_white_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ilford_PAN_F_Black_%26_white_film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ilford_PAN_F_Black_%26_white_film.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/28138728",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-02-25 09:25:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ilford PAN F Black & white film",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D7000|Self-published work|Files by User:Dnalor 01|135 film cartridges|Ilford PAN F",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "valued",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ilford PAN F Black &amp; white film",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-09-08 11:22:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dnalor_01\" title=\"User:Dnalor 01\">Dnalor 01</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This photograph was taken by <b><a href=\"https://en.wikipedia.org/wiki/de:User:Dnalor_01\" class=\"extiw\" title=\"w:de:User:Dnalor 01\">Dnalor_01</a></b> and released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author, the Source (Wikimedia Commons) and the license (CC-BY-SA 3.0) close to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 at",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 at",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-at",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "3650326": {
+        "pageid": 3650326,
+        "ns": 6,
+        "title": "File:Ilford Pan F 50.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 290623,
+            "width": 759,
+            "height": 509,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ilford_Pan_F_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 800,
+            "thumbheight": 536,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ilford_Pan_F_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 536
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Ilford_Pan_F_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ilford_Pan_F_50.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/3650326",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2008-03-02 16:17:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ilford Pan F 50",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|35 mm film|License migration redundant|CC-BY-SA-4.0,3.0,2.5,2.0,1.0|Self-published work|Film canisters|Ilford PAN F",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Ilford Pan F 50",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2008",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Mariuszjbie&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Mariuszjbie (page does not exist)\">Mariuszjbie</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "82336917": {
+        "pageid": 82336917,
+        "ns": 6,
+        "title": "File:Ilford Pan F Plus 50 - DXO PhotoLab.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11903944,
+            "width": 6240,
+            "height": 4160,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg/960px-Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg/1920px-Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg/960px-Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg/1920px-Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ilford_Pan_F_Plus_50_-_DXO_PhotoLab.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/82336917",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-09-19 19:10:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ilford Pan F Plus 50 - DXO PhotoLab",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Broadstairs 2017 1 DxO PhotoLab FilmPack black and white film emulation",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This image is one of a number of the same photograph created from one particular otherwise non-processed <a href=\"https://en.wikipedia.org/wiki/Raw_image_format\" class=\"extiw\" title=\"en:Raw image format\">RAW image</a> rendered in <a href=\"https://en.wikipedia.org/wiki/DxO_PhotoLab\" class=\"extiw\" title=\"en:DxO PhotoLab\">DxO PhotoLab 2 Elite</a> through a 'Black &amp; white' tool range designed to digitally emulate different film stocks. This particular black &amp; white film stock emulation is in the file title.<br><br><b>Mobile device view</b> (Sep 2019): Wikimedia makes it difficult to immediately view photo groups related to this image. To see its most relevant allied photos, click  on <a href=\"//commons.wikimedia.org/wiki/Category:DxO_PhotoLab_FilmPack_black_and_white_film_emulation\" title=\"Category:DxO PhotoLab FilmPack black and white film emulation\">FilmPack black and white emulation</a>, <a href=\"//commons.wikimedia.org/wiki/Category:Digitally_manipulated_photographs\" title=\"Category:Digitally manipulated photographs\">Digitally manipulated photographs</a>, and this uploader's <a href=\"//commons.wikimedia.org/wiki/Category:Images_digitally_modified_by_Acabashi\" title=\"Category:Images digitally modified by Acabashi\">Digitally modified</a> images. You can add a beta click-through 'categories' button to the very bottom of photo-pages you view by going to settings... three-bar icon top left.<br><b>Desktop view</b> (Sep 2019): Wikimedia makes it difficult to immediately view the helpful category links where you can find images related to this one in a variety of ways; for these go to the very bottom of the page.<br><b>Camera</b>: <a href=\"https://en.wikipedia.org/wiki/Canon_EOS_6D_Mark_II\" class=\"extiw\" title=\"w:Canon EOS 6D Mark II\">Canon EOS 6D Mark II</a> with <a href=\"https://en.wikipedia.org/wiki/Canon_EF_24%E2%80%93105mm_lens\" class=\"extiw\" title=\"w:Canon EF 24–105mm lens\">Canon EF 24-105mm F4L IS USM</a> lens.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-08-17 17:58:13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Acabashi\" title=\"User:Acabashi\">Acabashi</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68324735": {
+        "pageid": 68324735,
+        "ns": 6,
+        "title": "File:Ilford Pan F Plus 50 135 film cartridge 01.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2261360,
+            "width": 2557,
+            "height": 3836,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg/960px-Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1200,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg/1920px-Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg/960px-Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1200,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg/1920px-Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ilford_Pan_F_Plus_50_135_film_cartridge_01.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324735",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:52:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Ilford Pan F Plus 50 135 film cartridge 01",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|135 film cartridges|Photos by User:El Grafo (studio)|Ilford PAN F plus",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A roll of Ilford Pan F Plus 50 Black and White film, expiring in 2016, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017574.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

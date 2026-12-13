@@ -16,23 +16,40 @@ import com.analoghub.platform.delivery.repository.DeliveryTaskRepository;
 import com.analoghub.platform.delivery.repository.DeliveryTrackingLogRepository;
 import com.analoghub.platform.delivery.repository.DeliveryWebhookLogRepository;
 import com.analoghub.platform.platformconfig.facade.PlatformConfigFacade;
-import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
+import org.springframework.boot.ApplicationArguments;
+import org.springframework.boot.ApplicationRunner;
+import org.springframework.core.env.Environment;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import tools.jackson.core.type.TypeReference;
 import tools.jackson.databind.ObjectMapper;
 
 import java.time.Instant;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+import java.util.Set;
 
+@Slf4j
 @Service
-@RequiredArgsConstructor
-public class LogisticsWebhookService {
+public class LogisticsWebhookService implements ApplicationRunner {
 
-    private static final String DEFAULT_AHA_SECRET = "ahamove-dev-webhook-secret";
-    private static final String DEFAULT_LLM_SECRET = "lalamove-dev-webhook-secret";
-    private static final String DEFAULT_MOCK_SECRET = "mock-dev-webhook-secret";
+    public static final String DEFAULT_AHA_SECRET = "ahamove-dev-webhook-secret";
+    public static final String DEFAULT_LLM_SECRET = "lalamove-dev-webhook-secret";
+    public static final String DEFAULT_MOCK_SECRET = "mock-dev-webhook-secret";
+    private static final Set<String> FORBIDDEN_PROD_SECRETS = Set.of(
+            DEFAULT_AHA_SECRET,
+            DEFAULT_LLM_SECRET,
+            DEFAULT_MOCK_SECRET,
+            "changeme",
+            "replace-me"
+    );
 
     private final DeliveryTaskRepository taskRepository;
     private final DeliveryTrackingLogRepository trackingLogRepository;
@@ -41,10 +58,101 @@ public class LogisticsWebhookService {
     private final DeliveryEventPublisher deliveryEventPublisher;
     private final PlatformConfigFacade platformConfigFacade;
     private final ObjectMapper objectMapper;
+    private final @Nullable Environment environment;
+    private final String configuredAhamoveSecret;
+    private final String configuredLalamoveSecret;
+    private final String configuredMockSecret;
+    private final boolean mockWebhookEnabledInProd;
+
+    public LogisticsWebhookService(
+            DeliveryTaskRepository taskRepository,
+            DeliveryTrackingLogRepository trackingLogRepository,
+            DeliveryWebhookLogRepository webhookLogRepository,
+            HmacSignatureVerifier signatureVerifier,
+            DeliveryEventPublisher deliveryEventPublisher,
+            PlatformConfigFacade platformConfigFacade,
+            ObjectMapper objectMapper
+    ) {
+        this(
+                taskRepository,
+                trackingLogRepository,
+                webhookLogRepository,
+                signatureVerifier,
+                deliveryEventPublisher,
+                platformConfigFacade,
+                objectMapper,
+                null,
+                "",
+                "",
+                "",
+                false
+        );
+    }
+
+    @Autowired
+    public LogisticsWebhookService(
+            DeliveryTaskRepository taskRepository,
+            DeliveryTrackingLogRepository trackingLogRepository,
+            DeliveryWebhookLogRepository webhookLogRepository,
+            HmacSignatureVerifier signatureVerifier,
+            DeliveryEventPublisher deliveryEventPublisher,
+            PlatformConfigFacade platformConfigFacade,
+            ObjectMapper objectMapper,
+            @Nullable Environment environment,
+            @Value("${app.delivery.webhooks.ahamove-secret:}") String configuredAhamoveSecret,
+            @Value("${app.delivery.webhooks.lalamove-secret:}") String configuredLalamoveSecret,
+            @Value("${app.delivery.webhooks.mock-secret:}") String configuredMockSecret,
+            @Value("${app.delivery.webhooks.mock-enabled:false}") boolean mockWebhookEnabledInProd
+    ) {
+        this.taskRepository = taskRepository;
+        this.trackingLogRepository = trackingLogRepository;
+        this.webhookLogRepository = webhookLogRepository;
+        this.signatureVerifier = signatureVerifier;
+        this.deliveryEventPublisher = deliveryEventPublisher;
+        this.platformConfigFacade = platformConfigFacade;
+        this.objectMapper = objectMapper;
+        this.environment = environment;
+        this.configuredAhamoveSecret = configuredAhamoveSecret != null ? configuredAhamoveSecret.trim() : "";
+        this.configuredLalamoveSecret = configuredLalamoveSecret != null ? configuredLalamoveSecret.trim() : "";
+        this.configuredMockSecret = configuredMockSecret != null ? configuredMockSecret.trim() : "";
+        this.mockWebhookEnabledInProd = mockWebhookEnabledInProd;
+    }
+
+    @Override
+    public void run(ApplicationArguments args) {
+        if (!isProdProfileActive()) {
+            return;
+        }
+        List<String> missingOrInsecure = new ArrayList<>();
+
+        String ahaSecret = resolveConfiguredSecret("ahamove.webhook_secret", configuredAhamoveSecret);
+        if (!isValidProdSecret(ahaSecret)) {
+            missingOrInsecure.add("ahamove.webhook_secret / AHAMOVE_WEBHOOK_SECRET");
+        }
+
+        String llmSecret = resolveConfiguredSecret("lalamove.webhook_secret", configuredLalamoveSecret);
+        if (!isValidProdSecret(llmSecret)) {
+            missingOrInsecure.add("lalamove.webhook_secret / LALAMOVE_WEBHOOK_SECRET");
+        }
+
+        if (mockWebhookEnabledInProd) {
+            String mockSecret = resolveConfiguredSecret("delivery.mock_webhook_secret", configuredMockSecret);
+            if (!isValidProdSecret(mockSecret)) {
+                missingOrInsecure.add("delivery.mock_webhook_secret / MOCK_LOGISTICS_WEBHOOK_SECRET");
+            }
+        }
+
+        if (!missingOrInsecure.isEmpty()) {
+            throw new IllegalStateException(
+                    "Fail-fast [prod]: Logistics webhook secret chưa được cấu hình hoặc đang dùng giá trị mặc định dev cho: "
+                            + String.join(", ", missingOrInsecure)
+            );
+        }
+    }
 
     @Transactional
     public WebhookProcessedResponse processAhamoveWebhook(String rawBody, String signatureHeader) {
-        String secret = platformConfigFacade.getStringOrDefault("ahamove.webhook_secret", DEFAULT_AHA_SECRET);
+        String secret = requireRuntimeSecret("ahamove.webhook_secret", configuredAhamoveSecret, DEFAULT_AHA_SECRET);
         if (!signatureVerifier.verifyAhamoveSignature(secret, rawBody, signatureHeader)) {
             throw new BusinessException(ErrorCode.UNAUTHORIZED, "Invalid X-Aha-Signature");
         }
@@ -103,7 +211,7 @@ public class LogisticsWebhookService {
 
     @Transactional
     public WebhookProcessedResponse processLalamoveWebhook(String rawBody, String authorizationHeader) {
-        String secret = platformConfigFacade.getStringOrDefault("lalamove.webhook_secret", DEFAULT_LLM_SECRET);
+        String secret = requireRuntimeSecret("lalamove.webhook_secret", configuredLalamoveSecret, DEFAULT_LLM_SECRET);
         if (!signatureVerifier.verifyLalamoveAuthorization(secret, "/api/v1/webhooks/logistics/lalamove", rawBody, authorizationHeader)) {
             throw new BusinessException(ErrorCode.UNAUTHORIZED, "Invalid Lalamove HMAC signature");
         }
@@ -161,7 +269,10 @@ public class LogisticsWebhookService {
 
     @Transactional
     public MockWebhookSimulatedResponse processMockWebhook(MockLogisticsWebhookRequest request, String mockSecretHeader) {
-        String expectedSecret = platformConfigFacade.getStringOrDefault("delivery.mock_webhook_secret", DEFAULT_MOCK_SECRET);
+        if (isProdProfileActive() && !mockWebhookEnabledInProd) {
+            throw new BusinessException(ErrorCode.ACCESS_DENIED, "Mock logistics webhook is disabled in production profile");
+        }
+        String expectedSecret = requireRuntimeSecret("delivery.mock_webhook_secret", configuredMockSecret, DEFAULT_MOCK_SECRET);
         if (mockSecretHeader == null || !expectedSecret.equals(mockSecretHeader.trim())) {
             throw new BusinessException(ErrorCode.UNAUTHORIZED, "Invalid X-Mock-Secret");
         }
@@ -218,6 +329,58 @@ public class LogisticsWebhookService {
         String publishedEvent = deliveryEventPublisher.publishStatusChangedEvent(task, request.note());
 
         return new MockWebhookSimulatedResponse(task.getId(), previousStatus, targetStatus.name(), publishedEvent, false);
+    }
+
+    private String requireRuntimeSecret(String dbConfigKey, String envSecret, String devFallbackSecret) {
+        String configured = resolveConfiguredSecret(dbConfigKey, envSecret);
+        if (isProdProfileActive()) {
+            if (!isValidProdSecret(configured)) {
+                throw new BusinessException(
+                        ErrorCode.UNAUTHORIZED,
+                        "Production webhook secret is not configured for " + dbConfigKey
+                );
+            }
+            return configured;
+        }
+        return (configured != null && !configured.isBlank()) ? configured : devFallbackSecret;
+    }
+
+    private @Nullable String resolveConfiguredSecret(String dbConfigKey, String envSecret) {
+        if (platformConfigFacade != null) {
+            try {
+                Optional<String> fromDb = platformConfigFacade.getString(dbConfigKey);
+                if (fromDb != null && fromDb.isPresent() && !fromDb.get().isBlank()) {
+                    return fromDb.get().trim();
+                }
+            } catch (Exception ex) {
+                log.debug("[LogisticsWebhook] Could not read {} from PlatformConfigFacade: {}", dbConfigKey, ex.getMessage());
+            }
+            if (!isProdProfileActive()) {
+                String fallbackFromMockOrDb = platformConfigFacade.getStringOrDefault(dbConfigKey, "");
+                if (fallbackFromMockOrDb != null && !fallbackFromMockOrDb.isBlank()) {
+                    return fallbackFromMockOrDb.trim();
+                }
+            }
+        }
+        if (envSecret != null && !envSecret.isBlank()) {
+            return envSecret.trim();
+        }
+        return null;
+    }
+
+    private boolean isProdProfileActive() {
+        if (environment == null) {
+            return false;
+        }
+        return Arrays.stream(environment.getActiveProfiles())
+                .anyMatch(profile -> "prod".equalsIgnoreCase(profile) || "production".equalsIgnoreCase(profile));
+    }
+
+    private static boolean isValidProdSecret(@Nullable String secret) {
+        if (secret == null || secret.isBlank()) {
+            return false;
+        }
+        return !FORBIDDEN_PROD_SECRETS.contains(secret.trim().toLowerCase());
     }
 
     private DeliveryTaskStatus mapAhamoveStatus(String status, String subStatus) {

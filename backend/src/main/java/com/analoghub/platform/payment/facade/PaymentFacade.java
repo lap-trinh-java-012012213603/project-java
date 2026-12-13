@@ -87,4 +87,8 @@ public interface PaymentFacade {
     default LedgerReconciliationReportDto reconcileLedger() {
         throw new UnsupportedOperationException("reconcileLedger not implemented");
     }
+
+    default BigDecimal calculateSucceededGmvBetween(Instant fromInclusive, Instant toExclusive) {
+        return BigDecimal.ZERO;
+    }
 }

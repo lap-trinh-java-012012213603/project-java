@@ -2,6 +2,21 @@ import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
 import { ssrSafeLocalStorage } from "../utils/storage";
 
+export type PrintPaperSize = "10x15" | "13x18";
+export type PrintPaperFinish = "MATTE" | "GLOSSY";
+
+export interface BookingPrintOption {
+  enabled: boolean;
+  size: PrintPaperSize;
+  finish: PrintPaperFinish;
+  pricePerRollVnd: number;
+}
+
+export const PRINT_OPTION_PRICES_VND: Record<PrintPaperSize, number> = {
+  "10x15": 45000,
+  "13x18": 65000,
+};
+
 export interface BookingDraftRollItem {
   draftItemId: string;
   servicePackageId: string;
@@ -15,6 +30,7 @@ export interface BookingDraftRollItem {
   rollQuantity: number;
   pushPullStops: number;
   specialInstructions?: string;
+  printOption?: BookingPrintOption;
 }
 
 export interface BookingDraftState {

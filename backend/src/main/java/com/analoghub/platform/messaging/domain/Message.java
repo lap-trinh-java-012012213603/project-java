@@ -45,11 +45,11 @@ public class Message {
     @Column(name = "message_type", length = 32, nullable = false, updatable = false)
     private ChatMessageType messageType;
 
-    @Column(name = "content", columnDefinition = "text", nullable = false, updatable = false)
+    @Column(name = "content", columnDefinition = "text", nullable = false)
     private String content;
 
     @JdbcTypeCode(SqlTypes.JSON)
-    @Column(name = "metadata_payload", columnDefinition = "jsonb", nullable = false, updatable = false)
+    @Column(name = "metadata_payload", columnDefinition = "jsonb", nullable = false)
     private Map<String, Object> metadataPayload;
 
     @Column(name = "created_at", nullable = false, updatable = false)

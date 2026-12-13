@@ -1,0 +1,543 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "12151550": {
+        "pageid": 12151550,
+        "ns": 6,
+        "title": "File:Provia100FRDPIIIBoxBack.JPG",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 983514,
+            "width": 2099,
+            "height": 1803,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Provia100FRDPIIIBoxBack.JPG/1280px-Provia100FRDPIIIBoxBack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1099,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/20/Provia100FRDPIIIBoxBack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Provia100FRDPIIIBoxBack.JPG/1280px-Provia100FRDPIIIBoxBack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1099,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/20/Provia100FRDPIIIBoxBack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Provia100FRDPIIIBoxBack.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Provia100FRDPIIIBoxBack.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12151550",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-11-26 11:49:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Provia100FRDPIIIBoxBack",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax Optio S50|PD-user|Provia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Fujifilm\" class=\"extiw\" title=\"en:Fujifilm\">Fujifilm</a> <a href=\"https://en.wikipedia.org/wiki/Provia\" class=\"extiw\" title=\"en:Provia\">Provia</a> <a href=\"https://en.wikipedia.org/wiki/Film_speed\" class=\"extiw\" title=\"en:Film speed\">100</a>F [RDP III] <a href=\"https://en.wikipedia.org/wiki/135_film\" class=\"extiw\" title=\"en:135 film\">35mm</a> packaging - back of box",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "24 October 2008 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Liftarn\" title=\"User:Liftarn\">Liftarn</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:ML5\" class=\"extiw\" title=\"wikipedia:User:ML5\">ML5</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "7217926": {
+        "pageid": 7217926,
+        "ns": 6,
+        "title": "File:Provia100FRDPIIIBoxFront.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 468063,
+            "width": 2409,
+            "height": 1897,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Provia100FRDPIIIBoxFront.jpg/1280px-Provia100FRDPIIIBoxFront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1008,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/04/Provia100FRDPIIIBoxFront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Provia100FRDPIIIBoxFront.jpg/1280px-Provia100FRDPIIIBoxFront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1008,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/04/Provia100FRDPIIIBoxFront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Provia100FRDPIIIBoxFront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Provia100FRDPIIIBoxFront.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/7217926",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2009-07-05 19:49:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Provia100FRDPIIIBoxFront",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD-user|Provia|Fujifilm 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Fujifilm\" class=\"extiw\" title=\"en:Fujifilm\">Fujifilm</a> <a href=\"https://en.wikipedia.org/wiki/Provia\" class=\"extiw\" title=\"en:Provia\">Provia</a> <a href=\"https://en.wikipedia.org/wiki/Film_speed\" class=\"extiw\" title=\"en:Film speed\">100</a>F [RDP III] <a href=\"https://en.wikipedia.org/wiki/135_film\" class=\"extiw\" title=\"en:135 film\">35mm</a> packaging.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "24 October 2008 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/w/index.php?title=User:ML5&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:ML5 (page does not exist)\">ML5</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:ML5\" class=\"extiw\" title=\"wikipedia:User:ML5\">ML5</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "12151549": {
+        "pageid": 12151549,
+        "ns": 6,
+        "title": "File:Provia100FRDPIIIRoll.JPG",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1820405,
+            "width": 1920,
+            "height": 2560,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Provia100FRDPIIIRoll.JPG/1280px-Provia100FRDPIIIRoll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1707,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/60/Provia100FRDPIIIRoll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Provia100FRDPIIIRoll.JPG/1280px-Provia100FRDPIIIRoll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1707,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/60/Provia100FRDPIIIRoll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Provia100FRDPIIIRoll.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Provia100FRDPIIIRoll.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/12151549",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-11-26 11:49:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Provia100FRDPIIIRoll",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax Optio S50|PD-user|Provia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Fujifilm\" class=\"extiw\" title=\"en:Fujifilm\">Fujifilm</a> <a href=\"https://en.wikipedia.org/wiki/Provia\" class=\"extiw\" title=\"en:Provia\">Provia</a> <a href=\"https://en.wikipedia.org/wiki/Film_speed\" class=\"extiw\" title=\"en:Film speed\">100</a>F [RDP III] <a href=\"https://en.wikipedia.org/wiki/135_film\" class=\"extiw\" title=\"en:135 film\">35mm</a> roll.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "27 October 2008 (original upload date)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<bdi lang=\"en\" dir=\"ltr\">Transferred from <span class=\"plainlinks\"><a class=\"external text\" data-mw-original-href=\"//en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a></span> to Commons by <a href=\"//commons.wikimedia.org/wiki/User:Liftarn\" title=\"User:Liftarn\">Liftarn</a> using <a href=\"https://iw.toolforge.org/commonshelper/\" class=\"extiw\" title=\"toollabs:commonshelper/\">CommonsHelper</a>.</bdi>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:ML5\" class=\"extiw\" title=\"wikipedia:User:ML5\">ML5</a> at <a href=\"https://en.wikipedia.org/wiki/\" class=\"extiw\" title=\"wikipedia:\">English Wikipedia</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "37351557": {
+        "pageid": 37351557,
+        "ns": 6,
+        "title": "File:Provia 100F RDPIII Box with ISO film speed.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 921903,
+            "width": 2099,
+            "height": 1803,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg/1280px-Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1099,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg/1280px-Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1099,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Provia_100F_RDPIII_Box_with_ISO_film_speed.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/37351557",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-12-17 22:55:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Provia 100F RDPIII Box with ISO film speed",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Film speed|PD-user|Retouched pictures|Provia|Derivative versions",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Fujifilm\" class=\"extiw\" title=\"en:Fujifilm\">Fujifilm</a> <a href=\"https://en.wikipedia.org/wiki/Provia\" class=\"extiw\" title=\"en:Provia\">Provia</a> <a href=\"https://en.wikipedia.org/wiki/Film_speed\" class=\"extiw\" title=\"en:Film speed\">100</a>F [RDP III] <a href=\"https://en.wikipedia.org/wiki/135_film\" class=\"extiw\" title=\"en:135 film\">35mm</a> packaging - back of box",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "24 October 2008 (original upload date) 17 December 2014 (modified version)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "This file was derived from:  <a href=\"//commons.wikimedia.org/wiki/File:Provia100FRDPIIIBoxBack.JPG\" title=\"File:Provia100FRDPIIIBoxBack.JPG\">Provia100FRDPIIIBoxBack.JPG</a><br>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Uploader of original version (<a href=\"//commons.wikimedia.org/wiki/File:Provia100FRDPIIIBoxBack.JPG\" title=\"File:Provia100FRDPIIIBoxBack.JPG\">File:Provia100FRDPIIIBoxBack.JPG</a>) was <b><a href=\"https://en.wikipedia.org/wiki/User:ML5\" class=\"extiw\" title=\"en:User:ML5\">ML5</a></b> at <a class=\"external text\" data-mw-original-href=\"http://en.wikipedia.org\" href=\"https://en.wikipedia.org\">en.wikipedia</a>. <i>(Minor, non-creditable changes made by <a href=\"//commons.wikimedia.org/wiki/User:Ubcule\" title=\"User:Ubcule\">Ubcule</a></i>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "185429473": {
+        "pageid": 185429473,
+        "ns": 6,
+        "title": "File:Tractor in a Field in Wyoming County.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8942177,
+            "width": 3268,
+            "height": 2179,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tractor_in_a_Field_in_Wyoming_County.jpg/1280px-Tractor_in_a_Field_in_Wyoming_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tractor_in_a_Field_in_Wyoming_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tractor_in_a_Field_in_Wyoming_County.jpg/1280px-Tractor_in_a_Field_in_Wyoming_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tractor_in_a_Field_in_Wyoming_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Tractor_in_a_Field_in_Wyoming_County.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tractor_in_a_Field_in_Wyoming_County.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/185429473",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-03-03 17:50:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tractor in a Field in Wyoming County",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Agriculture in the United States|Agriculture in Pennsylvania|Self-published work|Files with coordinates missing SDC location of creation|Fields in Pennsylvania|Tractors in Pennsylvania|Scanned with PIE PrimeFilm XEs",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "41.622488",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-75.768577",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Nicholson Township, Wyoming County, Pennsylvania\n<p>Camera: Canon EOS Rebel 2000\n</p>\nFilm: Fujifilm Provia 100F",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-07-27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:RollerFanatic000&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:RollerFanatic000 (page does not exist)\">RollerFanatic000</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

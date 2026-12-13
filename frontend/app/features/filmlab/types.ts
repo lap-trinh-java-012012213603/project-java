@@ -142,6 +142,27 @@ export interface HomeListingHitDto {
   districtCode?: string | null;
 }
 
+export interface LabReviewDto {
+  id: string;
+  labId: string;
+  authorName: string;
+  rating: number;
+  comment: string;
+  filmStockLabel?: string;
+  scannerLabel?: string;
+  samplePhotoUrls?: string[];
+  createdAt: string;
+  verifiedOrder?: boolean;
+}
+
+export interface CreateLabReviewInput {
+  rating: number;
+  comment: string;
+  filmStockLabel?: string;
+  scannerLabel?: string;
+  orderId?: string;
+}
+
 export interface HomeArticleSummaryDto {
   id: string;
   slug: string;

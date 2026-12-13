@@ -6,10 +6,13 @@ import com.analoghub.platform.aiassistant.client.EmbeddingTaskType;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.domain.KnowledgeChunk;
 import com.analoghub.platform.aiassistant.repository.KnowledgeChunkRepository;
+import com.analoghub.platform.aiassistant.service.kg.DarkroomKnowledgeGraphService;
+import com.analoghub.platform.aiassistant.service.kg.DarkroomKnowledgeGraphService.KgExpansionResult;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.Builder;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -107,7 +110,9 @@ public class RagRetrievalService {
             String abstentionReason,
             String abstentionMessageVi,
             String embeddingModel,
-            int embeddingDimensions
+            int embeddingDimensions,
+            int knowledgeGraphExpandedNodes,
+            String knowledgeGraphContext
     ) {}
 
     private final KnowledgeChunkRepository knowledgeChunkRepository;
@@ -115,6 +120,7 @@ public class RagRetrievalService {
     private final AiProperties aiProperties;
     private final KnowledgeSeedLoader knowledgeSeedLoader;
     private final ObjectMapper objectMapper;
+    private final @Nullable DarkroomKnowledgeGraphService knowledgeGraphService;
 
     @Autowired
     public RagRetrievalService(
@@ -122,13 +128,25 @@ public class RagRetrievalService {
             AiModelRouter aiModelRouter,
             AiProperties aiProperties,
             KnowledgeSeedLoader knowledgeSeedLoader,
-            ObjectMapper objectMapper
+            ObjectMapper objectMapper,
+            @Nullable DarkroomKnowledgeGraphService knowledgeGraphService
     ) {
         this.knowledgeChunkRepository = knowledgeChunkRepository;
         this.aiModelRouter = aiModelRouter;
         this.aiProperties = aiProperties;
         this.knowledgeSeedLoader = knowledgeSeedLoader;
         this.objectMapper = objectMapper != null ? objectMapper : new ObjectMapper();
+        this.knowledgeGraphService = knowledgeGraphService;
+    }
+
+    public RagRetrievalService(
+            KnowledgeChunkRepository knowledgeChunkRepository,
+            AiModelRouter aiModelRouter,
+            AiProperties aiProperties,
+            KnowledgeSeedLoader knowledgeSeedLoader,
+            ObjectMapper objectMapper
+    ) {
+        this(knowledgeChunkRepository, aiModelRouter, aiProperties, knowledgeSeedLoader, objectMapper, new DarkroomKnowledgeGraphService());
     }
 
     public RagRetrievalService(
@@ -137,7 +155,7 @@ public class RagRetrievalService {
             AiProperties aiProperties,
             KnowledgeSeedLoader knowledgeSeedLoader
     ) {
-        this(knowledgeChunkRepository, aiModelRouter, aiProperties, knowledgeSeedLoader, new ObjectMapper());
+        this(knowledgeChunkRepository, aiModelRouter, aiProperties, knowledgeSeedLoader, new ObjectMapper(), new DarkroomKnowledgeGraphService());
     }
 
     @Transactional(readOnly = true)
@@ -190,6 +208,10 @@ public class RagRetrievalService {
             return buildAbstainedResult(0, 0.0, 0.0, threshold, ABSTENTION_REASON_LOW_SIMILARITY, embeddingModel, dimensions);
         }
 
+        KgExpansionResult kgExpansion = knowledgeGraphService != null
+                ? knowledgeGraphService.expandContextForQuery(question)
+                : KgExpansionResult.empty();
+
         float[] queryVector = aiModelRouter.embed(
                 request != null ? request.userId() : null,
                 question,
@@ -207,6 +229,10 @@ public class RagRetrievalService {
 
         if (top20Candidates.isEmpty()) {
             return buildAbstainedResult(0, 0.0, 0.0, threshold, ABSTENTION_REASON_NO_KNOWLEDGE, embeddingModel, dimensions);
+        }
+
+        if (kgExpansion.expandedNodeCount() > 0 && !kgExpansion.boostTerms().isEmpty()) {
+            top20Candidates = applyKnowledgeGraphBoost(top20Candidates, kgExpansion.boostTerms());
         }
 
         List<ScoredChunk> mmrReranked = rerankWithMmr(top20Candidates, targetTopK, lambda);
@@ -254,7 +280,38 @@ public class RagRetrievalService {
                 .abstentionMessageVi(null)
                 .embeddingModel(embeddingModel)
                 .embeddingDimensions(dimensions)
+                .knowledgeGraphExpandedNodes(kgExpansion.expandedNodeCount())
+                .knowledgeGraphContext(kgExpansion.contextPromptBlock())
                 .build();
+    }
+
+    private List<ScoredChunk> applyKnowledgeGraphBoost(List<ScoredChunk> candidates, Set<String> boostTerms) {
+        return candidates.stream()
+                .map(c -> {
+                    String haystack = ((c.chunkTitle() != null ? c.chunkTitle() : "") + " "
+                            + (c.chunkContent() != null ? c.chunkContent() : "")).toLowerCase(Locale.ROOT);
+                    long hits = boostTerms.stream().filter(haystack::contains).count();
+                    if (hits <= 0) {
+                        return c;
+                    }
+                    double boost = Math.min(0.05, hits * 0.015);
+                    double boostedScore = Math.min(1.0, c.similarityScore() + boost);
+                    return ScoredChunk.builder()
+                            .chunkId(c.chunkId())
+                            .sourceType(c.sourceType())
+                            .sourceRefId(c.sourceRefId())
+                            .articleSlug(c.articleSlug())
+                            .chunkIndex(c.chunkIndex())
+                            .chunkTitle(c.chunkTitle())
+                            .chunkContent(c.chunkContent())
+                            .metadata(c.metadata())
+                            .embedding(c.embedding())
+                            .similarityScore(boostedScore)
+                            .mmrScore(c.mmrScore())
+                            .rerankScore(c.rerankScore())
+                            .build();
+                })
+                .toList();
     }
 
     /**

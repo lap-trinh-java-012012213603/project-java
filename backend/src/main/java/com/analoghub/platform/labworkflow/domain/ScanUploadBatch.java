@@ -8,6 +8,7 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.math.BigDecimal;
 import java.time.OffsetDateTime;
 import java.util.UUID;
 
@@ -38,4 +39,13 @@ public class ScanUploadBatch extends BaseAuditEntity {
 
     @Column(name = "confirmed_at")
     private OffsetDateTime confirmedAt;
+
+    @Column(name = "qc_alert_flagged", nullable = false)
+    private boolean qcAlertFlagged = false;
+
+    @Column(name = "qc_alert_reason", columnDefinition = "TEXT")
+    private String qcAlertReason;
+
+    @Column(name = "qc_average_score", precision = 5, scale = 2)
+    private BigDecimal qcAverageScore;
 }

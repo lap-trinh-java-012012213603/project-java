@@ -89,7 +89,7 @@ type CallbackPhase =
 
 export default function PaymentCallbackPage() {
   const [searchParams] = useSearchParams();
-  const processedRef = useRef(false);
+  const inFlightRef = useRef<{ key: string; promise: Promise<CallbackPhase> } | null>(null);
   const [phase, setPhase] = useState<CallbackPhase>({ status: "loading" });
 
   const vnpParams = useMemo(() => {
@@ -103,9 +103,6 @@ export default function PaymentCallbackPage() {
   }, [searchParams]);
 
   useEffect(() => {
-    if (processedRef.current) return;
-    processedRef.current = true;
-
     const txnRef = vnpParams.vnp_TxnRef?.trim();
     const amountRaw = vnpParams.vnp_Amount?.trim();
     const responseCode = vnpParams.vnp_ResponseCode?.trim();
@@ -116,57 +113,60 @@ export default function PaymentCallbackPage() {
       return;
     }
 
-    let cancelled = false;
+    const requestKey = `${txnRef}:${amountRaw}:${responseCode}:${secureHash}`;
+    if (inFlightRef.current?.key !== requestKey) {
+      const verifyPayment = async (): Promise<CallbackPhase> => {
+        try {
+          const ipn = await bookingApi.confirmVnpayIpn(vnpParams);
 
-    const verifyPayment = async () => {
-      try {
-        const ipn = await bookingApi.confirmVnpayIpn(vnpParams);
-        if (cancelled) return;
-
-        if (ipn.RspCode !== "00" && ipn.RspCode !== "02") {
-          setPhase({
-            status: "verification_error",
-            message: getIpnVerificationErrorMessage(ipn.RspCode),
-          });
-          return;
-        }
-
-        let txn: TransactionStatusResponse | null = null;
-        if (useAuthStore.getState().isAuthenticated && txnRef) {
-          try {
-            txn = await bookingApi.getTransactionStatus(txnRef);
-            if (txn.status === "SUCCEEDED" && txn.paymentPurpose === "LAB_ORDER") {
-              useLabOrderHistoryStore
-                .getState()
-                .updateOrderStatus(txn.referenceId, "PAID_WAITING_FILM");
-            }
-          } catch {
-            // Không chặn hiển thị kết quả xác nhận VNPay nếu API tra cứu trạng thái gặp lỗi tạm thời
+          if (ipn.RspCode !== "00" && ipn.RspCode !== "02") {
+            return {
+              status: "verification_error",
+              message: getIpnVerificationErrorMessage(ipn.RspCode),
+            };
           }
+
+          let txn: TransactionStatusResponse | null = null;
+          if (useAuthStore.getState().isAuthenticated && txnRef) {
+            try {
+              txn = await bookingApi.getTransactionStatus(txnRef);
+              if (txn.status === "SUCCEEDED" && txn.paymentPurpose === "LAB_ORDER") {
+                useLabOrderHistoryStore
+                  .getState()
+                  .updateOrderStatus(txn.referenceId, "PAID_WAITING_FILM");
+              }
+            } catch {
+              // Không chặn hiển thị kết quả xác nhận VNPay nếu API tra cứu trạng thái gặp lỗi tạm thời
+            }
+          }
+
+          const txnStatusParam = vnpParams.vnp_TransactionStatus?.trim();
+          const paymentSucceeded =
+            responseCode === "00" && (!txnStatusParam || txnStatusParam === "00");
+
+          return {
+            status: "completed",
+            ipn,
+            txn,
+            paymentSucceeded,
+          };
+        } catch (err) {
+          return {
+            status: "verification_error",
+            message: parseApiError(err),
+          };
         }
+      };
 
-        if (cancelled) return;
+      inFlightRef.current = { key: requestKey, promise: verifyPayment() };
+    }
 
-        const txnStatusParam = vnpParams.vnp_TransactionStatus?.trim();
-        const paymentSucceeded =
-          responseCode === "00" && (!txnStatusParam || txnStatusParam === "00");
-
-        setPhase({
-          status: "completed",
-          ipn,
-          txn,
-          paymentSucceeded,
-        });
-      } catch (err) {
-        if (cancelled) return;
-        setPhase({
-          status: "verification_error",
-          message: parseApiError(err),
-        });
+    let cancelled = false;
+    void inFlightRef.current.promise.then((nextPhase) => {
+      if (!cancelled) {
+        setPhase(nextPhase);
       }
-    };
-
-    void verifyPayment();
+    });
 
     return () => {
       cancelled = true;
@@ -281,6 +281,11 @@ export default function PaymentCallbackPage() {
         ? "Đang tạm giữ an toàn (Escrow)"
         : "Đã ghi nhận giao dịch";
 
+    const primaryOrderLink =
+      phase.txn?.paymentPurpose === "LAB_ORDER" && phase.txn?.referenceId
+        ? `/orders/${phase.txn.referenceId}`
+        : "/orders-wallet";
+
     return (
       <main className="max-w-2xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-14">
         <div className="bg-canvas border border-border rounded-[var(--radius-card)] p-8 shadow-[var(--shadow-editorial-card)] space-y-6">
@@ -339,14 +344,14 @@ export default function PaymentCallbackPage() {
           </div>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
-            <Link to="/labs" className="w-full sm:w-auto">
+            <Link to={primaryOrderLink} className="w-full sm:w-auto">
               <Button variant="primary" size="lg" className="w-full">
-                Khám phá Phòng Lab
+                Xem chi tiết đơn hàng của tôi
               </Button>
             </Link>
-            <Link to="/marketplace" className="w-full sm:w-auto">
+            <Link to="/orders-wallet" className="w-full sm:w-auto">
               <Button variant="outline" size="lg" className="w-full">
-                Xem Chợ máy ảnh
+                Đơn hàng &amp; Ví
               </Button>
             </Link>
             <Link to="/" className="w-full sm:w-auto">

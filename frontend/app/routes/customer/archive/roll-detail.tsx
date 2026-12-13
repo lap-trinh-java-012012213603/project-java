@@ -4,6 +4,8 @@ import {
   ArrowLeft,
   Calendar,
   Camera,
+  Check,
+  CheckSquare,
   Clock,
   Disc,
   Download,
@@ -15,6 +17,8 @@ import {
   LayoutGrid,
   RefreshCw,
   Sparkles,
+  Square,
+  X,
 } from "lucide-react";
 import { Link, useParams } from "react-router";
 import { archiveApi } from "@/features/archive/api/archiveApi";
@@ -97,6 +101,11 @@ export default function ArchiveRollDetailPage() {
 
   const [viewMode, setViewMode] = useState<"grid" | "contact-sheet">("grid");
   const [onlyFavorites, setOnlyFavorites] = useState(false);
+
+  // Multi-select mode for batch favorite & quick download
+  const [multiSelectMode, setMultiSelectMode] = useState(false);
+  const [selectedFrameIds, setSelectedFrameIds] = useState<string[]>([]);
+  const [isBatchProcessing, setIsBatchProcessing] = useState(false);
 
   // Frame Inspector + Lightbox state
   const [selectedFrameId, setSelectedFrameId] = useState<string | null>(null);
@@ -382,6 +391,62 @@ export default function ArchiveRollDetailPage() {
     }
   };
 
+  const toggleSelectFrame = (frameId: string) => {
+    setSelectedFrameIds((prev) =>
+      prev.includes(frameId) ? prev.filter((id) => id !== frameId) : [...prev, frameId]
+    );
+  };
+
+  const handleBulkFavoriteSelected = async () => {
+    const targets = visibleFrames.filter(
+      (f) => selectedFrameIds.includes(f.id) && !f.isFavorite
+    );
+    if (targets.length === 0) {
+      notifyInfo("Các khung hình đã chọn đều nằm trong danh sách yêu thích.");
+      return;
+    }
+    setIsBatchProcessing(true);
+    try {
+      await Promise.all(targets.map((frame) => toggleFavoriteMutation.mutateAsync(frame)));
+      notifySuccess(`Đã thả tim ${targets.length} khung hình đã chọn`);
+      setSelectedFrameIds([]);
+      setMultiSelectMode(false);
+    } catch {
+      // Lỗi từng khung đã được hiển thị qua mutation
+    } finally {
+      setIsBatchProcessing(false);
+    }
+  };
+
+  const handleBulkDownloadSelected = async () => {
+    const targets = visibleFrames.filter((f) => selectedFrameIds.includes(f.id));
+    if (targets.length === 0) return;
+    setIsBatchProcessing(true);
+    try {
+      const links: FrameDownloadLink[] = await Promise.all(
+        targets.map(async (frame) => {
+          const downloadUrl = isDemoRoll
+            ? frame.webUrl || frame.thumbUrl || ""
+            : await archiveApi.getFrameDownloadUrl(frame.id);
+          return {
+            frameNumber: frame.frameNumber,
+            fileName: `frame_${String(frame.frameNumber).padStart(2, "0")}.jpg`,
+            downloadUrl,
+          };
+        })
+      );
+      setBatchLinks(links.filter((l) => Boolean(l.downloadUrl)));
+      setBatchModalOpen(true);
+    } catch (err) {
+      notifyError(
+        "Không thể chuẩn bị liên kết tải các khung đã chọn",
+        err instanceof Error ? err.message : undefined
+      );
+    } finally {
+      setIsBatchProcessing(false);
+    }
+  };
+
   if (rollQuery.isLoading && !isDemoRoll) {
     return (
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
@@ -517,19 +582,40 @@ export default function ArchiveRollDetailPage() {
           />
 
           {viewMode === "grid" && (
-            <button
-              type="button"
-              onClick={() => setOnlyFavorites((prev) => !prev)}
-              className={cn(
-                "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
-                onlyFavorites
-                  ? "bg-terracotta-subtle border-terracotta/40 text-terracotta-cta"
-                  : "bg-canvas border-border text-ink-secondary hover:border-border-strong hover:text-ink"
-              )}
-            >
-              <Heart className={cn("w-3.5 h-3.5", onlyFavorites && "fill-current")} />
-              <span>Ảnh yêu thích ({favoriteCount})</span>
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={() => setOnlyFavorites((prev) => !prev)}
+                className={cn(
+                  "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
+                  onlyFavorites
+                    ? "bg-terracotta-subtle border-terracotta/40 text-terracotta-cta"
+                    : "bg-canvas border-border text-ink-secondary hover:border-border-strong hover:text-ink"
+                )}
+              >
+                <Heart className={cn("w-3.5 h-3.5", onlyFavorites && "fill-current")} />
+                <span>Ảnh yêu thích ({favoriteCount})</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  setMultiSelectMode((prev) => {
+                    if (prev) setSelectedFrameIds([]);
+                    return !prev;
+                  });
+                }}
+                className={cn(
+                  "inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium border transition-colors cursor-pointer",
+                  multiSelectMode
+                    ? "bg-ink text-white border-ink"
+                    : "bg-canvas border-border text-ink-secondary hover:border-border-strong hover:text-ink"
+                )}
+              >
+                <CheckSquare className="w-3.5 h-3.5" />
+                <span>{multiSelectMode ? "Đang chọn nhiều ảnh" : "Chọn nhiều khung hình"}</span>
+              </button>
+            </>
           )}
         </div>
 
@@ -551,6 +637,70 @@ export default function ArchiveRollDetailPage() {
           )}
         </div>
       </div>
+
+      {/* Multi-Select Batch Action Toolbar */}
+      {viewMode === "grid" && multiSelectMode && (
+        <div
+          role="region"
+          aria-label="Thanh thao tác chọn nhiều khung hình"
+          className="rounded-[var(--radius-card)] bg-surface border border-terracotta/30 px-4 py-3 flex flex-wrap items-center justify-between gap-3"
+        >
+          <div className="flex items-center gap-3 text-xs sm:text-sm">
+            <span className="font-semibold text-ink">
+              Đã chọn {selectedFrameIds.length} / {visibleFrames.length} khung hình
+            </span>
+            <button
+              type="button"
+              onClick={() =>
+                setSelectedFrameIds(
+                  selectedFrameIds.length === visibleFrames.length
+                    ? []
+                    : visibleFrames.map((f) => f.id)
+                )
+              }
+              className="text-xs font-medium text-terracotta-cta hover:underline cursor-pointer"
+            >
+              {selectedFrameIds.length === visibleFrames.length ? "Bỏ chọn tất cả" : "Chọn tất cả"}
+            </button>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              type="button"
+              size="sm"
+              variant="outline"
+              disabled={selectedFrameIds.length === 0}
+              isLoading={isBatchProcessing}
+              leftIcon={<Heart className="w-3.5 h-3.5" />}
+              onClick={() => void handleBulkFavoriteSelected()}
+            >
+              Thả tim ({selectedFrameIds.length})
+            </Button>
+            <Button
+              type="button"
+              size="sm"
+              variant="primary"
+              disabled={selectedFrameIds.length === 0}
+              isLoading={isBatchProcessing}
+              leftIcon={<Download className="w-3.5 h-3.5" />}
+              onClick={() => void handleBulkDownloadSelected()}
+            >
+              Tải {selectedFrameIds.length} ảnh đã chọn
+            </Button>
+            <button
+              type="button"
+              aria-label="Thoát chế độ chọn nhiều"
+              onClick={() => {
+                setSelectedFrameIds([]);
+                setMultiSelectMode(false);
+              }}
+              className="p-1.5 rounded-lg text-ink-muted hover:text-ink hover:bg-pill cursor-pointer"
+            >
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Main Roll Content */}
       {viewMode === "grid" ? (
@@ -580,28 +730,43 @@ export default function ArchiveRollDetailPage() {
             }
           />
         ) : (
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
             {visibleFrames.map((frame) => {
               const imgUrl = frame.thumbUrl || frame.webUrl;
               const frameLabel = formatFrameNumber(frame.frameNumber);
+              const isMultiSelected = selectedFrameIds.includes(frame.id);
               return (
                 <article
                   key={frame.id}
-                  className="group bg-canvas border border-border rounded-[var(--radius-card)] overflow-hidden hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)] transition-all flex flex-col"
+                  className={cn(
+                    "group bg-canvas border rounded-[var(--radius-card)] overflow-hidden transition-all flex flex-col",
+                    isMultiSelected
+                      ? "border-terracotta ring-2 ring-terracotta/30 shadow-[var(--shadow-editorial-sm)]"
+                      : "border-border hover:border-border-strong hover:shadow-[var(--shadow-editorial-sm)]"
+                  )}
                 >
-                  <div className="relative aspect-[3/4] bg-[#1F1D1B] overflow-hidden">
+                  {/* Giữ nguyên tỉ lệ ảnh gốc (3:2 ngang hoặc dọc đều không bị cắt biên) */}
+                  <div className="relative aspect-[3/2] bg-[#1F1D1B] overflow-hidden flex items-center justify-center">
                     <button
                       type="button"
-                      onClick={() => handleOpenInspector(frame, false)}
-                      className="w-full h-full block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
-                      aria-label={`Mở chi tiết khung ${frameLabel}`}
+                      onClick={() =>
+                        multiSelectMode
+                          ? toggleSelectFrame(frame.id)
+                          : handleOpenInspector(frame, false)
+                      }
+                      className="w-full h-full flex items-center justify-center cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
+                      aria-label={
+                        multiSelectMode
+                          ? `Chọn khung ${frameLabel}`
+                          : `Mở chi tiết khung ${frameLabel}`
+                      }
                     >
                       {imgUrl ? (
                         <img
                           src={imgUrl}
                           alt={`${roll.rollTitle} ${frameLabel}`}
                           loading="lazy"
-                          className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+                          className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-[1.02]"
                         />
                       ) : (
                         <div className="w-full h-full flex items-center justify-center text-white/40">
@@ -610,9 +775,33 @@ export default function ArchiveRollDetailPage() {
                       )}
                     </button>
 
-                    <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/65 text-white text-[11px] font-medium pointer-events-none">
-                      {frameLabel}
-                    </span>
+                    {multiSelectMode ? (
+                      <button
+                        type="button"
+                        aria-label={
+                          isMultiSelected
+                            ? `Bỏ chọn khung ${frameLabel}`
+                            : `Đánh dấu chọn khung ${frameLabel}`
+                        }
+                        onClick={() => toggleSelectFrame(frame.id)}
+                        className={cn(
+                          "absolute top-2.5 left-2.5 w-7 h-7 rounded-lg flex items-center justify-center transition-colors cursor-pointer shadow-sm",
+                          isMultiSelected
+                            ? "bg-terracotta-cta text-white"
+                            : "bg-black/65 text-white hover:bg-black/80"
+                        )}
+                      >
+                        {isMultiSelected ? (
+                          <Check className="w-4 h-4" />
+                        ) : (
+                          <Square className="w-4 h-4" />
+                        )}
+                      </button>
+                    ) : (
+                      <span className="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/65 text-white text-[11px] font-medium pointer-events-none">
+                        {frameLabel}
+                      </span>
+                    )}
 
                     <button
                       type="button"
@@ -715,13 +904,13 @@ export default function ArchiveRollDetailPage() {
                   onClick={() => handleOpenInspector(frame, false)}
                   className="text-left group space-y-1.5 focus-visible:outline-none cursor-pointer"
                 >
-                  <div className="relative aspect-[3/4] rounded-[4px] overflow-hidden border border-white/15 bg-[#2A2622]">
+                  <div className="relative aspect-[3/2] rounded-[4px] overflow-hidden border border-white/15 bg-[#2A2622] flex items-center justify-center">
                     {imgUrl ? (
                       <img
                         src={imgUrl}
                         alt={`${roll.rollTitle} ${frameLabel}`}
                         loading="lazy"
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform"
+                        className="w-full h-full object-contain group-hover:scale-[1.03] transition-transform"
                       />
                     ) : (
                       <div className="w-full h-full flex items-center justify-center text-white/30">

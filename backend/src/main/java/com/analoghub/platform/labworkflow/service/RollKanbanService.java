@@ -11,6 +11,7 @@ import com.analoghub.platform.labworkflow.domain.FilmRollStatusLog;
 import com.analoghub.platform.labworkflow.dto.FilmRollResponse;
 import com.analoghub.platform.labworkflow.dto.UpdateRollStatusRequest;
 import com.analoghub.platform.labworkflow.event.FilmRollStatusChangedEvent;
+import com.analoghub.platform.labworkflow.event.LabWorkflowEvent;
 import com.analoghub.platform.labworkflow.repository.FilmRollRepository;
 import com.analoghub.platform.labworkflow.repository.FilmRollStatusLogRepository;
 import lombok.RequiredArgsConstructor;
@@ -29,8 +30,9 @@ import java.util.UUID;
 public class RollKanbanService {
 
     private static final Map<String, Set<String>> ALLOWED_TRANSITIONS = Map.of(
+            "AWAITING_CHECKIN", Set.of("CHECKED_IN", "CANCELLED"),
             "CHECKED_IN", Set.of("DEVELOPING", "CANCELLED"),
-            "DEVELOPING", Set.of("WASHING_DRYING", "BLANK_ROLL_DETECTED"),
+            "DEVELOPING", Set.of("WASHING_DRYING", "SCANNING", "BLANK_ROLL_DETECTED"),
             "WASHING_DRYING", Set.of("SCANNING", "BLANK_ROLL_DETECTED", "COMPLETED"),
             "SCANNING", Set.of("POST_PROCESSING_QC", "BLANK_ROLL_DETECTED"),
             "POST_PROCESSING_QC", Set.of("COMPLETED"),
@@ -62,6 +64,15 @@ public class RollKanbanService {
 
         OffsetDateTime now = OffsetDateTime.now();
         roll.setStatus(targetStatus);
+        if ("CHECKED_IN".equals(targetStatus)) {
+            if (roll.getCheckedInAt() == null) {
+                roll.setCheckedInAt(now);
+            }
+            if (roll.getSlaDeadlineAt() == null) {
+                int turnaroundHours = filmLabFacade.getEstimatedTurnaroundHours(labId, roll.getProcessType());
+                roll.setSlaDeadlineAt(now.plusHours(turnaroundHours));
+            }
+        }
         if ("COMPLETED".equals(targetStatus)) {
             roll.setCompletedAt(now);
             filmLabFacade.releaseCapacity(labId, roll.getProcessType(), 1);
@@ -92,6 +103,11 @@ public class RollKanbanService {
                 targetStatus,
                 saved.getSlaDeadlineAt(),
                 now
+        ));
+        eventPublisher.publishEvent(new LabWorkflowEvent(
+                saved.getId(),
+                saved.getCustomerId(),
+                targetStatus
         ));
         return response;
     }

@@ -1,0 +1,585 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "57390233": {
+        "pageid": 57390233,
+        "ns": 6,
+        "title": "File:Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f1.7.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5037129,
+            "width": 4592,
+            "height": 3448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 961,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 961,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_@_f1.7.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57390233",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-25 12:01:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f1.7",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Images by Basotxerri|Photographs taken with Minolta MD 50mm F1.7|Files with coordinates missing SDC location of creation|Brass taps|F-number f/1.7|Olarizu Allotments",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "42.825657",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.323378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Water tap at the Olarizu Allotments. Vitoria-Gasteiz, Basque Country, Spain; taken with a Minolta MD 50mm f/1.7 vintage lens @ f/1.7",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-03-18 13:47:17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basotxerri\" title=\"User:Basotxerri\">Basotxerri</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "57390231": {
+        "pageid": 57390231,
+        "ns": 6,
+        "title": "File:Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f2.8.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5213654,
+            "width": 4592,
+            "height": 3448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 961,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 961,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f2.8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_@_f2.8.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57390231",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-25 12:01:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f2.8",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|F-number f/2.8|Images by Basotxerri|Photographs taken with Minolta MD 50mm F1.7|Files with coordinates missing SDC location of creation|Brass taps|Olarizu Allotments",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "42.825657",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.323378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Water tap at the Olarizu Allotments. Vitoria-Gasteiz, Basque Country, Spain; taken with a Minolta MD 50mm f/1.7 vintage lens @ f/2.8",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-03-18 13:47:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basotxerri\" title=\"User:Basotxerri\">Basotxerri</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "57390234": {
+        "pageid": 57390234,
+        "ns": 6,
+        "title": "File:Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f4.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5484528,
+            "width": 4592,
+            "height": 3448,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 961,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg/1280px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 961,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg/3840px-Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_%40_f4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Huertas_de_Olarizu_-_Grifo_-_Minolta_MD_50mm_f1.7_@_f4.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57390234",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-25 12:01:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Huertas de Olarizu - Grifo - Minolta MD 50mm f1.7 @ f4",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|F-number f/4|Images by Basotxerri|Photographs taken with Minolta MD 50mm F1.7|Files with coordinates missing SDC location of creation|Brass taps|Olarizu Allotments",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "42.825657",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-2.323378",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Water tap at the Olarizu Allotments. Vitoria-Gasteiz, Basque Country, Spain; taken with a Minolta MD 50mm f/1.7 vintage lens @ f/4",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-03-18 13:47:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Basotxerri\" title=\"User:Basotxerri\">Basotxerri</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "45048393": {
+        "pageid": 45048393,
+        "ns": 6,
+        "title": "File:Minolta MD Rokkor-X 50mm f2 on Minolta SRT-200 (9678636870).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 690345,
+            "width": 1920,
+            "height": 1282,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg/1280px-Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 855,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/31/Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg/1280px-Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 855,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/31/Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_%289678636870%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Minolta_MD_Rokkor-X_50mm_f2_on_Minolta_SRT-200_(9678636870).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45048393",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-11-17 00:08:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Minolta MD Rokkor-X 50mm f2 on Minolta SRT-200 (9678636870)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D600|Images with watermarks|Flickr images reviewed by FlickreviewR|Files uploaded by The Photographer from Flickr|Minolta 50 mm prime lenses|Photographs by A Vahanvati|Minolta SRT-200",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Minolta MD Rokkor-X 50mm f2 on Minolta SRT-200",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-09-01 00:37",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/vahanvaty/9678636870/\">Minolta MD Rokkor-X 50mm f2 on Minolta SRT-200</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/69495332@N06\">A Vahanvaty</a> from Dubai, UAE",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "149820481": {
+        "pageid": 149820481,
+        "ns": 6,
+        "title": "File:Minolta X-700 + MD 50mm 1.7 lens.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 933820,
+            "width": 3000,
+            "height": 2000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg/1280px-Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg/1280px-Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Minolta_X-700_%2B_MD_50mm_1.7_lens.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/149820481",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-06-29 10:47:59",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Minolta X-700 + MD 50mm 1.7 lens",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Minolta X-700|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Minolta X-700 + Minolta MD 50mm 1:1.7",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-01-26 17:47:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Frank_Markesteijn&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Frank Markesteijn (page does not exist)\">Frank Markesteijn</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

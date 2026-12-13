@@ -1,0 +1,542 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "192426804": {
+        "pageid": 192426804,
+        "ns": 6,
+        "title": "File:Cosina Voigtlander lenses Ultron 35mm 1.7 Apo Skopar 90mm 2.8 Apo Lanthar 90mm 3.5 and 125mm 2.5 dllu.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11673674,
+            "width": 11648,
+            "height": 5823,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg/1280px-Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 640,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg/3840px-Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg/1280px-Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 640,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg/3840px-Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cosina_Voigtlander_lenses_Ultron_35mm_1.7_Apo_Skopar_90mm_2.8_Apo_Lanthar_90mm_3.5_and_125mm_2.5_dllu.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/192426804",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-05-19 20:24:09",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cosina Voigtlander lenses Ultron 35mm 1.7 Apo Skopar 90mm 2.8 Apo Lanthar 90mm 3.5 and 125mm 2.5 dllu",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Prime lenses|Taken with Fujifilm GFX100S|Self-published work|Cosina Voigtländer lenses|F-number f/11|Lens focal length 500 mm",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Four Cosina Voigtländer lenses, left to right: Ultron 35 mm f/1.7 Aspherical (VM, Leica M-mount), APO-Skopar 90 mm f/2.8 (Nikon F-mount), APO-Lanthar 90 mm f/3.5 SL (M42 mount), and Macro APO-Lanthar 125 mm f/2.5 SL (Nikon F-mount); photographed on 16 May 2026.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2026-05-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Daniel Lu (<a href=\"//commons.wikimedia.org/wiki/User:Dllu\" title=\"User:Dllu\">User:dllu</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "131817052": {
+        "pageid": 131817052,
+        "ns": 6,
+        "title": "File:Tronnier DE969778C (Ultron, 1950).svg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2225,
+            "width": 650,
+            "height": 500,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tronnier_DE969778C_%28Ultron%2C_1950%29.svg/1280px-Tronnier_DE969778C_%28Ultron%2C_1950%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 985,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tronnier_DE969778C_%28Ultron%2C_1950%29.svg/3840px-Tronnier_DE969778C_%28Ultron%2C_1950%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tronnier_DE969778C_%28Ultron%2C_1950%29.svg/1280px-Tronnier_DE969778C_%28Ultron%2C_1950%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 985,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tronnier_DE969778C_%28Ultron%2C_1950%29.svg/3840px-Tronnier_DE969778C_%28Ultron%2C_1950%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Tronnier_DE969778C_%28Ultron%2C_1950%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tronnier_DE969778C_(Ultron,_1950).svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131817052",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-12 17:38:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tronnier DE969778C (Ultron, 1950)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Double Gauss lens diagrams|Voigtländer Ultron|Voigtländer lens diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Ultron</i>, designed by A. Tronnier for Voigtlander in 1950. Geometry redrawn from German Pat. 969,778.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-05-12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mliu92\" title=\"User:Mliu92\">Mliu92</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "131396805": {
+        "pageid": 131396805,
+        "ns": 6,
+        "title": "File:Tronnier US3612663A (Ultron, 1968).svg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2345,
+            "width": 40,
+            "height": 40,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tronnier_US3612663A_%28Ultron%2C_1968%29.svg/1280px-Tronnier_US3612663A_%28Ultron%2C_1968%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1280,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tronnier_US3612663A_%28Ultron%2C_1968%29.svg/3840px-Tronnier_US3612663A_%28Ultron%2C_1968%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tronnier_US3612663A_%28Ultron%2C_1968%29.svg/1280px-Tronnier_US3612663A_%28Ultron%2C_1968%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1280,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Tronnier_US3612663A_%28Ultron%2C_1968%29.svg/3840px-Tronnier_US3612663A_%28Ultron%2C_1968%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Tronnier_US3612663A_%28Ultron%2C_1968%29.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tronnier_US3612663A_(Ultron,_1968).svg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/131396805",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-05-01 14:52:02",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tronnier US3612663A (Ultron, 1968)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Double Gauss lens diagrams|Voigtländer Ultron|Voigtländer lens diagrams",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Ultron</i> f/2 lens, designed by Tronnier, Eggert, and Uberhagen in 1968 for Voigtlander. Geometry redrawn from US Pat. 3,612,663.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-05-01",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Mliu92\" title=\"User:Mliu92\">Mliu92</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/svg+xml"
+          }
+        ]
+      },
+      "21868225": {
+        "pageid": 21868225,
+        "ns": 6,
+        "title": "File:Voigtlander Ultron 35mm f-1.7.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1651377,
+            "width": 2682,
+            "height": 2685,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Voigtlander_Ultron_35mm_f-1.7.jpg/1280px-Voigtlander_Ultron_35mm_f-1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1281,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Voigtlander_Ultron_35mm_f-1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Voigtlander_Ultron_35mm_f-1.7.jpg/1280px-Voigtlander_Ultron_35mm_f-1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1281,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Voigtlander_Ultron_35mm_f-1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Voigtlander_Ultron_35mm_f-1.7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Voigtlander_Ultron_35mm_f-1.7.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21868225",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-10-02 08:09:41",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Voigtlander Ultron 35mm f-1.7",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-GF1|Flickr images reviewed by FlickreviewR|Cosina Voigtländer lenses|Files from Juozas Šalna Flickr stream",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "sold",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-10-04 21:29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/pukomuko/5052077144/\">Voigtlander Ultron 35mm f/1.7</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/7214903@N03\">Juozas Šalna</a> from Vilnius, Lithuania",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "22691340": {
+        "pageid": 22691340,
+        "ns": 6,
+        "title": "File:Voigtländer Ultron 2-40 aspherical.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 363908,
+            "width": 1181,
+            "height": 1155,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Voigtl%C3%A4nder_Ultron_2-40_aspherical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1252,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Voigtl%C3%A4nder_Ultron_2-40_aspherical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1252
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Voigtl%C3%A4nder_Ultron_2-40_aspherical.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Voigtl%C3%A4nder_Ultron_2-40_aspherical.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/22691340",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-11-14 18:38:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Voigtländer Ultron 2-40 aspherical",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Flickr images reviewed by trusted users|Voigtländer 40mm F2.0 Ultron",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Die japanische Firma Cosina, seit 1999 Lizenznehmer der Marke Voigtländer und verschiedener Objektivbezeichnungen, stellt auch sehr hochwertige Objektive innerhalb ihrer „Classic Collection“-Produktreihe her. Die neuen Objektive haben zwar die alten Voigtländer-Bezeichnungen, sind aber neue Konstruktionen.\n</p><p>Die beiden Objektive, die ich besitze (dieses \"Ultron\" ist eines davon), sind von höchster optischer und Fertigungs-Qualität und machen dem respektablen Namen „Voigtländer“ alle Ehre.\n</p><p>Leider kann man dieses „mehr“ an Qualität hier im Netz nur unzureichend darstellen. Eine Dia-Projektion wäre wohl die beste Möglichkeit.\n</p>\nInzwischen kam noch das <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/alf_sigaro/5708244652/\">20er Color-Skopar</a> und das <a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/alf_sigaro/2455685027/\">58er Nokton</a> dazu.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-05-28 18:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/alf_sigaro/518514817/\">Voigtländer Ultron 2/40 aspherical</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/14302756@N00\">Alfred</a> from Germany",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

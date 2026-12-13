@@ -1,0 +1,3090 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 30,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "34184749": {
+        "pageid": 34184749,
+        "ns": 6,
+        "title": "File:35mm Schwarzweiss Dia Film Agfa-Gevaert .JPG",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2085904,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG/960px-35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG/1920px-35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG/960px-35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG/1920px-35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:35mm_Schwarzweiss_Dia_Film_Agfa-Gevaert_.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/34184749",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-07-24 14:48:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "35mm Schwarzweiss Dia Film Agfa-Gevaert ",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon PowerShot G12|Self-published work|January 1990 in North Rhine-Westphalia|AGFA films|Quadrilingual Dutch-English-French-German signs in Germany|Photographs taken on AGFA DIRECT|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Dia Film Agfa-Gevaert Black and White AGFA DIRECT",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "1990-01-31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Zeitblick\" title=\"User:Zeitblick\">Zeitblick</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "26974291": {
+        "pageid": 26974291,
+        "ns": 6,
+        "title": "File:AGFAPan 100 Kleinbild.jpg",
+        "index": 14,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 133271,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/2/29/AGFAPan_100_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/AGFAPan_100_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/AGFAPan_100_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:AGFAPan_100_Kleinbild.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26974291",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-06-30 15:17:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AGFAPan 100 Kleinbild",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|AGFA films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "AGFA Pan 100, Schwarzweißnegativfilm, Kleinbild (135), Verpackung",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Banffy\" title=\"User:Banffy\">Banffy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "69643135": {
+        "pageid": 69643135,
+        "ns": 6,
+        "title": "File:AGFA APX 25 Kleinbildfilm.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 481382,
+            "width": 1024,
+            "height": 768,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AGFA_APX_25_Kleinbildfilm.jpg/960px-AGFA_APX_25_Kleinbildfilm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/37/AGFA_APX_25_Kleinbildfilm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/AGFA_APX_25_Kleinbildfilm.jpg/960px-AGFA_APX_25_Kleinbildfilm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/37/AGFA_APX_25_Kleinbildfilm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/AGFA_APX_25_Kleinbildfilm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:AGFA_APX_25_Kleinbildfilm.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/69643135",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-02 08:34:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AGFA APX 25 Kleinbildfilm",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|AGFA films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "AGFA Pan APX 25, Schwarzweißnegativfilm, Kleinbildfilm, Verpackung",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-05-31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Banffy\" title=\"User:Banffy\">Banffy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "26974460": {
+        "pageid": 26974460,
+        "ns": 6,
+        "title": "File:AGFA Ortho 25 Kleinbild.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 138945,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AGFA_Ortho_25_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AGFA_Ortho_25_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/AGFA_Ortho_25_Kleinbild.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:AGFA_Ortho_25_Kleinbild.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26974460",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-06-30 15:25:19",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AGFA Ortho 25 Kleinbild",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|AGFA films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "AGFA Ortho 25, Schwarzweißnegativfilm mit reduzierter Rotempfindlichkeit (Reprofilm), Kleinbild (135), Verpackung",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Banffy\" title=\"User:Banffy\">Banffy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "26973417": {
+        "pageid": 26973417,
+        "ns": 6,
+        "title": "File:AGFA XRG 100 Verpackung.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 144145,
+            "width": 640,
+            "height": 480,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AGFA_XRG_100_Verpackung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AGFA_XRG_100_Verpackung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/AGFA_XRG_100_Verpackung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:AGFA_XRG_100_Verpackung.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26973417",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-06-30 14:34:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "AGFA XRG 100 Verpackung",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|AGFA films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "AGFA XRG 100, Verpackung für den Farbnegativfilm für das Kleinbildformat (135)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2013-06-29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Banffy\" title=\"User:Banffy\">Banffy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "91941011": {
+        "pageid": 91941011,
+        "ns": 6,
+        "title": "File:A holographic investigation of particulates in metallized solid fuel ramjet combustion. (IA holographicinves00east).pdf",
+        "index": 30,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3115052,
+            "width": 1187,
+            "height": 1566,
+            "pagecount": 68,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._%28IA_holographicinves00east%29.pdf/page1-960px-A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._%28IA_holographicinves00east%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1055,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._%28IA_holographicinves00east%29.pdf/page1-960px-A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._%28IA_holographicinves00east%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1055
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._%28IA_holographicinves00east%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:A_holographic_investigation_of_particulates_in_metallized_solid_fuel_ramjet_combustion._(IA_holographicinves00east).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/91941011",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-05 19:39:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nA holographic investigation of particulates in metallized solid fuel ramjet combustion.</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Government|FEDLINK - United States Federal Collection|Academic theses and dissertations of the Naval Postgraduate School|Documents from the US Naval Postgraduate School Library|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nEasterling, Crawford Alan III.</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>Available from National Technical Information Service, Springfield, Va</dd>\n<dd>ADA186887</dd>\n<dd>Thesis (M.S. in A.E.) Naval Postgraduate School, Sep. 1987</dd>\n<dd>Includes bibliographical references</dd>\n<dd>c.1, c.2</dd></dl>\n<br>Subjects: Aeronautics</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/holographicinves00east\" class=\"extiw\" title=\"iarchive:holographicinves00east\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> holographicinves00east</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/holographicinves00east/holographicinves00east.pdf\">https://archive.org/download/holographicinves00east/holographicinves00east.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "42470019": {
+        "pageid": 42470019,
+        "ns": 6,
+        "title": "File:Agfa Agfachrome CT18 Diafilm mit Originalverpackung 1.jpg",
+        "index": 7,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9944872,
+            "width": 5418,
+            "height": 3627,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg/960px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 536,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg/1920px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg/960px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 536,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg/1920px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_1.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42470019",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-18 17:17:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Agfachrome CT18 Diafilm mit Originalverpackung 1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files by User:Dnalor 01|135 film canisters|AGFA 135 film cartridges|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Agfachrome CT18 film for colour slides with original box (expiration date Jan. 1981)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-08-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dnalor_01\" title=\"User:Dnalor 01\">Dnalor 01</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This photograph was taken by <b><a href=\"https://en.wikipedia.org/wiki/de:User:Dnalor_01\" class=\"extiw\" title=\"w:de:User:Dnalor 01\">Dnalor_01</a></b> and released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author, the Source (Wikimedia Commons) and the license (CC-BY-SA 3.0) close to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 at",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 at",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-at",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "42470416": {
+        "pageid": 42470416,
+        "ns": 6,
+        "title": "File:Agfa Agfachrome CT18 Diafilm mit Originalverpackung 2.jpg",
+        "index": 6,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 12633412,
+            "width": 5980,
+            "height": 3988,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg/960px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 534,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg/1920px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg/960px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 534,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg/1920px-Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Agfachrome_CT18_Diafilm_mit_Originalverpackung_2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42470416",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-18 17:32:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Agfachrome CT18 Diafilm mit Originalverpackung 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files by User:Dnalor 01|AGFA films|135 film canisters|AGFA 135 film cartridges|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Agfachrome CT18 film for colour slides with original box (expiration date Jan. 1981)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-08-18",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Dnalor_01\" title=\"User:Dnalor 01\">Dnalor 01</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This photograph was taken by <b><a href=\"https://en.wikipedia.org/wiki/de:User:Dnalor_01\" class=\"extiw\" title=\"w:de:User:Dnalor 01\">Dnalor_01</a></b> and released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author, the Source (Wikimedia Commons) and the license (CC-BY-SA 3.0) close to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 at",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 at",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-at",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "123811069": {
+        "pageid": 123811069,
+        "ns": 6,
+        "title": "File:Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981 (51879328989).jpg",
+        "index": 13,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6029187,
+            "width": 3898,
+            "height": 2529,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg/960px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 519,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg/1920px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg/960px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 519,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg/1920px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879328989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_(51879328989).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123811069",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-10-05 13:01:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981 (51879328989)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Joost J. Bakker|January 1981 in North Rhine-Westphalia|AGFA films|Flickr images reviewed by FlickreviewR 2|Quadrilingual Dutch-English-French-German signs in Germany|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-02-13 05:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joostjbakkerijmuiden/51879328989/\">Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194951624@N02\">Joost J. Bakker  IJmuiden</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "123811073": {
+        "pageid": 123811073,
+        "ns": 6,
+        "title": "File:Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981 (51879659765).jpg",
+        "index": 12,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7299761,
+            "width": 4064,
+            "height": 3197,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg/960px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 629,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg/1920px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg/960px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 629,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg/1920px-Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_%2851879659765%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Agfacolor_CNS_20_Din_ASA_80_24_exp_24_x_36_mm_expired_jan_1981_(51879659765).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123811073",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-10-05 13:01:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981 (51879659765)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Joost J. Bakker|January 1981 in North Rhine-Westphalia|Flickr images reviewed by FlickreviewR 2|AGFA 135 film cartridges|Quadrilingual Dutch-English-French-German signs in Germany|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-02-13 05:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joostjbakkerijmuiden/51879659765/\">Agfa Agfacolor CNS 20 Din ASA 80 24 exp 24 x 36 mm expired jan 1981</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194951624@N02\">Joost J. Bakker  IJmuiden</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "54519462": {
+        "pageid": 54519462,
+        "ns": 6,
+        "title": "File:Agfa Ansco 35mm Film April 1945.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 854548,
+            "width": 3024,
+            "height": 2706,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agfa_Ansco_35mm_Film_April_1945.jpg/960px-Agfa_Ansco_35mm_Film_April_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 716,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agfa_Ansco_35mm_Film_April_1945.jpg/1920px-Agfa_Ansco_35mm_Film_April_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agfa_Ansco_35mm_Film_April_1945.jpg/960px-Agfa_Ansco_35mm_Film_April_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 716,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Agfa_Ansco_35mm_Film_April_1945.jpg/1920px-Agfa_Ansco_35mm_Film_April_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Agfa_Ansco_35mm_Film_April_1945.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Ansco_35mm_Film_April_1945.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/54519462",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-12-27 21:37:06",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Ansco 35mm Film April 1945",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Files with coordinates missing SDC location of creation|AGFA films|Ansco films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "34.097267",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-118.364892",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Ansco 35mm Film (Expired: April 1945)",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-12-25 11:45:44",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Thistle33&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Thistle33 (page does not exist)\">Thistle33</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "123811146": {
+        "pageid": 123811146,
+        "ns": 6,
+        "title": "File:Agfa Happy Weekend HDC plus 200 24+6 Iso200-24 Expired 2001 made in Germany (51878899173).jpg",
+        "index": 9,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5143550,
+            "width": 3580,
+            "height": 3164,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg/960px-Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 707,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg/1920px-Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg/960px-Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 707,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg/1920px-Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_%2851878899173%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfa_Happy_Weekend_HDC_plus_200_24%2B6_Iso200-24_Expired_2001_made_in_Germany_(51878899173).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123811146",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-10-05 13:03:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfa Happy Weekend HDC plus 200 24+6 Iso200-24 Expired 2001 made in Germany (51878899173)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Joost J. Bakker|AGFA films|Flickr images reviewed by FlickreviewR 2|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfa Happy Weekend HDC plus 200 24+6 Iso200-24 Expired 2001 made in Germany",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-02-13 02:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joostjbakkerijmuiden/51878899173/\">Agfa Happy Weekend HDC plus 200 24+6 Iso200-24 Expired 2001 made in Germany</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194951624@N02\">Joost J. Bakker  IJmuiden</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "57420155": {
+        "pageid": 57420155,
+        "ns": 6,
+        "title": "File:Agfacolor Umkehr-Film T 1957.jpg",
+        "index": 11,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2530248,
+            "width": 3473,
+            "height": 2315,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg/960px-Agfacolor_Umkehr-Film_T_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg/1920px-Agfacolor_Umkehr-Film_T_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg/960px-Agfacolor_Umkehr-Film_T_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg/1920px-Agfacolor_Umkehr-Film_T_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Agfacolor_Umkehr-Film_T_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfacolor_Umkehr-Film_T_1957.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/57420155",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-03-26 15:40:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfacolor Umkehr-Film T 1957",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Quadrilingual English-French-German-Spanish signs in Germany|Made in Germany|Files by Bullenwächter|April 1957 in West Germany|AGFA films|135 film canisters|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Agfacolor Reversal-flm T for Trasparecnies. Box with aluminium cartridge and original film material inside. Lot No. 7480/826, April 1957. AGFA A.G. für Photofabrikation Leverkusen - Bayerwerk. Germany.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2017-03-26 14:20:37",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Andreas Franzkowiak (<a href=\"//commons.wikimedia.org/wiki/User:Bullenw%C3%A4chter\" title=\"User:Bullenwächter\">User:Bullenwächter</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "68324731": {
+        "pageid": 68324731,
+        "ns": 6,
+        "title": "File:Agfaphoto APX 400 (new emulsion) 135 film box.jpg",
+        "index": 8,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3117817,
+            "width": 3503,
+            "height": 2336,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/960px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg/1920px-Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Agfaphoto_APX_400_%28new_emulsion%29_135_film_box.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Agfaphoto_APX_400_(new_emulsion)_135_film_box.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/68324731",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-04-14 12:52:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Agfaphoto APX 400 (new emulsion) 135 film box",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Pentax K-5|With trademark|Uploaded with VicuñaUploader|Taken with SMC Pentax-D FA 100mm F2.8 Macro WR|Self-published work|AgfaPhoto APX 400 (new emulsion)|Photos by User:El Grafo (studio)|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Backside of a box of Agfaphoto APX 400 Black and White film. This is fresh stock of the \"new\" emulsion, expiring in November 2021, <a href=\"https://en.wikipedia.org/wiki/DX_encoding\" class=\"extiw\" title=\"en:DX encoding\">DX cartridge barcode</a>: 017712. It is made in the EU, probably by <i>Harman technology Ltd.</i> (Ilford) in the UK. The Agfaphoto brand is owned by <i>Agfa-Gevaert GmbH</i>, licensed to <i>AgfaPhoto Holding GmbH</i> and then sub-licensed to <i>Lupus Imaging &amp; Media GmbH</i>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-04-14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "© <a href=\"//commons.wikimedia.org/wiki/User:El_Grafo\" title=\"User:El Grafo\">El Grafo</a> / <a rel=\"nofollow\" class=\"external text\" href=\"https://creativecommons.org/licenses/by-sa/4.0/legalcode\">CC-BY-SA-4.0</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "94817359": {
+        "pageid": 94817359,
+        "ns": 6,
+        "title": "File:American photographic salon at ... (IA americanphotogra1119unse).pdf",
+        "index": 29,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4278465,
+            "width": 1275,
+            "height": 2022,
+            "pagecount": 70,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/American_photographic_salon_at_..._%28IA_americanphotogra1119unse%29.pdf/page1-960px-American_photographic_salon_at_..._%28IA_americanphotogra1119unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1269,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/American_photographic_salon_at_..._%28IA_americanphotogra1119unse%29.pdf/page1-960px-American_photographic_salon_at_..._%28IA_americanphotogra1119unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1269
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/American_photographic_salon_at_..._%28IA_americanphotogra1119unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:American_photographic_salon_at_..._(IA_americanphotogra1119unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94817359",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-06 20:53:56",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nAmerican photographic salon at ...</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>v. : 25-32 cm</dd>\n<dd>Title from cover</dd>\n<dd>Place of exhibition varies</dd>\n<dd>2nd- exhibitions held under the auspices of the American Federation of Photographic Societies and its individual clubs</dd></dl>\n<br>Subjects: Photography -- United States -- Exhibitions -- Periodicals; Photography -- Europe -- Exhibitions -- Periodicals</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/americanphotogra1119unse\" class=\"extiw\" title=\"iarchive:americanphotogra1119unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> americanphotogra1119unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/americanphotogra1119unse/americanphotogra1119unse.pdf\">https://archive.org/download/americanphotogra1119unse/americanphotogra1119unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "94849386": {
+        "pageid": 94849386,
+        "ns": 6,
+        "title": "File:An atlas of absorption spectra (IA atlasofabsorptio00mees).pdf",
+        "index": 25,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3487984,
+            "width": 1060,
+            "height": 1687,
+            "pagecount": 86,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/An_atlas_of_absorption_spectra_%28IA_atlasofabsorptio00mees%29.pdf/page1-960px-An_atlas_of_absorption_spectra_%28IA_atlasofabsorptio00mees%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1273,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/An_atlas_of_absorption_spectra_%28IA_atlasofabsorptio00mees%29.pdf/page1-960px-An_atlas_of_absorption_spectra_%28IA_atlasofabsorptio00mees%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1273
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/An_atlas_of_absorption_spectra_%28IA_atlasofabsorptio00mees%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:An_atlas_of_absorption_spectra_(IA_atlasofabsorptio00mees).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94849386",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-07 23:02:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nAn atlas of absorption spectra</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books published in London|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|PD-US missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nMees, C. E. Kenneth (Charles Edward Kenneth), 1882-1960</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>74 p. : 22 cm</dd>\n<dd>Includes indexes</dd></dl>\n<br>Subjects: Absorption spectra -- Atlases</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/atlasofabsorptio00mees\" class=\"extiw\" title=\"iarchive:atlasofabsorptio00mees\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> atlasofabsorptio00mees</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/atlasofabsorptio00mees/atlasofabsorptio00mees.pdf\">https://archive.org/download/atlasofabsorptio00mees/atlasofabsorptio00mees.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "9454554": {
+        "pageid": 9454554,
+        "ns": 6,
+        "title": "File:Analog Photographic film - 1980's-1990's years.jpg",
+        "index": 10,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4842190,
+            "width": 2214,
+            "height": 2214,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg/960px-Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 800,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg/1920px-Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg/960px-Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 800,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg/1920px-Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Analog_Photographic_film_-_1980%27s-1990%27s_years.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/9454554",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-02-11 19:31:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Analog Photographic film - 1980's-1990's years",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Taken with Canon EOS 350D|License migration redundant|Self-published work|Colorful objects|Photographs taken on 2007-09-15|135 film boxes|Fujifilm 135 film boxes|Kodak 135 film boxes|3M Scotch products|Agfa-Gevaert 135 film boxes|ILFORD 135 film boxes|Konica-Sakura 135 film boxes|ORWO 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Analog Photographic film - 1980's - 1990's years",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "15 September 2007 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Takkk\" title=\"User:Takkk\">Takkk</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "195111243": {
+        "pageid": 195111243,
+        "ns": 6,
+        "title": "File:Anthony's photographic bulletin for .. (IA anthonysphotogr1900newy).pdf",
+        "index": 20,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37369933,
+            "width": 816,
+            "height": 1225,
+            "pagecount": 444,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Anthony%27s_photographic_bulletin_for_.._%28IA_anthonysphotogr1900newy%29.pdf/page1-500px-Anthony%27s_photographic_bulletin_for_.._%28IA_anthonysphotogr1900newy%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1201,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Anthony%27s_photographic_bulletin_for_.._%28IA_anthonysphotogr1900newy%29.pdf/page1-500px-Anthony%27s_photographic_bulletin_for_.._%28IA_anthonysphotogr1900newy%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1201
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Anthony%27s_photographic_bulletin_for_.._%28IA_anthonysphotogr1900newy%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Anthony%27s_photographic_bulletin_for_.._(IA_anthonysphotogr1900newy).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/195111243",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-07-04 12:42:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nAnthony's photographic bulletin for ..</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|Old books from American Libraries|PD-old missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>Title from cover</dd>\n<dd>Issues for &lt;1886&gt;-1902 called: Anthony's photographic bulletin</dd>\n<dd>Volume and issue numbering begins with: Vol. 1, 2 (Mar. 1870)</dd>\n<dd>Merged with: Photographic times (1895) to form: Photographic times-bulletin</dd></dl>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/anthonysphotogr1900newy\" class=\"extiw\" title=\"iarchive:anthonysphotogr1900newy\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> anthonysphotogr1900newy</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/anthonysphotogr1900newy/anthonysphotogr1900newy.pdf\">https://archive.org/download/anthonysphotogr1900newy/anthonysphotogr1900newy.pdf</a></dd></dl>\n<ul><li>IA contributor: University of Illinois Urbana-Champaign</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "93808621": {
+        "pageid": 93808621,
+        "ns": 6,
+        "title": "File:Good vacation snapshots, how to get them (IA goodvacationsnap00youn).pdf",
+        "index": 27,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3923026,
+            "width": 1497,
+            "height": 2137,
+            "pagecount": 50,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf/page1-960px-Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1142,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf/page1-1280px-Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf/page1-960px-Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1142,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf/page1-1280px-Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Good_vacation_snapshots%2C_how_to_get_them_%28IA_goodvacationsnap00youn%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Good_vacation_snapshots,_how_to_get_them_(IA_goodvacationsnap00youn).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93808621",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-03 18:06:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nGood vacation snapshots, how to get them</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Ewing Galloway|PD US not renewed|Books about photography|Scans from the Internet Archive/unverified|Scans from the Internet Archive|Books uploaded by Fæ/reviewed|Books without Wikidata item|Books in the Library of Congress",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nYoung, George Allen. [from old catalog]</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>48 p. 28 cm\n</p>\n<br>Subjects: Photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/goodvacationsnap00youn\" class=\"extiw\" title=\"iarchive:goodvacationsnap00youn\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> goodvacationsnap00youn</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/goodvacationsnap00youn/goodvacationsnap00youn.pdf\">https://archive.org/download/goodvacationsnap00youn/goodvacationsnap00youn.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "91586900": {
+        "pageid": 91586900,
+        "ns": 6,
+        "title": "File:Holographic determination of translation and rotation. (IA holographicdeter00floy).pdf",
+        "index": 21,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2059209,
+            "width": 1170,
+            "height": 1645,
+            "pagecount": 82,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Holographic_determination_of_translation_and_rotation._%28IA_holographicdeter00floy%29.pdf/page1-960px-Holographic_determination_of_translation_and_rotation._%28IA_holographicdeter00floy%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1125,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Holographic_determination_of_translation_and_rotation._%28IA_holographicdeter00floy%29.pdf/page1-960px-Holographic_determination_of_translation_and_rotation._%28IA_holographicdeter00floy%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1125
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Holographic_determination_of_translation_and_rotation._%28IA_holographicdeter00floy%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Holographic_determination_of_translation_and_rotation._(IA_holographicdeter00floy).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/91586900",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-06-26 08:29:46",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nHolographic determination of translation and rotation.</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Government|FEDLINK - United States Federal Collection|Academic theses and dissertations of the Naval Postgraduate School|Documents from the US Naval Postgraduate School Library|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nFloyd, Richard Paul</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>ADA710365</dd>\n<dd>Thesis (M.S. in A.E.)--Naval Postgraduate School, 1970</dd>\n<dd>Bibliography: l. 35</dd></dl>\n<br>Subjects: Aeronautics</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/holographicdeter00floy\" class=\"extiw\" title=\"iarchive:holographicdeter00floy\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> holographicdeter00floy</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/holographicdeter00floy/holographicdeter00floy.pdf\">https://archive.org/download/holographicdeter00floy/holographicdeter00floy.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "92463629": {
+        "pageid": 92463629,
+        "ns": 6,
+        "title": "File:IIW Commission V, Quality Control and Quality Assurance of Welded Products- annual report 1995-96 (IA iiwcommissionvqu5044siew).pdf",
+        "index": 22,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1618333,
+            "width": 1179,
+            "height": 1633,
+            "pagecount": 38,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_%28IA_iiwcommissionvqu5044siew%29.pdf/page1-960px-IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_%28IA_iiwcommissionvqu5044siew%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1108,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_%28IA_iiwcommissionvqu5044siew%29.pdf/page1-960px-IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_%28IA_iiwcommissionvqu5044siew%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1108
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_%28IA_iiwcommissionvqu5044siew%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:IIW_Commission_V,_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1995-96_(IA_iiwcommissionvqu5044siew).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/92463629",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-21 21:39:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nIIW Commission V, Quality Control and Quality Assurance of Welded Products: annual report 1995/96</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Government|FEDLINK - United States Federal Collection|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nSiewert, Thomas A.</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nSubjects: International Institute of Welding; Welding--Quality control; Welded joints--Inspection; Welded joints--Standards</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/iiwcommissionvqu5044siew\" class=\"extiw\" title=\"iarchive:iiwcommissionvqu5044siew\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> iiwcommissionvqu5044siew</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/iiwcommissionvqu5044siew/iiwcommissionvqu5044siew.pdf\">https://archive.org/download/iiwcommissionvqu5044siew/iiwcommissionvqu5044siew.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "92463636": {
+        "pageid": 92463636,
+        "ns": 6,
+        "title": "File:IIW Commission V, Quality Control and Quality Assurance of Welded Products- annual report 1997-98 (IA iiwcommissionvqu5069siew).pdf",
+        "index": 23,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1675713,
+            "width": 1145,
+            "height": 1731,
+            "pagecount": 36,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_%28IA_iiwcommissionvqu5069siew%29.pdf/page1-960px-IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_%28IA_iiwcommissionvqu5069siew%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1209,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_%28IA_iiwcommissionvqu5069siew%29.pdf/page1-960px-IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_%28IA_iiwcommissionvqu5069siew%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1209
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/IIW_Commission_V%2C_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_%28IA_iiwcommissionvqu5069siew%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:IIW_Commission_V,_Quality_Control_and_Quality_Assurance_of_Welded_Products-_annual_report_1997-98_(IA_iiwcommissionvqu5069siew).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/92463636",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-21 21:39:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nIIW Commission V, Quality Control and Quality Assurance of Welded Products: annual report 1997/98</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US Government|FEDLINK - United States Federal Collection|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nSiewert, Thomas A.</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\nSubjects: International Institute of Welding; Welding--Quality control; Welded joints--Inspection; Welded joints--Standards</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/iiwcommissionvqu5069siew\" class=\"extiw\" title=\"iarchive:iiwcommissionvqu5069siew\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> iiwcommissionvqu5069siew</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/iiwcommissionvqu5069siew/iiwcommissionvqu5069siew.pdf\">https://archive.org/download/iiwcommissionvqu5069siew/iiwcommissionvqu5069siew.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "93931687": {
+        "pageid": 93931687,
+        "ns": 6,
+        "title": "File:Photographic workroom handbook (IA photographicwork00blum 0).pdf",
+        "index": 19,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7715769,
+            "width": 1287,
+            "height": 2025,
+            "pagecount": 132,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf/page1-960px-Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1259,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf/page1-1280px-Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf/page1-960px-Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1259,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf/page1-1280px-Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Photographic_workroom_handbook_%28IA_photographicwork00blum_0%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Photographic_workroom_handbook_(IA_photographicwork00blum_0).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93931687",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-07 22:45:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nPhotographic workroom handbook</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US not renewed|Scans from the Internet Archive/unverified|Scans from the Internet Archive|Books uploaded by Fæ/reviewed|Books without Wikidata item|Books in the Library of Congress",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nBlumann, Sigismund, 1872-</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>4 p. l., 100 p. incl. plates. 21 cm\n</p>\n<br>Subjects: Photography -- Handbooks, manuals, etc; Portrait photography</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/photographicwork00blum_0\" class=\"extiw\" title=\"iarchive:photographicwork00blum 0\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> photographicwork00blum_0</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/photographicwork00blum_0/photographicwork00blum_0.pdf\">https://archive.org/download/photographicwork00blum_0/photographicwork00blum_0.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "93533519": {
+        "pageid": 93533519,
+        "ns": 6,
+        "title": "File:Revised price list, photographic materials and supplies ... (IA revisedpricelist00obri).pdf",
+        "index": 28,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5107178,
+            "width": 1258,
+            "height": 1935,
+            "pagecount": 78,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Revised_price_list%2C_photographic_materials_and_supplies_..._%28IA_revisedpricelist00obri%29.pdf/page1-960px-Revised_price_list%2C_photographic_materials_and_supplies_..._%28IA_revisedpricelist00obri%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1231,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Revised_price_list%2C_photographic_materials_and_supplies_..._%28IA_revisedpricelist00obri%29.pdf/page1-960px-Revised_price_list%2C_photographic_materials_and_supplies_..._%28IA_revisedpricelist00obri%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1231
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Revised_price_list%2C_photographic_materials_and_supplies_..._%28IA_revisedpricelist00obri%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Revised_price_list,_photographic_materials_and_supplies_..._(IA_revisedpricelist00obri).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93533519",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-26 01:26:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nRevised price list, photographic materials and supplies ...</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Books in the Library of Congress|Books from the United States PDF files|PD-US missing SDC copyright status",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nObrig camera company, New York. [from old catalog]</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>69, [3] p. 21 cm\n</p>\n<br>Subjects: Photography -- Equipment and supplies -- Catalogs</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/revisedpricelist00obri\" class=\"extiw\" title=\"iarchive:revisedpricelist00obri\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> revisedpricelist00obri</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/revisedpricelist00obri/revisedpricelist00obri.pdf\">https://archive.org/download/revisedpricelist00obri/revisedpricelist00obri.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "55127524": {
+        "pageid": 55127524,
+        "ns": 6,
+        "title": "File:Schärfentiefe APS Nahbereich.gif",
+        "index": 15,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1568500,
+            "width": 1000,
+            "height": 667,
+            "duration": 3.5399999999999996,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sch%C3%A4rfentiefe_APS_Nahbereich.gif/960px-Sch%C3%A4rfentiefe_APS_Nahbereich.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 534,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sch%C3%A4rfentiefe_APS_Nahbereich.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sch%C3%A4rfentiefe_APS_Nahbereich.gif/960px-Sch%C3%A4rfentiefe_APS_Nahbereich.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 534,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sch%C3%A4rfentiefe_APS_Nahbereich.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sch%C3%A4rfentiefe_APS_Nahbereich.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Sch%C3%A4rfentiefe_APS_Nahbereich.gif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/55127524",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-01-18 21:21:57",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Schärfentiefe APS Nahbereich",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|Depth of field|License migration not eligible|Animated GIF files|AGFA films|Agfa-Gevaert 135 film boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Drei APS-Filmschachteln im Nahbereich",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-07-17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span><br><span lang=\"en\" dir=\"ltr\"><b>Original text</b></span>: <i>eigenes Werk</i>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Rudolfo42",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 de",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 de",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-de",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/gif"
+          }
+        ]
+      },
+      "94815169": {
+        "pageid": 94815169,
+        "ns": 6,
+        "title": "File:The American annual of photography (IA americanannualof3019unse).pdf",
+        "index": 26,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 35383730,
+            "width": 831,
+            "height": 1260,
+            "pagecount": 450,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_American_annual_of_photography_%28IA_americanannualof3019unse%29.pdf/page1-500px-The_American_annual_of_photography_%28IA_americanannualof3019unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1213,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/The_American_annual_of_photography_%28IA_americanannualof3019unse%29.pdf/page1-500px-The_American_annual_of_photography_%28IA_americanannualof3019unse%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1213
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/The_American_annual_of_photography_%28IA_americanannualof3019unse%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_American_annual_of_photography_(IA_americanannualof3019unse).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94815169",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-10-06 19:54:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nThe American annual of photography</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|Books from New York (state)|Scans from the Internet Archive/unverified|PD US expired|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|Images from the Getty Research Institute|Books from the United States PDF files|Carl H. Claudy",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>46 v. : 24 cm</dd>\n<dd>Microfilm. Woodbridge, Conn. : Research Publications, Inc., 4 microfilm reels ; 35 mm</dd></dl>\n<br>Subjects: Photography -- Periodicals</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/americanannualof3019unse\" class=\"extiw\" title=\"iarchive:americanannualof3019unse\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> americanannualof3019unse</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/americanannualof3019unse/americanannualof3019unse.pdf\">https://archive.org/download/americanannualof3019unse/americanannualof3019unse.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "195044441": {
+        "pageid": 195044441,
+        "ns": 6,
+        "title": "File:The British journal of photography (IA britishjournalof58londuoft).pdf",
+        "index": 24,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 146004507,
+            "width": 1216,
+            "height": 1681,
+            "pagecount": 1094,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_British_journal_of_photography_%28IA_britishjournalof58londuoft%29.pdf/page1-960px-The_British_journal_of_photography_%28IA_britishjournalof58londuoft%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1106,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/The_British_journal_of_photography_%28IA_britishjournalof58londuoft%29.pdf/page1-960px-The_British_journal_of_photography_%28IA_britishjournalof58londuoft%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1106
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/The_British_journal_of_photography_%28IA_britishjournalof58londuoft%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_British_journal_of_photography_(IA_britishjournalof58londuoft).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/195044441",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2026-07-03 09:40:11",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nThe British journal of photography</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Files with no machine-readable author|PD-old-100-expired|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|Books uploaded by Fæ|Books without Wikidata item|IA uploads needing categories|Scans from University of Toronto|PD-old missing SDC copyright status|Books with over 1000 pages uploaded by Fæ",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<dl><dd>Title varies: 1854-56, the Liverpool photographic journal; 1857-58, the Liverpool and Manchester photographic journal; 1859, the Photographic journal</dd>\n<dd>26</dd>\n<dd>26</dd></dl>\n<br>Subjects: Photography -- Periodicals</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/britishjournalof58londuoft\" class=\"extiw\" title=\"iarchive:britishjournalof58londuoft\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> britishjournalof58londuoft</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/britishjournalof58londuoft/britishjournalof58londuoft.pdf\">https://archive.org/download/britishjournalof58londuoft/britishjournalof58londuoft.pdf</a></dd></dl>\n<ul><li>IA contributor: Gerstein - University of Toronto</li>\n<li>IA digitizing sponsor: MSN</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "127392190": {
+        "pageid": 127392190,
+        "ns": 6,
+        "title": "File:The Film Year Book 1927.djvu",
+        "index": 17,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 220156725,
+            "width": 1000,
+            "height": 1500,
+            "pagecount": 1006,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Film_Year_Book_1927.djvu/page1-960px-The_Film_Year_Book_1927.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1200,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/The_Film_Year_Book_1927.djvu/page1-960px-The_Film_Year_Book_1927.djvu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1200
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/The_Film_Year_Book_1927.djvu?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Film_Year_Book_1927.djvu",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/127392190",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-01-04 23:14:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nFilm year book : 1927</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD Old|Uploaded with IA Upload|PD-scan (PD-old-70)|Scans from the Internet Archive/unverified|CC-PD-Mark|Scans from the Internet Archive|1927 books from the United States|Books without Wikidata item|PD-old missing SDC copyright status|Scanned English magazines in DjVu|Film Daily, 1927",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nThe Film Daily</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//archive.org/details/filmyearbook19271927newy\" class=\"extiw\" title=\"iarchive:filmyearbook19271927newy\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> filmyearbook19271927newy</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/vnd.djvu"
+          }
+        ]
+      },
+      "94034911": {
+        "pageid": 94034911,
+        "ns": 6,
+        "title": "File:Transactions of the Society of Motion Picture Engineers (1929) (IA transactionsofso37soci).pdf",
+        "index": 18,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 39631718,
+            "width": 870,
+            "height": 1291,
+            "pagecount": 500,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Transactions_of_the_Society_of_Motion_Picture_Engineers_%281929%29_%28IA_transactionsofso37soci%29.pdf/page1-500px-Transactions_of_the_Society_of_Motion_Picture_Engineers_%281929%29_%28IA_transactionsofso37soci%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 1187,
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Transactions_of_the_Society_of_Motion_Picture_Engineers_%281929%29_%28IA_transactionsofso37soci%29.pdf/page1-500px-Transactions_of_the_Society_of_Motion_Picture_Engineers_%281929%29_%28IA_transactionsofso37soci%29.pdf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 1187
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Transactions_of_the_Society_of_Motion_Picture_Engineers_%281929%29_%28IA_transactionsofso37soci%29.pdf?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Transactions_of_the_Society_of_Motion_Picture_Engineers_(1929)_(IA_transactionsofso37soci).pdf",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94034911",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-09-11 18:56:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nTransactions of the Society of Motion Picture Engineers (1929)</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "1929 in film|PD US not renewed|Society of Motion Picture and Television Engineers|Scans from the Internet Archive/unverified|Scans from the Internet Archive|Books uploaded by Fæ/reviewed|Books without Wikidata item|Books in the Library of Congress|Documents from Library of Congress Packard Campus|IA books of at least 500 pages",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nSociety of Motion Picture Engineers</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>Preceeded by an unnumbered issue published in 1916 called: Incorporation and by-laws\n</p>\n<br>Subjects: motion pictures</div>",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<dl><dd><a href=\"//archive.org/details/transactionsofso37soci\" class=\"extiw\" title=\"iarchive:transactionsofso37soci\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> transactionsofso37soci</a></dd>\n<dd><a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/download/transactionsofso37soci/transactionsofso37soci.pdf\">https://archive.org/download/transactionsofso37soci/transactionsofso37soci.pdf</a></dd></dl>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "application/pdf"
+          }
+        ]
+      },
+      "73622066": {
+        "pageid": 73622066,
+        "ns": 6,
+        "title": "File:野宮神社 嵐山 Kyoto Japan Agfa Vistaplus Nikon Fm2 (161636467).jpeg",
+        "index": 16,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1010465,
+            "width": 2048,
+            "height": 1358,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg/960px-%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 530,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg/1920px-%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg/960px-%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 530,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg/1920px-%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_%28161636467%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE_%E5%B5%90%E5%B1%B1_Kyoto_Japan_Agfa_Vistaplus_Nikon_Fm2_(161636467).jpeg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73622066",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-10-15 06:03:40",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\n野宮神社 嵐山 Kyoto Japan Agfa Vistaplus Nikon Fm2</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Nonomiya-jinja|Files with coordinates missing SDC location of creation|Photos imported with import-500px",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "35.016838",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "135.671560",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\n<a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/toomore\">Toomore Chiang</a></div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<div class=\"description\">\n<p>500px provided description: ????????????????????????????????????????????????\n</p><p>?????????????????????????????????\n</p><p>?????????????????????????????????\n</p><p>Nikon FM2\nNikon AI AF Nikkor 35mm F/2D\nAGFA VISTAPlus ISO400\n0990-0026\n</p>\n2015-09-28 [#red ,#street ,#travel ,#japan ,#film ,#nikon ,#kyoto ,#35mm ,#mailbox ,#nikon fm2 ,#box ,#mail ,#street photography ,#35mmf1.4 ,#ISO400 ,#AGFA ,#AGFA VistaPlus]</div>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "before 5 July 2016, 04:58:51 (UTC)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "Imported from <a rel=\"nofollow\" class=\"external text\" href=\"https://500px.com/photo/161636467/%E9%87%8E%E5%AE%AE%E7%A5%9E%E7%A4%BE-%E5%B5%90%E5%B1%B1-kyoto-japan-agfa-vistaplus-nikon-fm2-by-toomore-chiang\">500px</a> (<a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/201807id_/https://drscdn.500px.org/photo/161636467/m%3D2048/v2?webp=true&amp;sig=06484bf9483eb7afcc6d9c30906803206824afac7b3e2b260a54723055086f86\">archived version</a>) by <a rel=\"nofollow\" class=\"external text\" href=\"https://www.archiveteam.org/index.php?title=500px\">the Archive Team</a>. (<a href=\"https://iw.toolforge.org/import-500px/photo/161636467\" class=\"extiw\" title=\"toolforge:import-500px/photo/161636467\">detail page</a>)",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div class=\"responsive-license-cc layouttemplate licensetpl\" dir=\"ltr\" lang=\"en\"><div class=\"rlicense-icons\"><span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"w:en:Creative Commons\"><img alt=\"w:en:Creative Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/120px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"90\" height=\"36\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/CC_some_rights_reserved.svg/250px-CC_some_rights_reserved.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"744\" data-file-height=\"300\"></span></span><br>\n<span class=\"skin-invert\" typeof=\"mw:File\"><span title=\"attribution\"><img alt=\"attribution\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/40px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"24\" height=\"24\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Cc-by_new_white.svg/60px-Cc-by_new_white.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"64\"></span></span></div><div class=\"rlicense-text\"><div class=\"rlicense-declaration\">This file is licensed under the <a href=\"https://en.wikipedia.org/wiki/en:Creative_Commons\" class=\"extiw\" title=\"w:en:Creative Commons\">Creative Commons</a> <a href=\"//creativecommons.org/licenses/by/3.0/deed.en\" class=\"extiw\" title=\"creativecommons:by/3.0/deed.en\">Attribution 3.0 Unported</a> license.</div><div class=\"rlicense-desc\" style=\"text-align:start;\" dir=\"ltr\" lang=\"en\">\n<dl><dd>You are free:\n<ul><li><b>to share</b> – to copy, distribute and transmit the work</li>\n<li><b>to remix</b> – to adapt the work</li></ul></dd>\n<dd>Under the following conditions:\n<ul><li><b>attribution</b> – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li></ul></dd></dl>\n</div><span class=\"licensetpl_link\" style=\"display:none;\">https://creativecommons.org/licenses/by/3.0</span><span class=\"licensetpl_short\" style=\"display:none;\">CC BY 3.0 </span><span class=\"licensetpl_long\" style=\"display:none;\">Creative Commons Attribution 3.0 </span><span class=\"licensetpl_link_req\" style=\"display:none;\">true</span><span class=\"licensetpl_attr_req\" style=\"display:none;\">true</span></div></div>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

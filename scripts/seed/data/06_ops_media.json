@@ -1,0 +1,628 @@
+{
+  "avatars": [
+    {
+      "id": "avatar-001",
+      "objectKey": "public/avatars/seed/avatar-001.jpg",
+      "localRelPath": "assets/avatars/avatar-001.jpg"
+    },
+    {
+      "id": "avatar-002",
+      "objectKey": "public/avatars/seed/avatar-002.jpg",
+      "localRelPath": "assets/avatars/avatar-002.jpg"
+    },
+    {
+      "id": "avatar-003",
+      "objectKey": "public/avatars/seed/avatar-003.jpg",
+      "localRelPath": "assets/avatars/avatar-003.jpg"
+    },
+    {
+      "id": "avatar-004",
+      "objectKey": "public/avatars/seed/avatar-004.jpg",
+      "localRelPath": "assets/avatars/avatar-004.jpg"
+    },
+    {
+      "id": "avatar-005",
+      "objectKey": "public/avatars/seed/avatar-005.jpg",
+      "localRelPath": "assets/avatars/avatar-005.jpg"
+    },
+    {
+      "id": "avatar-006",
+      "objectKey": "public/avatars/seed/avatar-006.jpg",
+      "localRelPath": "assets/avatars/avatar-006.jpg"
+    },
+    {
+      "id": "avatar-007",
+      "objectKey": "public/avatars/seed/avatar-007.jpg",
+      "localRelPath": "assets/avatars/avatar-007.jpg"
+    },
+    {
+      "id": "avatar-008",
+      "objectKey": "public/avatars/seed/avatar-008.jpg",
+      "localRelPath": "assets/avatars/avatar-008.jpg"
+    },
+    {
+      "id": "avatar-009",
+      "objectKey": "public/avatars/seed/avatar-009.jpg",
+      "localRelPath": "assets/avatars/avatar-009.jpg"
+    },
+    {
+      "id": "avatar-010",
+      "objectKey": "public/avatars/seed/avatar-010.jpg",
+      "localRelPath": "assets/avatars/avatar-010.jpg"
+    },
+    {
+      "id": "avatar-011",
+      "objectKey": "public/avatars/seed/avatar-011.jpg",
+      "localRelPath": "assets/avatars/avatar-011.jpg"
+    },
+    {
+      "id": "avatar-012",
+      "objectKey": "public/avatars/seed/avatar-012.jpg",
+      "localRelPath": "assets/avatars/avatar-012.jpg"
+    },
+    {
+      "id": "avatar-013",
+      "objectKey": "public/avatars/seed/avatar-013.jpg",
+      "localRelPath": "assets/avatars/avatar-013.jpg"
+    },
+    {
+      "id": "avatar-014",
+      "objectKey": "public/avatars/seed/avatar-014.jpg",
+      "localRelPath": "assets/avatars/avatar-014.jpg"
+    },
+    {
+      "id": "avatar-015",
+      "objectKey": "public/avatars/seed/avatar-015.jpg",
+      "localRelPath": "assets/avatars/avatar-015.jpg"
+    },
+    {
+      "id": "avatar-016",
+      "objectKey": "public/avatars/seed/avatar-016.jpg",
+      "localRelPath": "assets/avatars/avatar-016.jpg"
+    },
+    {
+      "id": "avatar-017",
+      "objectKey": "public/avatars/seed/avatar-017.jpg",
+      "localRelPath": "assets/avatars/avatar-017.jpg"
+    },
+    {
+      "id": "avatar-018",
+      "objectKey": "public/avatars/seed/avatar-018.jpg",
+      "localRelPath": "assets/avatars/avatar-018.jpg"
+    },
+    {
+      "id": "avatar-019",
+      "objectKey": "public/avatars/seed/avatar-019.jpg",
+      "localRelPath": "assets/avatars/avatar-019.jpg"
+    },
+    {
+      "id": "avatar-020",
+      "objectKey": "public/avatars/seed/avatar-020.jpg",
+      "localRelPath": "assets/avatars/avatar-020.jpg"
+    },
+    {
+      "id": "avatar-021",
+      "objectKey": "public/avatars/seed/avatar-021.jpg",
+      "localRelPath": "assets/avatars/avatar-021.jpg"
+    },
+    {
+      "id": "avatar-022",
+      "objectKey": "public/avatars/seed/avatar-022.jpg",
+      "localRelPath": "assets/avatars/avatar-022.jpg"
+    },
+    {
+      "id": "avatar-023",
+      "objectKey": "public/avatars/seed/avatar-023.jpg",
+      "localRelPath": "assets/avatars/avatar-023.jpg"
+    },
+    {
+      "id": "avatar-024",
+      "objectKey": "public/avatars/seed/avatar-024.jpg",
+      "localRelPath": "assets/avatars/avatar-024.jpg"
+    },
+    {
+      "id": "avatar-025",
+      "objectKey": "public/avatars/seed/avatar-025.jpg",
+      "localRelPath": "assets/avatars/avatar-025.jpg"
+    },
+    {
+      "id": "avatar-026",
+      "objectKey": "public/avatars/seed/avatar-026.jpg",
+      "localRelPath": "assets/avatars/avatar-026.jpg"
+    },
+    {
+      "id": "avatar-027",
+      "objectKey": "public/avatars/seed/avatar-027.jpg",
+      "localRelPath": "assets/avatars/avatar-027.jpg"
+    },
+    {
+      "id": "avatar-028",
+      "objectKey": "public/avatars/seed/avatar-028.jpg",
+      "localRelPath": "assets/avatars/avatar-028.jpg"
+    },
+    {
+      "id": "avatar-029",
+      "objectKey": "public/avatars/seed/avatar-029.jpg",
+      "localRelPath": "assets/avatars/avatar-029.jpg"
+    },
+    {
+      "id": "avatar-030",
+      "objectKey": "public/avatars/seed/avatar-030.jpg",
+      "localRelPath": "assets/avatars/avatar-030.jpg"
+    },
+    {
+      "id": "avatar-031",
+      "objectKey": "public/avatars/seed/avatar-031.jpg",
+      "localRelPath": "assets/avatars/avatar-031.jpg"
+    },
+    {
+      "id": "avatar-032",
+      "objectKey": "public/avatars/seed/avatar-032.jpg",
+      "localRelPath": "assets/avatars/avatar-032.jpg"
+    },
+    {
+      "id": "avatar-033",
+      "objectKey": "public/avatars/seed/avatar-033.jpg",
+      "localRelPath": "assets/avatars/avatar-033.jpg"
+    },
+    {
+      "id": "avatar-034",
+      "objectKey": "public/avatars/seed/avatar-034.jpg",
+      "localRelPath": "assets/avatars/avatar-034.jpg"
+    },
+    {
+      "id": "avatar-035",
+      "objectKey": "public/avatars/seed/avatar-035.jpg",
+      "localRelPath": "assets/avatars/avatar-035.jpg"
+    },
+    {
+      "id": "avatar-036",
+      "objectKey": "public/avatars/seed/avatar-036.jpg",
+      "localRelPath": "assets/avatars/avatar-036.jpg"
+    },
+    {
+      "id": "avatar-037",
+      "objectKey": "public/avatars/seed/avatar-037.jpg",
+      "localRelPath": "assets/avatars/avatar-037.jpg"
+    },
+    {
+      "id": "avatar-038",
+      "objectKey": "public/avatars/seed/avatar-038.jpg",
+      "localRelPath": "assets/avatars/avatar-038.jpg"
+    },
+    {
+      "id": "avatar-039",
+      "objectKey": "public/avatars/seed/avatar-039.jpg",
+      "localRelPath": "assets/avatars/avatar-039.jpg"
+    },
+    {
+      "id": "avatar-040",
+      "objectKey": "public/avatars/seed/avatar-040.jpg",
+      "localRelPath": "assets/avatars/avatar-040.jpg"
+    },
+    {
+      "id": "avatar-041",
+      "objectKey": "public/avatars/seed/avatar-041.jpg",
+      "localRelPath": "assets/avatars/avatar-041.jpg"
+    },
+    {
+      "id": "avatar-042",
+      "objectKey": "public/avatars/seed/avatar-042.jpg",
+      "localRelPath": "assets/avatars/avatar-042.jpg"
+    },
+    {
+      "id": "avatar-043",
+      "objectKey": "public/avatars/seed/avatar-043.jpg",
+      "localRelPath": "assets/avatars/avatar-043.jpg"
+    },
+    {
+      "id": "avatar-044",
+      "objectKey": "public/avatars/seed/avatar-044.jpg",
+      "localRelPath": "assets/avatars/avatar-044.jpg"
+    },
+    {
+      "id": "avatar-045",
+      "objectKey": "public/avatars/seed/avatar-045.jpg",
+      "localRelPath": "assets/avatars/avatar-045.jpg"
+    },
+    {
+      "id": "avatar-046",
+      "objectKey": "public/avatars/seed/avatar-046.jpg",
+      "localRelPath": "assets/avatars/avatar-046.jpg"
+    },
+    {
+      "id": "avatar-047",
+      "objectKey": "public/avatars/seed/avatar-047.jpg",
+      "localRelPath": "assets/avatars/avatar-047.jpg"
+    },
+    {
+      "id": "avatar-048",
+      "objectKey": "public/avatars/seed/avatar-048.jpg",
+      "localRelPath": "assets/avatars/avatar-048.jpg"
+    },
+    {
+      "id": "avatar-049",
+      "objectKey": "public/avatars/seed/avatar-049.jpg",
+      "localRelPath": "assets/avatars/avatar-049.jpg"
+    },
+    {
+      "id": "avatar-050",
+      "objectKey": "public/avatars/seed/avatar-050.jpg",
+      "localRelPath": "assets/avatars/avatar-050.jpg"
+    },
+    {
+      "id": "avatar-051",
+      "objectKey": "public/avatars/seed/avatar-051.jpg",
+      "localRelPath": "assets/avatars/avatar-051.jpg"
+    },
+    {
+      "id": "avatar-052",
+      "objectKey": "public/avatars/seed/avatar-052.jpg",
+      "localRelPath": "assets/avatars/avatar-052.jpg"
+    },
+    {
+      "id": "avatar-053",
+      "objectKey": "public/avatars/seed/avatar-053.jpg",
+      "localRelPath": "assets/avatars/avatar-053.jpg"
+    },
+    {
+      "id": "avatar-054",
+      "objectKey": "public/avatars/seed/avatar-054.jpg",
+      "localRelPath": "assets/avatars/avatar-054.jpg"
+    },
+    {
+      "id": "avatar-055",
+      "objectKey": "public/avatars/seed/avatar-055.jpg",
+      "localRelPath": "assets/avatars/avatar-055.jpg"
+    },
+    {
+      "id": "avatar-056",
+      "objectKey": "public/avatars/seed/avatar-056.jpg",
+      "localRelPath": "assets/avatars/avatar-056.jpg"
+    },
+    {
+      "id": "avatar-057",
+      "objectKey": "public/avatars/seed/avatar-057.jpg",
+      "localRelPath": "assets/avatars/avatar-057.jpg"
+    },
+    {
+      "id": "avatar-058",
+      "objectKey": "public/avatars/seed/avatar-058.jpg",
+      "localRelPath": "assets/avatars/avatar-058.jpg"
+    },
+    {
+      "id": "avatar-059",
+      "objectKey": "public/avatars/seed/avatar-059.jpg",
+      "localRelPath": "assets/avatars/avatar-059.jpg"
+    },
+    {
+      "id": "avatar-060",
+      "objectKey": "public/avatars/seed/avatar-060.jpg",
+      "localRelPath": "assets/avatars/avatar-060.jpg"
+    },
+    {
+      "id": "avatar-061",
+      "objectKey": "public/avatars/seed/avatar-061.jpg",
+      "localRelPath": "assets/avatars/avatar-061.jpg"
+    },
+    {
+      "id": "avatar-062",
+      "objectKey": "public/avatars/seed/avatar-062.jpg",
+      "localRelPath": "assets/avatars/avatar-062.jpg"
+    },
+    {
+      "id": "avatar-063",
+      "objectKey": "public/avatars/seed/avatar-063.jpg",
+      "localRelPath": "assets/avatars/avatar-063.jpg"
+    },
+    {
+      "id": "avatar-064",
+      "objectKey": "public/avatars/seed/avatar-064.jpg",
+      "localRelPath": "assets/avatars/avatar-064.jpg"
+    },
+    {
+      "id": "avatar-065",
+      "objectKey": "public/avatars/seed/avatar-065.jpg",
+      "localRelPath": "assets/avatars/avatar-065.jpg"
+    },
+    {
+      "id": "avatar-066",
+      "objectKey": "public/avatars/seed/avatar-066.jpg",
+      "localRelPath": "assets/avatars/avatar-066.jpg"
+    },
+    {
+      "id": "avatar-067",
+      "objectKey": "public/avatars/seed/avatar-067.jpg",
+      "localRelPath": "assets/avatars/avatar-067.jpg"
+    },
+    {
+      "id": "avatar-068",
+      "objectKey": "public/avatars/seed/avatar-068.jpg",
+      "localRelPath": "assets/avatars/avatar-068.jpg"
+    },
+    {
+      "id": "avatar-069",
+      "objectKey": "public/avatars/seed/avatar-069.jpg",
+      "localRelPath": "assets/avatars/avatar-069.jpg"
+    },
+    {
+      "id": "avatar-070",
+      "objectKey": "public/avatars/seed/avatar-070.jpg",
+      "localRelPath": "assets/avatars/avatar-070.jpg"
+    },
+    {
+      "id": "avatar-071",
+      "objectKey": "public/avatars/seed/avatar-071.jpg",
+      "localRelPath": "assets/avatars/avatar-071.jpg"
+    },
+    {
+      "id": "avatar-072",
+      "objectKey": "public/avatars/seed/avatar-072.jpg",
+      "localRelPath": "assets/avatars/avatar-072.jpg"
+    },
+    {
+      "id": "avatar-073",
+      "objectKey": "public/avatars/seed/avatar-073.jpg",
+      "localRelPath": "assets/avatars/avatar-073.jpg"
+    },
+    {
+      "id": "avatar-074",
+      "objectKey": "public/avatars/seed/avatar-074.jpg",
+      "localRelPath": "assets/avatars/avatar-074.jpg"
+    },
+    {
+      "id": "avatar-075",
+      "objectKey": "public/avatars/seed/avatar-075.jpg",
+      "localRelPath": "assets/avatars/avatar-075.jpg"
+    },
+    {
+      "id": "avatar-076",
+      "objectKey": "public/avatars/seed/avatar-076.jpg",
+      "localRelPath": "assets/avatars/avatar-076.jpg"
+    },
+    {
+      "id": "avatar-077",
+      "objectKey": "public/avatars/seed/avatar-077.jpg",
+      "localRelPath": "assets/avatars/avatar-077.jpg"
+    },
+    {
+      "id": "avatar-078",
+      "objectKey": "public/avatars/seed/avatar-078.jpg",
+      "localRelPath": "assets/avatars/avatar-078.jpg"
+    },
+    {
+      "id": "avatar-079",
+      "objectKey": "public/avatars/seed/avatar-079.jpg",
+      "localRelPath": "assets/avatars/avatar-079.jpg"
+    },
+    {
+      "id": "avatar-080",
+      "objectKey": "public/avatars/seed/avatar-080.jpg",
+      "localRelPath": "assets/avatars/avatar-080.jpg"
+    },
+    {
+      "id": "avatar-081",
+      "objectKey": "public/avatars/seed/avatar-081.jpg",
+      "localRelPath": "assets/avatars/avatar-081.jpg"
+    },
+    {
+      "id": "avatar-082",
+      "objectKey": "public/avatars/seed/avatar-082.jpg",
+      "localRelPath": "assets/avatars/avatar-082.jpg"
+    },
+    {
+      "id": "avatar-083",
+      "objectKey": "public/avatars/seed/avatar-083.jpg",
+      "localRelPath": "assets/avatars/avatar-083.jpg"
+    },
+    {
+      "id": "avatar-084",
+      "objectKey": "public/avatars/seed/avatar-084.jpg",
+      "localRelPath": "assets/avatars/avatar-084.jpg"
+    },
+    {
+      "id": "avatar-085",
+      "objectKey": "public/avatars/seed/avatar-085.jpg",
+      "localRelPath": "assets/avatars/avatar-085.jpg"
+    },
+    {
+      "id": "avatar-086",
+      "objectKey": "public/avatars/seed/avatar-086.jpg",
+      "localRelPath": "assets/avatars/avatar-086.jpg"
+    },
+    {
+      "id": "avatar-087",
+      "objectKey": "public/avatars/seed/avatar-087.jpg",
+      "localRelPath": "assets/avatars/avatar-087.jpg"
+    },
+    {
+      "id": "avatar-088",
+      "objectKey": "public/avatars/seed/avatar-088.jpg",
+      "localRelPath": "assets/avatars/avatar-088.jpg"
+    },
+    {
+      "id": "avatar-089",
+      "objectKey": "public/avatars/seed/avatar-089.jpg",
+      "localRelPath": "assets/avatars/avatar-089.jpg"
+    },
+    {
+      "id": "avatar-090",
+      "objectKey": "public/avatars/seed/avatar-090.jpg",
+      "localRelPath": "assets/avatars/avatar-090.jpg"
+    }
+  ],
+  "pods": [
+    {
+      "id": "pod-001",
+      "objectKey": "public/community/seed/pod/pod-001.jpg",
+      "localRelPath": "assets/pod/pod-001.jpg"
+    },
+    {
+      "id": "pod-002",
+      "objectKey": "public/community/seed/pod/pod-002.jpg",
+      "localRelPath": "assets/pod/pod-002.jpg"
+    },
+    {
+      "id": "pod-003",
+      "objectKey": "public/community/seed/pod/pod-003.jpg",
+      "localRelPath": "assets/pod/pod-003.jpg"
+    },
+    {
+      "id": "pod-004",
+      "objectKey": "public/community/seed/pod/pod-004.jpg",
+      "localRelPath": "assets/pod/pod-004.jpg"
+    },
+    {
+      "id": "pod-005",
+      "objectKey": "public/community/seed/pod/pod-005.jpg",
+      "localRelPath": "assets/pod/pod-005.jpg"
+    },
+    {
+      "id": "pod-006",
+      "objectKey": "public/community/seed/pod/pod-006.jpg",
+      "localRelPath": "assets/pod/pod-006.jpg"
+    },
+    {
+      "id": "pod-007",
+      "objectKey": "public/community/seed/pod/pod-007.jpg",
+      "localRelPath": "assets/pod/pod-007.jpg"
+    },
+    {
+      "id": "pod-008",
+      "objectKey": "public/community/seed/pod/pod-008.jpg",
+      "localRelPath": "assets/pod/pod-008.jpg"
+    },
+    {
+      "id": "pod-009",
+      "objectKey": "public/community/seed/pod/pod-009.jpg",
+      "localRelPath": "assets/pod/pod-009.jpg"
+    },
+    {
+      "id": "pod-010",
+      "objectKey": "public/community/seed/pod/pod-010.jpg",
+      "localRelPath": "assets/pod/pod-010.jpg"
+    },
+    {
+      "id": "pod-011",
+      "objectKey": "public/community/seed/pod/pod-011.jpg",
+      "localRelPath": "assets/pod/pod-011.jpg"
+    },
+    {
+      "id": "pod-012",
+      "objectKey": "public/community/seed/pod/pod-012.jpg",
+      "localRelPath": "assets/pod/pod-012.jpg"
+    },
+    {
+      "id": "pod-013",
+      "objectKey": "public/community/seed/pod/pod-013.jpg",
+      "localRelPath": "assets/pod/pod-013.jpg"
+    },
+    {
+      "id": "pod-014",
+      "objectKey": "public/community/seed/pod/pod-014.jpg",
+      "localRelPath": "assets/pod/pod-014.jpg"
+    },
+    {
+      "id": "pod-015",
+      "objectKey": "public/community/seed/pod/pod-015.jpg",
+      "localRelPath": "assets/pod/pod-015.jpg"
+    },
+    {
+      "id": "pod-016",
+      "objectKey": "public/community/seed/pod/pod-016.jpg",
+      "localRelPath": "assets/pod/pod-016.jpg"
+    }
+  ],
+  "evidences": [
+    {
+      "id": "ev-001",
+      "objectKey": "public/community/seed/evidence/ev-001.jpg",
+      "localRelPath": "assets/evidence/ev-001.jpg"
+    },
+    {
+      "id": "ev-002",
+      "objectKey": "public/community/seed/evidence/ev-002.jpg",
+      "localRelPath": "assets/evidence/ev-002.jpg"
+    },
+    {
+      "id": "ev-003",
+      "objectKey": "public/community/seed/evidence/ev-003.jpg",
+      "localRelPath": "assets/evidence/ev-003.jpg"
+    },
+    {
+      "id": "ev-004",
+      "objectKey": "public/community/seed/evidence/ev-004.jpg",
+      "localRelPath": "assets/evidence/ev-004.jpg"
+    },
+    {
+      "id": "ev-005",
+      "objectKey": "public/community/seed/evidence/ev-005.jpg",
+      "localRelPath": "assets/evidence/ev-005.jpg"
+    },
+    {
+      "id": "ev-006",
+      "objectKey": "public/community/seed/evidence/ev-006.jpg",
+      "localRelPath": "assets/evidence/ev-006.jpg"
+    },
+    {
+      "id": "ev-007",
+      "objectKey": "public/community/seed/evidence/ev-007.jpg",
+      "localRelPath": "assets/evidence/ev-007.jpg"
+    },
+    {
+      "id": "ev-008",
+      "objectKey": "public/community/seed/evidence/ev-008.jpg",
+      "localRelPath": "assets/evidence/ev-008.jpg"
+    },
+    {
+      "id": "ev-009",
+      "objectKey": "public/community/seed/evidence/ev-009.jpg",
+      "localRelPath": "assets/evidence/ev-009.jpg"
+    },
+    {
+      "id": "ev-010",
+      "objectKey": "public/community/seed/evidence/ev-010.jpg",
+      "localRelPath": "assets/evidence/ev-010.jpg"
+    },
+    {
+      "id": "ev-011",
+      "objectKey": "public/community/seed/evidence/ev-011.jpg",
+      "localRelPath": "assets/evidence/ev-011.jpg"
+    },
+    {
+      "id": "ev-012",
+      "objectKey": "public/community/seed/evidence/ev-012.jpg",
+      "localRelPath": "assets/evidence/ev-012.jpg"
+    },
+    {
+      "id": "ev-013",
+      "objectKey": "public/community/seed/evidence/ev-013.jpg",
+      "localRelPath": "assets/evidence/ev-013.jpg"
+    },
+    {
+      "id": "ev-014",
+      "objectKey": "public/community/seed/evidence/ev-014.jpg",
+      "localRelPath": "assets/evidence/ev-014.jpg"
+    },
+    {
+      "id": "ev-015",
+      "objectKey": "public/community/seed/evidence/ev-015.jpg",
+      "localRelPath": "assets/evidence/ev-015.jpg"
+    },
+    {
+      "id": "ev-016",
+      "objectKey": "public/community/seed/evidence/ev-016.jpg",
+      "localRelPath": "assets/evidence/ev-016.jpg"
+    },
+    {
+      "id": "ev-017",
+      "objectKey": "public/community/seed/evidence/ev-017.jpg",
+      "localRelPath": "assets/evidence/ev-017.jpg"
+    },
+    {
+      "id": "ev-018",
+      "objectKey": "public/community/seed/evidence/ev-018.jpg",
+      "localRelPath": "assets/evidence/ev-018.jpg"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "42520798": {
+        "pageid": 42520798,
+        "ns": 6,
+        "title": "File:LEI0431 191 Leica IIIf chrome 1954 - Sn. 692358 M39 Front view Vorlaufwerk-6710 hf.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7387201,
+            "width": 5760,
+            "height": 3840,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg/1280px-LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg/3840px-LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg/1280px-LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg/3840px-LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:LEI0431_191_Leica_IIIf_chrome_1954_-_Sn._692358_M39_Front_view_Vorlaufwerk-6710_hf.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42520798",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-20 16:33:24",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "LEI0431 191 Leica IIIf chrome 1954 - Sn. 692358 M39 Front view Vorlaufwerk-6710 hf",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Supported by Wikimedia CH|Information field template with formatting|Files by User:Hubertl|All media supported by Wikimedia CH|Leica IIIf|Files by Jean11|Files by Namrood|Files by Papperlapap|Files by XanonymusX|Supported by Wikimedia Deutschland 2015|GLAM and cultural support by Wikimedia CH|Files by Careerfromhome|Projekt historische Kameras Graz 2015",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|valued",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Leica IIIf Red Dial with self-timer Sn. 692358 - M39, 1954 - Mount: M39",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-08-02 15:57:20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a> \n</p>",
+                "source": "commons-desc-page"
+              },
+              "Attribution": {
+                "value": "© Kameraprojekt Graz 2015 / Wikimedia Commons",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Permission": {
+                "value": "This photograph was taken by the shared account <b><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a></b>. Shared copyrightholders are <b><a href=\"https://en.wikipedia.org/wiki/de:Benutzer:Hubertl\" class=\"extiw\" title=\"w:de:Benutzer:Hubertl\">Hubertl</a>, <a href=\"//commons.wikimedia.org/wiki/User:Papperlapap\" title=\"User:Papperlapap\">Papperlapap</a>, <a href=\"//commons.wikimedia.org/wiki/User:Careerfromhome\" title=\"User:Careerfromhome\">Markus G. Klötzer</a>,  <a href=\"//commons.wikimedia.org/wiki/User:Namrood\" title=\"User:Namrood\">Namrood</a>, <a href=\"//commons.wikimedia.org/wiki/User:XanonymusX\" title=\"User:XanonymusX\">XanonymusX</a> und <a href=\"//commons.wikimedia.org/wiki/User:Jean11\" title=\"User:Jean11\">Thomas Fries</a></b>. This image or video is released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author(s), the source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "42618411": {
+        "pageid": 42618411,
+        "ns": 6,
+        "title": "File:LEI0440 190 Leica IIIf chrom - Sn. 580566 1951-52-M39 vs. Minox Leica IIIf -6075 hf.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6767593,
+            "width": 5760,
+            "height": 3840,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg/1280px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg/3840px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg/1280px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg/3840px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_-6075_hf.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42618411",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-24 17:51:54",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "LEI0440 190 Leica IIIf chrom - Sn. 580566 1951-52-M39 vs. Minox Leica IIIf -6075 hf",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Supported by Wikimedia CH|Information field template with formatting|Featured images by Hubertl|Files by User:Hubertl|All media supported by Wikimedia CH|Featured images by Careerfromhome|Leica IIIf - 1951|Featured images by Jean11|Files by Jean11|Featured images by Namrood|Files by Namrood|Featured images by XanonymusX|Featured images by Papperlapap|Files by Papperlapap|Files by XanonymusX|Supported by Wikimedia Deutschland 2015|Featured images - Projekt historische Kameras Graz 2015|Featured pictures of optical devices|GLAM and cultural support by Wikimedia CH|Featured images supported by Wikimedia Österreich|Files by Careerfromhome|Projekt historische Kameras Graz 2015|Minox Leica IIIf|Leica flashes|Reflections in horizontal glass",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Leica IIIf  with flash synchronisation - Sn. 580566 - M39, 1951-52 - Mount: M39 together with Minox Leica IIIf, and Flash Subminiature camera",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-08-03 19:43:22",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a> \n</p>",
+                "source": "commons-desc-page"
+              },
+              "Attribution": {
+                "value": "© Kameraprojekt Graz 2015 / Wikimedia Commons",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Permission": {
+                "value": "This photograph was taken by the shared account <b><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a></b>. Shared copyrightholders are <b><a href=\"https://en.wikipedia.org/wiki/de:Benutzer:Hubertl\" class=\"extiw\" title=\"w:de:Benutzer:Hubertl\">Hubertl</a>, <a href=\"//commons.wikimedia.org/wiki/User:Papperlapap\" title=\"User:Papperlapap\">Papperlapap</a>, <a href=\"//commons.wikimedia.org/wiki/User:Careerfromhome\" title=\"User:Careerfromhome\">Markus G. Klötzer</a>,  <a href=\"//commons.wikimedia.org/wiki/User:Namrood\" title=\"User:Namrood\">Namrood</a>, <a href=\"//commons.wikimedia.org/wiki/User:XanonymusX\" title=\"User:XanonymusX\">XanonymusX</a> und <a href=\"//commons.wikimedia.org/wiki/User:Jean11\" title=\"User:Jean11\">Thomas Fries</a></b>. This image or video is released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author(s), the source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "42618393": {
+        "pageid": 42618393,
+        "ns": 6,
+        "title": "File:LEI0440 190 Leica IIIf chrom - Sn. 580566 1951-52-M39 vs. Minox Leica IIIf Ohne Blitz Version 2-6124 hf.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5971391,
+            "width": 5640,
+            "height": 3760,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg/1280px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg/3840px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg/1280px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg/3840px-LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:LEI0440_190_Leica_IIIf_chrom_-_Sn._580566_1951-52-M39_vs._Minox_Leica_IIIf_Ohne_Blitz_Version_2-6124_hf.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/42618393",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-08-25 05:50:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "LEI0440 190 Leica IIIf chrom - Sn. 580566 1951-52-M39 vs. Minox Leica IIIf Ohne Blitz Version 2-6124 hf",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Supported by Wikimedia CH|Information field template with formatting|Featured images by Hubertl|Files by User:Hubertl|All media supported by Wikimedia CH|Featured images by Careerfromhome|Leica IIIf - 1951|Featured images by Jean11|Files by Jean11|Featured images by Namrood|Files by Namrood|Featured images by XanonymusX|Featured images by Papperlapap|Files by Papperlapap|Files by XanonymusX|Supported by Wikimedia Deutschland 2015|Featured images - Projekt historische Kameras Graz 2015|Featured pictures of optical devices|GLAM and cultural support by Wikimedia CH|Featured images supported by Wikimedia Österreich|Files by Careerfromhome|Projekt historische Kameras Graz 2015|Minox Leica IIIf|Reflections in horizontal glass",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality|featured",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Leica IIIf  with flash synchronisation - Sn. 580566 - M39, 1951-52 - Mount: M39 together with Minox Leica IIIf, Subminiature camera",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-08-03 19:54:09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<p><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a> \n</p>",
+                "source": "commons-desc-page"
+              },
+              "Attribution": {
+                "value": "© Kameraprojekt Graz 2015 / Wikimedia Commons",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Permission": {
+                "value": "This photograph was taken by the shared account <b><a href=\"//commons.wikimedia.org/wiki/User:Kameraprojekt_Graz_2015\" title=\"User:Kameraprojekt Graz 2015\">Kameraprojekt Graz 2015</a></b>. Shared copyrightholders are <b><a href=\"https://en.wikipedia.org/wiki/de:Benutzer:Hubertl\" class=\"extiw\" title=\"w:de:Benutzer:Hubertl\">Hubertl</a>, <a href=\"//commons.wikimedia.org/wiki/User:Papperlapap\" title=\"User:Papperlapap\">Papperlapap</a>, <a href=\"//commons.wikimedia.org/wiki/User:Careerfromhome\" title=\"User:Careerfromhome\">Markus G. Klötzer</a>,  <a href=\"//commons.wikimedia.org/wiki/User:Namrood\" title=\"User:Namrood\">Namrood</a>, <a href=\"//commons.wikimedia.org/wiki/User:XanonymusX\" title=\"User:XanonymusX\">XanonymusX</a> und <a href=\"//commons.wikimedia.org/wiki/User:Jean11\" title=\"User:Jean11\">Thomas Fries</a></b>. This image or video is released under the license(s) stated below. You are free to use it for any purpose as long as you credit the author(s), the source (Wikimedia Commons) and the license (CC-BY-SA 4.0) in close relation to the image.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "11556672": {
+        "pageid": 11556672,
+        "ns": 6,
+        "title": "File:Leica IIIf IMG 5399.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1532331,
+            "width": 5302,
+            "height": 3583,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Leica_IIIf_IMG_5399.jpg/1280px-Leica_IIIf_IMG_5399.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 865,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Leica_IIIf_IMG_5399.jpg/3840px-Leica_IIIf_IMG_5399.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Leica_IIIf_IMG_5399.jpg/1280px-Leica_IIIf_IMG_5399.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 865,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Leica_IIIf_IMG_5399.jpg/3840px-Leica_IIIf_IMG_5399.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Leica_IIIf_IMG_5399.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Leica_IIIf_IMG_5399.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11556672",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-09-21 20:56:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Leica IIIf IMG 5399",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CeCILL|Self-published work|Unknown date|Leica IIIf",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Leica_III\" class=\"extiw\" title=\"en:Leica III\">Leica IIIf</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "You may select the license of your choice.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0 fr",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0 fr",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>, Wikimedia Commons, Cc-by-sa-2.0-fr",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0-fr",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "11556698": {
+        "pageid": 11556698,
+        "ns": 6,
+        "title": "File:Leica IIIf IMG 5407.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2625897,
+            "width": 5616,
+            "height": 3744,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leica_IIIf_IMG_5407.jpg/1280px-Leica_IIIf_IMG_5407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leica_IIIf_IMG_5407.jpg/3840px-Leica_IIIf_IMG_5407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leica_IIIf_IMG_5407.jpg/1280px-Leica_IIIf_IMG_5407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leica_IIIf_IMG_5407.jpg/3840px-Leica_IIIf_IMG_5407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Leica_IIIf_IMG_5407.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Leica_IIIf_IMG_5407.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11556698",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-09-21 20:58:58",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Leica IIIf IMG 5407",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CeCILL|Self-published work|Unknown date|Leica IIIf|Focus stacking images of photography equipment",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Leica_III\" class=\"extiw\" title=\"en:Leica III\">Leica IIIf</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Unknown date",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "You may select the license of your choice.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0 fr",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0 fr",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Photograph by <a href=\"//commons.wikimedia.org/wiki/User:Rama\" title=\"User:Rama\">Rama</a>, Wikimedia Commons, Cc-by-sa-2.0-fr",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0-fr",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

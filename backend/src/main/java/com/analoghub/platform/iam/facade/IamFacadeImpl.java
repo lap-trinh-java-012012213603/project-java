@@ -1,5 +1,6 @@
 package com.analoghub.platform.iam.facade;
 
+import com.analoghub.platform.common.dto.PageResponse;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.exception.ResourceNotFoundException;
@@ -310,6 +311,99 @@ public class IamFacadeImpl implements IamFacade {
 
         log.info("Updated account status: userId={}, newStatus={}, adminId={}, reason={}",
                 userId, newStatus, adminUserId, reason);
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public PageResponse<UserSummaryDto> searchUsersForAdmin(
+            String keyword,
+            RoleCode roleFilter,
+            AccountStatus statusFilter,
+            int page,
+            int size
+    ) {
+        if (page < 0 || size < 1 || size > 100) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Tham số phân trang người dùng không hợp lệ");
+        }
+        String q = keyword != null ? keyword.trim().toLowerCase(java.util.Locale.ROOT) : "";
+
+        List<UserSummaryDto> matched = userRepository.findAll().stream()
+                .filter(u -> !u.isDeleted())
+                .filter(u -> statusFilter == null || u.getAccountStatus() == statusFilter)
+                .filter(u -> q.isEmpty()
+                        || (u.getEmail() != null && u.getEmail().toLowerCase(java.util.Locale.ROOT).contains(q))
+                        || (u.getFullName() != null && u.getFullName().toLowerCase(java.util.Locale.ROOT).contains(q)))
+                .sorted(java.util.Comparator.comparing(
+                        (User u) -> u.getCreatedAt() != null ? u.getCreatedAt() : Instant.EPOCH
+                ).reversed())
+                .map(this::toUserSummaryDto)
+                .filter(dto -> roleFilter == null || dto.roles().contains(roleFilter))
+                .toList();
+
+        int totalElements = matched.size();
+        int totalPages = totalElements == 0 ? 0 : (int) Math.ceil((double) totalElements / size);
+        int fromIndex = Math.min(page * size, totalElements);
+        int toIndex = Math.min(fromIndex + size, totalElements);
+        List<UserSummaryDto> pageSlice = matched.subList(fromIndex, toIndex);
+
+        return PageResponse.from(pageSlice, page, size, totalElements, totalPages);
+    }
+
+    @Override
+    @Transactional
+    public UserSummaryDto replaceUserRoles(
+            UUID userId,
+            Set<RoleCode> targetRoles,
+            UUID adminUserId,
+            String reason
+    ) {
+        if (userId == null || targetRoles == null || targetRoles.isEmpty()) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Tài khoản người dùng phải có tối thiểu 1 vai trò hợp lệ"
+            );
+        }
+        User user = userRepository.findByIdForUpdate(userId)
+                .or(() -> userRepository.findByIdAndDeletedAtIsNull(userId))
+                .orElseThrow(() -> new ResourceNotFoundException("User", userId));
+
+        Set<RoleCode> currentRoles = getUserRoles(userId);
+        boolean anyRevoked = false;
+
+        for (RoleCode existing : currentRoles) {
+            if (!targetRoles.contains(existing)) {
+                revokeRole(userId, existing);
+                anyRevoked = true;
+            }
+        }
+        for (RoleCode desired : targetRoles) {
+            if (!currentRoles.contains(desired)) {
+                grantRole(userId, desired);
+            }
+        }
+
+        if (anyRevoked) {
+            refreshTokenFamilyService.revokeAllUserTokens(userId);
+        }
+        userProfileService.evictUserProfileCache(userId);
+
+        log.info("Replaced roles for userId={} -> {} by adminId={} reason={}",
+                userId, targetRoles, adminUserId, reason);
+        return toUserSummaryDto(user);
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<UUID> findActiveUserIdsByRole(RoleCode roleCode) {
+        if (roleCode == null) {
+            return List.of();
+        }
+        return userRepository.findAll().stream()
+                .filter(u -> !u.isDeleted() && u.isActive())
+                .map(User::getId)
+                .filter(Objects::nonNull)
+                .filter(uid -> hasRole(uid, roleCode))
+                .toList();
     }
 
     private UserSummaryDto toUserSummaryDto(User user) {

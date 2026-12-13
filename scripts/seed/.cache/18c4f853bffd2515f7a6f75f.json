@@ -1,0 +1,399 @@
+{
+  "result_count": 118,
+  "page_count": 24,
+  "page_size": 5,
+  "page": 1,
+  "results": [
+    {
+      "id": "dbc30302-60e5-45d7-b889-d435f85890da",
+      "title": "Hasselblad 501CM",
+      "indexed_on": "2019-07-15T23:30:58.424994Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/155753417@N06/29159378877",
+      "url": "https://live.staticflickr.com/1832/29159378877_9b12f4b2b0_b.jpg",
+      "creator": "zr12345670",
+      "creator_url": "https://www.flickr.com/photos/155753417@N06",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "120",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "28f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "35f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "500cm",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "503cw",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "6x6",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fuji",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "hasselblad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "kodak",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "leica",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "linhof",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mediumformat",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "provia100f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rdp3",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rdpiii",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rolleiflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rvp100",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rvp50",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "velvia100",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "velvia50",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "zeiss",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Hasselblad 501CM\" by zr12345670 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/dbc30302-60e5-45d7-b889-d435f85890da/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/dbc30302-60e5-45d7-b889-d435f85890da/",
+      "related_url": "https://api.openverse.org/v1/images/dbc30302-60e5-45d7-b889-d435f85890da/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "cfc018ac-26b3-46b9-8baa-3577bd8afec5",
+      "title": "Hasselblad 501CM",
+      "indexed_on": "2019-07-15T23:30:58.424994Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/155753417@N06/44048641502",
+      "url": "https://live.staticflickr.com/1831/44048641502_d37eec41b4_b.jpg",
+      "creator": "zr12345670",
+      "creator_url": "https://www.flickr.com/photos/155753417@N06",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "120",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "28f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "35f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "500cm",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "503cw",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "6x6",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "film",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fuji",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "hasselblad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "kodak",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "leica",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "linhof",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "mediumformat",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "provia100f",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rdp3",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rdpiii",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rolleiflex",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rvp100",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "rvp50",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "velvia100",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "velvia50",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "zeiss",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Hasselblad 501CM\" by zr12345670 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/cfc018ac-26b3-46b9-8baa-3577bd8afec5/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/cfc018ac-26b3-46b9-8baa-3577bd8afec5/",
+      "related_url": "https://api.openverse.org/v1/images/cfc018ac-26b3-46b9-8baa-3577bd8afec5/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "80204129-1437-4c8a-93ca-eb0d3a8922c5",
+      "title": "Hasselblad 501CM Espana",
+      "indexed_on": "2019-02-01T15:08:11.564579Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/25204075@N08/32055393338",
+      "url": "https://live.staticflickr.com/4829/32055393338_2f25a66186_b.jpg",
+      "creator": "Gential LAMBERT",
+      "creator_url": "https://www.flickr.com/photos/25204075@N08",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "ardeche",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "blad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Hasselblad 501CM Espana\" by Gential LAMBERT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title"
+      ],
+      "mature": false,
+      "height": 1016,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/80204129-1437-4c8a-93ca-eb0d3a8922c5/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/80204129-1437-4c8a-93ca-eb0d3a8922c5/",
+      "related_url": "https://api.openverse.org/v1/images/80204129-1437-4c8a-93ca-eb0d3a8922c5/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "f81b8c56-2dc0-4307-9f7d-2ef428fd55ef",
+      "title": "Hasselblad 501CM Espana",
+      "indexed_on": "2019-02-01T15:08:11.564579Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/25204075@N08/45926370691",
+      "url": "https://live.staticflickr.com/4818/45926370691_140771cf39_b.jpg",
+      "creator": "Gential LAMBERT",
+      "creator_url": "https://www.flickr.com/photos/25204075@N08",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "ardeche",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "blad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Hasselblad 501CM Espana\" by Gential LAMBERT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title"
+      ],
+      "mature": false,
+      "height": 1016,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/f81b8c56-2dc0-4307-9f7d-2ef428fd55ef/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/f81b8c56-2dc0-4307-9f7d-2ef428fd55ef/",
+      "related_url": "https://api.openverse.org/v1/images/f81b8c56-2dc0-4307-9f7d-2ef428fd55ef/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "1b89fd8c-d554-4826-97b1-19b5811c0bdd",
+      "title": "Hasselblad 501CM Espana",
+      "indexed_on": "2018-11-29T14:09:04.252531Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/25204075@N08/45926372821",
+      "url": "https://live.staticflickr.com/4810/45926372821_cb1cdf3f2b_b.jpg",
+      "creator": "Gential LAMBERT",
+      "creator_url": "https://www.flickr.com/photos/25204075@N08",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [],
+      "attribution": "\"Hasselblad 501CM Espana\" by Gential LAMBERT is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 1021,
+      "thumbnail": "https://api.openverse.org/v1/images/1b89fd8c-d554-4826-97b1-19b5811c0bdd/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/1b89fd8c-d554-4826-97b1-19b5811c0bdd/",
+      "related_url": "https://api.openverse.org/v1/images/1b89fd8c-d554-4826-97b1-19b5811c0bdd/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}

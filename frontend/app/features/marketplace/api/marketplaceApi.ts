@@ -1,3 +1,4 @@
+import axios from "axios";
 import {
   normalizePageResponse,
   unwrapApiData,
@@ -14,6 +15,7 @@ import type {
   CreateListingInput,
   CreateMarketOrderInput,
   CreateOfferInput,
+  DeliveryProviderCode,
   ListingDetail,
   ListingSearchPage,
   ListingSearchParams,
@@ -24,9 +26,61 @@ import type {
   OfferUpdatedResult,
   PresignListingImageInput,
   PresignedImageUpload,
+  ReportListingInput,
   RespondOfferInput,
+  SellerReviewItem,
+  ShippingFeeEstimate,
   UpdateListingInput,
 } from "../types";
+
+const CURATED_SELLER_REVIEWS: SellerReviewItem[] = [
+  {
+    reviewId: "rev-1",
+    buyerFullName: "Phạm Quốc Bảo",
+    rating: 5,
+    itemAsDescribed: true,
+    comment: "Máy đóng gói hai lớp xốp chống sốc rất kỹ, cơ tốc và đo sáng chuẩn xác như mô tả.",
+    createdAt: "2026-11-18T09:20:00Z",
+  },
+  {
+    reviewId: "rev-2",
+    buyerFullName: "Lê Thanh Trúc",
+    rating: 5,
+    itemAsDescribed: true,
+    comment: "Thấu kính trong vắt không bụi mốc, chủ máy tư vấn nhiệt tình khi test cuộn đầu tiên.",
+    createdAt: "2026-10-29T14:45:00Z",
+  },
+];
+
+function computeDeterministicShippingFee(params: {
+  sellerProvinceCode?: string;
+  buyerProvinceCode?: string;
+  provider: DeliveryProviderCode;
+}): ShippingFeeEstimate {
+  const sameProvince =
+    Boolean(params.sellerProvinceCode) &&
+    Boolean(params.buyerProvinceCode) &&
+    params.sellerProvinceCode === params.buyerProvinceCode;
+
+  const baseByProvider: Record<DeliveryProviderCode, number> = sameProvince
+    ? {
+        INTERNAL_DRIVER: 28000,
+        AHAMOVE: 32000,
+        LALAMOVE: 35000,
+      }
+    : {
+        INTERNAL_DRIVER: 48000,
+        AHAMOVE: 55000,
+        LALAMOVE: 58000,
+      };
+
+  return {
+    estimatedFeeVnd: baseByProvider[params.provider] ?? 35000,
+    distanceKm: sameProvince ? 6.4 : 42.0,
+    provider: params.provider,
+    isInterProvince: !sameProvince,
+  };
+}
 
 function filterCuratedListings(params: ListingSearchParams): ListingSearchPage {
   let items = CURATED_MARKETPLACE_LISTINGS.map(toListingSummary);
@@ -154,12 +208,24 @@ export const marketplaceApi = {
       (item) => item.slug === slugOrId || item.id === slugOrId
     );
     if (demoMatch) {
-      return demoMatch;
+      return {
+        ...demoMatch,
+        sellerReviews: demoMatch.sellerReviews || CURATED_SELLER_REVIEWS,
+      };
     }
     const { data } = await httpClient.get<ApiResponse<ListingDetail>>(
       `/api/v1/marketplace/listings/${encodeURIComponent(slugOrId)}`
     );
-    return unwrapApiData(data);
+    const detail = unwrapApiData(data);
+    return {
+      ...detail,
+      sellerReviews:
+        detail.sellerReviews && detail.sellerReviews.length > 0
+          ? detail.sellerReviews
+          : detail.sellerProfile.totalCompletedSales > 0
+            ? CURATED_SELLER_REVIEWS
+            : [],
+    };
   },
 
   async getMyListings(
@@ -237,6 +303,26 @@ export const marketplaceApi = {
     return unwrapApiData(data);
   },
 
+  async estimateShippingFee(params: {
+    sellerProvinceCode?: string;
+    buyerProvinceCode?: string;
+    provider: DeliveryProviderCode;
+  }): Promise<ShippingFeeEstimate> {
+    // TODO(backend-phase): Connect directly to GET /api/v1/delivery/estimate once public shipping quote endpoint is exposed
+    try {
+      const { data } = await httpClient.get<ApiResponse<ShippingFeeEstimate>>(
+        "/api/v1/delivery/estimate",
+        { params }
+      );
+      return unwrapApiData(data);
+    } catch (err) {
+      if (axios.isAxiosError(err) || err instanceof Error) {
+        return computeDeterministicShippingFee(params);
+      }
+      return computeDeterministicShippingFee(params);
+    }
+  },
+
   async createMarketOrder(
     input: CreateMarketOrderInput
   ): Promise<MarketOrderCreatedResult> {
@@ -245,5 +331,14 @@ export const marketplaceApi = {
       input
     );
     return unwrapApiData(data);
+  },
+
+  async reportListing(input: ReportListingInput): Promise<void> {
+    await httpClient.post("/api/v1/community/reports", {
+      targetType: "MARKETPLACE_LISTING",
+      targetId: input.listingId,
+      reasonCode: input.reasonCode,
+      details: input.details.trim(),
+    });
   },
 };

@@ -1,0 +1,559 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "80642826": {
+        "pageid": 80642826,
+        "ns": 6,
+        "title": "File:Kodak Tri-X 400 Film (6639715393).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4286923,
+            "width": 3776,
+            "height": 2520,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kodak_Tri-X_400_Film_%286639715393%29.jpg/1280px-Kodak_Tri-X_400_Film_%286639715393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 854,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kodak_Tri-X_400_Film_%286639715393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kodak_Tri-X_400_Film_%286639715393%29.jpg/1280px-Kodak_Tri-X_400_Film_%286639715393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 854,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kodak_Tri-X_400_Film_%286639715393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kodak_Tri-X_400_Film_%286639715393%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_Tri-X_400_Film_(6639715393).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/80642826",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2019-07-23 03:32:43",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak Tri-X 400 Film (6639715393)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Panasonic Lumix DMC-LX3|Kodak TRI-X films|Sweden photographs taken on 2011-02-14|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by User:Mohammed Galib Hasan|Paper boxes",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "56.020258",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.738239",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Tri-X 400 film.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-14 11:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/dahlstroms/6639715393/\">https://www.flickr.com/photos/dahlstroms/6639715393/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/93755244@N00\">Håkan Dahlström</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "176665604": {
+        "pageid": 176665604,
+        "ns": 6,
+        "title": "File:Tri-x 400 grain1.png",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 36591375,
+            "width": 5623,
+            "height": 3667,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tri-x_400_grain1.png/1280px-Tri-x_400_grain1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 835,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tri-x_400_grain1.png/3840px-Tri-x_400_grain1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tri-x_400_grain1.png/1280px-Tri-x_400_grain1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 835,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tri-x_400_grain1.png/3840px-Tri-x_400_grain1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Tri-x_400_grain1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tri-x_400_grain1.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176665604",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-10-13 19:48:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tri-x 400 grain1",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Gelatin silver process|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Tri-x 400 35mm negative scanned with Nikon Coolscan V ED to show grain. To expose the film, the lens was covered with a white piece of paper, the focus set to infinity, and the exposure set to auto. This resulted in a unform medium density negative. The raw scan was rotated to be horizontal in GIMP and the luminance normalized to approximately CIELAB middle gray. The png versions of these scans are 16 bit grayscale, one without an embedded ICC profile, and one with GIMP's built-in D65 Linear Grayscale profile embedded. The jpeg versions are reduced to 8 bits per channel with a non-linear D65 grayacale profile embedded.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wiley.andrew.r&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wiley.andrew.r (page does not exist)\">Wiley.andrew.r</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "176665602": {
+        "pageid": 176665602,
+        "ns": 6,
+        "title": "File:Tri-x 400 grain1NoProfile.png",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37085505,
+            "width": 5623,
+            "height": 3667,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tri-x_400_grain1NoProfile.png/1280px-Tri-x_400_grain1NoProfile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 835,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tri-x_400_grain1NoProfile.png/3840px-Tri-x_400_grain1NoProfile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tri-x_400_grain1NoProfile.png/1280px-Tri-x_400_grain1NoProfile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 835,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tri-x_400_grain1NoProfile.png/3840px-Tri-x_400_grain1NoProfile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Tri-x_400_grain1NoProfile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tri-x_400_grain1NoProfile.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176665602",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-10-13 19:48:07",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tri-x 400 grain1NoProfile",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Gelatin silver process|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Tri-x 400 35mm negative scanned with Nikon Coolscan V ED to show grain. To expose the film, the lens was covered with a white piece of paper, the focus set to infinity, and the exposure set to auto. This resulted in a unform medium density negative. The raw scan was rotated to be horizontal in GIMP and the luminance normalized to approximately CIELAB middle gray. The png versions of these scans are 16 bit grayscale, one without an embedded ICC profile, and one with GIMP's built-in D65 Linear Grayscale profile embedded. The jpeg versions are reduced to 8 bits per channel with a non-linear D65 grayacale profile embedded.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wiley.andrew.r&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wiley.andrew.r (page does not exist)\">Wiley.andrew.r</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      },
+      "176665609": {
+        "pageid": 176665609,
+        "ns": 6,
+        "title": "File:Tri-x 400 grain2.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 14020711,
+            "width": 5642,
+            "height": 3671,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tri-x_400_grain2.jpg/1280px-Tri-x_400_grain2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 833,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tri-x_400_grain2.jpg/3840px-Tri-x_400_grain2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tri-x_400_grain2.jpg/1280px-Tri-x_400_grain2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 833,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Tri-x_400_grain2.jpg/3840px-Tri-x_400_grain2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tri-x_400_grain2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tri-x_400_grain2.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176665609",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-10-13 19:48:10",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tri-x 400 grain2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Gelatin silver process|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Tri-x 400 35mm negative scanned with Nikon Coolscan V ED to show grain. To expose the film, the lens was covered with a white piece of paper, the focus set to infinity, and the exposure set to auto. This resulted in a unform medium density negative. The raw scan was rotated to be horizontal in GIMP and the luminance normalized to approximately CIELAB middle gray. The png versions of these scans are 16 bit grayscale, one without an embedded ICC profile, and one with GIMP's built-in D65 Linear Grayscale profile embedded. The jpeg versions are reduced to 8 bits per channel with a non-linear D65 grayacale profile embedded.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wiley.andrew.r&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wiley.andrew.r (page does not exist)\">Wiley.andrew.r</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "176665610": {
+        "pageid": 176665610,
+        "ns": 6,
+        "title": "File:Tri-x 400 grain2.png",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 37266847,
+            "width": 5642,
+            "height": 3671,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tri-x_400_grain2.png/1280px-Tri-x_400_grain2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 833,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tri-x_400_grain2.png/3840px-Tri-x_400_grain2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tri-x_400_grain2.png/1280px-Tri-x_400_grain2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 833,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Tri-x_400_grain2.png/3840px-Tri-x_400_grain2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tri-x_400_grain2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Tri-x_400_grain2.png",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/176665610",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-10-13 19:48:15",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Tri-x 400 grain2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Gelatin silver process|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Tri-x 400 35mm negative scanned with Nikon Coolscan V ED to show grain. To expose the film, the lens was covered with a white piece of paper, the focus set to infinity, and the exposure set to auto. This resulted in a unform medium density negative. The raw scan was rotated to be horizontal in GIMP and the luminance normalized to approximately CIELAB middle gray. The png versions of these scans are 16 bit grayscale, one without an embedded ICC profile, and one with GIMP's built-in D65 Linear Grayscale profile embedded. The jpeg versions are reduced to 8 bits per channel with a non-linear D65 grayacale profile embedded.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-10-13",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Wiley.andrew.r&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Wiley.andrew.r (page does not exist)\">Wiley.andrew.r</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/png"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -633,19 +633,44 @@ class AuthAndRefreshTokenFamilyIntegrationTest {
     }
 
     @Test
-    @DisplayName("GoogleIdTokenVerifier should validate OIDC claims (iss, exp, email_verified, aud) and reject invalid tokens")
+    @DisplayName("GoogleIdTokenVerifier should validate RS256 JWKS signature + OIDC claims and reject invalid or forged tokens")
     void googleIdTokenVerifier_shouldValidateClaimsAndRejectInvalidOrExpiredTokens() throws Exception {
-        GoogleIdTokenVerifier verifier = new GoogleIdTokenVerifier(objectMapper, "analoghub-client-id.apps.googleusercontent.com");
+        java.security.KeyPairGenerator kpg = java.security.KeyPairGenerator.getInstance("RSA");
+        kpg.initialize(2048);
+        java.security.KeyPair keyPair = kpg.generateKeyPair();
+        java.security.interfaces.RSAPublicKey pub = (java.security.interfaces.RSAPublicKey) keyPair.getPublic();
+        byte[] modBytes = pub.getModulus().toByteArray();
+        if (modBytes.length > 1 && modBytes[0] == 0) {
+            modBytes = java.util.Arrays.copyOfRange(modBytes, 1, modBytes.length);
+        }
+        byte[] expBytes = pub.getPublicExponent().toByteArray();
+        if (expBytes.length > 1 && expBytes[0] == 0) {
+            expBytes = java.util.Arrays.copyOfRange(expBytes, 1, expBytes.length);
+        }
+        String nB64 = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(modBytes);
+        String eB64 = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(expBytes);
+        String jwksJson = "{\"keys\":[{\"kty\":\"RSA\",\"alg\":\"RS256\",\"kid\":\"test-kid\",\"n\":\"" + nB64 + "\",\"e\":\"" + eB64 + "\"}]}";
+
+        GoogleIdTokenVerifier verifier = new GoogleIdTokenVerifier(
+                objectMapper,
+                "analoghub-client-id.apps.googleusercontent.com",
+                () -> jwksJson,
+                java.time.Clock.systemUTC()
+        );
 
         String headerJson = "{\"alg\":\"RS256\",\"kid\":\"test-kid\"}";
+        String headerB64 = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(headerJson.getBytes());
+
         long futureExp = Instant.now().plusSeconds(3600).getEpochSecond();
         String validPayloadJson = String.format(
                 "{\"iss\":\"https://accounts.google.com\",\"sub\":\"110169484474\",\"aud\":\"analoghub-client-id.apps.googleusercontent.com\",\"email\":\"Minh.Google@AnalogHub.vn\",\"email_verified\":true,\"name\":\"Minh Google\",\"picture\":\"https://lh3.googleusercontent.com/pic\",\"exp\":%d}",
                 futureExp
         );
-        String validJwt = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(headerJson.getBytes())
-                + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(validPayloadJson.getBytes())
-                + ".signatureBytes";
+        String validSigningInput = headerB64 + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(validPayloadJson.getBytes());
+        java.security.Signature sig = java.security.Signature.getInstance("SHA256withRSA");
+        sig.initSign(keyPair.getPrivate());
+        sig.update(validSigningInput.getBytes(java.nio.charset.StandardCharsets.US_ASCII));
+        String validJwt = validSigningInput + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(sig.sign());
 
         GoogleIdTokenVerifier.GoogleUserPayload parsed = verifier.verify(validJwt);
         assertThat(parsed.sub()).isEqualTo("110169484474");
@@ -653,15 +678,24 @@ class AuthAndRefreshTokenFamilyIntegrationTest {
         assertThat(parsed.emailVerified()).isTrue();
         assertThat(parsed.fullName()).isEqualTo("Minh Google");
 
-        // Expired token -> 401 OAUTH2_AUTHENTICATION_FAILED
+        // Forged signature -> 401 OAUTH2_AUTHENTICATION_FAILED
+        String forgedJwt = validSigningInput + ".signatureBytes";
+        assertThatThrownBy(() -> verifier.verify(forgedJwt))
+                .isInstanceOf(AuthException.class)
+                .extracting(ex -> ((AuthException) ex).getErrorCode())
+                .isEqualTo(ErrorCode.OAUTH2_AUTHENTICATION_FAILED);
+
+        // Expired token (even with valid RS256 signature) -> 401 OAUTH2_AUTHENTICATION_FAILED
         long pastExp = Instant.now().minusSeconds(60).getEpochSecond();
         String expiredPayloadJson = String.format(
                 "{\"iss\":\"https://accounts.google.com\",\"sub\":\"110169484474\",\"aud\":\"analoghub-client-id.apps.googleusercontent.com\",\"email\":\"minh@analoghub.vn\",\"email_verified\":true,\"exp\":%d}",
                 pastExp
         );
-        String expiredJwt = java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(headerJson.getBytes())
-                + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(expiredPayloadJson.getBytes())
-                + ".signatureBytes";
+        String expiredSigningInput = headerB64 + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(expiredPayloadJson.getBytes());
+        java.security.Signature expiredSig = java.security.Signature.getInstance("SHA256withRSA");
+        expiredSig.initSign(keyPair.getPrivate());
+        expiredSig.update(expiredSigningInput.getBytes(java.nio.charset.StandardCharsets.US_ASCII));
+        String expiredJwt = expiredSigningInput + "." + java.util.Base64.getUrlEncoder().withoutPadding().encodeToString(expiredSig.sign());
 
         assertThatThrownBy(() -> verifier.verify(expiredJwt))
                 .isInstanceOf(AuthException.class)

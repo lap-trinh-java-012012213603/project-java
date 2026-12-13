@@ -45,6 +45,7 @@ public class WalletLedgerService {
 
     public static final String REF_TYPE_FILM_ROLL = "FILM_ROLL";
     public static final String REF_TYPE_PAYOUT_REQUEST = "PAYOUT_REQUEST";
+    public static final String REF_TYPE_WALLET_TOPUP = "WALLET_TOPUP";
 
     private final WalletRepository walletRepository;
     private final WalletLedgerEntryRepository walletLedgerEntryRepository;
@@ -172,6 +173,50 @@ public class WalletLedgerService {
         );
 
         return postBalancedJournal(legs, paymentTxnId, referenceType, referenceId);
+    }
+
+    /**
+     * Records external VNPay gateway top-up inflow directly into user's {@code available_balance_vnd}.
+     * Produces a balanced journal pair: DEBIT on {@code SYSTEM_ESCROW} (external gateway clearing account,
+     * leaving system escrow balance unchanged) and CREDIT on {@code userWallet.availableBalanceVnd}.
+     */
+    @Transactional
+    public List<WalletLedgerEntry> recordGatewayWalletTopUp(
+            UUID userId,
+            BigDecimal amountVnd,
+            UUID paymentTxnId,
+            UUID referenceId
+    ) {
+        BigDecimal normalizedAmount = normalizePositiveAmount(amountVnd);
+        Wallet userUnlocked = getOrCreateUserWallet(userId, WalletType.USER_WALLET);
+        Wallet clearingUnlocked = getOrCreateSystemWallet(WalletType.SYSTEM_ESCROW);
+
+        Map<UUID, Wallet> locked = lockWalletsInOrder(List.of(userUnlocked.getId(), clearingUnlocked.getId()));
+        Wallet userWallet = locked.get(userUnlocked.getId());
+        Wallet clearingWallet = locked.get(clearingUnlocked.getId());
+
+        userWallet.creditAvailable(normalizedAmount);
+        walletRepository.save(userWallet);
+
+        UUID effectiveRefId = referenceId != null ? referenceId : (paymentTxnId != null ? paymentTxnId : userWallet.getId());
+        List<JournalLeg> legs = List.of(
+                new JournalLeg(
+                        clearingWallet.getId(),
+                        LedgerEntryDirection.DEBIT,
+                        LedgerEntryType.WALLET_TOPUP,
+                        normalizedAmount,
+                        clearingWallet.getAvailableBalanceVnd()
+                ),
+                new JournalLeg(
+                        userWallet.getId(),
+                        LedgerEntryDirection.CREDIT,
+                        LedgerEntryType.WALLET_TOPUP,
+                        normalizedAmount,
+                        userWallet.getAvailableBalanceVnd()
+                )
+        );
+
+        return postBalancedJournal(legs, paymentTxnId, REF_TYPE_WALLET_TOPUP, effectiveRefId);
     }
 
     /**

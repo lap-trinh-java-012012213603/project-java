@@ -77,7 +77,20 @@ public class PaymentCheckoutService {
         Objects.requireNonNull(payerUserId, "payerUserId must not be null");
         Objects.requireNonNull(request, "request must not be null");
 
-        if (payerUserId.equals(request.payeeUserId())) {
+        if (request.paymentPurpose() == PaymentPurpose.WALLET_TOPUP) {
+            if (request.gatewayProvider() != GatewayProvider.VNPAY) {
+                throw new BusinessException(
+                        ErrorCode.VALIDATION_ERROR,
+                        "WALLET_TOPUP is only supported via VNPAY gateway"
+                );
+            }
+            if (!payerUserId.equals(request.payeeUserId())) {
+                throw new BusinessException(
+                        ErrorCode.ACCESS_DENIED,
+                        "WALLET_TOPUP requires payeeUserId to match current authenticated user"
+                );
+            }
+        } else if (payerUserId.equals(request.payeeUserId())) {
             throw new BusinessException(ErrorCode.ACCESS_DENIED, "Self-payment is forbidden (payerUserId == payeeUserId)");
         }
 
@@ -92,7 +105,9 @@ public class PaymentCheckoutService {
                 request.referenceId(),
                 PaymentTransactionStatus.SUCCEEDED
         );
-        Optional<EscrowHold> existingEscrow = escrowHoldRepository.findByReferenceId(request.referenceId());
+        Optional<EscrowHold> existingEscrow = request.paymentPurpose() == PaymentPurpose.WALLET_TOPUP
+                ? Optional.empty()
+                : escrowHoldRepository.findByReferenceId(request.referenceId());
         if (alreadySucceeded || existingEscrow.isPresent()) {
             throw new DuplicateResourceException(
                     ErrorCode.ORDER_ALREADY_PAID,
@@ -368,22 +383,31 @@ public class PaymentCheckoutService {
             txn.setPaidAt(paidAt);
             paymentTransactionRepository.save(txn);
 
-            walletLedgerService.recordGatewayEscrowIn(
-                    txn.getPayerUserId(),
-                    txn.getAmountVnd(),
-                    txn.getId(),
-                    txn.getPaymentPurpose().name(),
-                    txn.getReferenceId()
-            );
+            if (txn.getPaymentPurpose() == PaymentPurpose.WALLET_TOPUP) {
+                walletLedgerService.recordGatewayWalletTopUp(
+                        txn.getPayerUserId(),
+                        txn.getAmountVnd(),
+                        txn.getId(),
+                        txn.getReferenceId()
+                );
+            } else {
+                walletLedgerService.recordGatewayEscrowIn(
+                        txn.getPayerUserId(),
+                        txn.getAmountVnd(),
+                        txn.getId(),
+                        txn.getPaymentPurpose().name(),
+                        txn.getReferenceId()
+                );
 
-            createAndSaveEscrowHold(
-                    txn.getId(),
-                    txn.getPaymentPurpose(),
-                    txn.getReferenceId(),
-                    txn.getPayerUserId(),
-                    payeeUserId,
-                    txn.getAmountVnd()
-            );
+                createAndSaveEscrowHold(
+                        txn.getId(),
+                        txn.getPaymentPurpose(),
+                        txn.getReferenceId(),
+                        txn.getPayerUserId(),
+                        payeeUserId,
+                        txn.getAmountVnd()
+                );
+            }
 
             eventPublisher.publishEvent(new PaymentSucceededEvent(
                     txn.getId(),

@@ -1,5 +1,7 @@
 package com.analoghub.platform.digitalarchive.service;
 
+import com.analoghub.platform.common.exception.BusinessException;
+import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.storage.StorageProperties;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.digitalarchive.domain.ArchiveFrame;
@@ -40,11 +42,32 @@ public class ContactSheetGeneratorService {
     private final StorageProperties storageProperties;
 
     @Transactional
+    public String generateContactSheetForOwner(UUID ownerUserId, UUID archiveRollId) {
+        ArchiveRoll roll = archiveRollRepository.findByIdAndDeletedAtIsNull(archiveRollId)
+                .orElseThrow(() -> new BusinessException(
+                        ErrorCode.RESOURCE_NOT_FOUND,
+                        "Không tìm thấy cuộn film lưu trữ"
+                ));
+        if (ownerUserId == null || !ownerUserId.equals(roll.getOwnerUserId())) {
+            throw new BusinessException(
+                    ErrorCode.ACCESS_DENIED,
+                    "Bạn không có quyền tạo contact sheet cho cuộn film này"
+            );
+        }
+        return generateContactSheet(roll);
+    }
+
+    @Transactional
     public String generateContactSheetForRoll(UUID archiveRollId) {
         ArchiveRoll roll = archiveRollRepository.findById(archiveRollId).orElse(null);
         if (roll == null) {
             return null;
         }
+        return generateContactSheet(roll);
+    }
+
+    private String generateContactSheet(ArchiveRoll roll) {
+        UUID archiveRollId = roll.getId();
 
         List<ArchiveFrame> frames = archiveFrameRepository.findByArchiveRollIdOrderByFrameNumberAsc(archiveRollId);
         int totalFrames = Math.max(1, frames.size());

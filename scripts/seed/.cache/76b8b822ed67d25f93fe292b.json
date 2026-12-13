@@ -1,0 +1,478 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "123812837": {
+        "pageid": 123812837,
+        "ns": 6,
+        "title": "File:Kodak ProFoto XL 100 Kodak Professional 135-36 made in U.S.A. (51878898713).jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7747463,
+            "width": 5616,
+            "height": 3744,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg/960px-Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 533,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg/1920px-Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg/960px-Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 533,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg/1920px-Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._%2851878898713%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_ProFoto_XL_100_Kodak_Professional_135-36_made_in_U.S.A._(51878898713).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123812837",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-10-05 13:51:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak ProFoto XL 100 Kodak Professional 135-36 made in U.S.A. (51878898713)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Photographs by Joost J. Bakker|Flickr images reviewed by FlickreviewR 2|Kodak films",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak ProFoto XL 100  Kodak Professional 135-36 made in U.S.A.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-02-13 02:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joostjbakkerijmuiden/51878898713/\">Kodak ProFoto XL 100  Kodak Professional 135-36 made in U.S.A.</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194951624@N02\">Joost J. Bakker  IJmuiden</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "112288990": {
+        "pageid": 112288990,
+        "ns": 6,
+        "title": "File:Kodak Pro Foto 100 film cartridge in photo camera.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2831080,
+            "width": 4608,
+            "height": 3456,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg/960px-Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 600,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg/1920px-Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg/960px-Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 600,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg/1920px-Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/112288990",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-11-04 20:43:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak Pro Foto 100 film cartridge in photo camera",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kodak|Self-published work|Moscow Oblast photographs taken on 2021-10-31|Uploaded with Mobile/Android|Files with coordinates missing SDC location of creation|135 film cartridges",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "55.833315",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "38.182827",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak Pro Foto 100 film cartridge in photo camera <span class=\"mw-valign-text-top noprint\" typeof=\"mw:File/Frameless\"><a href=\"//commons.wikimedia.org/wiki/File:Kodak_Pro_Foto_100_film_cartridge_in_photo_camera.jpg#ooui-php-4\" title=\"Edit this at Structured Data on Commons\"><img alt=\"Edit this at Structured Data on Commons\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"10\" height=\"10\" class=\"mw-file-element\" data-file-width=\"20\" data-file-height=\"20\"></a></span>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "31 October 2021 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Svetlov_Artem\" title=\"User:Svetlov Artem\">Svetlov Artem</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "108041414": {
+        "pageid": 108041414,
+        "ns": 6,
+        "title": "File:渋谷 Shibuya Tokyo, Japan Kodak Pro Ektar 100 Lomo LCA 120 (25962951330).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2451433,
+            "width": 2048,
+            "height": 2079,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg/960px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 812,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg/1920px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg/960px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 812,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg/1920px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2825962951330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo,_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_(25962951330).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/108041414",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-31 19:13:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "渋谷 Shibuya Tokyo, Japan Kodak Pro Ektar 100 Lomo LCA 120 (25962951330)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Shibuya Crossing in 2016|Uploads by Matlin|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "35.659092",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "139.701858",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>2016/02/07 在除夕那天我離開千葉，進入東京一趟。\n</p><p>接著來到了渋谷，在這個大馬路上把所有的相機都拿出來盡情的按快門。\n</p><p>我好喜歡這裡！\n</p><p>Lomo LC-A 120\nKodak Pro Ektar 100 120\n</p>\n8282-0012",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-05 01:00",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/toomore/25962951330/\">渋谷 Shibuya Tokyo, Japan / Kodak Pro Ektar 100 / Lomo LCA 120</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92438116@N00\">Toomore Chiang</a> from Taipei, Taiwan",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "108041427": {
+        "pageid": 108041427,
+        "ns": 6,
+        "title": "File:渋谷 Shibuya Tokyo, Japan Kodak Pro Ektar 100 Lomo LCA 120 (26209930626).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3165418,
+            "width": 2048,
+            "height": 2079,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg/960px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 812,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg/1920px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg/960px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 812,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg/1920px-%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo%2C_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_%2826209930626%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E8%B0%B7_Shibuya_Tokyo,_Japan_Kodak_Pro_Ektar_100_Lomo_LCA_120_(26209930626).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/108041427",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-07-31 19:14:54",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "渋谷 Shibuya Tokyo, Japan Kodak Pro Ektar 100 Lomo LCA 120 (26209930626)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Shibuya Crossing in 2016|Uploads by Matlin|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "35.659092",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "139.701858",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>2016/02/07 在除夕那天我離開千葉，進入東京一趟。\n</p><p>接著來到了渋谷，在這個大馬路上把所有的相機都拿出來盡情的按快門。\n</p><p>我好喜歡這裡！\n</p><p>Lomo LC-A 120\nKodak Pro Ektar 100 120\n</p>\n8282-0011",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-05 01:00",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/toomore/26209930626/\">渋谷 Shibuya Tokyo, Japan / Kodak Pro Ektar 100 / Lomo LCA 120</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92438116@N00\">Toomore Chiang</a> from Taipei, Taiwan",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

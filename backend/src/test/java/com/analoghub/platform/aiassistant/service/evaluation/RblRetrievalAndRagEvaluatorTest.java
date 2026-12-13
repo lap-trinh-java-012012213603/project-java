@@ -216,6 +216,26 @@ class RblRetrievalAndRagEvaluatorTest {
         assertThat(sig.get("isStatisticallySignificant")).isEqualTo(Boolean.TRUE);
     }
 
+    @Test
+    @SuppressWarnings("unchecked")
+    void ablation_graphEnhancedRagOutperformsOrMatchesVectorRagAcrossRetrievalGold150AndQaGold120() {
+        Map<String, Object> ablation = evaluator.runVectorVsGraphRagAblation(150, 30);
+
+        double vecNdcg10 = ((Number) ablation.get("vectorRetrievalNdcgAt10")).doubleValue();
+        double graphNdcg10 = ((Number) ablation.get("graphRetrievalNdcgAt10")).doubleValue();
+        double vecQaFaithfulness = ((Number) ablation.get("vectorQaFaithfulness")).doubleValue();
+        double graphQaFaithfulness = ((Number) ablation.get("graphQaFaithfulness")).doubleValue();
+        double expandedNodes = ((Number) ablation.get("graphAvgExpandedNodes")).doubleValue();
+
+        assertThat(graphNdcg10).isGreaterThanOrEqualTo(vecNdcg10);
+        assertThat(graphQaFaithfulness).isGreaterThanOrEqualTo(vecQaFaithfulness);
+        assertThat(expandedNodes).isGreaterThan(0.0);
+
+        Map<String, Object> retrievalSig = (Map<String, Object>) ablation.get("retrievalAblationSignificance");
+        assertThat(retrievalSig).isNotNull();
+        assertThat(retrievalSig.get("baselineModel")).isEqualTo(RblRetrievalAndRagEvaluator.MODEL_DENSE_OLLAMA);
+    }
+
     private KnowledgeChunkRepository createEmptyChunkRepositoryStub() {
         return (KnowledgeChunkRepository) Proxy.newProxyInstance(
                 KnowledgeChunkRepository.class.getClassLoader(),

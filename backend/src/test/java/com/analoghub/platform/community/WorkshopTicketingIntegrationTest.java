@@ -22,9 +22,17 @@ import com.analoghub.platform.iam.dto.AuthProvider;
 import com.analoghub.platform.iam.dto.RoleCode;
 import com.analoghub.platform.iam.dto.UserSummaryDto;
 import com.analoghub.platform.iam.facade.IamFacade;
+import com.analoghub.platform.notification.channel.EmailNotificationChannel;
+import com.analoghub.platform.notification.channel.FcmPushNotificationChannel;
+import com.analoghub.platform.notification.channel.StompNotificationChannel;
+import com.analoghub.platform.notification.domain.Notification;
 import com.analoghub.platform.notification.dto.SendNotificationRequest;
 import com.analoghub.platform.notification.facade.NotificationFacade;
 import com.analoghub.platform.notification.listener.SystemEventNotificationListener;
+import com.analoghub.platform.notification.repository.DeviceTokenRepository;
+import com.analoghub.platform.notification.repository.NotificationPreferenceRepository;
+import com.analoghub.platform.notification.repository.NotificationRepository;
+import com.analoghub.platform.notification.service.NotificationDispatcherService;
 import com.analoghub.platform.payment.event.PaymentSucceededEvent;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
@@ -38,6 +46,7 @@ import org.springframework.context.ApplicationEventPublisher;
 import java.math.BigDecimal;
 import java.time.Instant;
 import java.time.temporal.ChronoUnit;
+import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.Set;
@@ -71,10 +80,26 @@ class WorkshopTicketingIntegrationTest {
     private ApplicationEventPublisher eventPublisher;
 
     @Mock
-    private NotificationFacade notificationFacade;
+    private NotificationRepository notificationRepository;
+
+    @Mock
+    private NotificationPreferenceRepository preferenceRepository;
+
+    @Mock
+    private DeviceTokenRepository deviceTokenRepository;
+
+    @Mock
+    private StompNotificationChannel stompChannel;
+
+    @Mock
+    private EmailNotificationChannel emailChannel;
+
+    @Mock
+    private FcmPushNotificationChannel fcmPushChannel;
 
     private final Map<UUID, Workshop> workshopStore = new ConcurrentHashMap<>();
     private final Map<UUID, WorkshopRegistration> registrationStore = new ConcurrentHashMap<>();
+    private final Set<String> persistedNotificationDedupKeys = ConcurrentHashMap.newKeySet();
 
     private WorkshopService workshopService;
     private WorkshopTicketPaymentListener paymentListener;
@@ -87,6 +112,7 @@ class WorkshopTicketingIntegrationTest {
     void setUp() {
         workshopStore.clear();
         registrationStore.clear();
+        persistedNotificationDedupKeys.clear();
 
         organizerId = UUID.randomUUID();
         attendeeId = UUID.randomUUID();
@@ -154,6 +180,48 @@ class WorkshopTicketingIntegrationTest {
                     ));
                 });
 
+        lenient().when(notificationRepository.existsByRecipientUserIdAndSourceEventId(any(UUID.class), any(UUID.class)))
+                .thenAnswer(inv -> {
+                    UUID rId = inv.getArgument(0);
+                    UUID srcId = inv.getArgument(1);
+                    return persistedNotificationDedupKeys.contains(rId + ":" + srcId);
+                });
+        lenient().when(notificationRepository.saveAndFlush(any(Notification.class)))
+                .thenAnswer(inv -> {
+                    Notification n = inv.getArgument(0);
+                    if (n.getId() == null) {
+                        n.setId(UUID.randomUUID());
+                    }
+                    if (n.getSourceEventId() != null) {
+                        persistedNotificationDedupKeys.add(n.getRecipientUserId() + ":" + n.getSourceEventId());
+                    }
+                    return n;
+                });
+        lenient().when(preferenceRepository.findByUserId(any(UUID.class))).thenReturn(Optional.empty());
+        lenient().when(deviceTokenRepository.findByUserIdAndIsActiveTrueOrderByUpdatedAtAsc(any(UUID.class)))
+                .thenReturn(List.of());
+
+        NotificationDispatcherService dispatcherService = new NotificationDispatcherService(
+                notificationRepository,
+                preferenceRepository,
+                deviceTokenRepository,
+                stompChannel,
+                emailChannel,
+                fcmPushChannel,
+                iamFacade
+        );
+        NotificationFacade notificationFacade = new NotificationFacade() {
+            @Override
+            public void sendNotification(SendNotificationRequest request) {
+                dispatcherService.dispatch(request);
+            }
+
+            @Override
+            public void sendSystemAlert(UUID recipientUserId, String title, String body) {
+                dispatcherService.sendSystemAlert(recipientUserId, title, body);
+            }
+        };
+
         workshopService = new WorkshopService(
                 workshopRepository,
                 registrationRepository,
@@ -162,11 +230,11 @@ class WorkshopTicketingIntegrationTest {
                 eventPublisher
         );
         paymentListener = new WorkshopTicketPaymentListener(workshopService);
-        notificationListener = new SystemEventNotificationListener(notificationFacade);
+        notificationListener = new SystemEventNotificationListener(notificationFacade, iamFacade);
     }
 
     @Test
-    @DisplayName("Paid Workshop registration -> PaymentSucceededEvent -> QR Check-in -> Outbox notification idempotency")
+    @DisplayName("Paid Workshop registration -> PaymentSucceededEvent -> QR Check-in -> DB Outbox notification idempotency")
     void shouldCompletePaidWorkshopRegistrationPaymentAndQrCheckInWithIdempotentOutboxNotification() {
         Instant start = Instant.now().plus(2, ChronoUnit.DAYS);
         Instant end = start.plus(4, ChronoUnit.HOURS);
@@ -222,10 +290,10 @@ class WorkshopTicketingIntegrationTest {
         notificationListener.onWorkshopRegistered(publishedEvent);
         notificationListener.onWorkshopRegistered(publishedEvent);
 
-        ArgumentCaptor<SendNotificationRequest> notifCaptor = ArgumentCaptor.forClass(SendNotificationRequest.class);
-        verify(notificationFacade, times(1)).sendNotification(notifCaptor.capture());
-        assertThat(notifCaptor.getValue().recipientUserId()).isEqualTo(attendeeId);
-        assertThat(notifCaptor.getValue().sourceEventId()).isEqualTo(publishedEvent.eventId());
+        ArgumentCaptor<Notification> notifCaptor = ArgumentCaptor.forClass(Notification.class);
+        verify(notificationRepository, times(1)).saveAndFlush(notifCaptor.capture());
+        assertThat(notifCaptor.getValue().getRecipientUserId()).isEqualTo(attendeeId);
+        assertThat(notifCaptor.getValue().getSourceEventId()).isEqualTo(publishedEvent.eventId());
 
         WorkshopCheckInResponse checkedIn = workshopService.checkInParticipant(
                 organizerId,

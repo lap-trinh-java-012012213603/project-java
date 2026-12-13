@@ -1,20 +1,28 @@
 import React from "react";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
-import { MemoryRouter } from "react-router";
+import { MemoryRouter, Route, Routes } from "react-router";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { OfferCardBubble } from "@/features/messaging/components/OfferCardBubble";
+import { iamApi } from "@/features/iam/api/iamApi";
 import { messagingApi } from "@/features/messaging/api/messagingApi";
+import { OfferCardBubble } from "@/features/messaging/components/OfferCardBubble";
 import type { ChatMessage } from "@/features/messaging/types";
+import { ordersWalletApi } from "@/features/payment/api/ordersWalletApi";
+import ListingDetailPage from "@/routes/customer/marketplace/listing-detail";
+import MessagesPage from "@/routes/customer/messages";
 import { httpClient } from "@/shared/api/httpClient";
 import { StompManager } from "@/shared/api/stompManager";
+import { useAuthStore } from "@/shared/stores/useAuthStore";
 import { marketplaceApi } from "../api/marketplaceApi";
+import { BuyNowEscrowModal } from "../components/BuyNowEscrowModal";
 import { ListingCard } from "../components/ListingCard";
 import { normalizeDiacriticsVi } from "../data/curatedMarketplaceFallback";
-import type { ListingSummary } from "../types";
+import type { ListingDetail, ListingSummary } from "../types";
 
 afterEach(() => {
   cleanup();
   vi.restoreAllMocks();
+  useAuthStore.getState().logout();
 });
 
 const SAMPLE_LISTING_UUID = "0194f111-1111-7222-8333-aaaaaaaaaaaa";
@@ -39,6 +47,34 @@ const sampleListingSummary: ListingSummary = {
   districtCode: "760",
 };
 
+const sampleListingDetail: ListingDetail = {
+  id: SAMPLE_LISTING_UUID,
+  slug: "olympus-mju-ii-35mm-f28",
+  title: "Olympus Mju II Champagne 35mm f/2.8",
+  description: "Máy hoạt động hoàn hảo, thấu kính sạch đẹp.",
+  category: "POINT_AND_SHOOT",
+  brand: "Olympus",
+  modelName: "Mju II",
+  conditionGrade: "NEAR_MINT",
+  technicalSpecs: {},
+  priceVnd: 8900000,
+  allowPriceOffer: true,
+  allowSwap: true,
+  provinceCode: "79",
+  districtCode: "760",
+  status: "ACTIVE",
+  images: [],
+  sellerProfile: {
+    userId: SAMPLE_SELLER_UUID,
+    fullName: "Trần Minh Hoàng",
+    avgSellerRating: 4.9,
+    totalCompletedSales: 12,
+    itemAsDescribedRate: 98,
+  },
+  activeOfferCount: 0,
+  isDemo: false,
+};
+
 describe("Part 5 — C2C Marketplace & Contextual Negotiation Messaging", () => {
   it("renders ListingCard with consumer Vietnamese labels and zero UUIDs or raw enum codes", () => {
     const { container } = render(
@@ -55,7 +91,6 @@ describe("Part 5 — C2C Marketplace & Contextual Negotiation Messaging", () => 
     expect(text).toContain("8.900.000");
     expect(text).toContain("Quận 1");
 
-    // Consumer-only privacy assertions
     expect(text).not.toContain(SAMPLE_LISTING_UUID);
     expect(text).not.toContain(SAMPLE_SELLER_UUID);
     expect(text).not.toContain("POINT_AND_SHOOT");
@@ -147,7 +182,6 @@ describe("Part 5 — C2C Marketplace & Contextual Negotiation Messaging", () => 
     expect(text).toContain("8.400.000");
     expect(text).toContain("Thiện chí chốt giao lưu nhanh trong hôm nay");
 
-    // Ensure zero technical leaks
     expect(text).not.toContain(SAMPLE_OFFER_UUID);
     expect(text).not.toContain(SAMPLE_LISTING_UUID);
     expect(text).not.toContain("OFFER_CARD");
@@ -189,5 +223,327 @@ describe("Part 5 — C2C Marketplace & Contextual Negotiation Messaging", () => 
       messageType: "TEXT",
       content: "Máy còn đo sáng chuẩn không bạn?",
     });
+  });
+
+  it("displays transparent shipping fee, total payable, and AnalogHub wallet balance inside BuyNowEscrowModal before purchase", async () => {
+    useAuthStore.getState().setAuth("jwt-token", {
+      id: "0194f111-9999-7888-8777-ffffffffffff",
+      email: "buyer@analoghub.vn",
+      fullName: "Nguyễn Người Mua",
+      roles: ["CUSTOMER"],
+    });
+
+    vi.spyOn(iamApi, "getMyAddresses").mockResolvedValue([
+      {
+        id: "addr-1",
+        userId: "0194f111-9999-7888-8777-ffffffffffff",
+        recipientName: "Nguyễn Người Mua",
+        recipientPhone: "0909111222",
+        fullAddress: "12 Nguyễn Huệ",
+        provinceCode: "79",
+        districtCode: "760",
+        wardCode: "26734",
+        isDefault: true,
+      },
+    ]);
+
+    vi.spyOn(marketplaceApi, "estimateShippingFee").mockResolvedValue({
+      estimatedFeeVnd: 35000,
+      distanceKm: 4.5,
+      provider: "LALAMOVE",
+      isInterProvince: false,
+    });
+
+    vi.spyOn(ordersWalletApi, "getMyWallet").mockResolvedValue({
+      walletId: "wallet-1",
+      availableBalanceVnd: 9500000,
+      lockedBalanceVnd: 0,
+      totalBalanceVnd: 9500000,
+      pendingEscrowReceivableVnd: 0,
+      currency: "VND",
+    });
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter>
+          <BuyNowEscrowModal
+            isOpen
+            onClose={() => {}}
+            listing={sampleListingDetail}
+          />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByText(/8\.935\.000/)).toBeTruthy();
+      expect(screen.getByText(/9\.500\.000/)).toBeTruthy();
+      expect(screen.getByText(/Đủ thanh toán/)).toBeTruthy();
+    });
+  });
+
+  it("supports Mobile Master-Detail chat flow with ← Hội thoại back button and without duplicate context labels", async () => {
+    useAuthStore.getState().setAuth("jwt-token", {
+      id: "0194f111-9999-7888-8777-ffffffffffff",
+      email: "buyer@analoghub.vn",
+      fullName: "Nguyễn Người Mua",
+      roles: ["CUSTOMER"],
+    });
+
+    vi.spyOn(messagingApi, "getMyConversations").mockResolvedValue({
+      totalUnreadConversations: 0,
+      totalUnreadMessages: 0,
+      pageData: {
+        items: [
+          {
+            conversationId: SAMPLE_CONV_UUID,
+            contextType: "MARKET_LISTING",
+            contextReferenceId: SAMPLE_LISTING_UUID,
+            contextTitle: "Olympus Mju II Champagne",
+            lastMessageAt: "2026-12-05T10:00:00Z",
+            myUnreadCount: 0,
+            counterparty: {
+              userId: SAMPLE_SELLER_UUID,
+              fullName: "Trần Minh Hoàng",
+            },
+          },
+        ],
+        page: 0,
+        size: 30,
+        totalElements: 1,
+        totalPages: 1,
+        hasNext: false,
+      },
+    });
+
+    vi.spyOn(messagingApi, "getConversationMessages").mockResolvedValue({
+      conversationId: SAMPLE_CONV_UUID,
+      contextType: "MARKET_LISTING",
+      contextReferenceId: SAMPLE_LISTING_UUID,
+      items: [],
+      hasMore: false,
+    });
+
+    vi.spyOn(marketplaceApi, "getListingDetail").mockResolvedValue(sampleListingDetail);
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    const { container } = render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={["/messages"]}>
+          <MessagesPage />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.getAllByText("Trần Minh Hoàng").length).toBeGreaterThan(0);
+    });
+
+    const aside = container.querySelector("aside");
+    const detailSection = container.querySelector("section");
+    // Master list visible by default on mobile; detail pane hidden on mobile until selected
+    expect(aside?.className).toContain("flex");
+    expect(detailSection?.className).toContain("hidden md:flex");
+
+    fireEvent.click(aside!.querySelector("button[class*='w-full text-left']")!);
+
+    await waitFor(() => {
+      expect(aside?.className).toContain("hidden md:flex");
+      expect(detailSection?.className).not.toContain("hidden md:flex");
+    });
+
+    const backBtn = screen.getByRole("button", { name: /Hội thoại/i });
+    fireEvent.click(backBtn);
+
+    expect(aside?.className).not.toContain("hidden md:flex");
+  });
+
+  it("locks Buy Now & Make Offer buttons when listing status is SOLD and displays seller reviews", async () => {
+    vi.spyOn(marketplaceApi, "getListingDetail").mockResolvedValue({
+      ...sampleListingDetail,
+      status: "SOLD",
+      sellerReviews: [
+        {
+          reviewId: "rev-sold-1",
+          buyerFullName: "Phạm Quốc Bảo",
+          rating: 5,
+          itemAsDescribed: true,
+          comment: "Đóng gói kỹ hai lớp xốp, cơ tốc chuẩn xác.",
+          createdAt: "2026-11-20T10:00:00Z",
+        },
+      ],
+    });
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={["/marketplace/olympus-mju-ii-35mm-f28"]}>
+          <Routes>
+            <Route path="/marketplace/:slugOrId" element={<ListingDetailPage />} />
+          </Routes>
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.getByText(/Thiết bị này đã bán thành công/i)).toBeTruthy();
+      expect(screen.getByText("Phạm Quốc Bảo")).toBeTruthy();
+    });
+
+    const soldBtn = screen.getByRole("button", { name: /^Đã bán$/i }) as HTMLButtonElement;
+    const offerBtn = screen.getByRole("button", {
+      name: /Trả giá \/ Đổi máy/i,
+    }) as HTMLButtonElement;
+
+    expect(soldBtn.disabled).toBe(true);
+    expect(offerBtn.disabled).toBe(true);
+    expect(screen.getByRole("button", { name: /Chia sẻ/i })).toBeTruthy();
+    expect(screen.getByRole("button", { name: /Báo cáo tin vi phạm/i })).toBeTruthy();
+  });
+
+  it("renders 'Lời nhắn:' for PRICE offers and 'Thiết bị giao lưu:' for SWAP offers", () => {
+    const priceMsg: ChatMessage = {
+      messageId: "0194f111-6666-7666-c777-eeeeeeeeeeee",
+      conversationId: SAMPLE_CONV_UUID,
+      senderUserId: SAMPLE_SELLER_UUID,
+      messageType: "OFFER_CARD",
+      content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (PENDING)",
+      metadataPayload: {
+        offerId: SAMPLE_OFFER_UUID,
+        listingId: SAMPLE_LISTING_UUID,
+        offerType: "PRICE",
+        offeredPriceVnd: 11250000,
+        swapItemDescription: "giảm tí đi anh ơi",
+        offerStatus: "PENDING",
+      },
+      createdAt: "2026-12-13T02:20:00Z",
+    };
+
+    const { rerender, container } = render(
+      <MemoryRouter>
+        <OfferCardBubble message={priceMsg} isOwnMessage={true} />
+      </MemoryRouter>
+    );
+    expect(container.textContent).toContain("Lời nhắn: giảm tí đi anh ơi");
+    expect(container.textContent).not.toContain("Thiết bị giao lưu:");
+
+    rerender(
+      <MemoryRouter>
+        <OfferCardBubble
+          message={{
+            ...priceMsg,
+            metadataPayload: { ...priceMsg.metadataPayload, offerType: "SWAP_WITH_CASH" },
+          }}
+          isOwnMessage={true}
+        />
+      </MemoryRouter>
+    );
+    expect(container.textContent).toContain("Thiết bị giao lưu: giảm tí đi anh ơi");
+  });
+
+  it("collapses duplicate OFFER_CARD messages sharing the same offerId into one card in MessagesPage", async () => {
+    const buyerId = "0194f111-9999-7888-8777-ffffffffffff";
+    useAuthStore.getState().setAuth("jwt-token", {
+      id: buyerId,
+      email: "buyer@analoghub.vn",
+      fullName: "Gia Huy Phan",
+      roles: ["CUSTOMER"],
+    });
+
+    vi.spyOn(messagingApi, "getMyConversations").mockResolvedValue({
+      totalUnreadConversations: 0,
+      totalUnreadMessages: 0,
+      pageData: {
+        items: [
+          {
+            conversationId: SAMPLE_CONV_UUID,
+            contextType: "MARKET_LISTING",
+            contextReferenceId: SAMPLE_LISTING_UUID,
+            contextTitle: "Nikon Nikkor 85mm f/1.4 AI-S",
+            lastMessageAt: "2026-12-13T02:20:05Z",
+            myUnreadCount: 0,
+            counterparty: {
+              userId: SAMPLE_SELLER_UUID,
+              fullName: "Hoàng Hoàng Tú",
+            },
+          },
+        ],
+        page: 0,
+        size: 30,
+        totalElements: 1,
+        totalPages: 1,
+        hasNext: false,
+      },
+    });
+
+    vi.spyOn(messagingApi, "getConversationMessages").mockResolvedValue({
+      conversationId: SAMPLE_CONV_UUID,
+      contextType: "MARKET_LISTING",
+      contextReferenceId: SAMPLE_LISTING_UUID,
+      items: [
+        {
+          messageId: "msg-offer-pending",
+          conversationId: SAMPLE_CONV_UUID,
+          senderUserId: buyerId,
+          messageType: "OFFER_CARD",
+          content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (PENDING)",
+          metadataPayload: {
+            offerId: SAMPLE_OFFER_UUID,
+            listingId: SAMPLE_LISTING_UUID,
+            offerType: "PRICE",
+            offeredPriceVnd: 11250000,
+            swapItemDescription: "giảm tí đi a zai",
+            offerStatus: "PENDING",
+          },
+          createdAt: "2026-12-13T02:20:00Z",
+        },
+        {
+          messageId: "msg-offer-cancelled",
+          conversationId: SAMPLE_CONV_UUID,
+          senderUserId: buyerId,
+          messageType: "OFFER_CARD",
+          content: "[Thẻ thương lượng] Đề nghị mức giá 11250000đ (CANCELLED)",
+          metadataPayload: {
+            offerId: SAMPLE_OFFER_UUID,
+            listingId: SAMPLE_LISTING_UUID,
+            offerType: "PRICE",
+            offeredPriceVnd: 11250000,
+            swapItemDescription: null,
+            offerStatus: "CANCELLED",
+          },
+          createdAt: "2026-12-13T02:20:05Z",
+        },
+      ],
+      hasMore: false,
+    });
+
+    vi.spyOn(marketplaceApi, "getListingDetail").mockResolvedValue(sampleListingDetail);
+
+    const qc = new QueryClient({
+      defaultOptions: { queries: { retry: false } },
+    });
+
+    render(
+      <QueryClientProvider client={qc}>
+        <MemoryRouter initialEntries={[`/messages?conversation=${SAMPLE_CONV_UUID}`]}>
+          <MessagesPage />
+        </MemoryRouter>
+      </QueryClientProvider>
+    );
+
+    await waitFor(() => {
+      expect(screen.getAllByText("Đã rút đề nghị")).toHaveLength(1);
+    });
+    expect(screen.getByText(/giảm tí đi a zai/i)).toBeTruthy();
   });
 });

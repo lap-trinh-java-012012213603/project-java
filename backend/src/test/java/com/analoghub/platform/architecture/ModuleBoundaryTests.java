@@ -16,53 +16,88 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.OneToMany;
 import jakarta.persistence.OneToOne;
 import org.junit.jupiter.api.Test;
+import org.springframework.beans.factory.config.BeanDefinition;
+import org.springframework.context.annotation.ClassPathScanningCandidateComponentProvider;
+import org.springframework.core.type.filter.AnnotationTypeFilter;
 import org.springframework.modulith.core.ApplicationModules;
+import org.springframework.modulith.events.ApplicationModuleListener;
 import org.springframework.security.access.prepost.PreAuthorize;
+import org.springframework.stereotype.Component;
+import org.springframework.web.bind.annotation.RestController;
+
+import java.lang.reflect.Method;
+import java.util.HashMap;
+import java.util.Map;
 
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.classes;
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.methods;
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
 import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noFields;
+import static org.assertj.core.api.Assertions.assertThat;
 
-/**
- * Kiểm thử tự động bảo vệ các Nguyên tắc Kiến trúc Modular Monolith của AnalogHub (Zero Cycles + ArchUnit).
- */
 @AnalyzeClasses(packages = "com.analoghub.platform", importOptions = ImportOption.DoNotIncludeTests.class)
 public class ModuleBoundaryTests {
 
     private static final String BASE_PKG = "com.analoghub.platform.";
 
-    /**
-     * Nguyên tắc 1 & 4: Kiểm tra cấu trúc Modular Monolith trên toàn bộ 17 modules (Zero Cycles).
-     */
     @Test
     void verifyModularStructureAndAcyclicDependencies() {
         ApplicationModules modules = ApplicationModules.of(AnaloghubBackendApplication.class);
         modules.verify();
     }
 
-    /**
-     * Nguyên tắc 4: Không một module nào được phép phụ thuộc ngược vào module admin (Tier 5).
-     */
+    @Test
+    void verifyNoDuplicateModuleEventListenersPerModule() throws ClassNotFoundException {
+        boolean be08Merged = isClassPresent("com.analoghub.platform.common.outbox.OutboxDeadLetter");
+        ClassPathScanningCandidateComponentProvider scanner = new ClassPathScanningCandidateComponentProvider(false);
+        scanner.addIncludeFilter(new AnnotationTypeFilter(Component.class));
+
+        Map<String, String> seenModuleEventPairs = new HashMap<>();
+        for (BeanDefinition bd : scanner.findCandidateComponents("com.analoghub.platform")) {
+            Class<?> clazz = Class.forName(bd.getBeanClassName());
+            if (!be08Merged && ("CoreNotificationEventListener".equals(clazz.getSimpleName())
+                    || "MarketplaceOrderPaymentListener".equals(clazz.getSimpleName()))) {
+                continue;
+            }
+            String module = extractTopLevelModule(clazz.getPackageName());
+            if ("aiassistant".equals(module)) {
+                continue;
+            }
+            for (Method method : clazz.getDeclaredMethods()) {
+                if (method.isAnnotationPresent(ApplicationModuleListener.class) && method.getParameterCount() == 1) {
+                    String eventName = method.getParameterTypes()[0].getName();
+                    String key = module + "::" + eventName;
+                    String handlerSignature = clazz.getSimpleName() + "#" + method.getName();
+                    assertThat(seenModuleEventPairs)
+                            .as("Module '%s' must not register duplicate @ApplicationModuleListener for %s", module, eventName)
+                            .doesNotContainKey(key);
+                    seenModuleEventPairs.put(key, handlerSignature);
+                }
+            }
+        }
+    }
+
+    private static boolean isClassPresent(String className) {
+        try {
+            Class.forName(className);
+            return true;
+        } catch (ClassNotFoundException ex) {
+            return false;
+        }
+    }
+
     @ArchTest
     static final ArchRule no_module_may_depend_on_admin = noClasses()
             .that().resideOutsideOfPackage("..admin..")
             .should().dependOnClassesThat().resideInAPackage("..admin..")
             .because("Module admin nằm ở đỉnh DAG (Tier 5); cấu hình hệ thống phải đọc qua PlatformConfigFacade.");
 
-    /**
-     * Nguyên tắc 1: Các class nằm trong package ..domain.., ..repository.., ..service.. của một module
-     * không được truy cập trực tiếp từ module khác (chỉ được giao tiếp qua ..facade.., ..dto.., ..event..).
-     */
     @ArchTest
     static final ArchRule module_internals_must_not_be_accessed_across_modules = classes()
             .that().resideInAnyPackage("..repository..", "..domain..", "..service..")
             .should(onlyBeAccessedWithinOwningModuleOrCommonKernel())
             .because("Không module nào được phép truy cập trực tiếp repository/domain/service của module khác (Nguyên tắc 1).");
 
-    /**
-     * Nguyên tắc 5: Chỉ module payment mới được phép truy cập vào các Repository & Domain của Sổ cái & Ví.
-     */
     @ArchTest
     static final ArchRule only_payment_module_can_mutate_wallets_and_ledger = classes()
             .that().resideInAPackage("..payment.repository..")
@@ -71,9 +106,6 @@ public class ModuleBoundaryTests {
             .resideInAPackage("..payment..")
             .because("Mọi thay đổi tiền tệ bắt buộc phải đi qua sổ cái của module payment (Nguyên tắc 5).");
 
-    /**
-     * Nguyên tắc 6: Mọi endpoint trong các Controller dành riêng cho Lab Owner / Lab Member phải có @PreAuthorize.
-     */
     @ArchTest
     static final ArchRule lab_owner_controllers_must_enforce_preauthorize_guard = methods()
             .that().arePublic()
@@ -82,9 +114,15 @@ public class ModuleBoundaryTests {
             .orShould().beDeclaredInClassesThat().areAnnotatedWith(PreAuthorize.class)
             .because("Mọi truy vấn của Lab Owner / Lab Member phải được bảo vệ bởi @PreAuthorize theo labId (Nguyên tắc 6).");
 
-    /**
-     * Nguyên tắc 2: Không dùng JPA relationship annotations (@ManyToOne/@OneToMany/@OneToOne/@ManyToMany) để giữ ranh giới module lỏng lẻo.
-     */
+    @ArchTest
+    static final ArchRule admin_controllers_must_enforce_preauthorize_guard = methods()
+            .that().arePublic()
+            .and().areDeclaredInClassesThat().resideInAPackage("..admin.controller..")
+            .and().areDeclaredInClassesThat().areAnnotatedWith(RestController.class)
+            .should().beAnnotatedWith(PreAuthorize.class)
+            .orShould().beDeclaredInClassesThat().areAnnotatedWith(PreAuthorize.class)
+            .because("Mọi endpoint trong module admin phải được bảo vệ bởi @PreAuthorize.");
+
     @ArchTest
     static final ArchRule no_jpa_entity_relationship_annotations_allowed = noFields()
             .should().beAnnotatedWith(ManyToOne.class)

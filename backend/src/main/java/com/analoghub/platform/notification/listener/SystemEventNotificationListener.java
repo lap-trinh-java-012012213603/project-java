@@ -11,9 +11,11 @@ import com.analoghub.platform.delivery.event.FilmBagPickedUpEvent;
 import com.analoghub.platform.delivery.event.MarketParcelDeliveredEvent;
 import com.analoghub.platform.delivery.event.NegativeReturnedToCustomerEvent;
 import com.analoghub.platform.filmlab.event.FilmLabCreatedEvent;
+import com.analoghub.platform.iam.dto.RoleCode;
 import com.analoghub.platform.iam.event.RoleApplicationApprovedEvent;
 import com.analoghub.platform.iam.event.RoleApplicationSubmittedEvent;
 import com.analoghub.platform.iam.event.UserRegisteredEvent;
+import com.analoghub.platform.iam.facade.IamFacade;
 import com.analoghub.platform.labworkflow.event.LabWorkflowEvent;
 import com.analoghub.platform.labworkflow.event.RollSlaBreachedEvent;
 import com.analoghub.platform.marketplace.event.ListingArchivedEvent;
@@ -31,41 +33,57 @@ import com.analoghub.platform.payment.event.PaymentSucceededEvent;
 import com.analoghub.platform.payment.event.PayoutCompletedEvent;
 import com.analoghub.platform.payment.event.RefundProcessedEvent;
 import com.analoghub.platform.platformconfig.event.SystemConfigChangedEvent;
-import lombok.RequiredArgsConstructor;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.modulith.events.ApplicationModuleListener;
 import org.springframework.stereotype.Component;
 
+import java.util.List;
 import java.util.Map;
-import java.util.Set;
 import java.util.UUID;
-import java.util.concurrent.ConcurrentHashMap;
 
 @Component
-@RequiredArgsConstructor
 public class SystemEventNotificationListener {
 
-    private static final UUID SYSTEM_ADMIN_RECIPIENT_ID = new UUID(0L, 1L);
-
     private final NotificationFacade notificationFacade;
-    private final Set<String> processedEventKeys = ConcurrentHashMap.newKeySet();
+    private final @Nullable IamFacade iamFacade;
+
+    public SystemEventNotificationListener(NotificationFacade notificationFacade) {
+        this(notificationFacade, null);
+    }
+
+    @Autowired
+    public SystemEventNotificationListener(
+            NotificationFacade notificationFacade,
+            @Nullable IamFacade iamFacade
+    ) {
+        this.notificationFacade = notificationFacade;
+        this.iamFacade = iamFacade;
+    }
 
     @ApplicationModuleListener
     public void onSystemConfigChanged(SystemConfigChangedEvent event) {
         if (event == null) {
             return;
         }
-        UUID recipientId = event.changedBy() != null ? event.changedBy() : SYSTEM_ADMIN_RECIPIENT_ID;
-        dispatchIdempotent(new SendNotificationRequest(
-                recipientId,
-                "SYSTEM_ANNOUNCEMENT",
-                "Cấu hình hệ thống đã được cập nhật",
-                "Tham số '" + event.configKey() + "' đã được cập nhật sang giá trị mới: " + event.newValue(),
-                Map.of(
-                        "targetScreen", "ADMIN_PLATFORM_CONFIG",
-                        "configKey", event.configKey() != null ? event.configKey() : ""
-                ),
-                event.eventId()
-        ));
+        String title = "Cấu hình hệ thống đã được cập nhật";
+        String body = "Tham số '" + event.configKey() + "' đã được cập nhật sang giá trị mới: " + event.newValue();
+        Map<String, Object> payload = Map.of(
+                "targetScreen", "ADMIN_PLATFORM_CONFIG",
+                "configKey", event.configKey() != null ? event.configKey() : ""
+        );
+        if (event.changedBy() != null) {
+            dispatchIdempotent(new SendNotificationRequest(
+                    event.changedBy(),
+                    "SYSTEM_ANNOUNCEMENT",
+                    title,
+                    body,
+                    payload,
+                    event.eventId()
+            ));
+            return;
+        }
+        dispatchToActiveAdmins("SYSTEM_ANNOUNCEMENT", title, body, payload, event.eventId());
     }
 
     @ApplicationModuleListener
@@ -126,13 +144,20 @@ public class SystemEventNotificationListener {
         if (event == null || event.payerId() == null) {
             return;
         }
+        boolean isWalletTopUp = "WALLET_TOPUP".equalsIgnoreCase(event.paymentPurpose());
+        String title = isWalletTopUp
+                ? "Nạp tiền vào Ví AnalogHub thành công"
+                : "Thanh toán giao dịch thành công";
+        String body = isWalletTopUp
+                ? "Khoản nạp " + event.amountVnd() + " VND đã được cộng vào số dư khả dụng trên Ví AnalogHub của bạn."
+                : "Khoản thanh toán " + event.amountVnd() + " VND (" + event.paymentPurpose() + ") đã được bảo vệ trong tài khoản tạm giữ Escrow.";
         dispatchIdempotent(new SendNotificationRequest(
                 event.payerId(),
                 "WALLET_ESCROW",
-                "Thanh toán giao dịch thành công",
-                "Khoản thanh toán " + event.amountVnd() + " VND (" + event.paymentPurpose() + ") đã được bảo vệ trong tài khoản tạm giữ Escrow.",
+                title,
+                body,
                 Map.of(
-                        "targetScreen", "TRANSACTION_DETAIL",
+                        "targetScreen", isWalletTopUp ? "WALLET_DETAIL" : "TRANSACTION_DETAIL",
                         "txnId", event.txnId(),
                         "referenceId", event.referenceId(),
                         "paymentPurpose", event.paymentPurpose()
@@ -373,7 +398,7 @@ public class SystemEventNotificationListener {
 
     @ApplicationModuleListener
     public void onBookingCreated(BookingCreatedEvent event) {
-        if (event == null || event.labId() == null) {
+        if (event == null || event.labId() == null || event.bookingId() == null) {
             return;
         }
         dispatchIdempotent(new SendNotificationRequest(
@@ -395,8 +420,10 @@ public class SystemEventNotificationListener {
         if (event == null || event.workflowId() == null) {
             return;
         }
+        UUID recipientId = event.customerId() != null ? event.customerId() : event.workflowId();
+        UUID sourceEventId = event.eventId() != null ? event.eventId() : event.workflowId();
         dispatchIdempotent(new SendNotificationRequest(
-                event.workflowId(),
+                recipientId,
                 "ROLL_KANBAN_PROGRESS",
                 "Cập nhật tiến độ xử lý cuộn film tại buồng tối",
                 "Cuộn film của bạn vừa chuyển sang bước: " + event.status(),
@@ -405,7 +432,7 @@ public class SystemEventNotificationListener {
                         "workflowId", event.workflowId(),
                         "status", event.status() != null ? event.status() : ""
                 ),
-                event.workflowId()
+                sourceEventId
         ));
     }
 
@@ -553,8 +580,7 @@ public class SystemEventNotificationListener {
         if (event == null || event.articleId() == null) {
             return;
         }
-        dispatchIdempotent(new SendNotificationRequest(
-                SYSTEM_ADMIN_RECIPIENT_ID,
+        dispatchToActiveAdmins(
                 "COMMUNITY_ACTIVITY",
                 "Bài viết chuyên gia đã được duyệt đồng bộ AI RAG",
                 "Bài viết '" + event.title() + "' đã được đưa vào hàng đợi băm chunk và nhúng vector RAG.",
@@ -564,7 +590,7 @@ public class SystemEventNotificationListener {
                         "slug", event.slug()
                 ),
                 event.eventId()
-        ));
+        );
     }
 
     @ApplicationModuleListener
@@ -572,8 +598,7 @@ public class SystemEventNotificationListener {
         if (event == null || event.articleId() == null) {
             return;
         }
-        dispatchIdempotent(new SendNotificationRequest(
-                SYSTEM_ADMIN_RECIPIENT_ID,
+        dispatchToActiveAdmins(
                 "COMMUNITY_ACTIVITY",
                 "Đã thu hồi bài viết chuyên môn khỏi kho tri thức AI RAG",
                 "Bài viết (" + event.slug() + ") đã được gỡ và xóa các đoạn tri thức khỏi bảng vector RAG.",
@@ -582,7 +607,7 @@ public class SystemEventNotificationListener {
                         "articleId", event.articleId()
                 ),
                 event.eventId()
-        ));
+        );
     }
 
     @ApplicationModuleListener
@@ -624,22 +649,38 @@ public class SystemEventNotificationListener {
         ));
     }
 
-    public boolean isEventProcessed(UUID recipientUserId, UUID sourceEventId) {
-        if (recipientUserId == null || sourceEventId == null) {
-            return false;
+    private void dispatchToActiveAdmins(
+            String notificationType,
+            String title,
+            String body,
+            Map<String, Object> actionPayload,
+            UUID sourceEventId
+    ) {
+        if (iamFacade == null) {
+            return;
         }
-        return processedEventKeys.contains(recipientUserId + ":" + sourceEventId);
+        List<UUID> adminUserIds = iamFacade.findActiveUserIdsByRole(RoleCode.ADMIN);
+        if (adminUserIds == null || adminUserIds.isEmpty()) {
+            return;
+        }
+        for (UUID adminUserId : adminUserIds) {
+            if (adminUserId == null) {
+                continue;
+            }
+            dispatchIdempotent(new SendNotificationRequest(
+                    adminUserId,
+                    notificationType,
+                    title,
+                    body,
+                    actionPayload,
+                    sourceEventId
+            ));
+        }
     }
 
     public void dispatchIdempotent(SendNotificationRequest request) {
         if (request == null || request.recipientUserId() == null) {
             return;
-        }
-        if (request.sourceEventId() != null) {
-            String dedupKey = request.recipientUserId() + ":" + request.sourceEventId();
-            if (!processedEventKeys.add(dedupKey)) {
-                return;
-            }
         }
         notificationFacade.sendNotification(request);
     }

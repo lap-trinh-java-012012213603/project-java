@@ -13,6 +13,7 @@ import com.analoghub.platform.filmlab.repository.LabMemberRepository;
 import com.analoghub.platform.filmlab.repository.LabRepository;
 import com.analoghub.platform.filmlab.repository.LabReviewRepository;
 import com.analoghub.platform.filmlab.repository.ServicePackageRepository;
+import com.analoghub.platform.filmlab.service.LabAnalyticsService;
 import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.ApplicationEventPublisher;
@@ -47,12 +48,13 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
     private final @Nullable LabMemberRepository labMemberRepository;
     private final @Nullable ApplicationEventPublisher eventPublisher;
     private final @Nullable LabReviewRepository labReviewRepository;
+    private final @Nullable LabAnalyticsService labAnalyticsService;
 
     public FilmLabFacadeImpl(
             LabCapacityRuleRepository capacityRuleRepository,
             ServicePackageRepository servicePackageRepository
     ) {
-        this(capacityRuleRepository, servicePackageRepository, null, null, null, null);
+        this(capacityRuleRepository, servicePackageRepository, null, null, null, null, null);
     }
 
     public FilmLabFacadeImpl(
@@ -62,7 +64,18 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
             @Nullable LabMemberRepository labMemberRepository,
             @Nullable ApplicationEventPublisher eventPublisher
     ) {
-        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, null);
+        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, null, null);
+    }
+
+    public FilmLabFacadeImpl(
+            LabCapacityRuleRepository capacityRuleRepository,
+            ServicePackageRepository servicePackageRepository,
+            @Nullable LabRepository labRepository,
+            @Nullable LabMemberRepository labMemberRepository,
+            @Nullable ApplicationEventPublisher eventPublisher,
+            @Nullable LabReviewRepository labReviewRepository
+    ) {
+        this(capacityRuleRepository, servicePackageRepository, labRepository, labMemberRepository, eventPublisher, labReviewRepository, null);
     }
 
     @Autowired
@@ -72,7 +85,8 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
             @Nullable LabRepository labRepository,
             @Nullable LabMemberRepository labMemberRepository,
             @Nullable ApplicationEventPublisher eventPublisher,
-            @Nullable LabReviewRepository labReviewRepository
+            @Nullable LabReviewRepository labReviewRepository,
+            @Nullable LabAnalyticsService labAnalyticsService
     ) {
         this.capacityRuleRepository = capacityRuleRepository;
         this.servicePackageRepository = servicePackageRepository;
@@ -80,6 +94,7 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
         this.labMemberRepository = labMemberRepository;
         this.eventPublisher = eventPublisher;
         this.labReviewRepository = labReviewRepository;
+        this.labAnalyticsService = labAnalyticsService;
     }
 
     @Override
@@ -293,6 +308,24 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
 
     @Override
     @Transactional(readOnly = true)
+    public Optional<LabLocationInfo> findLabLocation(UUID labId) {
+        if (labId == null || labRepository == null) {
+            return Optional.empty();
+        }
+        return labRepository.findById(labId)
+                .filter(lab -> !lab.isDeleted())
+                .map(lab -> new LabLocationInfo(
+                        lab.getId(),
+                        lab.getName(),
+                        lab.getPhone(),
+                        lab.getFullAddress(),
+                        lab.getLatitude(),
+                        lab.getLongitude()
+                ));
+    }
+
+    @Override
+    @Transactional(readOnly = true)
     public Optional<LabReviewModerationInfo> findReviewById(UUID reviewId) {
         if (reviewId == null || labReviewRepository == null) {
             return Optional.empty();
@@ -337,6 +370,86 @@ public class FilmLabFacadeImpl implements FilmLabFacade {
         }
 
         return Optional.of(toReviewModerationInfo(savedReview));
+    }
+
+    @Override
+    @Transactional
+    public void recordOrderMetrics(UUID labId, int completedRolls, BigDecimal orderRevenueVnd) {
+        if (labAnalyticsService != null) {
+            labAnalyticsService.recordDailyMetrics(labId, completedRolls, orderRevenueVnd);
+        }
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<UUID> findLabIdsByMemberUserId(UUID userId) {
+        return findLabMembershipsByMemberUserId(userId).stream()
+                .map(LabMembershipSummary::labId)
+                .toList();
+    }
+
+    @Override
+    @Transactional(readOnly = true)
+    public List<LabMembershipSummary> findLabMembershipsByMemberUserId(UUID userId) {
+        if (userId == null) {
+            return List.of();
+        }
+
+        Map<UUID, String> roleByLabId = new LinkedHashMap<>();
+        if (labMemberRepository != null) {
+            List<LabMember> memberships = labMemberRepository.findByUserIdAndIsActiveTrue(userId);
+            if (memberships != null) {
+                for (LabMember member : memberships) {
+                    if (member != null && member.getLabId() != null) {
+                        roleByLabId.putIfAbsent(member.getLabId(), member.getMemberRole());
+                    }
+                }
+            }
+        }
+
+        Map<UUID, Lab> labsById = new LinkedHashMap<>();
+        if (labRepository != null) {
+            List<Lab> ownedLabs = labRepository.findByOwnerUserIdAndDeletedAtIsNull(userId);
+            if (ownedLabs != null) {
+                for (Lab lab : ownedLabs) {
+                    if (lab != null && lab.getId() != null) {
+                        labsById.put(lab.getId(), lab);
+                        roleByLabId.putIfAbsent(lab.getId(), "OWNER");
+                    }
+                }
+            }
+
+            List<UUID> missingLabIds = roleByLabId.keySet().stream()
+                    .filter(id -> !labsById.containsKey(id))
+                    .toList();
+            if (!missingLabIds.isEmpty()) {
+                for (Lab lab : labRepository.findAllById(missingLabIds)) {
+                    if (lab != null && lab.getId() != null) {
+                        labsById.put(lab.getId(), lab);
+                    }
+                }
+            }
+        }
+
+        if (roleByLabId.isEmpty()) {
+            return List.of();
+        }
+
+        return roleByLabId.entrySet().stream()
+                .filter(entry -> {
+                    Lab lab = labsById.get(entry.getKey());
+                    return lab == null || !lab.isDeleted();
+                })
+                .map(entry -> {
+                    Lab lab = labsById.get(entry.getKey());
+                    return new LabMembershipSummary(
+                            entry.getKey(),
+                            lab != null ? lab.getName() : null,
+                            lab != null ? lab.getSlug() : null,
+                            entry.getValue()
+                    );
+                })
+                .toList();
     }
 
     private static LabReviewModerationInfo toReviewModerationInfo(LabReview review) {

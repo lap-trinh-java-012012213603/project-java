@@ -6,7 +6,10 @@ import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.storage.StorageService;
 import com.analoghub.platform.community.domain.ArticleCategory;
 import com.analoghub.platform.community.domain.ArticleStatus;
+import com.analoghub.platform.community.domain.CommentTargetType;
 import com.analoghub.platform.community.domain.ExpertArticle;
+import com.analoghub.platform.community.domain.ReactionTargetType;
+import com.analoghub.platform.community.domain.ReactionType;
 import com.analoghub.platform.community.dto.CreateExpertArticleRequest;
 import com.analoghub.platform.community.dto.DeleteExpertArticleResponse;
 import com.analoghub.platform.community.dto.ExpertArticleDetailResponse;
@@ -15,6 +18,8 @@ import com.analoghub.platform.community.dto.ExpertArticleSummaryResponse;
 import com.analoghub.platform.community.dto.UpdateExpertArticleRequest;
 import com.analoghub.platform.community.event.ArticleApprovedForRagEvent;
 import com.analoghub.platform.community.event.ArticleRetractedEvent;
+import com.analoghub.platform.community.repository.CommunityCommentRepository;
+import com.analoghub.platform.community.repository.CommunityReactionRepository;
 import com.analoghub.platform.community.repository.ExpertArticleRepository;
 import com.analoghub.platform.iam.dto.UserSummaryDto;
 import com.analoghub.platform.iam.facade.IamFacade;
@@ -35,6 +40,7 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 import java.util.concurrent.ThreadLocalRandom;
+import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 
@@ -46,8 +52,15 @@ public class ExpertArticleService {
     private static final Pattern WHITESPACE = Pattern.compile("[\\s_]+");
     private static final Pattern MULTI_DASH = Pattern.compile("-{2,}");
     private static final Pattern SCRIPT_TAG = Pattern.compile("(?is)<script.*?>.*?</script>");
+    private static final Pattern MARKDOWN_IMAGE = Pattern.compile(
+            "!\\[[^\\]]*]\\(\\s*<?([^)\\s>]+)>?(?:\\s+[\"'][^\"']*[\"'])?\\s*\\)"
+    );
+    private static final Pattern HTML_IMG_SRC = Pattern.compile("(?i)<img[^>]+\\bsrc\\s*=\\s*[\"']([^\"']+)[\"']");
+    private static final Pattern HTML_IMG_TAG = Pattern.compile("(?i)<img[^>]*>");
 
     private final ExpertArticleRepository articleRepository;
+    private final CommunityCommentRepository commentRepository;
+    private final CommunityReactionRepository reactionRepository;
     private final IamFacade iamFacade;
     private final StorageService storageService;
     private final ApplicationEventPublisher eventPublisher;
@@ -85,7 +98,7 @@ public class ExpertArticleService {
             ));
         }
 
-        return buildDetailResponse(article, coverImageUrl);
+        return buildDetailResponse(article, coverImageUrl, authorExpertId);
     }
 
     @Transactional
@@ -142,7 +155,7 @@ public class ExpertArticleService {
             eventPublisher.publishEvent(new ArticleRetractedEvent(article.getId(), article.getSlug()));
         }
 
-        return buildDetailResponse(article, coverImageUrl);
+        return buildDetailResponse(article, coverImageUrl, authorExpertId);
     }
 
     @Transactional
@@ -215,17 +228,26 @@ public class ExpertArticleService {
                             author != null ? author.fullName() : "Chuyên gia AnalogHub",
                             author != null ? storageService.resolveReadUrl(author.avatarKey()) : null
                     );
+                    long likeCount = reactionRepository.countByTargetTypeAndTargetIdAndReactionType(
+                            ReactionTargetType.EXPERT_ARTICLE, a.getId(), ReactionType.LIKE
+                    );
+                    long bookmarkCount = reactionRepository.countByTargetTypeAndTargetIdAndReactionType(
+                            ReactionTargetType.EXPERT_ARTICLE, a.getId(), ReactionType.BOOKMARK
+                    );
+                    long commentCount = commentRepository.countByTargetTypeAndTargetIdAndDeletedAtIsNull(
+                            CommentTargetType.EXPERT_ARTICLE, a.getId()
+                    );
                     return new ExpertArticleSummaryResponse(
                             a.getId(),
                             a.getSlug(),
                             a.getTitle(),
                             buildExcerpt(a.getContentMarkdown(), 180),
                             a.getCategory().name(),
-                            null,
+                            extractFirstImageUrl(a.getContentMarkdown()),
                             authorSummary,
-                            0L,
-                            0L,
-                            0L,
+                            likeCount,
+                            bookmarkCount,
+                            commentCount,
                             a.isApprovedForRag(),
                             a.getCreatedAt()
                     );
@@ -263,7 +285,7 @@ public class ExpertArticleService {
             );
         }
 
-        return buildDetailResponse(article, null);
+        return buildDetailResponse(article, null, viewerUserId);
     }
 
     @Transactional(readOnly = true)
@@ -305,15 +327,34 @@ public class ExpertArticleService {
         );
     }
 
-    private ExpertArticleDetailResponse buildDetailResponse(ExpertArticle article, String coverImageUrl) {
+    private ExpertArticleDetailResponse buildDetailResponse(
+            ExpertArticle article,
+            String coverImageUrl,
+            UUID viewerUserId
+    ) {
         UserSummaryDto author = iamFacade.findUserById(article.getAuthorExpertId()).orElse(null);
         ExpertArticleDetailResponse.AuthorSummary authorSummary = new ExpertArticleDetailResponse.AuthorSummary(
                 article.getAuthorExpertId(),
                 author != null ? author.fullName() : "Chuyên gia AnalogHub",
                 author != null ? storageService.resolveReadUrl(author.avatarKey()) : null
         );
+        long likeCount = reactionRepository.countByTargetTypeAndTargetIdAndReactionType(
+                ReactionTargetType.EXPERT_ARTICLE, article.getId(), ReactionType.LIKE
+        );
+        long bookmarkCount = reactionRepository.countByTargetTypeAndTargetIdAndReactionType(
+                ReactionTargetType.EXPERT_ARTICLE, article.getId(), ReactionType.BOOKMARK
+        );
+        long commentCount = commentRepository.countByTargetTypeAndTargetIdAndDeletedAtIsNull(
+                CommentTargetType.EXPERT_ARTICLE, article.getId()
+        );
+        boolean likedByMe = viewerUserId != null && reactionRepository.existsByTargetTypeAndTargetIdAndUserIdAndReactionType(
+                ReactionTargetType.EXPERT_ARTICLE, article.getId(), viewerUserId, ReactionType.LIKE
+        );
+        boolean bookmarkedByMe = viewerUserId != null && reactionRepository.existsByTargetTypeAndTargetIdAndUserIdAndReactionType(
+                ReactionTargetType.EXPERT_ARTICLE, article.getId(), viewerUserId, ReactionType.BOOKMARK
+        );
         ExpertArticleDetailResponse.ArticleStats stats = new ExpertArticleDetailResponse.ArticleStats(
-                0L, 0L, 0L, false, false
+                likeCount, bookmarkCount, commentCount, likedByMe, bookmarkedByMe
         );
 
         return new ExpertArticleDetailResponse(
@@ -383,11 +424,40 @@ public class ExpertArticleService {
         return SCRIPT_TAG.matcher(markdown.trim()).replaceAll("");
     }
 
+    String extractFirstImageUrl(String markdown) {
+        if (markdown == null || markdown.isBlank()) {
+            return null;
+        }
+        Matcher mdMatcher = MARKDOWN_IMAGE.matcher(markdown);
+        String rawUrl = null;
+        if (mdMatcher.find()) {
+            rawUrl = mdMatcher.group(1);
+        } else {
+            Matcher htmlMatcher = HTML_IMG_SRC.matcher(markdown);
+            if (htmlMatcher.find()) {
+                rawUrl = htmlMatcher.group(1);
+            }
+        }
+        if (rawUrl == null || rawUrl.isBlank()) {
+            return null;
+        }
+        String candidate = rawUrl.trim();
+        if (candidate.startsWith("http://") || candidate.startsWith("https://") || candidate.startsWith("/")) {
+            return candidate;
+        }
+        if (candidate.startsWith("public/")) {
+            return storageService.resolveReadUrl(candidate);
+        }
+        return null;
+    }
+
     private String buildExcerpt(String markdown, int maxLen) {
         if (markdown == null) {
             return "";
         }
-        String plain = markdown.replaceAll("(?m)^#+\\s*", "").replaceAll("\\s+", " ").trim();
+        String withoutImages = MARKDOWN_IMAGE.matcher(markdown).replaceAll(" ");
+        withoutImages = HTML_IMG_TAG.matcher(withoutImages).replaceAll(" ");
+        String plain = withoutImages.replaceAll("(?m)^#+\\s*", "").replaceAll("\\s+", " ").trim();
         if (plain.length() <= maxLen) {
             return plain;
         }

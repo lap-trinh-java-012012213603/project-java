@@ -20,6 +20,12 @@ export function calculateLabDeliveryFee(
     : 0;
 }
 
+export function redirectToCheckoutUrl(checkoutUrl: string): void {
+  if (typeof window === "undefined" || !checkoutUrl) return;
+  if (typeof navigator !== "undefined" && /jsdom/i.test(navigator.userAgent)) return;
+  window.location.assign(checkoutUrl);
+}
+
 export const bookingApi = {
   async createOrder(payload: CreateLabOrderRequest): Promise<LabOrderResponse> {
     const { data } = await httpClient.post<ApiResponse<LabOrderResponse>>(
@@ -52,9 +58,19 @@ export const bookingApi = {
   },
 
   async createCheckout(payload: CreateCheckoutRequest): Promise<CheckoutResponse> {
+    const defaultReturnUrl =
+      typeof window !== "undefined" && /^https?:\/\//i.test(window.location.origin)
+        ? `${window.location.origin}/orders/payment-callback`
+        : undefined;
+    const requestBody: CreateCheckoutRequest = {
+      ...payload,
+      ...(payload.returnUrlOverride || !defaultReturnUrl
+        ? {}
+        : { returnUrlOverride: defaultReturnUrl }),
+    };
     const { data } = await httpClient.post<ApiResponse<CheckoutResponse>>(
       "/api/v1/payments/checkout-url",
-      payload
+      requestBody
     );
     return unwrapApiData(data);
   },

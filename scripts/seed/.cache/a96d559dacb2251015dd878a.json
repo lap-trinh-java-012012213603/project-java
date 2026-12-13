@@ -1,0 +1,439 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "142865015": {
+        "pageid": 142865015,
+        "ns": 6,
+        "title": "File:Cimiez-new.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2742678,
+            "width": 1934,
+            "height": 2900,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cimiez-new.jpg/1280px-Cimiez-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1919,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cimiez-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Cimiez-new.jpg/1280px-Cimiez-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1919,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cimiez-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Cimiez-new.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cimiez-new.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142865015",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-08-27 21:52:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cimiez-new",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Église Notre-Dame-de-l'Assomption de Cimiez|GFDL|Taken with Zenit 11|License migration completed|Self-published work|Taken on Fuji Superia Reala|Taken with Industar-50",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "New and, IMHO, better version of <a href=\"//commons.wikimedia.org/wiki/File:Cimiez_monastery_in_Nice,_France.jpg\" title=\"File:Cimiez monastery in Nice, France.jpg\">File:Cimiez monastery in Nice, France.jpg</a>.\n<p>Cimiez monastery in Nice, France.\n</p><p>I <a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">User:Ericd</a> took this picture myself with a Zenit 11 and an Industar-50 50mm f/3.5 lens on Fuji Superia Reala 100. \n</p><p>Perspective was digitally corrected and the picture was tilted and cropped.\n</p>\nThe picture was scanned from film.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-08-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">Ericd</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Ericd\" class=\"extiw\" title=\"w:User talk:Ericd\">talk</a>) (<a href=\"https://en.wikipedia.org/wiki/Special:ListFiles/Ericd\" class=\"extiw\" title=\"w:Special:ListFiles/Ericd\">Uploads</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "142865046": {
+        "pageid": 142865046,
+        "ns": 6,
+        "title": "File:Cimiez monastery in Nice, France.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4690379,
+            "width": 1480,
+            "height": 2219,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cimiez_monastery_in_Nice%2C_France.jpg/1280px-Cimiez_monastery_in_Nice%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1919,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cimiez_monastery_in_Nice%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Cimiez_monastery_in_Nice%2C_France.jpg/1280px-Cimiez_monastery_in_Nice%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1919,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cimiez_monastery_in_Nice%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Cimiez_monastery_in_Nice%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cimiez_monastery_in_Nice,_France.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142865046",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-08-25 21:12:34",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cimiez monastery in Nice, France",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Église Notre-Dame-de-l'Assomption de Cimiez|GFDL|Taken with Zenit 11|License migration completed|Self-published work|Taken on Fuji Superia Reala|Taken with Industar-50",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "New and, IMHO, better version at <a href=\"//commons.wikimedia.org/wiki/File:Cimiez-new.jpg\" title=\"File:Cimiez-new.jpg\">File:Cimiez-new.jpg</a>.\n<p>Cimiez monastery in Nice, France.\n</p><p>I <a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">User:Ericd</a> took this picture myself with a Zenit 11 and an Industar-50 50mm f/3.5 lens on Fuji Superia Reala 100. \n</p><p>Perspective was digitally corrected and the picture was tilted and cropped.\n</p>\nThe picture was scanned from film.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-08-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">Ericd</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Ericd\" class=\"extiw\" title=\"w:User talk:Ericd\">talk</a>) (<a href=\"https://en.wikipedia.org/wiki/Special:ListFiles/Ericd\" class=\"extiw\" title=\"w:Special:ListFiles/Ericd\">Uploads</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "142865183": {
+        "pageid": 142865183,
+        "ns": 6,
+        "title": "File:Cimiez monastery in Nice.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1931444,
+            "width": 1600,
+            "height": 2404,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cimiez_monastery_in_Nice.jpg/1280px-Cimiez_monastery_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1923,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cimiez_monastery_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Cimiez_monastery_in_Nice.jpg/1280px-Cimiez_monastery_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1923,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cimiez_monastery_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cimiez_monastery_in_Nice.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Cimiez_monastery_in_Nice.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/142865183",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2007-08-25 22:24:47",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Cimiez monastery in Nice",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Église Notre-Dame-de-l'Assomption de Cimiez|GFDL|Taken with Zenit 11|License migration completed|Self-published work|Taken on Fuji Superia Reala|Taken with Industar-50",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Cimiez Monastery alternate take.\n<p>Cimiez monastery in Nice, France.\n</p><p>I <a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">User:Ericd</a> took this picture myself with a Zenit 11 and an Industar-50 50mm f/3.5 lens on Fuji Superia Reala 100. \n</p>\nThe picture was scanned from film.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2007-08-25",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/User:Ericd\" class=\"extiw\" title=\"w:User:Ericd\">Ericd</a> (<a href=\"https://en.wikipedia.org/wiki/User_talk:Ericd\" class=\"extiw\" title=\"w:User talk:Ericd\">talk</a>) (<a href=\"https://en.wikipedia.org/wiki/Special:ListFiles/Ericd\" class=\"extiw\" title=\"w:Special:ListFiles/Ericd\">Uploads</a>)",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "16306720": {
+        "pageid": 16306720,
+        "ns": 6,
+        "title": "File:Zorki 2-s camera.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1727586,
+            "width": 3888,
+            "height": 2592,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zorki_2-s_camera.jpg/1280px-Zorki_2-s_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zorki_2-s_camera.jpg/3840px-Zorki_2-s_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zorki_2-s_camera.jpg/1280px-Zorki_2-s_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Zorki_2-s_camera.jpg/3840px-Zorki_2-s_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Zorki_2-s_camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Zorki_2-s_camera.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/16306720",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-09-02 15:33:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Zorki 2-s camera",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 400D|Zorki 2S|Self-published work|Photos by User:Igor22121976",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Zorki 2-s camera with Industar-50 50mm f/2 lens",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-09-02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Igor22121976\" title=\"User:Igor22121976\">Igors Jefimovs</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

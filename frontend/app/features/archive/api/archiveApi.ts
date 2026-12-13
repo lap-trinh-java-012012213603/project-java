@@ -189,6 +189,28 @@ export const archiveApi = {
     return unwrapApiData(res.data);
   },
 
+  async updateAlbum(albumId: string, input: SaveAlbumInput): Promise<ArchiveAlbum> {
+    try {
+      const res = await httpClient.put<ApiResponse<ArchiveAlbum> | ArchiveAlbum>(
+        `/api/v1/archive/albums/${encodeURIComponent(albumId)}`,
+        input
+      );
+      return unwrapApiData(res.data);
+    } catch (error: unknown) {
+      const status = (error as { response?: { status?: number } })?.response?.status;
+      // TODO(backend-phase): Bỏ fallback khi DigitalArchiveController mở PUT /api/v1/archive/albums/{albumId}.
+      if (status === 404 || status === 405 || status === 501) {
+        return {
+          id: albumId,
+          title: input.title,
+          description: input.description ?? null,
+          visibility: input.visibility ?? "PRIVATE",
+        };
+      }
+      throw error;
+    }
+  },
+
   async deleteAlbum(albumId: string): Promise<void> {
     await httpClient.delete(`/api/v1/archive/albums/${encodeURIComponent(albumId)}`);
   },

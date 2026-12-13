@@ -1,0 +1,568 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "45838063": {
+        "pageid": 45838063,
+        "ns": 6,
+        "title": "File:Billingham 335 (4996612616).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 595075,
+            "width": 1000,
+            "height": 902,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996612616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1155,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996612616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1155
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996612616%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Billingham_335_(4996612616).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45838063",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-12-24 00:29:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Billingham 335 (4996612616)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Flickr images reviewed by FlickreviewR|Files uploaded by INeverCry|Billingham camera bags",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "My newly aquired Billingham 335 khaki/tan Nytex camera bag.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-09-16 19:14",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/backa/4996612616/\">Billingham 335</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/76297116@N00\">Thomas Backa</a> from Turku, Finland",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "45838058": {
+        "pageid": 45838058,
+        "ns": 6,
+        "title": "File:Billingham 335 (4996614600).jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 622878,
+            "width": 1000,
+            "height": 888,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996614600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1137,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996614600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1137
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Billingham_335_%284996614600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Billingham_335_(4996614600).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/45838058",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2015-12-24 00:29:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Billingham 335 (4996614600)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "CC-Zero|Pentax MZ-S|ThinkPad X201|Pentax K20D|Pentax K-mount lenses|Flickr images reviewed by FlickreviewR|Files uploaded by INeverCry|Assorted photography equipment|Billingham camera bags",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>This is what fit in the bag without too much fuss. Pentax K20D with battery grip, Pentax MZ-S with battery grip, FA 35/2, DA 16-45/4, DA* 50-135/2.8, Metz 48 AF-1 flash. Lenovo x201 laptop and charger. Not included in picture: Wallet, iPhone, Canon S90, sun glasses and some film cans.\n</p>\nCouldn't really fit everything on the white background cloth.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-09-16 19:17",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/backa/4996614600/\">Billingham 335</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/76297116@N00\">Thomas Backa</a> from Turku, Finland",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Zero, Public Domain Dedication",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "65733670": {
+        "pageid": 65733670,
+        "ns": 6,
+        "title": "File:Camera, rangefinder(and accessories) (AM 2014.57-1).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1328730,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Camera,_rangefinder(and_accessories)_(AM_2014.57-1).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65733670",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-22 14:18:39",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nCamera, rangefinder(and accessories)</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Leica Summicron-M 35 mm|Leica M6|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Robin Morrison|Artworks with known accession number|Photography in Auckland Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nLeica</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Leica M6 rangefinder model camera with accessories Belonged to New Zealand photographer Robin Morrison. Parts- 1.1 camera- Leica M6 rangefinder model 1.2 manual- Leica M6 Instruction Manual 2.1 lens- Leica 35mm f2 summicron M mount lens (and separate lens cap) 2.2 lens cover 2.3 case for lens 2.4 lens cap (base) 3.1 lens- Leica 50mm f2 summicron M mount lens 3.2 cap- slide on cap for 50mm lens 3.3 cap- bottom cap for 50mm lens 3.4 lens case- soft case for 50mm lens 3.5 document- guarantee for 50mm lens 4.1 lens- Leica 90mm f2.8 summicron M mount lens 4.2 lens cap- slide on cap for 90mm lens 5 lens hood 6 lens hood 7.1 camera bag- Billingham camera bag- external shell 7.2 camera bag- Billingham camera bag- internal divider section 8 booklet- guide book for lenses 9 pen (found in bag) 10 toothpick (found in bag 11.1-.2 silica gel",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Elizabeth II (1952 -)-House of Windsor-English reign; 1984-1998; 15 Aug 2014; 24 Jul 2014",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/747763\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-747763\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/243929\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "65733684": {
+        "pageid": 65733684,
+        "ns": 6,
+        "title": "File:Camera, rangefinder(and accessories) (AM 2014.57-2).jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1524769,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Camera,_rangefinder(and_accessories)_(AM_2014.57-2).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65733684",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-22 14:19:22",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nCamera, rangefinder(and accessories)</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Leica Summicron-M 35 mm|Leica M6|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Robin Morrison|Artworks with known accession number|Photography in Auckland Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nLeica</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Leica M6 rangefinder model camera with accessories Belonged to New Zealand photographer Robin Morrison. Parts- 1.1 camera- Leica M6 rangefinder model 1.2 manual- Leica M6 Instruction Manual 2.1 lens- Leica 35mm f2 summicron M mount lens (and separate lens cap) 2.2 lens cover 2.3 case for lens 2.4 lens cap (base) 3.1 lens- Leica 50mm f2 summicron M mount lens 3.2 cap- slide on cap for 50mm lens 3.3 cap- bottom cap for 50mm lens 3.4 lens case- soft case for 50mm lens 3.5 document- guarantee for 50mm lens 4.1 lens- Leica 90mm f2.8 summicron M mount lens 4.2 lens cap- slide on cap for 90mm lens 5 lens hood 6 lens hood 7.1 camera bag- Billingham camera bag- external shell 7.2 camera bag- Billingham camera bag- internal divider section 8 booklet- guide book for lenses 9 pen (found in bag) 10 toothpick (found in bag 11.1-.2 silica gel",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Elizabeth II (1952 -)-House of Windsor-English reign; 1984-1998; 15 Aug 2014; 24 Jul 2014",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/747763\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-747763\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/243930\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "65733680": {
+        "pageid": 65733680,
+        "ns": 6,
+        "title": "File:Camera, rangefinder(and accessories) (AM 2014.57-3).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1452868,
+            "width": 3648,
+            "height": 2736,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg/1280px-Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Camera%2C_rangefinder%28and_accessories%29_%28AM_2014.57-3%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Camera,_rangefinder(and_accessories)_(AM_2014.57-3).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/65733680",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-01-22 14:19:04",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "<div class=\"fn\">\nCamera, rangefinder(and accessories)</div>",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Leica Summicron-M 35 mm|Leica M6|Images uploaded by Fæ|Artworks without Wikidata item|Images from Auckland Museum|Unsupported object|Robin Morrison|Artworks with known accession number|Photography in Auckland Museum",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "<div class=\"fn value\">\nLeica</div>",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "Leica M6 rangefinder model camera with accessories Belonged to New Zealand photographer Robin Morrison. Parts- 1.1 camera- Leica M6 rangefinder model 1.2 manual- Leica M6 Instruction Manual 2.1 lens- Leica 35mm f2 summicron M mount lens (and separate lens cap) 2.2 lens cover 2.3 case for lens 2.4 lens cap (base) 3.1 lens- Leica 50mm f2 summicron M mount lens 3.2 cap- slide on cap for 50mm lens 3.3 cap- bottom cap for 50mm lens 3.4 lens case- soft case for 50mm lens 3.5 document- guarantee for 50mm lens 4.1 lens- Leica 90mm f2.8 summicron M mount lens 4.2 lens cap- slide on cap for 90mm lens 5 lens hood 6 lens hood 7.1 camera bag- Billingham camera bag- external shell 7.2 camera bag- Billingham camera bag- internal divider section 8 booklet- guide book for lenses 9 pen (found in bag) 10 toothpick (found in bag 11.1-.2 silica gel",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Elizabeth II (1952 -)-House of Windsor-English reign; 1984-1998; 15 Aug 2014; 24 Jul 2014",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p><a rel=\"nofollow\" class=\"external text\" href=\"http://api.aucklandmuseum.com/id/humanhistory/object/747763\">API data</a><br>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://www.aucklandmuseum.com/collection/object/am_humanhistory-object-747763\">Catalogue record</a>\n</p>\n<a rel=\"nofollow\" class=\"external text\" href=\"https://api.aucklandmuseum.com/id/media/v/243931\">Photo</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image has been released as \"CCBY\" by Auckland Museum. For details refer to the <a href=\"//commons.wikimedia.org/wiki/Commons:Batch_uploading/AucklandMuseumCCBY\" title=\"Commons:Batch uploading/AucklandMuseumCCBY\">Commons project page</a>.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Auckland Museum",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

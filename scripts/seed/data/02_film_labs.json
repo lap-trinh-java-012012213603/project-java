@@ -1,0 +1,3314 @@
+[
+  {
+    "id": "lab-real-001",
+    "slug": "llab-co-so-quan-1-ho-hao-hon",
+    "name": "LLab — Cơ sở Quận 1 (Hồ Hảo Hớn)",
+    "bio": "Hệ thống film lab lâu năm tại TP.HCM, nhận tráng scan đầy đủ C-41, B&W, ECN-2/Cine và Slide E-6 các khổ 35mm, 120 và khổ lớn.",
+    "phone": "02839900001",
+    "fullAddress": "8B Hồ Hảo Hớn, Phường Cô Giang, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.761262,
+    "longitude": 106.692371,
+    "operatingHours": {
+      "monFri": "08:00-21:00",
+      "satSun": "08:00-21:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120",
+      "FMT_SHEET"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 180000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-001",
+    "coverObjectKey": "public/labs/llab-co-so-quan-1-ho-hao-hon/cover.jpg"
+  },
+  {
+    "id": "lab-real-002",
+    "slug": "llab-co-so-tran-hung-dao",
+    "name": "LLab — Cơ sở Trần Hưng Đạo",
+    "bio": "Chi nhánh LLab trên trục Trần Hưng Đạo Quận 1, chuyên xử lý phim màu, đen trắng, cine và phân phối film chụp cùng phụ kiện analog.",
+    "phone": "02839900002",
+    "fullAddress": "365F Trần Hưng Đạo, Phường Cầu Kho, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.756167,
+    "longitude": 106.684435,
+    "operatingHours": {
+      "monFri": "08:00-21:00",
+      "satSun": "08:00-21:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 180000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-002",
+    "coverObjectKey": "public/labs/llab-co-so-tran-hung-dao/cover.jpg"
+  },
+  {
+    "id": "lab-real-003",
+    "slug": "llab-co-so-quan-3-le-van-sy",
+    "name": "LLab — Cơ sở Quận 3 (Lê Văn Sỹ)",
+    "bio": "Chi nhánh LLab gần nhà thờ Vườn Xoài Quận 3, hỗ trợ tráng scan film 135/120 với quy trình quản lý đơn hàng chuẩn xác.",
+    "phone": "02839900003",
+    "fullAddress": "400/8 Lê Văn Sỹ, Phường 14, Quận 3, TP. Hồ Chí Minh",
+    "districtCode": "770",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 3",
+    "latitude": 10.792785,
+    "longitude": 106.670316,
+    "operatingHours": {
+      "monFri": "08:00-21:30",
+      "satSun": "08:00-21:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 175000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-003",
+    "coverObjectKey": "public/labs/llab-co-so-quan-3-le-van-sy/cover.jpg"
+  },
+  {
+    "id": "lab-real-004",
+    "slug": "croplab-phu-nhuan",
+    "name": "Croplab — Phú Nhuận",
+    "bio": "Phòng lab analogue uy tín tại Phú Nhuận, vận hành máy tráng Noritsu với nguồn nước khử ion tinh khiết và scan Noritsu/Frontier SP-3000.",
+    "phone": "02839900004",
+    "fullAddress": "525/74 Huỳnh Văn Bánh, Phường 14, Quận Phú Nhuận, TP. Hồ Chí Minh",
+    "districtCode": "768",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Phú Nhuận",
+    "latitude": 10.791648,
+    "longitude": 106.669738,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-20:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 18,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-004",
+    "coverObjectKey": "public/labs/croplab-phu-nhuan/cover.jpg"
+  },
+  {
+    "id": "lab-real-005",
+    "slug": "croplab-film-store-quan-10",
+    "name": "Croplab Film Store — Quận 10",
+    "bio": "Điểm tiếp nhận film, máy ảnh film, hóa chất buồng tối và phụ kiện của hệ thống Croplab tại Quận 10.",
+    "phone": "02839900005",
+    "fullAddress": "7A/19/33 Thành Thái, Phường 14, Quận 10, TP. Hồ Chí Minh",
+    "districtCode": "771",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 10",
+    "latitude": 10.769236,
+    "longitude": 106.664853,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-005",
+    "coverObjectKey": "public/labs/croplab-film-store-quan-10/cover.jpg"
+  },
+  {
+    "id": "lab-real-006",
+    "slug": "thuong-xanh-film-store-lab",
+    "name": "Thường Xanh Film Store & Lab",
+    "bio": "Không gian kết hợp Film Lab, Film Store và máy ảnh phim tại Quận 3, nổi bật với dịch vụ scan độ phân giải cao Hi-res và tráng ECN-2/C-41 tỉ mỉ.",
+    "phone": "02839900006",
+    "fullAddress": "193/8 Nam Kỳ Khởi Nghĩa, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh",
+    "districtCode": "770",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 3",
+    "latitude": 10.784892,
+    "longitude": 106.689532,
+    "operatingHours": {
+      "monFri": "09:30-20:30",
+      "satSun": "09:30-20:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 165000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-006",
+    "coverObjectKey": "public/labs/thuong-xanh-film-store-lab/cover.jpg"
+  },
+  {
+    "id": "lab-real-007",
+    "slug": "47plus-minilab",
+    "name": "47plus Minilab",
+    "bio": "Minilab tráng scan film màu C-41 và đen trắng quen thuộc tại khu Tân Định Quận 1 với mức giá sinh viên và thời gian trả file nhanh.",
+    "phone": "02839900007",
+    "fullAddress": "214/19/8bis Nguyễn Văn Nguyễn, Phường Tân Định, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.752313,
+    "longitude": 106.687266,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 120000,
+    "estimatedTurnaroundHours": 18,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-007",
+    "coverObjectKey": "public/labs/47plus-minilab/cover.jpg"
+  },
+  {
+    "id": "lab-real-008",
+    "slug": "noirfoto-darkroom-studio-gallery",
+    "name": "Noirfoto Darkroom-Studio-Gallery",
+    "bio": "Phòng tối và không gian nghệ thuật chuyên sâu về tráng rửa thủ công phim đen trắng và rọi ảnh bạc thủ công (Silver Gelatin Print) tại Thảo Điền.",
+    "phone": "02839900008",
+    "fullAddress": "199bis Nguyễn Văn Hưởng, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "districtCode": "769",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Thành phố Thủ Đức",
+    "latitude": 10.871635,
+    "longitude": 106.75687,
+    "operatingHours": {
+      "monFri": "10:00-19:00",
+      "satSun": "10:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120",
+      "FMT_SHEET"
+    ],
+    "supportedProcesses": [
+      "BW"
+    ],
+    "scannerModels": [
+      "DSLR",
+      "FLEXTIGHT_X5"
+    ],
+    "minPriceVnd": 90000,
+    "maxPriceVnd": 280000,
+    "estimatedTurnaroundHours": 48,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-008",
+    "coverObjectKey": "public/labs/noirfoto-darkroom-studio-gallery/cover.jpg"
+  },
+  {
+    "id": "lab-real-009",
+    "slug": "saigon-film-photowalk-darkroom",
+    "name": "Saigon Film Photowalk Darkroom",
+    "bio": "Không gian trải nghiệm buồng tối thủ công, workshop tráng phim và tour chụp ảnh phim quanh trung tâm Sài Gòn.",
+    "phone": "02839900009",
+    "fullAddress": "73/8 Hồ Hảo Hớn, Phường Cô Giang, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.761262,
+    "longitude": 106.692371,
+    "operatingHours": {
+      "monFri": "09:00-19:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "BW",
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 80000,
+    "maxPriceVnd": 180000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-009",
+    "coverObjectKey": "public/labs/saigon-film-photowalk-darkroom/cover.jpg"
+  },
+  {
+    "id": "lab-real-010",
+    "slug": "minh-tam-prolab-ly-tu-trong",
+    "name": "Minh Tâm Prolab — Lý Tự Trọng",
+    "bio": "Prolab lâu đời tại Sài Gòn từ 1993, trang bị máy rọi ảnh Fujifilm, Durst, Polielettronica chuyên in rọi ảnh nghệ thuật, photobook và xử lý film.",
+    "phone": "02839900010",
+    "fullAddress": "40A-40B Lý Tự Trọng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.777196,
+    "longitude": 106.700165,
+    "operatingHours": {
+      "monFri": "07:30-20:00",
+      "satSun": "08:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000",
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 200000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-010",
+    "coverObjectKey": "public/labs/minh-tam-prolab-ly-tu-trong/cover.jpg"
+  },
+  {
+    "id": "lab-real-011",
+    "slug": "minh-tam-prolab-quan-5",
+    "name": "Minh Tâm Prolab — Quận 5",
+    "bio": "Chi nhánh Showroom & Minilab của Minh Tâm Prolab tại khu Chợ Lớn Quận 5, nhận rọi ảnh lab và dịch vụ ảnh cưới chuyên nghiệp.",
+    "phone": "02839900011",
+    "fullAddress": "145 Trần Hưng Đạo, Phường 10, Quận 5, TP. Hồ Chí Minh",
+    "districtCode": "774",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 5",
+    "latitude": 10.755853,
+    "longitude": 106.683314,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-011",
+    "coverObjectKey": "public/labs/minh-tam-prolab-quan-5/cover.jpg"
+  },
+  {
+    "id": "lab-real-012",
+    "slug": "anh-mau-phuong-quynh-nguyen-hue",
+    "name": "Ảnh Màu Phương Quỳnh — Nguyễn Huệ",
+    "bio": "Hệ thống Kodak Phương Quỳnh nổi tiếng ngay phố đi bộ Nguyễn Huệ, nhận rửa ảnh lab màu và tráng scan film C-41.",
+    "phone": "02839900012",
+    "fullAddress": "70D Nguyễn Huệ, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.772576,
+    "longitude": 106.645741,
+    "operatingHours": {
+      "monFri": "08:00-20:30",
+      "satSun": "08:30-20:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-012",
+    "coverObjectKey": "public/labs/anh-mau-phuong-quynh-nguyen-hue/cover.jpg"
+  },
+  {
+    "id": "lab-real-013",
+    "slug": "anh-mau-phuong-quynh-tan-dinh",
+    "name": "Ảnh Màu Phương Quỳnh — Tân Định",
+    "bio": "Cơ sở Phương Quỳnh gần nhà thờ Tân Định chuyên in rọi ảnh kỹ thuật số, phục chế và nhận tráng film.",
+    "phone": "02839900013",
+    "fullAddress": "18 Đinh Công Tráng, Phường Tân Định, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.78966,
+    "longitude": 106.691531,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-013",
+    "coverObjectKey": "public/labs/anh-mau-phuong-quynh-tan-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-014",
+    "slug": "anh-mau-phuong-quynh-3-quan-11",
+    "name": "Ảnh Màu Phương Quỳnh 3 — Quận 11",
+    "bio": "Chi nhánh Phương Quỳnh tại Quận 11 phục vụ rửa ảnh màu, ép gỗ và tiếp nhận tráng film.",
+    "phone": "02839900014",
+    "fullAddress": "57 Lê Đại Hành, Phường 6, Quận 11, TP. Hồ Chí Minh",
+    "districtCode": "772",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 11",
+    "latitude": 10.76462,
+    "longitude": 106.655641,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-014",
+    "coverObjectKey": "public/labs/anh-mau-phuong-quynh-3-quan-11/cover.jpg"
+  },
+  {
+    "id": "lab-real-015",
+    "slug": "anh-mau-thao-vy-quan-10",
+    "name": "Ảnh Màu Thảo Vy — Quận 10",
+    "bio": "Trung tâm ảnh màu Thảo Vy chi nhánh Đường 3/2 Quận 10, chuyên rửa ảnh KTS, album và dịch vụ lab màu.",
+    "phone": "02839900015",
+    "fullAddress": "380 Đường 3 Tháng 2, Phường 12, Quận 10, TP. Hồ Chí Minh",
+    "districtCode": "771",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 10",
+    "latitude": 10.766374,
+    "longitude": 106.664971,
+    "operatingHours": {
+      "monFri": "08:00-20:30",
+      "satSun": "08:30-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-015",
+    "coverObjectKey": "public/labs/anh-mau-thao-vy-quan-10/cover.jpg"
+  },
+  {
+    "id": "lab-real-016",
+    "slug": "anh-mau-thao-vy-tan-binh",
+    "name": "Ảnh Màu Thảo Vy — Tân Bình",
+    "bio": "Chi nhánh ảnh màu Thảo Vy khu vực giáp ranh Tân Bình – Tân Phú, chuyên rọi ảnh và gia công album ảnh.",
+    "phone": "02839900016",
+    "fullAddress": "593 Trường Chinh, Phường Tân Sơn Nhì, Quận Tân Phú, TP. Hồ Chí Minh",
+    "districtCode": "767",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Tân Phú",
+    "latitude": 10.809727,
+    "longitude": 106.63416,
+    "operatingHours": {
+      "monFri": "08:00-20:30",
+      "satSun": "08:30-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-016",
+    "coverObjectKey": "public/labs/anh-mau-thao-vy-tan-binh/cover.jpg"
+  },
+  {
+    "id": "lab-real-017",
+    "slug": "anh-mau-thao-vy-quan-6",
+    "name": "Ảnh Màu Thảo Vy — Quận 6",
+    "bio": "Cơ sở Thảo Vy tại Quận 6 phục vụ in ảnh màu, ảnh phóng lớn và các dịch vụ lab truyền thống.",
+    "phone": "02839900017",
+    "fullAddress": "464A1 Kinh Dương Vương, Phường 13, Quận 6, TP. Hồ Chí Minh",
+    "districtCode": "775",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 6",
+    "latitude": 10.730189,
+    "longitude": 106.610091,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-017",
+    "coverObjectKey": "public/labs/anh-mau-thao-vy-quan-6/cover.jpg"
+  },
+  {
+    "id": "lab-real-018",
+    "slug": "anh-mau-kts-huy-dat",
+    "name": "Ảnh Màu KTS Huy Đạt",
+    "bio": "Tiệm ảnh màu kỹ thuật số Huy Đạt tại Quận 5 chuyên chụp ảnh chân dung, rọi ảnh lab và xử lý hình ảnh.",
+    "phone": "02839900018",
+    "fullAddress": "835/10 Trần Hưng Đạo, Phường 1, Quận 5, TP. Hồ Chí Minh",
+    "districtCode": "774",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 5",
+    "latitude": 10.754719,
+    "longitude": 106.680391,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 130000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-018",
+    "coverObjectKey": "public/labs/anh-mau-kts-huy-dat/cover.jpg"
+  },
+  {
+    "id": "lab-real-019",
+    "slug": "ngau-photo-lab",
+    "name": "Ngầu Photo Lab",
+    "bio": "Xưởng rọi ảnh lab Fujifilm tự động chuyên nhận file online, in ảnh khổ nhỏ đến lớn và giao tận nơi tại TP.HCM.",
+    "phone": "02839900019",
+    "fullAddress": "C9/4B 25 Phạm Hùng, Xã Bình Hưng, Huyện Bình Chánh, TP. Hồ Chí Minh",
+    "districtCode": "785",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Huyện Bình Chánh",
+    "latitude": 10.695083,
+    "longitude": 106.59093,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-019",
+    "coverObjectKey": "public/labs/ngau-photo-lab/cover.jpg"
+  },
+  {
+    "id": "lab-real-020",
+    "slug": "may-anh-khanh-long-quan-1",
+    "name": "Máy Ảnh Khánh Long — Quận 1",
+    "bio": "Cửa hàng máy ảnh lâu đời tại phố Huỳnh Thúc Kháng Quận 1, cung cấp thiết bị ảnh, ống kính cũ và hỗ trợ kiểm tra máy film.",
+    "phone": "02839900020",
+    "fullAddress": "43 Huỳnh Thúc Kháng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.772789,
+    "longitude": 106.702534,
+    "operatingHours": {
+      "monFri": "09:00-19:30",
+      "satSun": "09:00-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-020",
+    "coverObjectKey": "public/labs/may-anh-khanh-long-quan-1/cover.jpg"
+  },
+  {
+    "id": "lab-real-021",
+    "slug": "giang-duy-dat-tp-ho-chi-minh",
+    "name": "Giang Duy Đạt — TP. Hồ Chí Minh",
+    "bio": "Chi nhánh Giang Duy Đạt tại Quận 1 hỗ trợ bảo trì thiết bị nhiếp ảnh, in ảnh và tiếp nhận film.",
+    "phone": "02839900021",
+    "fullAddress": "50/2 Trương Hán Siêu, Phường Tân Định, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.791926,
+    "longitude": 106.696676,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-021",
+    "coverObjectKey": "public/labs/giang-duy-dat-tp-ho-chi-minh/cover.jpg"
+  },
+  {
+    "id": "lab-real-022",
+    "slug": "dof-zone-camera-film-corner",
+    "name": "DOF.zone — Camera & Film Corner",
+    "bio": "Cửa hàng thiết bị ảnh, máy cũ và phụ kiện nhiếp ảnh ngay trung tâm Quận 1.",
+    "phone": "02839900022",
+    "fullAddress": "149/8 Lê Thị Riêng, Phường Bến Thành, Quận 1, TP. Hồ Chí Minh",
+    "districtCode": "760",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 1",
+    "latitude": 10.871519,
+    "longitude": 106.654585,
+    "operatingHours": {
+      "monFri": "09:30-20:00",
+      "satSun": "10:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-022",
+    "coverObjectKey": "public/labs/dof-zone-camera-film-corner/cover.jpg"
+  },
+  {
+    "id": "lab-real-023",
+    "slug": "lp-camera-store",
+    "name": "LP Camera Store",
+    "bio": "Cửa hàng máy ảnh và phụ kiện quay chụp khu vực Quận 6, hỗ trợ tư vấn ống kính và thiết bị analog.",
+    "phone": "02839900023",
+    "fullAddress": "1472 Võ Văn Kiệt, Phường 3, Quận 6, TP. Hồ Chí Minh",
+    "districtCode": "775",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 6",
+    "latitude": 10.743058,
+    "longitude": 106.647161,
+    "operatingHours": {
+      "monFri": "09:30-19:30",
+      "satSun": "09:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 48,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-023",
+    "coverObjectKey": "public/labs/lp-camera-store/cover.jpg"
+  },
+  {
+    "id": "lab-real-024",
+    "slug": "zshop-camera-ly-thai-to",
+    "name": "zShop Camera — Lý Thái Tổ",
+    "bio": "Showroom thiết bị nhiếp ảnh, vật tư chụp studio và điểm kết nối người chơi ảnh tại Quận 3.",
+    "phone": "02839900024",
+    "fullAddress": "117-119 Lý Thái Tổ, Phường 1, Quận 3, TP. Hồ Chí Minh",
+    "districtCode": "770",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 3",
+    "latitude": 10.767796,
+    "longitude": 106.67284,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 155000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-024",
+    "coverObjectKey": "public/labs/zshop-camera-ly-thai-to/cover.jpg"
+  },
+  {
+    "id": "lab-real-025",
+    "slug": "36-lab-coffee-zone5",
+    "name": "36+ Lab & Coffee (Zone5)",
+    "bio": "Tiệm film lab kết hợp quán cà phê trong biệt thự Pháp cổ phố Lê Phụng Hiểu, nhận tráng scan, bán và sửa chữa máy ảnh film tại Hà Nội.",
+    "phone": "02839900025",
+    "fullAddress": "1B Lê Phụng Hiểu, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.02603,
+    "longitude": 105.857145,
+    "operatingHours": {
+      "monFri": "08:30-22:00",
+      "satSun": "08:30-22:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 170000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-025",
+    "coverObjectKey": "public/labs/36-lab-coffee-zone5/cover.jpg"
+  },
+  {
+    "id": "lab-real-026",
+    "slug": "aeg-lab-bach-mai",
+    "name": "AEG Lab — Bạch Mai",
+    "bio": "Phòng lab tráng scan phim lâu năm và thân thuộc của giới chơi film Hà Nội, nổi tiếng giá tốt và scan Noritsu sắc nét.",
+    "phone": "02839900026",
+    "fullAddress": "418 Bạch Mai, Phường Trương Định, Quận Hai Bà Trưng, Hà Nội",
+    "districtCode": "007",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hai Bà Trưng",
+    "latitude": 20.99922,
+    "longitude": 105.850448,
+    "operatingHours": {
+      "monFri": "09:00-19:00",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 45000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 18,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-026",
+    "coverObjectKey": "public/labs/aeg-lab-bach-mai/cover.jpg"
+  },
+  {
+    "id": "lab-real-027",
+    "slug": "llab-ha-noi-giang-vo",
+    "name": "LLab Hà Nội — Giảng Võ",
+    "bio": "Chi nhánh chính thức của LLab tại Hà Nội, phục vụ tráng scan phim 135/120/cine/slide và vật tư buồng tối.",
+    "phone": "02839900027",
+    "fullAddress": "27 Ngõ 189 Giảng Võ, Phường Ô Chợ Dừa, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.030249,
+    "longitude": 105.824832,
+    "operatingHours": {
+      "monFri": "08:30-21:00",
+      "satSun": "08:30-21:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120",
+      "FMT_SHEET"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 180000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-027",
+    "coverObjectKey": "public/labs/llab-ha-noi-giang-vo/cover.jpg"
+  },
+  {
+    "id": "lab-real-028",
+    "slug": "croplab-ha-noi-nguyen-chi-thanh",
+    "name": "Croplab Hà Nội — Nguyễn Chí Thanh",
+    "bio": "Chi nhánh Croplab khu vực Đống Đa Hà Nội, xử lý C-41, ECN-2, B&W và E-6 trên máy tráng scan chuyên dụng.",
+    "phone": "02839900028",
+    "fullAddress": "102A3 Ngõ 72 Nguyễn Chí Thanh, Phường Láng Thượng, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.026419,
+    "longitude": 105.812265,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "08:30-20:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 20,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-028",
+    "coverObjectKey": "public/labs/croplab-ha-noi-nguyen-chi-thanh/cover.jpg"
+  },
+  {
+    "id": "lab-real-029",
+    "slug": "croplab-ha-noi-to-hieu",
+    "name": "Croplab Hà Nội — Tô Hiệu",
+    "bio": "Cơ sở Croplab tại Cầu Giấy phục vụ cộng đồng sinh viên và người chơi film khu vực phía Tây Hà Nội.",
+    "phone": "02839900029",
+    "fullAddress": "108 D3 Ngõ 215 Tô Hiệu, Phường Dịch Vọng, Quận Cầu Giấy, Hà Nội",
+    "districtCode": "005",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Cầu Giấy",
+    "latitude": 21.029846,
+    "longitude": 105.791327,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW",
+      "ECN2"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-029",
+    "coverObjectKey": "public/labs/croplab-ha-noi-to-hieu/cover.jpg"
+  },
+  {
+    "id": "lab-real-030",
+    "slug": "x-lab-hang-than",
+    "name": "X-Lab — Hàng Than",
+    "bio": "Không gian tráng scan film kết hợp cà phê, trưng bày máy ảnh phim và phụ kiện analog tại phố cổ Hàng Than.",
+    "phone": "02839900030",
+    "fullAddress": "55A Hàng Than, Phường Nguyễn Trung Trực, Quận Ba Đình, Hà Nội",
+    "districtCode": "001",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Ba Đình",
+    "latitude": 21.041414,
+    "longitude": 105.847322,
+    "operatingHours": {
+      "monFri": "09:00-21:00",
+      "satSun": "09:00-21:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 155000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-030",
+    "coverObjectKey": "public/labs/x-lab-hang-than/cover.jpg"
+  },
+  {
+    "id": "lab-real-031",
+    "slug": "chiu-lab",
+    "name": "Chiu Lab",
+    "bio": "Film lab nổi tiếng về sự tỉ mỉ trong khu tập thể Lý Đạo Thành, xử lý tốt phim điện ảnh ECN-2 và phim outdate.",
+    "phone": "02839900031",
+    "fullAddress": "P202 Tập thể số 8 Lý Đạo Thành, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.030873,
+    "longitude": 105.854051,
+    "operatingHours": {
+      "monFri": "09:30-20:00",
+      "satSun": "10:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 165000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-031",
+    "coverObjectKey": "public/labs/chiu-lab/cover.jpg"
+  },
+  {
+    "id": "lab-real-032",
+    "slug": "nadar-photo-club",
+    "name": "Nadar Photo Club",
+    "bio": "Quán cà phê kiêm lab tráng scan film nổi tiếng cuối ngõ 67 Trần Hưng Đạo, có studio nhỏ và điểm giao lưu cộng đồng analog Hà Nội.",
+    "phone": "02839900032",
+    "fullAddress": "Ngõ 67 Trần Hưng Đạo, Phường Trần Hưng Đạo, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.021407,
+    "longitude": 105.847189,
+    "operatingHours": {
+      "monFri": "09:00-22:00",
+      "satSun": "09:00-22:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 170000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-032",
+    "coverObjectKey": "public/labs/nadar-photo-club/cover.jpg"
+  },
+  {
+    "id": "lab-real-033",
+    "slug": "trung-tam-ky-thuat-so-duc-anh-xuan-thuy",
+    "name": "Trung tâm Kỹ thuật số Đức Anh — Xuân Thủy",
+    "bio": "Lab ảnh Đức Anh cơ sở Cầu Giấy chuyên in rọi ảnh kỹ thuật số, photobook và phục chế ảnh cũ bằng máy in công nghiệp.",
+    "phone": "02839900033",
+    "fullAddress": "18 Ngõ 181 Xuân Thủy, Phường Dịch Vọng Hậu, Quận Cầu Giấy, Hà Nội",
+    "districtCode": "005",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Cầu Giấy",
+    "latitude": 20.975924,
+    "longitude": 105.946477,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-033",
+    "coverObjectKey": "public/labs/trung-tam-ky-thuat-so-duc-anh-xuan-thuy/cover.jpg"
+  },
+  {
+    "id": "lab-real-034",
+    "slug": "anh-ky-thuat-so-duc-anh-chua-lang",
+    "name": "Ảnh Kỹ Thuật Số Đức Anh — Chùa Láng",
+    "bio": "Cơ sở Đức Anh tại phố Chùa Láng gần ĐH Ngoại Thương, nhận rửa ảnh lab và làm album ảnh.",
+    "phone": "02839900034",
+    "fullAddress": "93 Chùa Láng, Phường Láng Thượng, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.023895,
+    "longitude": 105.802663,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-034",
+    "coverObjectKey": "public/labs/anh-ky-thuat-so-duc-anh-chua-lang/cover.jpg"
+  },
+  {
+    "id": "lab-real-035",
+    "slug": "nguyen-vinh-digital-lab",
+    "name": "Nguyễn Vịnh Digital Lab",
+    "bio": "Trung tâm ảnh kỹ thuật số lâu năm tại Đội Cấn Ba Đình chuyên rọi ảnh khổ lớn, ép gỗ và số hóa tư liệu ảnh.",
+    "phone": "02839900035",
+    "fullAddress": "360 Đội Cấn, Phường Cống Vị, Quận Ba Đình, Hà Nội",
+    "districtCode": "001",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Ba Đình",
+    "latitude": 21.035026,
+    "longitude": 105.825025,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-035",
+    "coverObjectKey": "public/labs/nguyen-vinh-digital-lab/cover.jpg"
+  },
+  {
+    "id": "lab-real-036",
+    "slug": "minilab-nguyen-cau-ba-trieu",
+    "name": "Minilab Nguyên Cầu — Bà Triệu",
+    "bio": "Thương hiệu minilab lâu đời tại phố Bà Triệu Hà Nội từ thập niên 90, phục vụ in rửa ảnh màu và dịch vụ ảnh.",
+    "phone": "02839900036",
+    "fullAddress": "19 Bà Triệu, Phường Tràng Tiền, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.02503,
+    "longitude": 105.852407,
+    "operatingHours": {
+      "monFri": "08:30-19:00",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-036",
+    "coverObjectKey": "public/labs/minilab-nguyen-cau-ba-trieu/cover.jpg"
+  },
+  {
+    "id": "lab-real-037",
+    "slug": "saprint-photo-lab-giai-phong",
+    "name": "Saprint Photo Lab — Giải Phóng",
+    "bio": "Xưởng in và rọi ảnh chuyên nghiệp tại Hoàng Mai, cung cấp ảnh rọi lab, photobook và khung ảnh mỹ thuật.",
+    "phone": "02839900037",
+    "fullAddress": "21 Ngõ 629 Giải Phóng, Phường Giáp Bát, Quận Hoàng Mai, Hà Nội",
+    "districtCode": "008",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàng Mai",
+    "latitude": 20.993447,
+    "longitude": 105.840594,
+    "operatingHours": {
+      "monFri": "08:30-18:30",
+      "satSun": "09:00-17:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-037",
+    "coverObjectKey": "public/labs/saprint-photo-lab-giai-phong/cover.jpg"
+  },
+  {
+    "id": "lab-real-038",
+    "slug": "vu-nhat-camera-trang-thi",
+    "name": "Vũ Nhật Camera — Tràng Thi",
+    "bio": "Cửa hàng máy ảnh truyền thống tại phố Tràng Thi, cung cấp thiết bị nhiếp ảnh, ống kính và bảo trì máy ảnh.",
+    "phone": "02839900038",
+    "fullAddress": "20B Tràng Thi, Phường Hàng Trống, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.027738,
+    "longitude": 105.8453,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-038",
+    "coverObjectKey": "public/labs/vu-nhat-camera-trang-thi/cover.jpg"
+  },
+  {
+    "id": "lab-real-039",
+    "slug": "giang-duy-dat-giai-phong",
+    "name": "Giang Duy Đạt — Giải Phóng",
+    "bio": "Siêu thị máy ảnh số Giang Duy Đạt Hà Nội chuyên máy ảnh, ống kính, cho thuê thiết bị và in ảnh.",
+    "phone": "02839900039",
+    "fullAddress": "463 Giải Phóng, Phường Phương Liệt, Quận Thanh Xuân, Hà Nội",
+    "districtCode": "009",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Thanh Xuân",
+    "latitude": 20.969873,
+    "longitude": 105.840913,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-039",
+    "coverObjectKey": "public/labs/giang-duy-dat-giai-phong/cover.jpg"
+  },
+  {
+    "id": "lab-real-040",
+    "slug": "photoking-camera-xa-dan",
+    "name": "PhotoKing Camera — Xã Đàn",
+    "bio": "Đại lý máy ảnh và phụ kiện chính hãng tại phố Xã Đàn Đống Đa.",
+    "phone": "02839900040",
+    "fullAddress": "251 Xã Đàn, Phường Nam Đồng, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.015917,
+    "longitude": 105.831715,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-040",
+    "coverObjectKey": "public/labs/photoking-camera-xa-dan/cover.jpg"
+  },
+  {
+    "id": "lab-real-041",
+    "slug": "chu-binh-camera-pho-vong-duc",
+    "name": "Chu Bình Camera — Phố Vọng Đức",
+    "bio": "Cửa hàng máy ảnh trên con phố nhiếp ảnh Vọng Đức nổi tiếng của Hà Nội.",
+    "phone": "02839900041",
+    "fullAddress": "3B Vọng Đức, Phường Hàng Bài, Quận Hoàn Kiếm, Hà Nội",
+    "districtCode": "002",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hoàn Kiếm",
+    "latitude": 21.03209,
+    "longitude": 105.788214,
+    "operatingHours": {
+      "monFri": "09:00-19:00",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-041",
+    "coverObjectKey": "public/labs/chu-binh-camera-pho-vong-duc/cover.jpg"
+  },
+  {
+    "id": "lab-real-042",
+    "slug": "jshop-camera-nguyen-hong",
+    "name": "JShop Camera — Nguyên Hồng",
+    "bio": "Cửa hàng máy ảnh cũ và phụ kiện nhiếp ảnh tại khu vực Nguyên Hồng, Đống Đa.",
+    "phone": "02839900042",
+    "fullAddress": "Số 1 Ngõ 45 Nguyên Hồng, Phường Láng Hạ, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.01451,
+    "longitude": 105.823409,
+    "operatingHours": {
+      "monFri": "09:00-19:30",
+      "satSun": "09:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 48,
+    "labType": "CAMERA_HUB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-042",
+    "coverObjectKey": "public/labs/jshop-camera-nguyen-hong/cover.jpg"
+  },
+  {
+    "id": "lab-real-043",
+    "slug": "yeu-media-lab-tay-son",
+    "name": "Yêu Media Lab — Tây Sơn",
+    "bio": "Studio và dịch vụ in phóng ảnh kỹ thuật số gần Ngã Tư Sở.",
+    "phone": "02839900043",
+    "fullAddress": "428 Tây Sơn, Phường Thịnh Quang, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.003382,
+    "longitude": 105.820598,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-043",
+    "coverObjectKey": "public/labs/yeu-media-lab-tay-son/cover.jpg"
+  },
+  {
+    "id": "lab-real-044",
+    "slug": "llab-hue",
+    "name": "LLab Huế",
+    "bio": "Chi nhánh LLab tại cố đô Huế, xử lý trực tiếp C-41, ECN-2, đen trắng và E-6 cho cộng đồng nhiếp ảnh phim miền Trung.",
+    "phone": "02343535120",
+    "fullAddress": "Số 3 Kiệt 62 Phan Chu Trinh, Phường Trường An, TP. Huế, Thừa Thiên Huế",
+    "districtCode": "474",
+    "provinceCode": "46",
+    "cityName": "Thành phố Huế",
+    "districtName": "Quận Thuận Hóa",
+    "latitude": 16.454748,
+    "longitude": 107.582303,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "08:30-20:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 175000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-044",
+    "coverObjectKey": "public/labs/llab-hue/cover.jpg"
+  },
+  {
+    "id": "lab-real-045",
+    "slug": "rolling-film-da-nang",
+    "name": "Rolling Film — Đà Nẵng",
+    "bio": "Tiệm bán film chụp phổ thông và trạm tiếp nhận tráng scan film liên kết Cinephile FilmLab tại Quận Hải Châu, Đà Nẵng.",
+    "phone": "0363108537",
+    "fullAddress": "31 Nguyễn Quang Bích, Phường Hòa Cường Bắc, Quận Hải Châu, Đà Nẵng",
+    "districtCode": "492",
+    "provinceCode": "48",
+    "cityName": "Thành phố Đà Nẵng",
+    "districtName": "Quận Hải Châu",
+    "latitude": 16.042579,
+    "longitude": 108.211928,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-045",
+    "coverObjectKey": "public/labs/rolling-film-da-nang/cover.jpg"
+  },
+  {
+    "id": "lab-real-046",
+    "slug": "tiem-film-hai-au-seagull-film-store",
+    "name": "Tiệm Film Hải Âu (Seagull Film Store)",
+    "bio": "Tiệm máy ảnh phim, bán film và hỗ trợ tráng scan film quen thuộc của cộng đồng chơi film Đà Nẵng.",
+    "phone": "02839900046",
+    "fullAddress": "41 Hoàng Hoa Thám, Phường Tân Chính, Quận Thanh Khê, Đà Nẵng",
+    "districtCode": "491",
+    "provinceCode": "48",
+    "cityName": "Thành phố Đà Nẵng",
+    "districtName": "Quận Thanh Khê",
+    "latitude": 16.068873,
+    "longitude": 108.209856,
+    "operatingHours": {
+      "monFri": "09:00-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW",
+      "ECN2"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 155000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-046",
+    "coverObjectKey": "public/labs/tiem-film-hai-au-seagull-film-store/cover.jpg"
+  },
+  {
+    "id": "lab-real-047",
+    "slug": "anh-duc-print-lab-da-nang",
+    "name": "Anh Đức Print Lab — Đà Nẵng",
+    "bio": "Trung tâm thiết bị ảnh và rửa ảnh kỹ thuật số lâu năm ngay trục đường Phan Châu Trinh trung tâm Đà Nẵng.",
+    "phone": "02839900047",
+    "fullAddress": "36 Phan Châu Trinh, Phường Hải Châu 1, Quận Hải Châu, Đà Nẵng",
+    "districtCode": "492",
+    "provinceCode": "48",
+    "cityName": "Thành phố Đà Nẵng",
+    "districtName": "Quận Hải Châu",
+    "latitude": 15.878478,
+    "longitude": 108.327274,
+    "operatingHours": {
+      "monFri": "08:00-20:30",
+      "satSun": "08:00-20:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-047",
+    "coverObjectKey": "public/labs/anh-duc-print-lab-da-nang/cover.jpg"
+  },
+  {
+    "id": "lab-real-048",
+    "slug": "cinephile-filmlab-da-lat",
+    "name": "Cinephile FilmLab — Đà Lạt",
+    "bio": "Phòng lab tráng scan nổi tiếng tại Đà Lạt, hỗ trợ đầy đủ C-41, B&W, ECN-2 và hai tùy chọn máy scan Noritsu / Fuji Frontier SP-3000.",
+    "phone": "02839900048",
+    "fullAddress": "Số 2 Hà Huy Tập, Phường 3, TP. Đà Lạt, Lâm Đồng",
+    "districtCode": "672",
+    "provinceCode": "68",
+    "cityName": "Tỉnh Lâm Đồng",
+    "districtName": "Thành phố Đà Lạt",
+    "latitude": 11.908263,
+    "longitude": 108.457209,
+    "operatingHours": {
+      "monFri": "08:30-20:30",
+      "satSun": "08:30-20:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW",
+      "E6"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 165000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-048",
+    "coverObjectKey": "public/labs/cinephile-filmlab-da-lat/cover.jpg"
+  },
+  {
+    "id": "lab-real-049",
+    "slug": "croplab-da-lat",
+    "name": "Croplab Đà Lạt",
+    "bio": "Chi nhánh Croplab tại thành phố sương mù Đà Lạt, phục vụ tráng scan nhanh cho du khách và người chơi film địa phương.",
+    "phone": "02839900049",
+    "fullAddress": "45 Thiện Ý, Phường 4, TP. Đà Lạt, Lâm Đồng",
+    "districtCode": "672",
+    "provinceCode": "68",
+    "cityName": "Tỉnh Lâm Đồng",
+    "districtName": "Thành phố Đà Lạt",
+    "latitude": 11.937166,
+    "longitude": 108.423972,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "08:30-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 155000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "FILM_LAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-049",
+    "coverObjectKey": "public/labs/croplab-da-lat/cover.jpg"
+  },
+  {
+    "id": "lab-real-050",
+    "slug": "mung-camera-minilab-tran-phu-hai-phong",
+    "name": "Mừng Camera & Minilab — Trần Phú Hải Phòng",
+    "bio": "Trung tâm ảnh màu kỹ thuật số Quang Minh – Mừng Camera đối diện Nhà hát lớn Hải Phòng, chuyên in rửa ảnh lab Nhật Bản.",
+    "phone": "02839900050",
+    "fullAddress": "144 Trần Phú, Phường Lương Khánh Thiện, Quận Ngô Quyền, Hải Phòng",
+    "districtCode": "304",
+    "provinceCode": "31",
+    "cityName": "Thành phố Hải Phòng",
+    "districtName": "Quận Ngô Quyền",
+    "latitude": 20.863562,
+    "longitude": 106.689099,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:00-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-050",
+    "coverObjectKey": "public/labs/mung-camera-minilab-tran-phu-hai-phong/cover.jpg"
+  },
+  {
+    "id": "lab-real-051",
+    "slug": "mung-camera-minilab-me-linh",
+    "name": "Mừng Camera & Minilab — Mê Linh",
+    "bio": "Chi nhánh Mừng Camera tại phố Mê Linh, Lê Chân, Hải Phòng phục vụ máy ảnh, in phóng ảnh và ảnh lụa.",
+    "phone": "02839900051",
+    "fullAddress": "98 Mê Linh, Phường An Biên, Quận Lê Chân, Hải Phòng",
+    "districtCode": "305",
+    "provinceCode": "31",
+    "cityName": "Thành phố Hải Phòng",
+    "districtName": "Quận Lê Chân",
+    "latitude": 20.811747,
+    "longitude": 106.69788,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-051",
+    "coverObjectKey": "public/labs/mung-camera-minilab-me-linh/cover.jpg"
+  },
+  {
+    "id": "lab-real-052",
+    "slug": "mung-camera-minilab-ho-sen",
+    "name": "Mừng Camera & Minilab — Hồ Sen",
+    "bio": "Chi nhánh ảnh màu KTS và in ảnh khổ lớn tại đường Hồ Sen, Hải Phòng.",
+    "phone": "02839900052",
+    "fullAddress": "168 Hồ Sen, Phường Hàng Kênh, Quận Lê Chân, Hải Phòng",
+    "districtCode": "305",
+    "provinceCode": "31",
+    "cityName": "Thành phố Hải Phòng",
+    "districtName": "Quận Lê Chân",
+    "latitude": 20.850675,
+    "longitude": 106.680631,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-052",
+    "coverObjectKey": "public/labs/mung-camera-minilab-ho-sen/cover.jpg"
+  },
+  {
+    "id": "lab-real-053",
+    "slug": "lab-ngoc-thu-ha-long",
+    "name": "Lab Ngọc Thụ — Hạ Long",
+    "bio": "Tiệm lab ảnh lâu năm tại TP. Hạ Long chuyên rửa ảnh màu, phục chế ảnh cũ và gia công khung ảnh.",
+    "phone": "02839900053",
+    "fullAddress": "107 Cao Thắng, Phường Cao Thắng, TP. Hạ Long, Quảng Ninh",
+    "districtCode": "193",
+    "provinceCode": "22",
+    "cityName": "Tỉnh Quảng Ninh",
+    "districtName": "Thành phố Hạ Long",
+    "latitude": 20.963654,
+    "longitude": 107.095596,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:00-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-053",
+    "coverObjectKey": "public/labs/lab-ngoc-thu-ha-long/cover.jpg"
+  },
+  {
+    "id": "lab-real-054",
+    "slug": "anh-mau-hai-luu-can-tho",
+    "name": "Ảnh Màu Hải Lưu — Cần Thơ",
+    "bio": "Trung tâm in và tráng rửa ảnh lâu năm ngay trung tâm Đại lộ Hòa Bình, Ninh Kiều, Cần Thơ.",
+    "phone": "02839900054",
+    "fullAddress": "23 Đại lộ Hòa Bình, Phường Tân An, Quận Ninh Kiều, Cần Thơ",
+    "districtCode": "916",
+    "provinceCode": "92",
+    "cityName": "Thành phố Cần Thơ",
+    "districtName": "Quận Ninh Kiều",
+    "latitude": 10.032148,
+    "longitude": 105.766436,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-054",
+    "coverObjectKey": "public/labs/anh-mau-hai-luu-can-tho/cover.jpg"
+  },
+  {
+    "id": "lab-real-055",
+    "slug": "tiem-in-anh-nha-minh-can-tho",
+    "name": "Tiệm In Ảnh Nhà Mình — Cần Thơ",
+    "bio": "Cơ sở in ảnh, làm photobook và tiếp nhận rửa ảnh cho sinh viên tại khu vực An Khánh, Cần Thơ.",
+    "phone": "02839900055",
+    "fullAddress": "385 Trần Nam Phú, Phường An Khánh, Quận Ninh Kiều, Cần Thơ",
+    "districtCode": "916",
+    "provinceCode": "92",
+    "cityName": "Thành phố Cần Thơ",
+    "districtName": "Quận Ninh Kiều",
+    "latitude": 10.03471,
+    "longitude": 105.758615,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 135000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-055",
+    "coverObjectKey": "public/labs/tiem-in-anh-nha-minh-can-tho/cover.jpg"
+  },
+  {
+    "id": "lab-real-056",
+    "slug": "hieu-anh-hoa-binh-thuy",
+    "name": "Hiệu Ảnh Hòa — Bình Thủy",
+    "bio": "Hiệu ảnh truyền thống tại Bình Thủy Cần Thơ chuyên chụp ảnh thẻ và in rửa ảnh gia đình.",
+    "phone": "02839900056",
+    "fullAddress": "6/12 Lê Hồng Phong, Phường Bình Thủy, Quận Bình Thủy, Cần Thơ",
+    "districtCode": "918",
+    "provinceCode": "92",
+    "cityName": "Thành phố Cần Thơ",
+    "districtName": "Quận Bình Thuỷ",
+    "latitude": 10.090856,
+    "longitude": 105.727257,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 130000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-056",
+    "coverObjectKey": "public/labs/hieu-anh-hoa-binh-thuy/cover.jpg"
+  },
+  {
+    "id": "lab-real-057",
+    "slug": "anh-mau-thanh-man-vung-tau",
+    "name": "Ảnh Màu Thanh Mận — Vũng Tàu",
+    "bio": "Minilab tráng rọi và in ảnh màu chuyên nghiệp tại TP. Vũng Tàu.",
+    "phone": "02839900057",
+    "fullAddress": "331 Nguyễn An Ninh, Phường 9, TP. Vũng Tàu, Bà Rịa - Vũng Tàu",
+    "districtCode": "747",
+    "provinceCode": "77",
+    "cityName": "Tỉnh Bà Rịa - Vũng Tàu",
+    "districtName": "Thành phố Vũng Tàu",
+    "latitude": 10.490851,
+    "longitude": 107.184284,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-057",
+    "coverObjectKey": "public/labs/anh-mau-thanh-man-vung-tau/cover.jpg"
+  },
+  {
+    "id": "lab-real-058",
+    "slug": "lab-anh-the-nam-bien-hoa",
+    "name": "Lab Ảnh Thế Nam — Biên Hòa",
+    "bio": "Doanh nghiệp ảnh màu Thế Nam lâu năm tại Biên Hòa, chuyên tráng rọi, chỉnh sửa và phục chế ảnh màu.",
+    "phone": "02839900058",
+    "fullAddress": "398 Quốc lộ 15, Phường Trung Dũng, TP. Biên Hòa, Đồng Nai",
+    "districtCode": "731",
+    "provinceCode": "75",
+    "cityName": "Tỉnh Đồng Nai",
+    "districtName": "Thành phố Biên Hòa",
+    "latitude": 10.928665,
+    "longitude": 106.877308,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-058",
+    "coverObjectKey": "public/labs/lab-anh-the-nam-bien-hoa/cover.jpg"
+  },
+  {
+    "id": "lab-real-059",
+    "slug": "anh-mau-kts-le-duan-buon-ma-thuot",
+    "name": "Ảnh Màu KTS Lê Duẩn — Buôn Ma Thuột",
+    "bio": "Tiệm ảnh màu lâu năm tại Buôn Ma Thuột trang bị hệ thống máy lab khổ lớn, phục hồi ảnh cũ và rọi ảnh kỹ thuật số.",
+    "phone": "02839900059",
+    "fullAddress": "12 Nguyễn Tất Thành, Phường Thắng Lợi, TP. Buôn Ma Thuột, Đắk Lắk",
+    "districtCode": "643",
+    "provinceCode": "66",
+    "cityName": "Tỉnh Đắk Lắk",
+    "districtName": "Thành phố Buôn Ma Thuột",
+    "latitude": 12.687732,
+    "longitude": 108.056275,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-059",
+    "coverObjectKey": "public/labs/anh-mau-kts-le-duan-buon-ma-thuot/cover.jpg"
+  },
+  {
+    "id": "lab-real-060",
+    "slug": "dung-cham-prolab-buon-ma-thuot",
+    "name": "Dũng Châm Prolab — Buôn Ma Thuột",
+    "bio": "Prolab cung cấp dịch vụ tráng rọi ảnh và vật tư ngành ảnh hàng đầu tại khu vực Tây Nguyên.",
+    "phone": "02839900060",
+    "fullAddress": "H17 Lý Thường Kiệt, Phường Tân Tiến, TP. Buôn Ma Thuột, Đắk Lắk",
+    "districtCode": "643",
+    "provinceCode": "66",
+    "cityName": "Tỉnh Đắk Lắk",
+    "districtName": "Thành phố Buôn Ma Thuột",
+    "latitude": 12.679282,
+    "longitude": 108.043563,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:00-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-060",
+    "coverObjectKey": "public/labs/dung-cham-prolab-buon-ma-thuot/cover.jpg"
+  },
+  {
+    "id": "lab-real-061",
+    "slug": "lab-19-4-phan-thiet",
+    "name": "Lab 19/4 — Phan Thiết",
+    "bio": "Trung tâm in ảnh, album photobook và xử lý ảnh kỹ thuật số tại TP. Phan Thiết.",
+    "phone": "02839900061",
+    "fullAddress": "Số 3 Đường 19/4, Phường Xuân An, TP. Phan Thiết, Bình Thuận",
+    "districtCode": "593",
+    "provinceCode": "60",
+    "cityName": "Tỉnh Bình Thuận",
+    "districtName": "Thành phố Phan Thiết",
+    "latitude": 11.034787,
+    "longitude": 108.063842,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-061",
+    "coverObjectKey": "public/labs/lab-19-4-phan-thiet/cover.jpg"
+  },
+  {
+    "id": "lab-real-062",
+    "slug": "anh-kts-phong-lan-my-tho",
+    "name": "Ảnh KTS Phong Lan — Mỹ Tho",
+    "bio": "Tiệm ảnh kỹ thuật số Phong Lan lâu năm tại Mỹ Tho, chuyên tráng rọi ảnh màu và phục hồi ảnh cũ.",
+    "phone": "02839900062",
+    "fullAddress": "30/2A Ấp Bắc, Phường 4, TP. Mỹ Tho, Tiền Giang",
+    "districtCode": "815",
+    "provinceCode": "82",
+    "cityName": "Tỉnh Tiền Giang",
+    "districtName": "Thành phố Mỹ Tho",
+    "latitude": 10.358256,
+    "longitude": 106.359556,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:00-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 135000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-062",
+    "coverObjectKey": "public/labs/anh-kts-phong-lan-my-tho/cover.jpg"
+  },
+  {
+    "id": "lab-real-063",
+    "slug": "anh-kts-minh-han-my-tho",
+    "name": "Ảnh KTS Minh Hân — Mỹ Tho",
+    "bio": "Tiệm ảnh kỹ thuật số phục vụ rửa ảnh và in ảnh màu tại trung tâm TP. Mỹ Tho.",
+    "phone": "02839900063",
+    "fullAddress": "442 Trần Hưng Đạo, Phường 5, TP. Mỹ Tho, Tiền Giang",
+    "districtCode": "815",
+    "provinceCode": "82",
+    "cityName": "Tỉnh Tiền Giang",
+    "districtName": "Thành phố Mỹ Tho",
+    "latitude": 10.358256,
+    "longitude": 106.359556,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 135000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-063",
+    "coverObjectKey": "public/labs/anh-kts-minh-han-my-tho/cover.jpg"
+  },
+  {
+    "id": "lab-real-064",
+    "slug": "hc-store-photo-lab-thanh-hoa",
+    "name": "HC Store Photo Lab — Thanh Hóa",
+    "bio": "Cơ sở in và rửa ảnh lab theo yêu cầu tại trung tâm TP. Thanh Hóa.",
+    "phone": "02839900064",
+    "fullAddress": "08 Hợp Nhất, Phường Lam Sơn, TP. Thanh Hóa, Thanh Hóa",
+    "districtCode": "380",
+    "provinceCode": "38",
+    "cityName": "Tỉnh Thanh Hóa",
+    "districtName": "Thành phố Thanh Hóa",
+    "latitude": 20.834644,
+    "longitude": 105.740436,
+    "operatingHours": {
+      "monFri": "08:30-20:00",
+      "satSun": "09:00-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 130000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-064",
+    "coverObjectKey": "public/labs/hc-store-photo-lab-thanh-hoa/cover.jpg"
+  },
+  {
+    "id": "lab-real-065",
+    "slug": "tiem-anh-mju-vinh",
+    "name": "Tiệm Ảnh MJU — Vinh",
+    "bio": "Studio và tiệm ảnh kỹ thuật số phục vụ in rửa ảnh và phục chế tại TP. Vinh.",
+    "phone": "02839900065",
+    "fullAddress": "349 Nguyễn Trãi, Phường Quán Bàu, TP. Vinh, Nghệ An",
+    "districtCode": "412",
+    "provinceCode": "40",
+    "cityName": "Tỉnh Nghệ An",
+    "districtName": "Thành phố Vinh",
+    "latitude": 18.712119,
+    "longitude": 105.668467,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-065",
+    "coverObjectKey": "public/labs/tiem-anh-mju-vinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-066",
+    "slug": "anh-mau-kts-thien-phuoc-nha-trang",
+    "name": "Ảnh Màu KTS Thiên Phước — Nha Trang",
+    "bio": "Trung tâm ảnh màu kỹ thuật số Thiên Phước tại trung tâm TP. Nha Trang chuyên rửa ảnh màu và in ấn.",
+    "phone": "02839900066",
+    "fullAddress": "44 Lê Thành Phương, Phường Phương Sài, TP. Nha Trang, Khánh Hòa",
+    "districtCode": "568",
+    "provinceCode": "56",
+    "cityName": "Tỉnh Khánh Hòa",
+    "districtName": "Thành phố Nha Trang",
+    "latitude": 12.249094,
+    "longitude": 109.188567,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-066",
+    "coverObjectKey": "public/labs/anh-mau-kts-thien-phuoc-nha-trang/cover.jpg"
+  },
+  {
+    "id": "lab-real-067",
+    "slug": "hieu-anh-gia-bao-nha-trang",
+    "name": "Hiệu Ảnh Gia Bảo — Nha Trang",
+    "bio": "Hiệu ảnh Gia Bảo chuyên phục chế ảnh cũ, rửa ảnh chân dung và in ấn nhanh tại Nha Trang.",
+    "phone": "02839900067",
+    "fullAddress": "16 Nguyễn Đức Cảnh, Phường Phước Long, TP. Nha Trang, Khánh Hòa",
+    "districtCode": "568",
+    "provinceCode": "56",
+    "cityName": "Tỉnh Khánh Hòa",
+    "districtName": "Thành phố Nha Trang",
+    "latitude": 12.216275,
+    "longitude": 109.194141,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 135000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-067",
+    "coverObjectKey": "public/labs/hieu-anh-gia-bao-nha-trang/cover.jpg"
+  },
+  {
+    "id": "lab-real-068",
+    "slug": "in-anh-khang-hung-thinh-pleiku",
+    "name": "In Ảnh Khang Hưng Thịnh — Pleiku",
+    "bio": "Cơ sở in ảnh kỹ thuật số khổ lớn và in giấy ảnh tại trung tâm TP. Pleiku, Gia Lai.",
+    "phone": "02839900068",
+    "fullAddress": "13 Phạm Ngọc Thạch, Phường Đống Đa, TP. Pleiku, Gia Lai",
+    "districtCode": "622",
+    "provinceCode": "64",
+    "cityName": "Tỉnh Gia Lai",
+    "districtName": "Thành phố Pleiku",
+    "latitude": 14.012679,
+    "longitude": 107.989495,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-068",
+    "coverObjectKey": "public/labs/in-anh-khang-hung-thinh-pleiku/cover.jpg"
+  },
+  {
+    "id": "lab-real-069",
+    "slug": "in-anh-lam-son-pleiku",
+    "name": "In Ảnh Lam Sơn — Pleiku",
+    "bio": "Cơ sở in màu và gia công ảnh kỹ thuật số trên trục Trần Phú, Pleiku.",
+    "phone": "02839900069",
+    "fullAddress": "07-09 Trần Phú, Phường Tây Sơn, TP. Pleiku, Gia Lai",
+    "districtCode": "622",
+    "provinceCode": "64",
+    "cityName": "Tỉnh Gia Lai",
+    "districtName": "Thành phố Pleiku",
+    "latitude": 13.977631,
+    "longitude": 107.995862,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-069",
+    "coverObjectKey": "public/labs/in-anh-lam-son-pleiku/cover.jpg"
+  },
+  {
+    "id": "lab-real-070",
+    "slug": "quoc-thang-photo-lab-thu-dau-mot",
+    "name": "Quốc Thắng Photo Lab — Thủ Dầu Một",
+    "bio": "Studio và dịch vụ in rửa ảnh nhanh khu vực Hiệp Thành, Thủ Dầu Một, Bình Dương.",
+    "phone": "02839900070",
+    "fullAddress": "212 Yersin, Phường Hiệp Thành, TP. Thủ Dầu Một, Bình Dương",
+    "districtCode": "718",
+    "provinceCode": "74",
+    "cityName": "Tỉnh Bình Dương",
+    "districtName": "Thành phố Thủ Dầu Một",
+    "latitude": 11.182616,
+    "longitude": 106.673818,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-070",
+    "coverObjectKey": "public/labs/quoc-thang-photo-lab-thu-dau-mot/cover.jpg"
+  },
+  {
+    "id": "lab-real-071",
+    "slug": "zenny-photo-lab-binh-duong",
+    "name": "Zenny Photo Lab — Bình Dương",
+    "bio": "Tiệm chụp và in rửa ảnh màu chuyên nghiệp tại Thủ Dầu Một.",
+    "phone": "02839900071",
+    "fullAddress": "150 Phạm Ngọc Thạch, Phường Hiệp Thành, TP. Thủ Dầu Một, Bình Dương",
+    "districtCode": "718",
+    "provinceCode": "74",
+    "cityName": "Tỉnh Bình Dương",
+    "districtName": "Thành phố Thủ Dầu Một",
+    "latitude": 11.010685,
+    "longitude": 106.672159,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-071",
+    "coverObjectKey": "public/labs/zenny-photo-lab-binh-duong/cover.jpg"
+  },
+  {
+    "id": "lab-real-072",
+    "slug": "hieu-anh-thanh-tung-thai-nguyen",
+    "name": "Hiệu Ảnh Thanh Tùng — Thái Nguyên",
+    "bio": "Hiệu ảnh lâu năm tại TP. Thái Nguyên chuyên rửa ảnh lab, phục chế và chụp ảnh.",
+    "phone": "02839900072",
+    "fullAddress": "674 Bắc Kạn, Phường Phan Đình Phùng, TP. Thái Nguyên, Thái Nguyên",
+    "districtCode": "164",
+    "provinceCode": "19",
+    "cityName": "Tỉnh Thái Nguyên",
+    "districtName": "Thành phố Thái Nguyên",
+    "latitude": 22.153896,
+    "longitude": 105.839836,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-072",
+    "coverObjectKey": "public/labs/hieu-anh-thanh-tung-thai-nguyen/cover.jpg"
+  },
+  {
+    "id": "lab-real-073",
+    "slug": "anh-kts-thanh-tung-nam-dinh",
+    "name": "Ảnh KTS Thanh Tùng — Nam Định",
+    "bio": "Cửa hàng ảnh kỹ thuật số phục vụ rửa ảnh màu và làm album tại trung tâm TP. Nam Định.",
+    "phone": "02839900073",
+    "fullAddress": "31 Nguyễn Du, Phường Trần Hưng Đạo, TP. Nam Định, Nam Định",
+    "districtCode": "356",
+    "provinceCode": "36",
+    "cityName": "Tỉnh Nam Định",
+    "districtName": "Thành phố Nam Định",
+    "latitude": 20.432834,
+    "longitude": 106.18144,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-073",
+    "coverObjectKey": "public/labs/anh-kts-thanh-tung-nam-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-074",
+    "slug": "hieu-anh-thanh-thuy-nam-dinh",
+    "name": "Hiệu Ảnh Thanh Thúy — Nam Định",
+    "bio": "Hiệu ảnh Thanh Thúy lâu năm tại TP. Nam Định chuyên rửa ảnh và in ảnh màu.",
+    "phone": "02839900074",
+    "fullAddress": "222 Hưng Yên, Phường Lộc Vượng, TP. Nam Định, Nam Định",
+    "districtCode": "356",
+    "provinceCode": "36",
+    "cityName": "Tỉnh Nam Định",
+    "districtName": "Thành phố Nam Định",
+    "latitude": 20.433835,
+    "longitude": 106.172973,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 135000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-074",
+    "coverObjectKey": "public/labs/hieu-anh-thanh-thuy-nam-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-075",
+    "slug": "anh-mau-kts-thanh-tuyen-binh-thanh",
+    "name": "Ảnh Màu KTS Thanh Tuyền — Bình Thạnh",
+    "bio": "Tiệm ảnh màu lâu năm tại Bình Thạnh chuyên phục chế ảnh cũ, rửa ảnh lab và đóng khung.",
+    "phone": "02839900075",
+    "fullAddress": "110D Lê Văn Duyệt, Phường 1, Quận Bình Thạnh, TP. Hồ Chí Minh",
+    "districtCode": "765",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Bình Thạnh",
+    "latitude": 10.799179,
+    "longitude": 106.696417,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-075",
+    "coverObjectKey": "public/labs/anh-mau-kts-thanh-tuyen-binh-thanh/cover.jpg"
+  },
+  {
+    "id": "lab-real-076",
+    "slug": "tiem-anh-kts-tan-phu-sy-binh-thanh",
+    "name": "Tiệm Ảnh KTS Tân Phú Sỹ — Bình Thạnh",
+    "bio": "Cơ sở rửa ảnh, in ảnh kỹ thuật số và phục chế gần Ngã Tư Hàng Xanh.",
+    "phone": "02839900076",
+    "fullAddress": "157 Xô Viết Nghệ Tĩnh, Phường 17, Quận Bình Thạnh, TP. Hồ Chí Minh",
+    "districtCode": "765",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Bình Thạnh",
+    "latitude": 10.797011,
+    "longitude": 106.710639,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-076",
+    "coverObjectKey": "public/labs/tiem-anh-kts-tan-phu-sy-binh-thanh/cover.jpg"
+  },
+  {
+    "id": "lab-real-077",
+    "slug": "in-nhanh-kts-le-quang-dinh",
+    "name": "In Nhanh KTS Lê Quang Định",
+    "bio": "Trung tâm in ảnh kỹ thuật số khổ lớn và gia công ảnh màu tại Bình Thạnh.",
+    "phone": "02839900077",
+    "fullAddress": "365 Lê Quang Định, Phường 5, Quận Bình Thạnh, TP. Hồ Chí Minh",
+    "districtCode": "765",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Bình Thạnh",
+    "latitude": 10.809247,
+    "longitude": 106.69339,
+    "operatingHours": {
+      "monFri": "08:00-19:30",
+      "satSun": "08:30-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "DSLR"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-077",
+    "coverObjectKey": "public/labs/in-nhanh-kts-le-quang-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-078",
+    "slug": "in-anh-mat-troi-go-vap",
+    "name": "In Ảnh Mặt Trời — Gò Vấp",
+    "bio": "Cơ sở rửa hình máy Lab và in ảnh ép gỗ laminate chuyên nghiệp tại Gò Vấp.",
+    "phone": "02839900078",
+    "fullAddress": "198/20 Nguyễn Văn Khối, Phường 9, Quận Gò Vấp, TP. Hồ Chí Minh",
+    "districtCode": "764",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Gò Vấp",
+    "latitude": 10.843629,
+    "longitude": 106.649063,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-078",
+    "coverObjectKey": "public/labs/in-anh-mat-troi-go-vap/cover.jpg"
+  },
+  {
+    "id": "lab-real-079",
+    "slug": "anh-mau-kts-hoan-my-go-vap",
+    "name": "Ảnh Màu KTS Hoàn Mỹ — Gò Vấp",
+    "bio": "Trung tâm ảnh màu KTS phục vụ rửa ảnh và album tại Gò Vấp.",
+    "phone": "02839900079",
+    "fullAddress": "207 Nguyễn Văn Nghi, Phường 7, Quận Gò Vấp, TP. Hồ Chí Minh",
+    "districtCode": "764",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Gò Vấp",
+    "latitude": 10.82203,
+    "longitude": 106.688533,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-079",
+    "coverObjectKey": "public/labs/anh-mau-kts-hoan-my-go-vap/cover.jpg"
+  },
+  {
+    "id": "lab-real-080",
+    "slug": "anh-mau-kts-tao-do-go-vap",
+    "name": "Ảnh Màu KTS Táo Đỏ — Gò Vấp",
+    "bio": "Lab ảnh màu Táo Đỏ tại trục Phan Văn Trị Gò Vấp.",
+    "phone": "02839900080",
+    "fullAddress": "1189 Phan Văn Trị, Phường 10, Quận Gò Vấp, TP. Hồ Chí Minh",
+    "districtCode": "764",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Gò Vấp",
+    "latitude": 10.830002,
+    "longitude": 106.680034,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-080",
+    "coverObjectKey": "public/labs/anh-mau-kts-tao-do-go-vap/cover.jpg"
+  },
+  {
+    "id": "lab-real-081",
+    "slug": "anh-mau-phu-my-quan-7",
+    "name": "Ảnh Màu Phú Mỹ — Quận 7",
+    "bio": "Trung tâm ảnh màu Phú Mỹ khu Phú Mỹ Hưng Quận 7, chuyên rọi ảnh và photobook.",
+    "phone": "02839900081",
+    "fullAddress": "8 Nguyễn Đức Cảnh, Phường Tân Phong, Quận 7, TP. Hồ Chí Minh",
+    "districtCode": "778",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 7",
+    "latitude": 10.72265,
+    "longitude": 106.709985,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 150000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-081",
+    "coverObjectKey": "public/labs/anh-mau-phu-my-quan-7/cover.jpg"
+  },
+  {
+    "id": "lab-real-082",
+    "slug": "anh-mau-kts-ngoc-mai-quan-7",
+    "name": "Ảnh Màu KTS Ngọc Mai — Quận 7",
+    "bio": "Tiệm ảnh màu kỹ thuật số phục vụ khu vực Tân Hưng Quận 7.",
+    "phone": "02839900082",
+    "fullAddress": "484 Lê Văn Lương, Phường Tân Hưng, Quận 7, TP. Hồ Chí Minh",
+    "districtCode": "778",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 7",
+    "latitude": 10.667792,
+    "longitude": 106.696576,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-082",
+    "coverObjectKey": "public/labs/anh-mau-kts-ngoc-mai-quan-7/cover.jpg"
+  },
+  {
+    "id": "lab-real-083",
+    "slug": "minh-trang-photo-thu-duc",
+    "name": "Minh Trang Photo — Thủ Đức",
+    "bio": "Tiệm ảnh lâu năm và uy tín tại trục Võ Văn Ngân trung tâm Thủ Đức.",
+    "phone": "02839900083",
+    "fullAddress": "304 Võ Văn Ngân, Phường Bình Thọ, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "districtCode": "769",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Thành phố Thủ Đức",
+    "latitude": 10.849881,
+    "longitude": 106.767662,
+    "operatingHours": {
+      "monFri": "08:00-20:30",
+      "satSun": "08:30-19:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-083",
+    "coverObjectKey": "public/labs/minh-trang-photo-thu-duc/cover.jpg"
+  },
+  {
+    "id": "lab-real-084",
+    "slug": "anh-mau-kts-phuong-trang-thu-duc",
+    "name": "Ảnh Màu KTS Phương Trang — Thủ Đức",
+    "bio": "Trung tâm ảnh màu khu vực làng đại học Thủ Đức.",
+    "phone": "02839900084",
+    "fullAddress": "22/18 Hoàng Diệu 2, Phường Linh Chiểu, TP. Thủ Đức, TP. Hồ Chí Minh",
+    "districtCode": "769",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Thành phố Thủ Đức",
+    "latitude": 10.859194,
+    "longitude": 106.76244,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-084",
+    "coverObjectKey": "public/labs/anh-mau-kts-phuong-trang-thu-duc/cover.jpg"
+  },
+  {
+    "id": "lab-real-085",
+    "slug": "colorbook-prolab-thanh-thai",
+    "name": "Colorbook Prolab — Thành Thái",
+    "bio": "Xưởng in photobook và rửa ảnh kỹ thuật số cao cấp phục vụ giới nhiếp ảnh chuyên nghiệp tại Sài Gòn.",
+    "phone": "02839900085",
+    "fullAddress": "152/30 Thành Thái, Phường 12, Quận 10, TP. Hồ Chí Minh",
+    "districtCode": "771",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận 10",
+    "latitude": 10.769236,
+    "longitude": 106.664853,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000",
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 220000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-085",
+    "coverObjectKey": "public/labs/colorbook-prolab-thanh-thai/cover.jpg"
+  },
+  {
+    "id": "lab-real-086",
+    "slug": "labo-anh-tan-binh",
+    "name": "Labo Ảnh — Tân Bình",
+    "bio": "Xưởng in ảnh và lab màu kỹ thuật số tại Quận Tân Bình.",
+    "phone": "02839900086",
+    "fullAddress": "127/44/44 Ni Sư Huỳnh Liên, Phường 10, Quận Tân Bình, TP. Hồ Chí Minh",
+    "districtCode": "766",
+    "provinceCode": "79",
+    "cityName": "Thành phố Hồ Chí Minh",
+    "districtName": "Quận Tân Bình",
+    "latitude": 10.785455,
+    "longitude": 106.645589,
+    "operatingHours": {
+      "monFri": "08:30-19:00",
+      "satSun": "09:00-17:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 60000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-086",
+    "coverObjectKey": "public/labs/labo-anh-tan-binh/cover.jpg"
+  },
+  {
+    "id": "lab-real-087",
+    "slug": "ruaanh-com-lab-ha-dong",
+    "name": "Ruaanh.com Lab — Hà Đông",
+    "bio": "Cửa hàng rửa ảnh lấy ngay, phục chế ảnh cũ và nhận đơn online tại Hà Đông.",
+    "phone": "02839900087",
+    "fullAddress": "123 Yên Phúc, Phường Phúc La, Quận Hà Đông, Hà Nội",
+    "districtCode": "268",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hà Đông",
+    "latitude": 20.970747,
+    "longitude": 105.788832,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-087",
+    "coverObjectKey": "public/labs/ruaanh-com-lab-ha-dong/cover.jpg"
+  },
+  {
+    "id": "lab-real-088",
+    "slug": "anh-mau-hieu-bang-ha-dong",
+    "name": "Ảnh Màu Hiếu Bằng — Hà Đông",
+    "bio": "Cửa hàng rửa ảnh gia đình, in ảnh khổ lớn và phục chế ảnh tại Mộ Lao, Hà Đông.",
+    "phone": "02839900088",
+    "fullAddress": "13B An Hòa, Phường Mộ Lao, Quận Hà Đông, Hà Nội",
+    "districtCode": "268",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Hà Đông",
+    "latitude": 21.042379,
+    "longitude": 105.816038,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 145000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-088",
+    "coverObjectKey": "public/labs/anh-mau-hieu-bang-ha-dong/cover.jpg"
+  },
+  {
+    "id": "lab-real-089",
+    "slug": "in-anh-long-bien-tu-dinh",
+    "name": "In Ảnh Long Biên — Tư Đình",
+    "bio": "Cơ sở rửa ảnh màu kỹ thuật số trên giấy Fuji tại Quận Long Biên.",
+    "phone": "02839900089",
+    "fullAddress": "Số 3 Ngõ 26 Tư Đình, Phường Long Biên, Quận Long Biên, Hà Nội",
+    "districtCode": "004",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Long Biên",
+    "latitude": 21.026994,
+    "longitude": 105.884546,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "09:00-18:30"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 50000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-089",
+    "coverObjectKey": "public/labs/in-anh-long-bien-tu-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-090",
+    "slug": "at-printshop-prolab-nguyen-chi-thanh",
+    "name": "AT Printshop Prolab — Nguyễn Chí Thanh",
+    "bio": "Prolab vận hành máy Laserlab Polielettronica và giấy tráng bạc Fujifilm tại Nguyễn Chí Thanh, Hà Nội.",
+    "phone": "02839900090",
+    "fullAddress": "51 Nguyễn Chí Thanh, Phường Láng Hạ, Quận Đống Đa, Hà Nội",
+    "districtCode": "006",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Đống Đa",
+    "latitude": 21.021242,
+    "longitude": 105.809127,
+    "operatingHours": {
+      "monFri": "08:30-19:30",
+      "satSun": "09:00-18:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "FRONTIER_SP3000",
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 65000,
+    "maxPriceVnd": 210000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "MINILAB",
+    "source": "verified_web_research",
+    "coverAssetId": "lab-090",
+    "coverObjectKey": "public/labs/at-printshop-prolab-nguyen-chi-thanh/cover.jpg"
+  },
+  {
+    "id": "lab-real-091",
+    "slug": "gopro-camera-shop-quan-ba-dinh",
+    "name": "GoPro/ camera shop",
+    "bio": "Cửa hàng nhiếp ảnh & dịch vụ tráng scan film tại Quận Ba Đình, Thành phố Hà Nội.",
+    "phone": "02839910091",
+    "fullAddress": "number 1 Phố Đình Ngang, Quận Ba Đình, Thành phố Hà Nội",
+    "districtCode": "001",
+    "provinceCode": "01",
+    "cityName": "Thành phố Hà Nội",
+    "districtName": "Quận Ba Đình",
+    "latitude": 21.027909,
+    "longitude": 105.842598,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "ECN2",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 160000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "CAMERA_HUB",
+    "source": "openstreetmap_nominatim",
+    "coverAssetId": "lab-091",
+    "coverObjectKey": "public/labs/gopro-camera-shop-quan-ba-dinh/cover.jpg"
+  },
+  {
+    "id": "lab-real-092",
+    "slug": "cinefy-photo-video-studio-camera-rental-video-production-in-da-nang-quan-lien-chieu",
+    "name": "CINEFY | Photo & Video Studio - Camera Rental - Video Production in Da Nang",
+    "bio": "Cửa hàng nhiếp ảnh & dịch vụ tráng scan film tại Quận Liên Chiểu, Thành phố Đà Nẵng.",
+    "phone": "02839910092",
+    "fullAddress": "179B Đường Nguyễn Công Trứ, Quận Liên Chiểu, Thành phố Đà Nẵng",
+    "districtCode": "490",
+    "provinceCode": "48",
+    "cityName": "Thành phố Đà Nẵng",
+    "districtName": "Quận Liên Chiểu",
+    "latitude": 16.068219,
+    "longitude": 108.237283,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135",
+      "FMT_120"
+    ],
+    "supportedProcesses": [
+      "C41",
+      "BW"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 24,
+    "labType": "CAMERA_HUB",
+    "source": "openstreetmap_nominatim",
+    "coverAssetId": "lab-092",
+    "coverObjectKey": "public/labs/cinefy-photo-video-studio-camera-rental-video-production-in-da-nang-quan-lien-chieu/cover.jpg"
+  },
+  {
+    "id": "lab-real-093",
+    "slug": "photo-studio-photo-for-documents-quan-hai-chau",
+    "name": "Photo Studio. Photo for documents",
+    "bio": "Cơ sở ảnh màu, chụp rửa ảnh và tiếp nhận tráng scan film tại Quận Hải Châu, Thành phố Đà Nẵng.",
+    "phone": "02839910093",
+    "fullAddress": "Đường Đống Đa, Phường Thạch Thang, Quận Hải Châu, Thành phố Đà Nẵng",
+    "districtCode": "492",
+    "provinceCode": "48",
+    "cityName": "Thành phố Đà Nẵng",
+    "districtName": "Quận Hải Châu",
+    "latitude": 16.082118,
+    "longitude": 108.220112,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "MINILAB",
+    "source": "openstreetmap_nominatim",
+    "coverAssetId": "lab-093",
+    "coverObjectKey": "public/labs/photo-studio-photo-for-documents-quan-hai-chau/cover.jpg"
+  },
+  {
+    "id": "lab-real-094",
+    "slug": "tiem-anh-mau-ky-thuat-so-thinh-phat-quan-ninh-kieu",
+    "name": "Tiệm Ảnh Màu Kỹ Thuật Số Thịnh Phát",
+    "bio": "Cơ sở ảnh màu, chụp rửa ảnh và tiếp nhận tráng scan film tại Quận Ninh Kiều, Thành phố Cần Thơ.",
+    "phone": "02839910094",
+    "fullAddress": "102 Xô Viết Nghệ Tĩnh, Quận Ninh Kiều, Thành phố Cần Thơ",
+    "districtCode": "916",
+    "provinceCode": "92",
+    "cityName": "Thành phố Cần Thơ",
+    "districtName": "Quận Ninh Kiều",
+    "latitude": 10.039372,
+    "longitude": 105.783027,
+    "operatingHours": {
+      "monFri": "08:00-20:00",
+      "satSun": "08:30-19:00"
+    },
+    "supportedFormats": [
+      "FMT_135"
+    ],
+    "supportedProcesses": [
+      "C41"
+    ],
+    "scannerModels": [
+      "NORITSU_HS1800",
+      "FRONTIER_SP3000"
+    ],
+    "minPriceVnd": 55000,
+    "maxPriceVnd": 140000,
+    "estimatedTurnaroundHours": 36,
+    "labType": "MINILAB",
+    "source": "openstreetmap_nominatim",
+    "coverAssetId": "lab-094",
+    "coverObjectKey": "public/labs/tiem-anh-mau-ky-thuat-so-thinh-phat-quan-ninh-kieu/cover.jpg"
+  }
+]

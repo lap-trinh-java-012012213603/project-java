@@ -524,17 +524,30 @@ export const aiAssistantApi = {
     size?: number;
     keyword?: string;
   }): Promise<RawAiChatSessionListResponse> {
-    const { data } = await httpClient.get<ApiResponse<RawAiChatSessionListResponse>>(
-      "/api/v1/ai/chat/sessions",
-      {
-        params: {
-          page: params?.page ?? 0,
-          size: params?.size ?? 20,
-          keyword: params?.keyword || undefined,
-        },
+    try {
+      const { data } = await httpClient.get<ApiResponse<RawAiChatSessionListResponse>>(
+        "/api/v1/ai/chat/sessions",
+        {
+          params: {
+            page: params?.page ?? 0,
+            size: params?.size ?? 20,
+            keyword: params?.keyword || undefined,
+          },
+        }
+      );
+      const unwrapped = unwrapApiData(data);
+      return {
+        items: Array.isArray(unwrapped?.items) ? unwrapped.items : [],
+        pagination: unwrapped?.pagination,
+      };
+    } catch (error: unknown) {
+      const status = (error as { response?: { status?: number } })?.response?.status;
+      // TODO(backend-phase): Bỏ fallback khi AiRagChatController luôn mở GET /api/v1/ai/chat/sessions.
+      if (!status || status === 401 || status === 403 || status === 404 || status === 405 || status === 501) {
+        return { items: [] };
       }
-    );
-    return unwrapApiData(data);
+      throw error;
+    }
   },
 
   async getSessionMessages(

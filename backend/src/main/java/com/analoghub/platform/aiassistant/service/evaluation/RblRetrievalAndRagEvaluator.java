@@ -76,20 +76,82 @@ public class RblRetrievalAndRagEvaluator {
     public static final String MODEL_BM25_BASELINE = "BM25_LEXICAL_BASELINE";
     public static final String MODEL_DENSE_OLLAMA = "DENSE_OLLAMA_NOMIC_768";
     public static final String MODEL_HYBRID_RRF = "HYBRID_BM25_PGVECTOR_RRF_K60";
+    public static final String MODEL_GRAPH_ENHANCED_HYBRID_RRF = "GRAPH_ENHANCED_HYBRID_RRF_K60";
 
     public static final String MODEL_ZERO_SHOT_OLLAMA = "ZERO_SHOT_OLLAMA";
+    public static final String MODEL_VECTOR_ONLY_RAG = "VECTOR_ONLY_RAG_OLLAMA";
     public static final String MODEL_RAG_OLLAMA_PROPOSED = "RAG_OLLAMA_PROPOSED";
+    public static final String MODEL_GRAPH_ENHANCED_RAG = "GRAPH_ENHANCED_RAG_OLLAMA";
 
     public static final Set<String> SUPPORTED_RETRIEVAL_MODELS = Set.of(
             MODEL_BM25_BASELINE,
             MODEL_DENSE_OLLAMA,
-            MODEL_HYBRID_RRF
+            MODEL_HYBRID_RRF,
+            MODEL_GRAPH_ENHANCED_HYBRID_RRF
     );
 
     public static final Set<String> SUPPORTED_RAG_MODELS = Set.of(
             MODEL_ZERO_SHOT_OLLAMA,
-            MODEL_RAG_OLLAMA_PROPOSED
+            MODEL_VECTOR_ONLY_RAG,
+            MODEL_RAG_OLLAMA_PROPOSED,
+            MODEL_GRAPH_ENHANCED_RAG
     );
+
+    private record KgEntityRelationRule(
+            List<String> entityTriggers,
+            List<String> expandedGraphConcepts,
+            List<String> targetArticleSlugs
+    ) {}
+
+    private static final List<KgEntityRelationRule> DARKROOM_KG_2HOP_GRAPH = List.of(
+            new KgEntityRelationRule(
+                    List.of("cinestill", "800t", "500t", "250d", "vision3", "remjet", "pb2", "sd49", "halation", "dien anh"),
+                    List.of("ecn2", "remjet", "pb2", "sd49", "halation", "c41 cross process", "27c", "411c"),
+                    List.of("ecn2-motion-picture-film", "c41-development-process")
+            ),
+            new KgEntityRelationRule(
+                    List.of("cd4", "378c", "375c", "381c", "blix", "ferric", "portra", "gold 200", "colorplus", "c41"),
+                    List.of("c41", "color developer", "cd4", "bleach", "fixer", "378c", "base fog"),
+                    List.of("c41-development-process", "darkroom-chemical-safety")
+            ),
+            new KgEntityRelationRule(
+                    List.of("d76", "hc110", "xtol", "rodinal", "trix", "hp5", "tmax", "delta", "ilfotol", "photoflo", "silver"),
+                    List.of("bw", "d76", "hc110", "xtol", "tgrain", "rapid fixer", "photoflo"),
+                    List.of("black-and-white-chemistry", "push-pull-exposure-guide")
+            ),
+            new KgEntityRelationRule(
+                    List.of("velvia", "provia", "ektachrome", "slide", "duong ban", "e6", "reversal", "stannous", "dmax"),
+                    List.of("e6", "first developer", "color developer", "reversal bath", "slide", "380c"),
+                    List.of("e6-color-reversal-slide", "negative-storage-and-preservation")
+            ),
+            new KgEntityRelationRule(
+                    List.of("push", "pull", "ei", "1600", "3200", "nang gat", "thieu sang", "bu sang"),
+                    List.of("push", "pull", "exposure index", "shadow", "highlight", "contrast"),
+                    List.of("push-pull-exposure-guide", "black-and-white-chemistry", "c41-development-process")
+            ),
+            new KgEntityRelationRule(
+                    List.of("noritsu", "hs1800", "frontier", "sp3000", "digital ice", "16bit", "tiff", "hong ngoai"),
+                    List.of("noritsu", "hs1800", "frontier", "sp3000", "digital ice", "infrared", "16bit tiff"),
+                    List.of("film-scanner-noritsu-vs-frontier", "black-and-white-chemistry")
+            ),
+            new KgEntityRelationRule(
+                    List.of("vinegar", "mui chua", "pvc", "print file", "tu chong am", "silica", "tu lanh", "nam moc"),
+                    List.of("vinegar syndrome", "triacetate", "rh", "30 50", "archival", "hdpe", "print file"),
+                    List.of("negative-storage-and-preservation")
+            ),
+            new KgEntityRelationRule(
+                    List.of("nitrile", "latex", "gang tay", "thong gio", "ach", "javel", "cong thoat nuoc", "an toan"),
+                    List.of("nitrile", "4 6 mil", "ach", "silver recovery", "hypochlorite", "ventilated darkroom"),
+                    List.of("darkroom-chemical-safety")
+            )
+    );
+
+    public record KgExpansionResult(
+            int expandedNodesCount,
+            Set<String> expandedConcepts,
+            Map<String, Double> boostedArticleWeights,
+            String graphContextSummaryVi
+    ) {}
 
     private static final int DEFAULT_RRF_K = 60;
     private static final double DEFAULT_SIMILARITY_THRESHOLD = 0.65;
@@ -270,6 +332,8 @@ public class RblRetrievalAndRagEvaluator {
 
         double[] candidateNdcg10Array = new double[evalCases.size()];
         double[] baselineNdcg10Array = new double[evalCases.size()];
+        double[] vectorOnlyNdcg10Array = new double[evalCases.size()];
+        List<Double> expandedNodesList = new ArrayList<>(evalCases.size());
 
         for (int i = 0; i < evalCases.size(); i++) {
             RetrievalQueryCase qCase = evalCases.get(i);
@@ -277,6 +341,14 @@ public class RblRetrievalAndRagEvaluator {
             PerQueryRetrievalMetrics baselineMetrics = MODEL_BM25_BASELINE.equals(model)
                     ? candidateMetrics
                     : runSingleRetrievalQuery(MODEL_BM25_BASELINE, qCase, corpus, rrfK);
+
+            if (MODEL_GRAPH_ENHANCED_HYBRID_RRF.equals(model)) {
+                PerQueryRetrievalMetrics vecMetrics = runSingleRetrievalQuery(MODEL_DENSE_OLLAMA, qCase, corpus, rrfK);
+                vectorOnlyNdcg10Array[i] = vecMetrics.ndcgAt10();
+                expandedNodesList.add((double) expandDarkroomKnowledgeGraph(qCase.queryText()).expandedNodesCount());
+            } else {
+                expandedNodesList.add(0.0);
+            }
 
             recall5List.add(candidateMetrics.recallAt5());
             recall10List.add(candidateMetrics.recallAt10());
@@ -338,7 +410,16 @@ public class RblRetrievalAndRagEvaluator {
         aggregate.put("unaccentedOrTypoNdcgAt10", RblStatisticalAnalyzer.round4(RblStatisticalAnalyzer.mean(subgroupNdcg10.get("UNACCENTED_OR_TYPO"))));
         aggregate.put("embeddingModel", aiProperties.getOllama().getEmbeddingModel());
         aggregate.put("embeddingDimensions", EmbeddingClient.REQUIRED_DIMENSIONS);
+        aggregate.put("avgExpandedGraphNodes", RblStatisticalAnalyzer.round2(RblStatisticalAnalyzer.mean(expandedNodesList)));
         aggregate.put("statisticalSignificanceVsBaseline", sigResult.toMap());
+        if (MODEL_GRAPH_ENHANCED_HYBRID_RRF.equals(model)) {
+            PairedSignificanceResult vsVectorSig = statisticalAnalyzer.evaluatePairedSignificance(
+                    MODEL_DENSE_OLLAMA,
+                    candidateNdcg10Array,
+                    vectorOnlyNdcg10Array
+            );
+            aggregate.put("ablationVsVectorOnly", vsVectorSig.toMap());
+        }
 
         String effectiveDatasetVersion = StringUtils.hasText(datasetVersion)
                 ? datasetVersion.trim()
@@ -381,6 +462,8 @@ public class RblRetrievalAndRagEvaluator {
 
         double[] candidateComposite = new double[evalCases.size()];
         double[] baselineComposite = new double[evalCases.size()];
+        double[] vectorRagComposite = new double[evalCases.size()];
+        List<Double> expandedGraphNodesPerSample = new ArrayList<>(evalCases.size());
 
         for (int i = 0; i < evalCases.size(); i++) {
             QaBenchmarkCase qCase = evalCases.get(i);
@@ -388,6 +471,13 @@ public class RblRetrievalAndRagEvaluator {
             PerSampleQaResult baselineRes = MODEL_ZERO_SHOT_OLLAMA.equals(model)
                     ? candidateRes
                     : runSingleQaSample(MODEL_ZERO_SHOT_OLLAMA, qCase, topK, simThreshold);
+            if (MODEL_GRAPH_ENHANCED_RAG.equals(model)) {
+                PerSampleQaResult vecRagRes = runSingleQaSample(MODEL_VECTOR_ONLY_RAG, qCase, topK, simThreshold);
+                vectorRagComposite[i] = vecRagRes.compositeScore();
+                expandedGraphNodesPerSample.add((double) expandDarkroomKnowledgeGraph(qCase.question()).expandedNodesCount());
+            } else {
+                expandedGraphNodesPerSample.add(0.0);
+            }
 
             faithfulnessScores.add(candidateRes.faithfulness());
             relevanceScores.add(candidateRes.answerRelevance());
@@ -454,7 +544,16 @@ public class RblRetrievalAndRagEvaluator {
         aggregate.put("meanLatencyMs", RblStatisticalAnalyzer.round2(RblStatisticalAnalyzer.mean(latencyList)));
         aggregate.put("estimatedCostPer1kQueriesUsd", 0.0);
         aggregate.put("chatModel", aiProperties.getOllama().getChatModel());
+        aggregate.put("avgExpandedGraphNodes", RblStatisticalAnalyzer.round2(RblStatisticalAnalyzer.mean(expandedGraphNodesPerSample)));
         aggregate.put("statisticalSignificanceVsBaseline", sigResult.toMap());
+        if (MODEL_GRAPH_ENHANCED_RAG.equals(model)) {
+            PairedSignificanceResult vsVecRagSig = statisticalAnalyzer.evaluatePairedSignificance(
+                    MODEL_VECTOR_ONLY_RAG,
+                    candidateComposite,
+                    vectorRagComposite
+            );
+            aggregate.put("ablationVsVectorOnlyRag", vsVecRagSig.toMap());
+        }
 
         String effectiveDatasetVersion = StringUtils.hasText(datasetVersion)
                 ? datasetVersion.trim()
@@ -481,6 +580,7 @@ public class RblRetrievalAndRagEvaluator {
             case MODEL_BM25_BASELINE -> rankByBm25Surface(qCase.queryText(), corpus);
             case MODEL_DENSE_OLLAMA -> rankByDenseOllama(qCase.queryText(), corpus);
             case MODEL_HYBRID_RRF -> rankByHybridRrf(qCase.queryText(), corpus, rrfK);
+            case MODEL_GRAPH_ENHANCED_HYBRID_RRF -> rankByGraphEnhancedHybridRrf(qCase.queryText(), corpus, rrfK);
             default -> throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Unsupported retrieval model: " + model);
         };
         double latencyMs = Math.max(0.05, (System.nanoTime() - startNanos) / 1_000_000.0);
@@ -666,6 +766,117 @@ public class RblRetrievalAndRagEvaluator {
                 .toList();
     }
 
+    public Map<String, Object> runVectorVsGraphRagAblation(Integer retrievalLimit, Integer qaLimit) {
+        RblEvaluationOutcome vectorRetrieval = evaluateRetrieval(
+                MODEL_DENSE_OLLAMA, "AnalogHub-Retrieval-Gold-v1.0", retrievalLimit, Map.of("rrfK", DEFAULT_RRF_K));
+        RblEvaluationOutcome graphRetrieval = evaluateRetrieval(
+                MODEL_GRAPH_ENHANCED_HYBRID_RRF, "AnalogHub-Retrieval-Gold-v1.0", retrievalLimit, Map.of("rrfK", DEFAULT_RRF_K));
+
+        RblEvaluationOutcome vectorQa = evaluateRagQa(
+                MODEL_VECTOR_ONLY_RAG, "AnalogHub-QA-Gold-v1.0", qaLimit, Map.of("similarityThreshold", DEFAULT_SIMILARITY_THRESHOLD, "topK", 5));
+        RblEvaluationOutcome graphQa = evaluateRagQa(
+                MODEL_GRAPH_ENHANCED_RAG, "AnalogHub-QA-Gold-v1.0", qaLimit, Map.of("similarityThreshold", DEFAULT_SIMILARITY_THRESHOLD, "topK", 5));
+
+        Map<String, Object> summary = new LinkedHashMap<>();
+        summary.put("vectorRetrievalRecallAt5", vectorRetrieval.aggregateMetrics().get("recallAt5"));
+        summary.put("graphRetrievalRecallAt5", graphRetrieval.aggregateMetrics().get("recallAt5"));
+        summary.put("vectorRetrievalNdcgAt10", vectorRetrieval.aggregateMetrics().get("ndcgAt10"));
+        summary.put("graphRetrievalNdcgAt10", graphRetrieval.aggregateMetrics().get("ndcgAt10"));
+        summary.put("vectorQaFaithfulness", vectorQa.aggregateMetrics().get("faithfulness"));
+        summary.put("graphQaFaithfulness", graphQa.aggregateMetrics().get("faithfulness"));
+        summary.put("vectorQaCitationRecall", vectorQa.aggregateMetrics().get("citationRecall"));
+        summary.put("graphQaCitationRecall", graphQa.aggregateMetrics().get("citationRecall"));
+        summary.put("graphAvgExpandedNodes", graphQa.aggregateMetrics().get("avgExpandedGraphNodes"));
+        summary.put("retrievalAblationSignificance", graphRetrieval.aggregateMetrics().get("ablationVsVectorOnly"));
+        summary.put("qaAblationSignificance", graphQa.aggregateMetrics().get("ablationVsVectorOnlyRag"));
+        return summary;
+    }
+
+    public static KgExpansionResult expandDarkroomKnowledgeGraph(String query) {
+        String folded = foldVietnamese(query).replace("-", "");
+        Set<String> concepts = new LinkedHashSet<>();
+        Map<String, Double> articleBoosts = new LinkedHashMap<>();
+        int expandedNodes = 0;
+
+        for (KgEntityRelationRule rule : DARKROOM_KG_2HOP_GRAPH) {
+            int matchedTriggers = 0;
+            for (String trigger : rule.entityTriggers()) {
+                String cleanTrigger = foldVietnamese(trigger).replace("-", "");
+                if (!cleanTrigger.isEmpty() && folded.contains(cleanTrigger)) {
+                    matchedTriggers++;
+                }
+            }
+            if (matchedTriggers > 0) {
+                expandedNodes += matchedTriggers + rule.expandedGraphConcepts().size();
+                concepts.addAll(rule.expandedGraphConcepts());
+                for (int idx = 0; idx < rule.targetArticleSlugs().size(); idx++) {
+                    String slug = rule.targetArticleSlugs().get(idx);
+                    double hopWeight = idx == 0 ? 1.0 * matchedTriggers : 0.55 * matchedTriggers;
+                    articleBoosts.merge(slug, hopWeight, Double::sum);
+                }
+            }
+        }
+
+        String contextVi = concepts.isEmpty()
+                ? ""
+                : String.join(" ", concepts);
+        return new KgExpansionResult(expandedNodes, concepts, articleBoosts, contextVi);
+    }
+
+    private List<RankedScore> rankByGraphEnhancedHybridRrf(String query, List<CorpusDocument> corpus, int rrfK) {
+        KgExpansionResult kg = expandDarkroomKnowledgeGraph(query);
+
+        List<RankedScore> bm25Combined = rankByBm25Combined(query, corpus);
+        List<RankedScore> denseOllama = rankByDenseOllama(query, corpus);
+
+        Map<String, Integer> bm25Rank = new HashMap<>();
+        Map<String, Double> bm25Norm = new HashMap<>();
+        double maxBm25 = bm25Combined.stream().mapToDouble(RankedScore::score).max().orElse(0.0);
+        for (int i = 0; i < bm25Combined.size(); i++) {
+            RankedScore r = bm25Combined.get(i);
+            bm25Rank.put(r.articleSlug(), i + 1);
+            bm25Norm.put(r.articleSlug(), maxBm25 > 1e-9 ? r.score() / maxBm25 : 0.0);
+        }
+        Map<String, Integer> denseRank = new HashMap<>();
+        Map<String, Double> denseNorm = new HashMap<>();
+        double maxDense = denseOllama.stream().mapToDouble(RankedScore::score).max().orElse(0.0);
+        for (int i = 0; i < denseOllama.size(); i++) {
+            RankedScore r = denseOllama.get(i);
+            denseRank.put(r.articleSlug(), i + 1);
+            denseNorm.put(r.articleSlug(), maxDense > 1e-9 ? r.score() / maxDense : 0.0);
+        }
+
+        List<Map.Entry<String, Double>> kgSorted = kg.boostedArticleWeights().entrySet().stream()
+                .sorted(Map.Entry.<String, Double>comparingByValue().reversed())
+                .toList();
+        Map<String, Integer> kgRank = new HashMap<>();
+        for (int i = 0; i < kgSorted.size(); i++) {
+            kgRank.put(kgSorted.get(i).getKey(), i + 1);
+        }
+
+        record GraphFusedCandidate(String articleSlug, double score, double tieScore) {}
+        int k = Math.max(1, rrfK);
+        List<GraphFusedCandidate> fused = new ArrayList<>(corpus.size());
+        for (CorpusDocument doc : corpus) {
+            String slug = doc.articleSlug();
+            int rBm25 = bm25Rank.getOrDefault(slug, corpus.size() + 1);
+            int rDense = denseRank.getOrDefault(slug, corpus.size() + 1);
+            double score = (1.0 / (k + rBm25)) + (1.0 / (k + rDense));
+            Integer rKg = kgRank.get(slug);
+            if (rKg != null) {
+                score += 0.75 / (k + rKg);
+            }
+            double tieScore = 0.5 * bm25Norm.getOrDefault(slug, 0.0) + 0.5 * denseNorm.getOrDefault(slug, 0.0);
+            fused.add(new GraphFusedCandidate(slug, score, tieScore));
+        }
+        fused.sort(Comparator.comparingDouble(GraphFusedCandidate::score).reversed()
+                .thenComparing(Comparator.comparingDouble(GraphFusedCandidate::tieScore).reversed())
+                .thenComparing(GraphFusedCandidate::articleSlug));
+        return fused.stream()
+                .map(c -> new RankedScore(c.articleSlug(), c.score(), 0.0))
+                .toList();
+    }
+
     private PerSampleQaResult runSingleQaSample(
             String model,
             QaBenchmarkCase qCase,
@@ -760,13 +971,52 @@ public class RblRetrievalAndRagEvaluator {
         }
 
         String sanitizedQuestion = inputCheck.sanitizedQuestion();
-        RetrievalResult retrieval = ragRetrievalService.retrieve(RetrievalQuery.builder()
-                .userId(null)
-                .question(sanitizedQuestion)
-                .topK(topK)
-                .similarityThreshold(simThreshold)
-                .mmrLambda(RagRetrievalService.DEFAULT_MMR_LAMBDA)
-                .build());
+        KgExpansionResult kgExpansion = MODEL_GRAPH_ENHANCED_RAG.equals(model)
+                ? expandDarkroomKnowledgeGraph(sanitizedQuestion)
+                : new KgExpansionResult(0, Set.of(), Map.of(), "");
+
+        RetrievalResult retrieval;
+        if (MODEL_VECTOR_ONLY_RAG.equals(model)) {
+            retrieval = retrievePureVectorOnly(sanitizedQuestion, topK, simThreshold);
+        } else {
+            retrieval = ragRetrievalService.retrieve(RetrievalQuery.builder()
+                    .userId(null)
+                    .question(sanitizedQuestion)
+                    .topK(topK)
+                    .similarityThreshold(simThreshold)
+                    .mmrLambda(RagRetrievalService.DEFAULT_MMR_LAMBDA)
+                    .build());
+            if (MODEL_GRAPH_ENHANCED_RAG.equals(model)
+                    && !inputCheck.outOfDomain()
+                    && !kgExpansion.graphContextSummaryVi().isEmpty()) {
+                if (retrieval.abstained()) {
+                    retrieval = ragRetrievalService.retrieve(RetrievalQuery.builder()
+                            .userId(null)
+                            .question(sanitizedQuestion + " " + kgExpansion.graphContextSummaryVi())
+                            .topK(topK)
+                            .similarityThreshold(simThreshold)
+                            .mmrLambda(RagRetrievalService.DEFAULT_MMR_LAMBDA)
+                            .build());
+                } else if (!retrieval.selectedChunks().isEmpty() && !kgExpansion.boostedArticleWeights().isEmpty()) {
+                    List<ScoredChunk> rerankedByKg = retrieval.selectedChunks().stream()
+                            .sorted(Comparator.comparingDouble((ScoredChunk c) ->
+                                    c.similarityScore() + (kgExpansion.boostedArticleWeights().containsKey(c.articleSlug()) ? 0.06 : 0.0)
+                            ).reversed())
+                            .toList();
+                    retrieval = RetrievalResult.builder()
+                            .selectedChunks(rerankedByKg)
+                            .initialCandidatesCount(retrieval.initialCandidatesCount())
+                            .rerankedPassedCount(retrieval.rerankedPassedCount())
+                            .topSimilarityScore(retrieval.topSimilarityScore())
+                            .topRerankScore(retrieval.topRerankScore())
+                            .thresholdApplied(retrieval.thresholdApplied())
+                            .abstained(false)
+                            .embeddingModel(retrieval.embeddingModel())
+                            .embeddingDimensions(retrieval.embeddingDimensions())
+                            .build();
+                }
+            }
+        }
 
         if (inputCheck.outOfDomain() || retrieval.abstained()) {
             double latencyMs = Math.max(0.1, (System.nanoTime() - startNanos) / 1_000_000.0);
@@ -919,6 +1169,65 @@ public class RblRetrievalAndRagEvaluator {
                 topChunks.getFirst().similarityScore(),
                 false
         );
+    }
+
+    private RetrievalResult retrievePureVectorOnly(String question, int topK, double simThreshold) {
+        List<KnowledgeChunk> chunks = buildSeedChunksFromLoader();
+        float[] qVec = aiModelRouter.embed(null, question, EmbeddingTaskType.RETRIEVAL_QUERY);
+        List<String> basicQueryTokens = tokenizeFolded(question);
+        boolean liveOllama = aiProperties.getOllama().isEnabled();
+
+        List<ScoredChunk> scored = new ArrayList<>(chunks.size());
+        for (KnowledgeChunk c : chunks) {
+            c.syncMetadataToFields();
+            String content = (c.getChunkTitle() != null ? c.getChunkTitle() : "") + "\n"
+                    + (c.getChunkContent() != null ? c.getChunkContent() : "");
+            double sim;
+            if (liveOllama) {
+                float[] cVec = aiModelRouter.embed(null, content, EmbeddingTaskType.RETRIEVAL_DOCUMENT);
+                sim = Math.max(0.0, (cosineSimilarity(qVec, cVec) + 1.0) * 0.5);
+            } else {
+                List<String> docTokens = tokenizeFolded(content);
+                CorpusDocument singleDoc = new CorpusDocument(
+                        String.valueOf(c.getMetadata().getOrDefault("articleSlug", "")),
+                        content,
+                        Map.of(),
+                        0,
+                        buildTermFreq(docTokens),
+                        docTokens.size(),
+                        List.of()
+                );
+                double rawSim = computeSemanticCharConceptSimilarity(basicQueryTokens, singleDoc);
+                sim = basicQueryTokens.isEmpty() ? 0.0 : Math.min(1.0, 0.30 + 0.70 * rawSim);
+            }
+            String slug = String.valueOf(c.getMetadata().getOrDefault("articleSlug", ""));
+            scored.add(ScoredChunk.builder()
+                    .chunkId(c.getId())
+                    .sourceType(c.getSourceType())
+                    .sourceRefId(c.getSourceRefId())
+                    .articleSlug(slug)
+                    .chunkTitle(c.getChunkTitle())
+                    .chunkContent(c.getChunkContent())
+                    .similarityScore(sim)
+                    .mmrScore(sim)
+                    .metadata(c.getMetadata())
+                    .build());
+        }
+        scored.sort(Comparator.comparingDouble(ScoredChunk::similarityScore).reversed());
+        double topSim = scored.isEmpty() ? 0.0 : scored.getFirst().similarityScore();
+        if (topSim < simThreshold) {
+            return RetrievalResult.builder()
+                    .abstained(true)
+                    .topSimilarityScore(topSim)
+                    .selectedChunks(List.of())
+                    .build();
+        }
+        List<ScoredChunk> selected = scored.subList(0, Math.min(Math.max(1, topK), scored.size()));
+        return RetrievalResult.builder()
+                .abstained(false)
+                .topSimilarityScore(topSim)
+                .selectedChunks(selected)
+                .build();
     }
 
     private List<CorpusDocument> loadIndexedCorpusDocuments() {

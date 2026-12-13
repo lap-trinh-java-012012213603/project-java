@@ -1,0 +1,564 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "93211771": {
+        "pageid": 93211771,
+        "ns": 6,
+        "title": "File:43650384450 - Flickr - JelleS.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2309421,
+            "width": 2500,
+            "height": 1669,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/43650384450_-_Flickr_-_JelleS.jpg/1280px-43650384450_-_Flickr_-_JelleS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 855,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/60/43650384450_-_Flickr_-_JelleS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/43650384450_-_Flickr_-_JelleS.jpg/1280px-43650384450_-_Flickr_-_JelleS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 855,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/60/43650384450_-_Flickr_-_JelleS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/43650384450_-_Flickr_-_JelleS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:43650384450_-_Flickr_-_JelleS.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/93211771",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-08-17 02:31:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "43650384450 - Flickr - JelleS",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Kaap Kobbeduinen|Media lacking a description|Flickr images reviewed by FlickreviewR 2|Photographs taken on 2018-10-21|Flickr files uploaded by Red panda bot|Photos in Flickr Explore",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "53.494632",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "6.236114",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 21 October 2018, 12:51",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jelles/43650384450/\">Flickr</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/12053417@N00\">Jelle</a> from The Netherlands",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "92524464": {
+        "pageid": 92524464,
+        "ns": 6,
+        "title": "File:Blessed ones - Flickr - ⓒ keico.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5770878,
+            "width": 3091,
+            "height": 2048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg/1280px-Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 848,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg/1280px-Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 848,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blessed_ones_-_Flickr_-_%E2%93%92_keico.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/92524464",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-23 09:33:20",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blessed ones - Flickr - ⓒ keico",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Cattle in Uttarakhand|November 2013 in India|Photographs taken on 2013-11-16|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore|Animals of Rishikesh",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<ol><li>2</li></ol>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 16 November 2013, 19:26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/sx70xx/11347052754/\">blessed ones</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/42601974@N03\">keico taguchi</a> from Tokyo, JAPAN",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "92545572": {
+        "pageid": 92545572,
+        "ns": 6,
+        "title": "File:Blessed ones - Flickr - ⓒ keico (1).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3872910,
+            "width": 2048,
+            "height": 3091,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg/1280px-Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1932,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/8/87/Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg/1280px-Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1932,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/8/87/Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Blessed_ones_-_Flickr_-_%E2%93%92_keico_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Blessed_ones_-_Flickr_-_%E2%93%92_keico_(1).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/92545572",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-24 00:35:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Blessed ones - Flickr - ⓒ keico (1)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Rishikesh|Photographs taken on 2013-11-16|Dogs in Uttarakhand|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<ol><li>4</li></ol>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 16 November 2013, 20:38",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/sx70xx/11417525433/\">blessed ones</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/42601974@N03\">keico taguchi</a> from Tokyo, JAPAN",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "141591170": {
+        "pageid": 141591170,
+        "ns": 6,
+        "title": "File:Copenhagen Metro @ Cinestill 800T, Contax Aria - Flickr - Kristoffer Trolle.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 15444689,
+            "width": 5418,
+            "height": 3631,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg/1280px-Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 858,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg/3840px-Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg/1280px-Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 858,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg/3840px-Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Copenhagen_Metro_%40_Cinestill_800T%2C_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Copenhagen_Metro_@_Cinestill_800T,_Contax_Aria_-_Flickr_-_Kristoffer_Trolle.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/141591170",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-12-01 02:27:30",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Copenhagen Metro @ Cinestill 800T, Contax Aria - Flickr - Kristoffer Trolle",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Nørreport Station (metro station)|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Denmark photographs taken on 2023-08-12|Flickr files uploaded by Red panda bot|Photos in Flickr Explore|Escalators of Copenhagen Metro|Photographs by Kristoffer Trolle",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "55.683978",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "12.570880",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>Shot inside Nørreport Metro Station.\n</p><p>Camera: Contax Aria\nLens: Tokina RMC 17mm f3.5 @ f5.6 1/15 sec handheld\nFilm: Kodak Portra 160\nScanned with: Fujifilm X-H1 + Fujifilm XF 80mm f2.8 macro + Valoi Easy35 + Negative Labs Pro\n</p><p>The photo is Creative Commons license: use it for free, but please credit my name and link to my website <a rel=\"nofollow\" class=\"external text\" href=\"https://kristoffertrolle.com\">kristoffertrolle.com</a>\n</p>\nKeywords: metro, station, copenhagen, nørreport, københavn, escalators, rulletrappe, denmark, danmark, cinestill 800t, contax aria, Tokina RMC 17mm f3.5",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 12 August 2023, 11:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/kristoffer-trolle/53350514929/\">Copenhagen Metro @ Cinestill 800T, Contax Aria</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi>Kristoffer Trolle</bdi>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "63941097": {
+        "pageid": 63941097,
+        "ns": 6,
+        "title": "File:Moss 12.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 425140,
+            "width": 752,
+            "height": 1100,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moss_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1872,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moss_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1872
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Moss_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Moss_12.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/63941097",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2017-11-08 14:50:03",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Moss 12",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Unidentified Bryophyta|Microscopy images from Wiki Science Competition 2017|Images from Wiki Science Competition 2017 in the United States|Uploaded via Campaign:wsc-us|Microscopy images from Wiki Science Competition 2017 in the United States",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Taken during mid summer in north central Massachusetts. Contax ARIA - Soligor  100mm Macro lens with 1:1 adapter. Ektar 100 ASA using fill flash with diffuser. Slightly cropped. At typical computer monitor settings the resulting image will appear to be about 4X life size. The individual sporophyte are approximately .5 to 1 mm long.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-03-14 12:07:23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:AbgZeWVpdWZ74kYzjrgfQR&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:AbgZeWVpdWZ74kYzjrgfQR (page does not exist)\">AbgZeWVpdWZ74kYzjrgfQR</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

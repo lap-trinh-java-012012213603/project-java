@@ -3,10 +3,13 @@ package com.analoghub.platform.aiassistant.client;
 import com.analoghub.platform.aiassistant.config.AiProperties;
 import com.analoghub.platform.aiassistant.config.AiProperties.OllamaProperties;
 import com.analoghub.platform.common.exception.AiServiceException;
+import com.analoghub.platform.common.exception.ErrorCode;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.http.MediaType;
 import org.springframework.http.client.JdkClientHttpRequestFactory;
 import org.springframework.stereotype.Component;
@@ -20,13 +23,18 @@ import java.awt.image.BufferedImage;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.net.http.HttpClient;
+import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
 import java.time.Duration;
 import java.util.ArrayList;
 import java.util.Base64;
+import java.util.HexFormat;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.Semaphore;
+import java.util.concurrent.TimeUnit;
 
 /**
  * Pure local Ollama gateway implementing Chat/Structured JSON, Batch Embedding,
@@ -34,9 +42,9 @@ import java.util.Map;
  */
 @Slf4j
 @Component
-@RequiredArgsConstructor
 public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlmClient {
 
+    public static final String EMBED_CACHE_KEY_PREFIX = "ai:cache:embed:";
     private static final String DEFAULT_BASE_URL = "http://localhost:11434";
     private static final String DEFAULT_CHAT_MODEL = "gemma3:4b";
     private static final String DEFAULT_EMBEDDING_MODEL = "nomic-embed-text";
@@ -76,8 +84,33 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
 
     private final AiProperties aiProperties;
     private final ObjectMapper objectMapper;
+    private final @Nullable StringRedisTemplate stringRedisTemplate;
+    private final Semaphore concurrencyBulkhead;
 
     private volatile CachedRestClient cachedRestClient;
+
+    public OllamaModelAdapter(AiProperties aiProperties, ObjectMapper objectMapper) {
+        this(aiProperties, objectMapper, null);
+    }
+
+    @Autowired
+    public OllamaModelAdapter(
+            AiProperties aiProperties,
+            ObjectMapper objectMapper,
+            @Nullable StringRedisTemplate stringRedisTemplate
+    ) {
+        this.aiProperties = aiProperties;
+        this.objectMapper = objectMapper;
+        this.stringRedisTemplate = stringRedisTemplate;
+        int maxPermits = aiProperties != null && aiProperties.getOllama() != null
+                ? Math.max(1, aiProperties.getOllama().getMaxConcurrentRequests())
+                : 3;
+        this.concurrencyBulkhead = new Semaphore(maxPermits, true);
+    }
+
+    public int getAvailableBulkheadPermits() {
+        return concurrencyBulkhead.availablePermits();
+    }
 
     @Override
     public ModelProvider provider() {
@@ -212,11 +245,19 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
 
     @Override
     public float[] embed(String text, EmbeddingTaskType taskType) {
+        String normalizedText = text != null ? text : "";
         if (!ollama().isEnabled()) {
-            return EmbeddingClient.deterministicEmbedding(text, taskType, configuredDimensions());
+            return EmbeddingClient.deterministicEmbedding(normalizedText, taskType, configuredDimensions());
         }
-        List<float[]> batch = embedBatch(List.of(text != null ? text : ""), taskType);
-        return batch.getFirst();
+        String cacheKey = buildEmbedCacheKey(normalizedText, taskType);
+        float[] cached = readCachedEmbedding(cacheKey);
+        if (cached != null) {
+            return cached;
+        }
+        List<float[]> batch = embedBatch(List.of(normalizedText), taskType);
+        float[] result = batch.getFirst();
+        writeCachedEmbedding(cacheKey, result);
+        return result;
     }
 
     @Override
@@ -332,14 +373,95 @@ public class OllamaModelAdapter implements LlmClient, EmbeddingClient, VisionLlm
     }
 
     private JsonNode postJson(String uri, Map<String, Object> payload) throws Exception {
-        String requestJson = objectMapper.writeValueAsString(payload);
-        String responseJson = getRestClient().post()
-                .uri(uri)
-                .contentType(MediaType.APPLICATION_JSON)
-                .body(requestJson)
-                .retrieve()
-                .body(String.class);
-        return StringUtils.hasText(responseJson) ? objectMapper.readTree(responseJson) : null;
+        int acquireTimeoutSec = Math.max(1, ollama().getBulkheadAcquireTimeoutSeconds());
+        boolean acquired = false;
+        try {
+            acquired = concurrencyBulkhead.tryAcquire(acquireTimeoutSec, TimeUnit.SECONDS);
+            if (!acquired) {
+                log.warn("[OllamaBulkhead] Timed out waiting {}s for concurrent slot on {}", acquireTimeoutSec, uri);
+                throw new AiServiceException(
+                        ErrorCode.AI_RATE_LIMIT_EXCEEDED,
+                        "Hệ thống AI Ollama cục bộ đang bận xử lý nhiều yêu cầu song song. Vui lòng thử lại sau ít giây."
+                );
+            }
+            String requestJson = objectMapper.writeValueAsString(payload);
+            String responseJson = getRestClient().post()
+                    .uri(uri)
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .body(requestJson)
+                    .retrieve()
+                    .body(String.class);
+            return StringUtils.hasText(responseJson) ? objectMapper.readTree(responseJson) : null;
+        } catch (InterruptedException ex) {
+            Thread.currentThread().interrupt();
+            throw new AiServiceException(ErrorCode.SERVICE_UNAVAILABLE, "Yêu cầu gọi AI bị gián đoạn.");
+        } finally {
+            if (acquired) {
+                concurrencyBulkhead.release();
+            }
+        }
+    }
+
+    private String buildEmbedCacheKey(String text, EmbeddingTaskType taskType) {
+        String task = taskType != null ? taskType.name() : "DEFAULT";
+        return EMBED_CACHE_KEY_PREFIX + modelName() + ":" + task + ":" + sha256Hex(text);
+    }
+
+    private float[] readCachedEmbedding(String cacheKey) {
+        if (stringRedisTemplate == null) {
+            return null;
+        }
+        try {
+            var ops = stringRedisTemplate.opsForValue();
+            if (ops == null) {
+                return null;
+            }
+            String json = ops.get(cacheKey);
+            if (!StringUtils.hasText(json)) {
+                return null;
+            }
+            JsonNode arr = objectMapper.readTree(json);
+            if (arr != null && arr.isArray() && arr.size() == configuredDimensions()) {
+                float[] vec = new float[arr.size()];
+                for (int i = 0; i < arr.size(); i++) {
+                    vec[i] = (float) arr.get(i).asDouble(0.0);
+                }
+                return vec;
+            }
+        } catch (Exception ex) {
+            log.debug("[OllamaCache] Embed cache miss/error for key={}: {}", cacheKey, ex.getMessage());
+        }
+        return null;
+    }
+
+    private void writeCachedEmbedding(String cacheKey, float[] vector) {
+        if (stringRedisTemplate == null || vector == null || vector.length == 0) {
+            return;
+        }
+        long ttlHours = ollama().getEmbeddingCacheTtlHours();
+        if (ttlHours <= 0) {
+            return;
+        }
+        try {
+            var ops = stringRedisTemplate.opsForValue();
+            if (ops == null) {
+                return;
+            }
+            String json = objectMapper.writeValueAsString(vector);
+            ops.set(cacheKey, json, Duration.ofHours(ttlHours));
+        } catch (Exception ex) {
+            log.debug("[OllamaCache] Could not store embedding in Redis for key={}: {}", cacheKey, ex.getMessage());
+        }
+    }
+
+    private static String sha256Hex(String value) {
+        try {
+            MessageDigest digest = MessageDigest.getInstance("SHA-256");
+            byte[] hash = digest.digest(value.getBytes(StandardCharsets.UTF_8));
+            return HexFormat.of().formatHex(hash);
+        } catch (Exception ex) {
+            return Integer.toHexString(value.hashCode());
+        }
     }
 
     private OllamaProperties ollama() {

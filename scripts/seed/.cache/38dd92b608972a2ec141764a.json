@@ -1,0 +1,556 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "90756162": {
+        "pageid": 90756162,
+        "ns": 6,
+        "title": "File:Developer Slavich D-76.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1781703,
+            "width": 4000,
+            "height": 3000,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Developer_Slavich_D-76.jpg/1280px-Developer_Slavich_D-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Developer_Slavich_D-76.jpg/3840px-Developer_Slavich_D-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Developer_Slavich_D-76.jpg/1280px-Developer_Slavich_D-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Developer_Slavich_D-76.jpg/3840px-Developer_Slavich_D-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Developer_Slavich_D-76.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Developer_Slavich_D-76.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/90756162",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-05-29 11:24:54",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Developer Slavich D-76",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|D-76|Slavich photographic chemicals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Проявитель Славич Д-76",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-05-28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Svetlov_Artem\" title=\"User:Svetlov Artem\">Svetlov Artem</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "158044350": {
+        "pageid": 158044350,
+        "ns": 6,
+        "title": "File:Kodak D-76 Professional Developer.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1011350,
+            "width": 800,
+            "height": 1200,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kodak_D-76_Professional_Developer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 1920,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kodak_D-76_Professional_Developer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1920
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Kodak_D-76_Professional_Developer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_D-76_Professional_Developer.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/158044350",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-04-23 03:59:27",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak D-76 Professional Developer",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Made in Germany|Text logos|Taken with Canon EOS 5D|With trademark|PD textlogo|Self-published work|PD-self|Sexalingual English-French-German-Italian-Portuguese-Spanish signs|D-76|Kodak photographic chemicals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak D-76 Professionlal Developer",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-04-23",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Sshjs930\" title=\"User:Sshjs930\">sshjs930</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "퍼블릭 도메인",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "trademarked",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "123812083": {
+        "pageid": 123812083,
+        "ns": 6,
+        "title": "File:Kodak D-76 Professional Developer Revelateur Entwickler Rivelatore Revelador Cat 516 0296 3.8 litres 1 us galon (51887538010).jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1584792,
+            "width": 2368,
+            "height": 3270,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg/1280px-Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1768,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg/1280px-Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1768,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_%2851887538010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_D-76_Professional_Developer_Revelateur_Entwickler_Rivelatore_Revelador_Cat_516_0296_3.8_litres_1_us_galon_(51887538010).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/123812083",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-10-05 13:29:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak D-76 Professional Developer Revelateur Entwickler Rivelatore Revelador Cat 516 0296 3.8 litres 1 us galon (51887538010)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Made in Germany|Photographs by Joost J. Bakker|Flickr images reviewed by FlickreviewR 2|Sexalingual English-French-German-Italian-Portuguese-Spanish signs|D-76|Kodak photographic chemicals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Kodak D-76 Professionlal Developer Revelateur Entwickler Rivelatore Revelador Cat 516 0296 3.8 litres 1 us galon",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-02-17 02:24",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/joostjbakkerijmuiden/51887538010/\">Kodak D-76 Professionlal Developer Revelateur Entwickler Rivelatore Revelador Cat 516 0296 3.8 litres 1 us galon</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/194951624@N02\">Joost J. Bakker  IJmuiden</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "98505871": {
+        "pageid": 98505871,
+        "ns": 6,
+        "title": "File:Kodak Developer D-76 for films and plates. Small can. Close-up. Baugnez 44 Historical Center WW2 museum 2012.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2275020,
+            "width": 4272,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg/1280px-Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg/3840px-Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg/1280px-Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg/3840px-Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kodak_Developer_D-76_for_films_and_plates._Small_can._Close-up._Baugnez_44_Historical_Center_WW2_museum_2012.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/98505871",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-01-04 00:31:35",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kodak Developer D-76 for films and plates. Small can. Close-up. Baugnez 44 Historical Center WW2 museum 2012",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Baugnez 44 Historical Center|Belgium photographs taken on 2012-08-29|Flickr images reviewed by FlickreviewR 2|Files with coordinates missing SDC location of creation (50° N, 6° E)|D-76|Photographs by Nick Holland|Kodak photographic chemicals",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "50.402007",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "6.066191",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Close-up photo of a collection of misc. WW2 militaria: historical weapons, uniforms, military equipment, everyday items, etc. on display at the <a href=\"https://nl.wikipedia.org/wiki/Baugnez_44_Historical_Center\" class=\"extiw\" title=\"nl:Baugnez 44 Historical Center\">Baugnez 44 Historical Center</a>, a WW2 museum in <a href=\"https://en.wikipedia.org/wiki/Baugnez\" class=\"extiw\" title=\"en:Baugnez\">Baugnez</a> les Malmedy in Belgium focusing on the <a href=\"https://en.wikipedia.org/wiki/Battle_of_the_Bulge\" class=\"extiw\" title=\"en:Battle of the Bulge\">Battle of the Bulge</a> (the Ardennes Counteroffensive) from 16 December 1944 to 25 January 1945 and <a href=\"https://en.wikipedia.org/wiki/Malmedy_massacre\" class=\"extiw\" title=\"en:Malmedy massacre\">Malmedy massacre</a> on 17 December 1944. Kodak Developer D-76 for films and plates. Small can. Close-up.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-08-29 09:21:45",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"https://www.flickr.com/photos/27387694@N05/17263632619/\">https://www.flickr.com/photos/27387694@N05/17263632619/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "nick@",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "113062473": {
+        "pageid": 113062473,
+        "ns": 6,
+        "title": "File:Täby Centrum 2012 Kodak Technical Pan.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9780037,
+            "width": 5150,
+            "height": 5750,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg/1280px-T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1429,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg/3840px-T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg/1280px-T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1429,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg/3840px-T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:T%C3%A4by_Centrum_2012_Kodak_Technical_Pan.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/113062473",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-12-04 19:53:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Täby Centrum 2012 Kodak Technical Pan",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Täby C|Self-published work|2012 in Täby Municipality|2012 black and white photographs|Photographs taken on Kodak Technical Pan",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "View of Täby Centrum in 2012, during the construction of a new part. Photographed in early August 2012, with a Kiev-60 medium format camera using Kodak Technical Pan and D-76.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-08",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Alexandar_Vujadinovic\" title=\"User:Alexandar Vujadinovic\">Alexandar Vujadinovic</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

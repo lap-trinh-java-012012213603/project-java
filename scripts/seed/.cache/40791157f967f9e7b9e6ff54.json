@@ -1,0 +1,491 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "48090017": {
+        "pageid": 48090017,
+        "ns": 6,
+        "title": "File:16-04-09 Nikon F5 RalfR WAT 6877.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1995971,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/16-04-09_Nikon_F5_RalfR_WAT_6877.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 850,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/16-04-09_Nikon_F5_RalfR_WAT_6877.jpg/3840px-16-04-09_Nikon_F5_RalfR_WAT_6877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/16-04-09_Nikon_F5_RalfR_WAT_6877.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 850,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/16-04-09_Nikon_F5_RalfR_WAT_6877.jpg/3840px-16-04-09_Nikon_F5_RalfR_WAT_6877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/16-04-09_Nikon_F5_RalfR_WAT_6877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:16-04-09_Nikon_F5_RalfR_WAT_6877.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48090017",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-04-09 13:26:17",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "16-04-09 Nikon F5 RalfR WAT 6877",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL-1.2|FAL|Nikon F5|Supported by Wikimedia Österreich in 2016|Images by Ralf Roletschek/x|Files with coordinates missing SDC location of creation|16. Fotoworkshop Nürnberg",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "32.006882",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "34.870543",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Nikon F5",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-09 12:54:30",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q15080600\" class=\"extiw\" title=\"d:Q15080600\"><span title=\"German civil engineer and photographer\">Ralf Roletschek</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"border:1px solid var(--border-color-base, #a2a9b1); background-color:var(--background-color-neutral-subtle, #f8f9fa); color: inherit; padding:6px;\">\n<table cellpadding=\"3px\">\n<tbody><tr>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>Dieses Foto</i> ist von <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Achtung: Dieses Bild ist <u><b>nicht gemeinfrei.</b></u> Es ist zwar frei benutzbar aber gesetzlich geschützt.</p>\n</td>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>This photo</i> was created by <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Note: this image is <u><b>not in the Public Domain.</b></u> It is free to use but protected by law.</p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:11-09-04-nikon-d300s-by-RalfR-DSC_5378.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/120px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"120\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/250px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3219\" data-file-height=\"3219\"></a></span>\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Entweder wird der Hinweis entsprechend den Lizenzbedingungen angegeben oder wie folgt:\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p>\n<p>in unmittelbarer Nähe beim Bild oder an einer Stelle in ihrer Publikation, wo dies üblich ist. Dabei muß der Zusammenhang zwischen Bild und Urhebernennung gewahrt bleiben. <span style=\"color:var(--color-error,red);\"><b>In jedem Fall sind Urheber und Lizenz zu nennen.</b></span>\n</p><p>Ein Link zu meiner Homepage ist erwünscht aber nicht Bedingung.\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Either the notice is given in accordance with the license conditions or as follows::\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p> near to the photo or at a location that is common in your publication but preserving the association between image and credit. <span style=\"color:var(--color-error,red);\"><b>In any event, copyright and license are to be mentioned.</b></span>\n<p>A link to my website is much appreciated but not mandatory.\n</p>\n</td>\n<td valign=\"top\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Rohloff-speedhub-500-14-by-RalfR-05.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/120px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"125\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/250px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1474\" data-file-height=\"1533\"></a><figcaption></figcaption></figure>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>Bitte lesen Sie den vollen Lizenztext gründlich, bevor Sie das Bild nutzen! Wenn Sie Fragen zu den Lizenzvereinbarungen haben oder weniger restriktive kommerzielle Lizenzen wünschen, kontaktieren Sie mich per Mail: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n<td colspan=\"2\">\n<p>Please review the full license requirements carefully before using this image. If you would like to clarify the terms of the license or negotiate less restrictive commercial licensing outside of the bounds of Licenses, please contact me by email: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n</tr>\n</tbody></table>\n</div>\n<div style=\"clear:both; border:2px solid var(--border-color-destructive, #cc0000); color: inherit; background-color:var(--background-color-neutral, #eaecf0); margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:8px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Fairytale_upload_2.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Fairytale_upload_2.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" data-file-width=\"64\" data-file-height=\"64\"></a></span>\n</td><td style=\"padding:8px;\"><div><b>Please <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">do not upload a modified image</a> here without consultation with the author.</b><br>The author would like to make possible <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE#Respect_content_creators\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">minor modifications</a> only at his own source. (The source is usually a RAW file. Processing of the JPEG file means a loss of quality.) This ensures that the changes and the quality are preserved.<br>If you think that any changes should be required, please contact the <a href=\"//commons.wikimedia.org/wiki/User_talk:Ralf_Roletschek\" title=\"User talk:Ralf Roletschek\">author</a>.<br>Otherwise you can upload a <b>new image</b> with a <b>new name</b>. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:DF\" class=\"mw-redirect\" title=\"Template:DF\">Derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:EF\" class=\"mw-redirect\" title=\"Template:EF\">Extracted</a>. Please enter your name too, if you upload a derivative or a detail, because you're in charge of the changes.<br>\n<b>Please do not rename this file.</b> The name is part of the attribution. In the case of misstatements, the author is pleased to provide information.</div></td></tr></tbody></table></div>\n<table style=\"border-spacing:8px; width:100%; clear:both; margin:0.5em auto; background-color:var(--background-color-interactive-subtle,#f7f8ff); border:2px solid var(--border-color-progressive--hover,#66A7CC);color: inherit;\" class=\"wm-credits\" lang=\"en\" dir=\"ltr\">\n<tbody><tr>\n<td lang=\"de\" style=\"width:60px; padding:0;\"><span typeof=\"mw:File\"><span title=\"Wikimedia Österreich\"><img alt=\"Wikimedia Österreich\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/60px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"56\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/120px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"800\" data-file-height=\"740\"></span></span>\n</td>\n<td style=\"text-align:center; padding:0;\">\n<p>The making of this work was supported by <b><a href=\"https://meta.wikimedia.org/wiki/Wikimedia_%C3%96sterreich\" class=\"extiw\" title=\"m:Wikimedia Österreich\">Wikimedia Austria</a></b>.\n</p><p>For other files made with the support of Wikimedia Austria, please see the category <a href=\"//commons.wikimedia.org/wiki/Category:Supported_by_Wikimedia_%C3%96sterreich\" title=\"Category:Supported by Wikimedia Österreich\">Supported by Wikimedia Österreich</a>.\n</p>\n</td></tr></tbody></table>\n<p><br>\n</p>\n<span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:No_Facebook.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/60px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"13\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/120px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"14\"></a></span> Die Verwendung eines meiner Fotos in Facebook werde ich als Urheberrechtsverletzung verfolgen lassen.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "GFDL 1.2",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU Free Documentation License 1.2",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "48090388": {
+        "pageid": 48090388,
+        "ns": 6,
+        "title": "File:16-04-09 Nikon F5 RalfR WAT 6933.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1949424,
+            "width": 4288,
+            "height": 2848,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/16-04-09_Nikon_F5_RalfR_WAT_6933.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 850,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/16-04-09_Nikon_F5_RalfR_WAT_6933.jpg/3840px-16-04-09_Nikon_F5_RalfR_WAT_6933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/16-04-09_Nikon_F5_RalfR_WAT_6933.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 850,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/16-04-09_Nikon_F5_RalfR_WAT_6933.jpg/3840px-16-04-09_Nikon_F5_RalfR_WAT_6933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/16-04-09_Nikon_F5_RalfR_WAT_6933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:16-04-09_Nikon_F5_RalfR_WAT_6933.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48090388",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-04-09 13:55:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "16-04-09 Nikon F5 RalfR WAT 6933",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D300s|GFDL-1.2|FAL|Nikon F5|Supported by Wikimedia Österreich in 2016|Images by Ralf Roletschek/x|Files with coordinates missing SDC location of creation|16. Fotoworkshop Nürnberg",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "32.006882",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "34.870543",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Nikon F5",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-09 14:43:09",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q15080600\" class=\"extiw\" title=\"d:Q15080600\"><span title=\"German civil engineer and photographer\">Ralf Roletschek</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"border:1px solid var(--border-color-base, #a2a9b1); background-color:var(--background-color-neutral-subtle, #f8f9fa); color: inherit; padding:6px;\">\n<table cellpadding=\"3px\">\n<tbody><tr>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>Dieses Foto</i> ist von <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Achtung: Dieses Bild ist <u><b>nicht gemeinfrei.</b></u> Es ist zwar frei benutzbar aber gesetzlich geschützt.</p>\n</td>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>This photo</i> was created by <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Note: this image is <u><b>not in the Public Domain.</b></u> It is free to use but protected by law.</p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:11-09-04-nikon-d300s-by-RalfR-DSC_5378.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/120px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"120\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/250px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3219\" data-file-height=\"3219\"></a></span>\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Entweder wird der Hinweis entsprechend den Lizenzbedingungen angegeben oder wie folgt:\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p>\n<p>in unmittelbarer Nähe beim Bild oder an einer Stelle in ihrer Publikation, wo dies üblich ist. Dabei muß der Zusammenhang zwischen Bild und Urhebernennung gewahrt bleiben. <span style=\"color:var(--color-error,red);\"><b>In jedem Fall sind Urheber und Lizenz zu nennen.</b></span>\n</p><p>Ein Link zu meiner Homepage ist erwünscht aber nicht Bedingung.\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Either the notice is given in accordance with the license conditions or as follows::\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p> near to the photo or at a location that is common in your publication but preserving the association between image and credit. <span style=\"color:var(--color-error,red);\"><b>In any event, copyright and license are to be mentioned.</b></span>\n<p>A link to my website is much appreciated but not mandatory.\n</p>\n</td>\n<td valign=\"top\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Rohloff-speedhub-500-14-by-RalfR-05.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/120px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"125\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/250px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1474\" data-file-height=\"1533\"></a><figcaption></figcaption></figure>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>Bitte lesen Sie den vollen Lizenztext gründlich, bevor Sie das Bild nutzen! Wenn Sie Fragen zu den Lizenzvereinbarungen haben oder weniger restriktive kommerzielle Lizenzen wünschen, kontaktieren Sie mich per Mail: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n<td colspan=\"2\">\n<p>Please review the full license requirements carefully before using this image. If you would like to clarify the terms of the license or negotiate less restrictive commercial licensing outside of the bounds of Licenses, please contact me by email: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n</tr>\n</tbody></table>\n</div>\n<div style=\"clear:both; border:2px solid var(--border-color-destructive, #cc0000); color: inherit; background-color:var(--background-color-neutral, #eaecf0); margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:8px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Fairytale_upload_2.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Fairytale_upload_2.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" data-file-width=\"64\" data-file-height=\"64\"></a></span>\n</td><td style=\"padding:8px;\"><div><b>Please <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">do not upload a modified image</a> here without consultation with the author.</b><br>The author would like to make possible <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE#Respect_content_creators\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">minor modifications</a> only at his own source. (The source is usually a RAW file. Processing of the JPEG file means a loss of quality.) This ensures that the changes and the quality are preserved.<br>If you think that any changes should be required, please contact the <a href=\"//commons.wikimedia.org/wiki/User_talk:Ralf_Roletschek\" title=\"User talk:Ralf Roletschek\">author</a>.<br>Otherwise you can upload a <b>new image</b> with a <b>new name</b>. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:DF\" class=\"mw-redirect\" title=\"Template:DF\">Derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:EF\" class=\"mw-redirect\" title=\"Template:EF\">Extracted</a>. Please enter your name too, if you upload a derivative or a detail, because you're in charge of the changes.<br>\n<b>Please do not rename this file.</b> The name is part of the attribution. In the case of misstatements, the author is pleased to provide information.</div></td></tr></tbody></table></div>\n<table style=\"border-spacing:8px; width:100%; clear:both; margin:0.5em auto; background-color:var(--background-color-interactive-subtle,#f7f8ff); border:2px solid var(--border-color-progressive--hover,#66A7CC);color: inherit;\" class=\"wm-credits\" lang=\"en\" dir=\"ltr\">\n<tbody><tr>\n<td lang=\"de\" style=\"width:60px; padding:0;\"><span typeof=\"mw:File\"><span title=\"Wikimedia Österreich\"><img alt=\"Wikimedia Österreich\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/60px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"56\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/120px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"800\" data-file-height=\"740\"></span></span>\n</td>\n<td style=\"text-align:center; padding:0;\">\n<p>The making of this work was supported by <b><a href=\"https://meta.wikimedia.org/wiki/Wikimedia_%C3%96sterreich\" class=\"extiw\" title=\"m:Wikimedia Österreich\">Wikimedia Austria</a></b>.\n</p><p>For other files made with the support of Wikimedia Austria, please see the category <a href=\"//commons.wikimedia.org/wiki/Category:Supported_by_Wikimedia_%C3%96sterreich\" title=\"Category:Supported by Wikimedia Österreich\">Supported by Wikimedia Österreich</a>.\n</p>\n</td></tr></tbody></table>\n<p><br>\n</p>\n<span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:No_Facebook.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/60px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"13\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/120px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"14\"></a></span> Die Verwendung eines meiner Fotos in Facebook werde ich als Urheberrechtsverletzung verfolgen lassen.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "GFDL 1.2",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU Free Documentation License 1.2",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "48090511": {
+        "pageid": 48090511,
+        "ns": 6,
+        "title": "File:16-04-09 Nikon F5 RalfR WAT 6948.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4163036,
+            "width": 2711,
+            "height": 2711,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/16-04-09_Nikon_F5_RalfR_WAT_6948.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1280,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/6/6d/16-04-09_Nikon_F5_RalfR_WAT_6948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/16-04-09_Nikon_F5_RalfR_WAT_6948.jpg/1280px-16-04-09_Nikon_F5_RalfR_WAT_6948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1280,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/6/6d/16-04-09_Nikon_F5_RalfR_WAT_6948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/16-04-09_Nikon_F5_RalfR_WAT_6948.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:16-04-09_Nikon_F5_RalfR_WAT_6948.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/48090511",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-04-09 14:04:33",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "16-04-09 Nikon F5 RalfR WAT 6948",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D300s|GFDL-1.2|FAL|Nikon F5|AF-S Nikkor 50mm f/1.4G|Supported by Wikimedia Österreich in 2016|Images by Ralf Roletschek/x|Files with coordinates missing SDC location of creation|16. Fotoworkshop Nürnberg",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "quality",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "32.006882",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "34.870543",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Nikon F5",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2016-04-09 14:56:27",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://www.wikidata.org/wiki/Q15080600\" class=\"extiw\" title=\"d:Q15080600\"><span title=\"German civil engineer and photographer\">Ralf Roletschek</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<div style=\"border:1px solid var(--border-color-base, #a2a9b1); background-color:var(--background-color-neutral-subtle, #f8f9fa); color: inherit; padding:6px;\">\n<table cellpadding=\"3px\">\n<tbody><tr>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>Dieses Foto</i> ist von <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Achtung: Dieses Bild ist <u><b>nicht gemeinfrei.</b></u> Es ist zwar frei benutzbar aber gesetzlich geschützt.</p>\n</td>\n<td valign=\"top\" colspan=\"2\">\n<p><b><i>This photo</i> was created by <i><a href=\"//commons.wikimedia.org/wiki/User:Ralf_Roletschek\" title=\"User:Ralf Roletschek\">Ralf Roletschek</a></i></b>\n</p>\n<p>Note: this image is <u><b>not in the Public Domain.</b></u> It is free to use but protected by law.</p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:11-09-04-nikon-d300s-by-RalfR-DSC_5378.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/120px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"120\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/11-09-04-nikon-d300s-by-RalfR-DSC_5378.png/250px-11-09-04-nikon-d300s-by-RalfR-DSC_5378.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"3219\" data-file-height=\"3219\"></a></span>\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Entweder wird der Hinweis entsprechend den Lizenzbedingungen angegeben oder wie folgt:\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p>\n<p>in unmittelbarer Nähe beim Bild oder an einer Stelle in ihrer Publikation, wo dies üblich ist. Dabei muß der Zusammenhang zwischen Bild und Urhebernennung gewahrt bleiben. <span style=\"color:var(--color-error,red);\"><b>In jedem Fall sind Urheber und Lizenz zu nennen.</b></span>\n</p><p>Ein Link zu meiner Homepage ist erwünscht aber nicht Bedingung.\n</p>\n</td>\n<td valign=\"top\" width=\"40%\">\n<p>Either the notice is given in accordance with the license conditions or as follows::\n</p>\n<p class=\"mw-empty-elt\"></p><div style=\"border: 1px solid var(--border-color-progressive, #36c); padding:6px; background-color:var(--background-color-progressive-subtle, #e8eeff); color: inherit;\"><b>Ralf Roletschek / <a rel=\"nofollow\" class=\"external text\" href=\"http://www.roletschek.at\">Roletschek.at</a></b></div><p class=\"mw-empty-elt\"></p> near to the photo or at a location that is common in your publication but preserving the association between image and credit. <span style=\"color:var(--color-error,red);\"><b>In any event, copyright and license are to be mentioned.</b></span>\n<p>A link to my website is much appreciated but not mandatory.\n</p>\n</td>\n<td valign=\"top\">\n<figure class=\"mw-halign-right\" typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Rohloff-speedhub-500-14-by-RalfR-05.png\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/120px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"120\" height=\"125\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Rohloff-speedhub-500-14-by-RalfR-05.png/250px-Rohloff-speedhub-500-14-by-RalfR-05.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"1474\" data-file-height=\"1533\"></a><figcaption></figcaption></figure>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<p>Bitte lesen Sie den vollen Lizenztext gründlich, bevor Sie das Bild nutzen! Wenn Sie Fragen zu den Lizenzvereinbarungen haben oder weniger restriktive kommerzielle Lizenzen wünschen, kontaktieren Sie mich per Mail: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n<td colspan=\"2\">\n<p>Please review the full license requirements carefully before using this image. If you would like to clarify the terms of the license or negotiate less restrictive commercial licensing outside of the bounds of Licenses, please contact me by email: <a rel=\"nofollow\" class=\"external text\" href=\"mailto:ralf@roletschek.de\">ralf@roletschek.de</a>\n</p>\n</td>\n</tr>\n</tbody></table>\n</div>\n<div style=\"clear:both; border:2px solid var(--border-color-destructive, #cc0000); color: inherit; background-color:var(--background-color-neutral, #eaecf0); margin-top:6px;\">\n<table><tbody><tr><td style=\"padding:8px;\"><span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:Fairytale_upload_2.png\" class=\"mw-file-description\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/2/20/Fairytale_upload_2.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail_unscaled\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" data-file-width=\"64\" data-file-height=\"64\"></a></span>\n</td><td style=\"padding:8px;\"><div><b>Please <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">do not upload a modified image</a> here without consultation with the author.</b><br>The author would like to make possible <a href=\"//commons.wikimedia.org/wiki/Commons:OVERWRITE#Respect_content_creators\" class=\"mw-redirect\" title=\"Commons:OVERWRITE\">minor modifications</a> only at his own source. (The source is usually a RAW file. Processing of the JPEG file means a loss of quality.) This ensures that the changes and the quality are preserved.<br>If you think that any changes should be required, please contact the <a href=\"//commons.wikimedia.org/wiki/User_talk:Ralf_Roletschek\" title=\"User talk:Ralf Roletschek\">author</a>.<br>Otherwise you can upload a <b>new image</b> with a <b>new name</b>. Please use one of the templates <a href=\"//commons.wikimedia.org/wiki/Template:DF\" class=\"mw-redirect\" title=\"Template:DF\">Derivative</a> or <a href=\"//commons.wikimedia.org/wiki/Template:EF\" class=\"mw-redirect\" title=\"Template:EF\">Extracted</a>. Please enter your name too, if you upload a derivative or a detail, because you're in charge of the changes.<br>\n<b>Please do not rename this file.</b> The name is part of the attribution. In the case of misstatements, the author is pleased to provide information.</div></td></tr></tbody></table></div>\n<table style=\"border-spacing:8px; width:100%; clear:both; margin:0.5em auto; background-color:var(--background-color-interactive-subtle,#f7f8ff); border:2px solid var(--border-color-progressive--hover,#66A7CC);color: inherit;\" class=\"wm-credits\" lang=\"en\" dir=\"ltr\">\n<tbody><tr>\n<td lang=\"de\" style=\"width:60px; padding:0;\"><span typeof=\"mw:File\"><span title=\"Wikimedia Österreich\"><img alt=\"Wikimedia Österreich\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/60px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"56\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Wikimedia_%C3%96sterreich_logo_4c.svg/120px-Wikimedia_%C3%96sterreich_logo_4c.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"800\" data-file-height=\"740\"></span></span>\n</td>\n<td style=\"text-align:center; padding:0;\">\n<p>The making of this work was supported by <b><a href=\"https://meta.wikimedia.org/wiki/Wikimedia_%C3%96sterreich\" class=\"extiw\" title=\"m:Wikimedia Österreich\">Wikimedia Austria</a></b>.\n</p><p>For other files made with the support of Wikimedia Austria, please see the category <a href=\"//commons.wikimedia.org/wiki/Category:Supported_by_Wikimedia_%C3%96sterreich\" title=\"Category:Supported by Wikimedia Österreich\">Supported by Wikimedia Österreich</a>.\n</p>\n</td></tr></tbody></table>\n<p><br>\n</p>\n<span typeof=\"mw:File\"><a href=\"//commons.wikimedia.org/wiki/File:No_Facebook.svg\" class=\"mw-file-description\"><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/60px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"60\" height=\"13\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/No_Facebook.svg/120px-No_Facebook.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"64\" data-file-height=\"14\"></a></span> Die Verwendung eines meiner Fotos in Facebook werde ich als Urheberrechtsverletzung verfolgen lassen.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "GFDL 1.2",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "GNU Free Documentation License 1.2",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "167415311": {
+        "pageid": 167415311,
+        "ns": 6,
+        "title": "File:Nikon F5 and 85mm f1.4D cutaway at Nikon Museum.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 12249551,
+            "width": 6329,
+            "height": 4747,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg/1280px-Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 960,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg/3840px-Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg/1280px-Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 960,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg/3840px-Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Nikon_F5_and_85mm_f1.4D_cutaway_at_Nikon_Museum.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/167415311",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2025-06-11 17:20:25",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Nikon F5 and 85mm f1.4D cutaway at Nikon Museum",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Nikon F5|Self-published work|Cutaways of photographic lenses|Cutaways of cameras|Files with coordinates missing SDC location of creation|Taken with Nikon Z 8|Nikon cameras in the Nikon Museum|Photographs by User:4300streetcar",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "35.602000",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "139.722000",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A cutaway of a Nikon F5 camera body and 85mm f/1.4D lens at the Nikon Museum in Tokyo",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2025-06-05 14:20:00",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:4300streetcar\" title=\"User:4300streetcar\">4300streetcar</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

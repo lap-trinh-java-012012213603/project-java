@@ -149,6 +149,33 @@ public class StorageService {
         return new PresignedUploadResult(objectKey, putUrl, props.getPresignPutExpirationMinutes() * 60);
     }
 
+    public PresignedUploadResult generateChatAttachmentUploadUrl(
+            UUID conversationId,
+            String originalFileName,
+            String contentType,
+            long fileSizeBytes
+    ) {
+        java.util.Set<String> allowedTypes = java.util.Set.of("image/jpeg", "image/png", "image/webp");
+        long maxBytes = 10L * 1024 * 1024;
+        if (contentType == null || !allowedTypes.contains(contentType.trim().toLowerCase())) {
+            throw ArchiveStorageException.unsupportedFormat(contentType);
+        }
+        if (fileSizeBytes <= 0 || fileSizeBytes > maxBytes) {
+            throw ArchiveStorageException.fileSizeExceeded(originalFileName, fileSizeBytes);
+        }
+
+        String normalizedType = contentType.trim().toLowerCase();
+        String ext = extractExtension(originalFileName, normalizedType);
+        String objectKey = String.format("private/chat/%s/%s%s",
+                conversationId,
+                UUID.randomUUID(),
+                ext
+        );
+
+        String putUrl = createPresignedPutUrl(objectKey, normalizedType);
+        return new PresignedUploadResult(objectKey, putUrl, props.getPresignPutExpirationMinutes() * 60);
+    }
+
     public String resolveReadUrl(String objectKey) {
         if (objectKey == null || objectKey.isBlank()) {
             return null;

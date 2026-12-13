@@ -16,15 +16,19 @@ import com.analoghub.platform.aiassistant.repository.UserLabInteractionRepositor
 import com.analoghub.platform.aiassistant.service.search.SemanticSearchService;
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
+import com.analoghub.platform.community.facade.CommunityFacade;
+import com.analoghub.platform.community.facade.CommunityFacade.LabCommunitySignalDto;
+import com.analoghub.platform.community.facade.CommunityFacade.LabSignalTarget;
+import com.analoghub.platform.iam.facade.IamFacade;
 import lombok.Builder;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.StringUtils;
 
 import java.math.BigDecimal;
-import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -35,30 +39,37 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
 
-/**
- * 4-Component Hybrid Film Lab Recommender (CF + CB + Geo + SLA) with Cold-Start Strategy
- * and Explainable Vietnamese Reasoning (Section 2 & 3 of 03-hybrid-recommender-and-semantic-search.md
- * & API 5 of 15-aiassistant.md).
- */
 @Slf4j
 @Service
 public class HybridLabRecommender {
 
     public static final int COLD_START_INTERACTION_THRESHOLD = 3;
 
-    // Standard Weights (User has >= 3 interactions)
-    public static final double W_CF_STANDARD = 0.35;
-    public static final double W_CB_STANDARD = 0.30;
+    // 5-Signal Standard Weights (CF + CB + Geo + SLA + Community = 1.00)
+    public static final double W_CF_STANDARD = 0.30;
+    public static final double W_CB_STANDARD = 0.25;
     public static final double W_GEO_STANDARD = 0.20;
     public static final double W_SLA_STANDARD = 0.15;
+    public static final double W_COMMUNITY_STANDARD = 0.10;
 
-    // Cold-Start Weights (User has < 3 interactions)
+    // 5-Signal Cold-Start Weights (< 3 interactions, CF = 0.00, Community boosted to 0.20)
     public static final double W_CF_COLD = 0.00;
-    public static final double W_CB_COLD = 0.45;
-    public static final double W_GEO_COLD = 0.30;
-    public static final double W_SLA_COLD = 0.25;
+    public static final double W_CB_COLD = 0.35;
+    public static final double W_GEO_COLD = 0.25;
+    public static final double W_SLA_COLD = 0.20;
+    public static final double W_COMMUNITY_COLD = 0.20;
 
-    // Geo & SLA constants (Section 2.3 & 2.4)
+    // 4-Signal Baseline Weights kept for RBL Ablation comparison
+    public static final double W4_CF_STANDARD = 0.35;
+    public static final double W4_CB_STANDARD = 0.30;
+    public static final double W4_GEO_STANDARD = 0.20;
+    public static final double W4_SLA_STANDARD = 0.15;
+
+    public static final double W4_CF_COLD = 0.00;
+    public static final double W4_CB_COLD = 0.45;
+    public static final double W4_GEO_COLD = 0.30;
+    public static final double W4_SLA_COLD = 0.25;
+
     public static final double GEO_DECAY_TAU_KM = 8.0;
     public static final double GEO_DEFAULT_NO_LOCATION = 0.50;
     public static final double GEO_PICKUP_DELIVERY_BONUS = 0.15;
@@ -108,10 +119,11 @@ public class HybridLabRecommender {
     private final LabEmbeddingRepository labEmbeddingRepository;
     private final LabAndListingEmbeddingListener embeddingListener;
     private final AiModelRouter aiModelRouter;
+    private final @Nullable CommunityFacade communityFacade;
+    private final @Nullable IamFacade iamFacade;
 
     private final Map<UUID, CandidateLabProfile> candidateLabsRegistry = new ConcurrentHashMap<>();
 
-    @Autowired
     public HybridLabRecommender(
             UserLabInteractionRepository interactionRepository,
             InteractionLogger interactionLogger,
@@ -119,11 +131,26 @@ public class HybridLabRecommender {
             LabAndListingEmbeddingListener embeddingListener,
             AiModelRouter aiModelRouter
     ) {
+        this(interactionRepository, interactionLogger, labEmbeddingRepository, embeddingListener, aiModelRouter, null, null);
+    }
+
+    @Autowired
+    public HybridLabRecommender(
+            UserLabInteractionRepository interactionRepository,
+            InteractionLogger interactionLogger,
+            LabEmbeddingRepository labEmbeddingRepository,
+            LabAndListingEmbeddingListener embeddingListener,
+            AiModelRouter aiModelRouter,
+            @Nullable CommunityFacade communityFacade,
+            @Nullable IamFacade iamFacade
+    ) {
         this.interactionRepository = interactionRepository;
         this.interactionLogger = interactionLogger;
         this.labEmbeddingRepository = labEmbeddingRepository;
         this.embeddingListener = embeddingListener;
         this.aiModelRouter = aiModelRouter;
+        this.communityFacade = communityFacade;
+        this.iamFacade = iamFacade;
         seedDefaultCandidateLabs();
     }
 
@@ -155,12 +182,14 @@ public class HybridLabRecommender {
                         .wCb(W_CB_COLD)
                         .wGeo(W_GEO_COLD)
                         .wSla(W_SLA_COLD)
+                        .wCommunity(W_COMMUNITY_COLD)
                         .build()
                 : WeightsAppliedDto.builder()
                         .wCf(W_CF_STANDARD)
                         .wCb(W_CB_STANDARD)
                         .wGeo(W_GEO_STANDARD)
                         .wSla(W_SLA_STANDARD)
+                        .wCommunity(W_COMMUNITY_STANDARD)
                         .build();
 
         Map<UUID, Double> userNormalizedAffinities = interactionLogger.computeUserNormalizedAffinities(userId, now);
@@ -176,9 +205,12 @@ public class HybridLabRecommender {
                     .build();
         }
 
+        String quizText = query != null ? query.userStyleQuizText() : null;
+        Map<UUID, LabCommunitySignalDto> communitySignals = resolveCommunitySignals(userId, quizText, activeCandidates);
+
         float[] userPreferenceVector = buildUserPreferenceVector(
                 userId,
-                query != null ? query.userStyleQuizText() : null,
+                quizText,
                 userNormalizedAffinities
         );
 
@@ -189,6 +221,8 @@ public class HybridLabRecommender {
                 double cbScore,
                 double geoScore,
                 double slaScore,
+                double communityScore,
+                @Nullable LabCommunitySignalDto communitySignal,
                 double finalHybridScore
         ) {}
 
@@ -210,11 +244,14 @@ public class HybridLabRecommender {
             }
 
             double slaScore = computeSlaScore(lab);
+            LabCommunitySignalDto signalDto = communitySignals.get(lab.labId());
+            double communityScore = computeCommunityScore(lab, signalDto);
 
             double finalHybridScore = (weights.wCf() * cfScore)
                     + (weights.wCb() * cbScore)
                     + (weights.wGeo() * geoScore)
-                    + (weights.wSla() * slaScore);
+                    + (weights.wSla() * slaScore)
+                    + (weights.wCommunity() * communityScore);
 
             scoredList.add(new ScoredCandidate(
                     lab,
@@ -223,6 +260,8 @@ public class HybridLabRecommender {
                     round3(cbScore),
                     round3(geoScore),
                     round3(slaScore),
+                    round3(communityScore),
+                    signalDto,
                     round3(finalHybridScore)
             ));
         }
@@ -239,7 +278,8 @@ public class HybridLabRecommender {
                     sc.distanceKm(),
                     sc.cfScore(),
                     sc.cbScore(),
-                    sc.slaScore(),
+                    sc.communityScore(),
+                    sc.communitySignal(),
                     coldStartMode
             );
 
@@ -262,6 +302,7 @@ public class HybridLabRecommender {
                             .cbCosineScore(sc.cbScore())
                             .geoDecayScore(sc.geoScore())
                             .slaReliabilityScore(sc.slaScore())
+                            .communityScore(sc.communityScore())
                             .build())
                     .explanationVi(explanationVi)
                     .build());
@@ -281,9 +322,6 @@ public class HybridLabRecommender {
         }
     }
 
-    /**
-     * Section 2.1: Item-Based KNN Collaborative Filtering Score S_CF(u, l).
-     */
     public double computeItemBasedCfScore(
             UUID targetLabId,
             Map<UUID, Double> userAffinities,
@@ -303,7 +341,7 @@ public class HybridLabRecommender {
                     ? 1.0
                     : computeItemItemSimilarity(targetLabId, interactedLabId, globalUserLabMatrix);
             if (itemSim <= 0.0) {
-                itemSim = 0.45; // baseline domain correlation between active film labs
+                itemSim = 0.45;
             }
             numerator += itemSim * rUj;
             denominator += Math.abs(itemSim);
@@ -316,9 +354,6 @@ public class HybridLabRecommender {
         return Math.min(1.0, Math.max(0.0, knnPredicted));
     }
 
-    /**
-     * Section 2.3: Geolocation Proximity Score S_Geo(u, l) = exp(-d / 8.0) + pickup bonus.
-     */
     public static double computeGeoScore(double distanceKm, boolean supportsPickupDelivery) {
         double base = Math.exp(-Math.max(0.0, distanceKm) / GEO_DECAY_TAU_KM);
         if (distanceKm > 10.0 && supportsPickupDelivery) {
@@ -327,9 +362,6 @@ public class HybridLabRecommender {
         return Math.min(1.0, Math.max(0.0, base));
     }
 
-    /**
-     * Section 2.4 & 3.2: Operational Quality & SLA Score S_SLA(l).
-     */
     public static double computeSlaScore(CandidateLabProfile lab) {
         if (lab.reviewCount() <= 0 && lab.rollsProcessedLast30d() <= 0) {
             return NEW_LAB_SLA_PRIOR;
@@ -348,6 +380,22 @@ public class HybridLabRecommender {
         return (0.40 * rateOnTime) + (0.35 * sRating) + (0.25 * sTurnaround);
     }
 
+    public static double computeCommunityScore(CandidateLabProfile lab, @Nullable LabCommunitySignalDto signalDto) {
+        double reviewReputation = lab.reviewCount() > 0
+                ? Math.min(1.0, (lab.avgRating() / 5.0) * (1.0 - Math.exp(-lab.reviewCount() / 120.0)))
+                : 0.50;
+        if (signalDto == null) {
+            return Math.max(0.45, Math.min(1.0, reviewReputation));
+        }
+        boolean hasExplicitCommunityActivity = signalDto.highRatedMentionCount() > 0
+                || signalDto.styleMatchedReactionCount() > 0
+                || signalDto.styleMatchedBookmarkCount() > 0;
+        if (!hasExplicitCommunityActivity) {
+            return Math.max(0.45, Math.min(1.0, 0.50 * signalDto.normalizedCommunityScore() + 0.50 * reviewReputation));
+        }
+        return Math.max(0.0, Math.min(1.0, 0.75 * signalDto.normalizedCommunityScore() + 0.25 * reviewReputation));
+    }
+
     public static double haversineDistanceKm(double lat1, double lon1, double lat2, double lon2) {
         double dLat = Math.toRadians(lat2 - lat1);
         double dLon = Math.toRadians(lon2 - lon1);
@@ -358,6 +406,47 @@ public class HybridLabRecommender {
                 + Math.cos(rLat1) * Math.cos(rLat2) * Math.pow(Math.sin(dLon / 2.0), 2);
         double c = 2.0 * Math.atan2(Math.sqrt(a), Math.sqrt(1.0 - a));
         return EARTH_RADIUS_KM * c;
+    }
+
+    private Map<UUID, LabCommunitySignalDto> resolveCommunitySignals(
+            @Nullable UUID userId,
+            @Nullable String quizText,
+            List<CandidateLabProfile> candidates
+    ) {
+        if (communityFacade == null || candidates.isEmpty()) {
+            return Map.of();
+        }
+        Map<String, Object> viewerStylePrefs = new LinkedHashMap<>();
+        if (userId != null && iamFacade != null) {
+            try {
+                Map<String, Object> stored = iamFacade.getUserStylePreferences(userId);
+                if (stored != null) {
+                    viewerStylePrefs.putAll(stored);
+                }
+            } catch (Exception ignored) {
+            }
+        }
+        if (StringUtils.hasText(quizText)) {
+            viewerStylePrefs.put("styleQuizText", quizText);
+        }
+
+        List<LabSignalTarget> targets = candidates.stream()
+                .map(c -> new LabSignalTarget(
+                        c.labId(),
+                        c.slug(),
+                        c.name(),
+                        c.supportedProcesses(),
+                        c.scannerModels()
+                ))
+                .toList();
+
+        try {
+            Map<UUID, LabCommunitySignalDto> fetched = communityFacade.getCommunitySignalsForLabs(targets, viewerStylePrefs);
+            return fetched != null ? fetched : Map.of();
+        } catch (Exception ex) {
+            log.debug("Fallback without CommunityFacade signals: {}", ex.getMessage());
+            return Map.of();
+        }
     }
 
     private float[] buildUserPreferenceVector(
@@ -525,7 +614,8 @@ public class HybridLabRecommender {
             Double distanceKm,
             double cfScore,
             double cbScore,
-            double slaScore,
+            double communityScore,
+            @Nullable LabCommunitySignalDto communitySignal,
             boolean coldStartMode
     ) {
         String scanners = lab.scannerModels() != null && !lab.scannerModels().isEmpty()
@@ -544,6 +634,17 @@ public class HybridLabRecommender {
 
         if (!coldStartMode && cfScore >= 0.70) {
             sb.append("; được nhiều người chơi film có gu tương tự bạn đặt tráng lặp lại");
+        }
+        if (communitySignal != null && (communitySignal.highRatedMentionCount() > 0 || communitySignal.styleMatchedBookmarkCount() > 0)) {
+            sb.append(String.format(Locale.ROOT,
+                    "; được cộng đồng AnalogHub đề xuất cao (%d thảo luận/bài viết uy tín, %d lượt lưu & tương tác từ người chơi cùng gu)",
+                    communitySignal.highRatedMentionCount(),
+                    communitySignal.styleMatchedBookmarkCount() + communitySignal.styleMatchedReactionCount()));
+        } else if (communityScore >= 0.70) {
+            sb.append(String.format(Locale.ROOT,
+                    "; nhận đánh giá tích cực từ cộng đồng người chơi film (%d lượt đánh giá %.2f★)",
+                    lab.reviewCount(),
+                    lab.avgRating()));
         }
         if (distanceKm != null) {
             sb.append(String.format(Locale.ROOT, "; cách bạn %.1fkm", distanceKm));

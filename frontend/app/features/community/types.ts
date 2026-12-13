@@ -11,6 +11,7 @@ export interface ArticleSummary {
   excerpt: string;
   category: string;
   coverImageUrl?: string | null;
+  status?: string;
   authorExpert: CommunityAuthorSummary;
   likeCount: number;
   bookmarkCount: number;
@@ -26,7 +27,9 @@ export interface ArticleDetail {
   contentMarkdown: string;
   category: string;
   coverImageUrl?: string | null;
+  coverImageKey?: string | null;
   status?: string;
+  version?: number;
   authorExpert: CommunityAuthorSummary;
   stats: {
     likeCount: number;
@@ -85,9 +88,20 @@ export interface CreateDiscussionInput {
 export interface CreateArticleInput {
   title: string;
   category: string;
+  coverImageKey?: string;
   coverImageS3Key?: string;
   contentMarkdown: string;
+  publishNow?: boolean;
   publishImmediately?: boolean;
+}
+
+export interface UpdateArticleInput {
+  title: string;
+  category: string;
+  coverImageKey?: string;
+  contentMarkdown: string;
+  status: string;
+  version: number;
 }
 
 export interface WorkshopItem {
@@ -108,6 +122,18 @@ export interface WorkshopItem {
   isDemo?: boolean;
 }
 
+export interface CreateWorkshopInput {
+  workshopType: string;
+  hostLabId?: string;
+  title: string;
+  descriptionMarkdown: string;
+  locationAddress: string;
+  startTime: string;
+  endTime: string;
+  maxParticipants: number;
+  ticketPriceVnd: number;
+}
+
 export interface WorkshopRegistrationResult {
   registrationId: string;
   workshopId: string;
@@ -116,6 +142,19 @@ export interface WorkshopRegistrationResult {
   paymentPurpose?: string | null;
   checkinCode: string;
   createdAt?: string | null;
+}
+
+export interface WorkshopCheckInResult {
+  registrationId: string;
+  workshopId: string;
+  participant: {
+    userId: string;
+    fullName: string;
+    phone?: string | null;
+  };
+  checkinCode: string;
+  status: string;
+  checkedInAt: string;
 }
 
 export interface CommunityComment {
@@ -150,4 +189,23 @@ export interface ReactionUpdatedResult {
   reactionType: string;
   active: boolean;
   currentCount: number;
+}
+
+export type ReportTargetType =
+  | "EXPERT_ARTICLE"
+  | "DISCUSSION_POST"
+  | "COMMENT"
+  | "MARKETPLACE_LISTING"
+  | "WORKSHOP";
+
+export interface SubmitContentReportInput {
+  targetType: ReportTargetType;
+  targetId: string;
+  reasonCode: string;
+  details: string;
+}
+
+export interface ContentReportResult {
+  reportId?: string;
+  status?: string;
 }

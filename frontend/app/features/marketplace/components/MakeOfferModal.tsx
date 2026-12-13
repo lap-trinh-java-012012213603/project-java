@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from "react";
 import { useMutation, useQuery } from "@tanstack/react-query";
 import { ArrowLeftRight, HandCoins } from "lucide-react";
-import { useNavigate } from "react-router";
+import { useLocation, useNavigate } from "react-router";
+import { buildLoginRedirectUrl } from "@/shared/components/auth/RoleGuard";
 import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
 import { Button } from "@/shared/components/ui/Button";
@@ -27,6 +28,7 @@ export const MakeOfferModal: React.FC<MakeOfferModalProps> = ({
   onClose,
   listing,
 }) => {
+  const location = useLocation();
   const navigate = useNavigate();
   const isAuthenticated = useAuthStore((s) => s.isAuthenticated);
 
@@ -114,7 +116,7 @@ export const MakeOfferModal: React.FC<MakeOfferModalProps> = ({
     if (!isAuthenticated && !listing.isDemo) {
       notifyError("Vui lòng đăng nhập để gửi đề nghị thương lượng");
       onClose();
-      navigate("/auth/login");
+      navigate(buildLoginRedirectUrl(location.pathname, location.search));
       return;
     }
 

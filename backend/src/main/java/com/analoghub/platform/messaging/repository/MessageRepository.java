@@ -31,4 +31,17 @@ public interface MessageRepository extends JpaRepository<Message, UUID> {
     );
 
     Optional<Message> findFirstByConversationIdOrderByCreatedAtDescIdDesc(UUID conversationId);
+
+    @Query(value = """
+            SELECT * FROM msg_messages
+            WHERE conversation_id = :conversationId
+              AND message_type = 'OFFER_CARD'
+              AND metadata_payload ->> 'offerId' = :offerId
+            ORDER BY created_at ASC
+            LIMIT 1
+            """, nativeQuery = true)
+    Optional<Message> findOfferCardMessage(
+            @Param("conversationId") UUID conversationId,
+            @Param("offerId") String offerId
+    );
 }

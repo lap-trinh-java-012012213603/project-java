@@ -1,0 +1,185 @@
+server:
+  port: 0
+  error:
+    include-message: always
+
+spring:
+  application:
+    name: analoghub-backend-test
+
+  threads:
+    virtual:
+      enabled: true
+
+  task:
+    scheduling:
+      enabled: false
+
+  modulith:
+    detection-strategy: direct-sub-packages
+    events:
+      republish-outstanding-events-on-restart: false
+      completion-mode: update
+      staleness:
+        check-interval: 10m
+        published: 30s
+
+  datasource:
+    hikari:
+      maximum-pool-size: 20
+      minimum-idle: 2
+      connection-timeout: 10000
+
+  jpa:
+    open-in-view: false
+    show-sql: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: false
+        jdbc:
+          time_zone: UTC
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ""
+      timeout: 1000ms
+
+  elasticsearch:
+    uris: http://localhost:9200
+    connection-timeout: 1s
+    socket-timeout: 2s
+
+  security:
+    oauth2:
+      client:
+        registration:
+          google:
+            client-id: test-google-client-id
+            client-secret: test-google-client-secret
+
+springdoc:
+  api-docs:
+    enabled: true
+    path: /v3/api-docs
+  swagger-ui:
+    enabled: false
+    path: /swagger-ui.html
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      group:
+        readiness:
+          include: readinessState
+        liveness:
+          include: livenessState
+  health:
+    db:
+      enabled: false
+    redis:
+      enabled: false
+    elasticsearch:
+      enabled: false
+    minio:
+      enabled: false
+    mail:
+      enabled: false
+    backup:
+      enabled: false
+
+app:
+  rate-limit:
+    redis-enabled: false
+
+  outbox:
+    stale-threshold-seconds: 30
+    max-retry-attempts: 5
+
+  search:
+    index-init-enabled: false
+
+  websocket:
+    endpoint: /ws
+    allowed-origins: "http://localhost:3000,http://localhost:5173"
+    app-destination-prefix: /app
+    broker-topic-prefix: /topic
+    broker-queue-prefix: /queue
+    user-destination-prefix: /user
+
+  openapi:
+    title: AnalogHub API (Test)
+    version: 2.0.0
+    description: AnalogHub Film Photography Platform API
+    contact-name: AnalogHub Team
+    contact-email: dev@analoghub.vn
+
+  cors:
+    allowed-origins: "http://localhost:3000,http://localhost:5173"
+    allowed-methods: "GET,POST,PUT,PATCH,DELETE,OPTIONS"
+    allowed-headers: "*"
+    exposed-headers: "Authorization,X-Request-Id"
+    allow-credentials: true
+    max-age: 3600
+
+  redis:
+    trusted-package: com.analoghub.platform.
+    cache-ttl-minutes: 30
+
+  jwt:
+    secret: "AnalogHubTestOnlyJwtSecretKeyChangeMeBeforeProduction2026SuperLong!"
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+
+  storage:
+    endpoint: http://127.0.0.1:1
+    region: ap-southeast-1
+    access-key: testadmin
+    secret-key: testadmin123
+    bucket-name: analoghub-media
+    public-base-url: http://localhost:9000/analoghub-media
+    presign-put-expiration-minutes: 15
+    presign-get-expiration-minutes: 60
+    max-avatar-bytes: 5242880
+    max-public-media-bytes: 10485760
+    max-scan-thumb-bytes: 2097152
+    max-scan-preview-bytes: 10485760
+    max-scan-original-bytes: 26214400
+
+  ai:
+    rag:
+      seed-loader-enabled: false
+    ollama:
+      enabled: false
+      base-url: http://localhost:11434
+      chat-model: gemma3:4b
+      pro-model: gemma3:4b
+      vision-model: gemma3:4b
+      embedding-model: nomic-embed-text
+      embedding-dimensions: 768
+      temperature: 0.2
+      max-output-tokens: 512
+      keep-alive: 5m
+      connect-timeout-seconds: 2
+      read-timeout-seconds: 5
+    rate-limit:
+      requests-per-minute: 20
+      requests-per-day: 200
+
+  vnpay:
+    tmn-code: TEST_TMN_CODE
+    hash-secret: TEST_VNPAY_HASH_SECRET_PLACEHOLDER
+    pay-url: https://sandbox.vnpayment.vn/paymentv2/vpcpay.html
+    return-url: http://localhost:3000/orders/payment-callback

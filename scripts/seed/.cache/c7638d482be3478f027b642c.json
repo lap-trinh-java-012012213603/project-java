@@ -1,0 +1,543 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "97556768": {
+        "pageid": 97556768,
+        "ns": 6,
+        "title": "File:-54 Film processing setup.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2693892,
+            "width": 5983,
+            "height": 7479,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/-54_Film_processing_setup.jpg/1280px--54_Film_processing_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1600,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/-54_Film_processing_setup.jpg/3840px--54_Film_processing_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/-54_Film_processing_setup.jpg/1280px--54_Film_processing_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1600,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/-54_Film_processing_setup.jpg/3840px--54_Film_processing_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/-54_Film_processing_setup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:-54_Film_processing_setup.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/97556768",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-12-14 13:42:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "-54 Film processing setup",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Darkrooms|Self-published work|JOBO tank",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Flim process",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2020-12-11 03:25:31",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Park_taeho&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Park taeho (page does not exist)\">Park taeho</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "21232520": {
+        "pageid": 21232520,
+        "ns": 6,
+        "title": "File:Jobo CPE 2.JPG",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4975798,
+            "width": 3594,
+            "height": 2226,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jobo_CPE_2.JPG/1280px-Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 793,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Jobo_CPE_2.JPG/1280px-Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 793,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jobo_CPE_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jobo_CPE_2.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21232520",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-09-10 15:45:51",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jobo CPE 2",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Self-published work|Photography accessories|Jobo|Images uploaded by Jacopo188|Film and Print Processors",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "JOBO CPE2 Process system",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2012-06-23 14:37:48",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Jacopo188\" title=\"User:Jacopo188\">Jacopo188</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "788086": {
+        "pageid": 788086,
+        "ns": 6,
+        "title": "File:Jobo tank.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 6193,
+            "width": 250,
+            "height": 193,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jobo_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 988,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jobo_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 988
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jobo_tank.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Jobo_tank.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/788086",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2006-05-16 13:46:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Jobo tank",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "GFDL|License migration completed|JOBO tank",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Jobo processing tank",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2006-05-16",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "via email by JOBO public relations &amp; marketing departement",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Jobo AG",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "GFDL accepted via eMail",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "http://creativecommons.org/licenses/by-sa/3.0/",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "155193394": {
+        "pageid": 155193394,
+        "ns": 6,
+        "title": "File:Juliet in our apartment at the Randolph, on Capitol Hill, Seattle. This was shot with my Sinar P and Fujinon W 250mm f-6.3 on Ilford Delta 100, processed in my Jobo CPP2 in Portrait Pyro, 1-100, 9-00, 20C - Flickr - Jay DeFehr.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11934647,
+            "width": 4318,
+            "height": 5398,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Juliet_in_our_apartment_at_the_Randolph%2C_on_Capitol_Hill%2C_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100%2C_processed_in_my_Jobo_CPP2_in_Portrait_Pyro%2C_1-100%2C_9-00%2C_20C_-_Flickr_-_Jay_DeFehr.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1600,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Juliet_in_our_apartment_at_the_Randolph%2C_on_Capitol_Hill%2C_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100%2C_processed_in_my_Jobo_CPP2_in_Portrait_Pyro%2C_1-100%2C_9-00%2C_20C_-_Flickr_-_Jay_DeFehr.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Juliet_in_our_apartment_at_the_Randolph%2C_on_Capitol_Hill%2C_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100%2C_processed_in_my_Jobo_CPP2_in_Portrait_Pyro%2C_1-100%2C_9-00%2C_20C_-_Flickr_-_Jay_DeFehr.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1600,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Juliet_in_our_apartment_at_the_Randolph%2C_on_Capitol_Hill%2C_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100%2C_processed_in_my_Jobo_CPP2_in_Portrait_Pyro%2C_1-100%2C_9-00%2C_20C_-_Flickr_-_Jay_DeFehr.jpg/3840px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Juliet_in_our_apartment_at_the_Randolph%2C_on_Capitol_Hill%2C_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100%2C_processed_in_my_Jobo_CPP2_in_Portrait_Pyro%2C_1-100%2C_9-00%2C_20C_-_Flickr_-_Jay_DeFehr.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Juliet_in_our_apartment_at_the_Randolph,_on_Capitol_Hill,_Seattle._This_was_shot_with_my_Sinar_P_and_Fujinon_W_250mm_f-6.3_on_Ilford_Delta_100,_processed_in_my_Jobo_CPP2_in_Portrait_Pyro,_1-100,_9-00,_20C_-_Flickr_-_Jay_DeFehr.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/155193394",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-11-15 03:54:55",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Juliet in our apartment at the Randolph, on Capitol Hill, Seattle. This was shot with my Sinar P and Fujinon W 250mm f-6.3 on Ilford Delta 100, processed in my Jobo CPP2 in Portrait Pyro, 1-100, 9-00, 20C - Flickr - Jay DeFehr",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Portraits|Portrait photographs of women|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore|Photographs taken on 2024-11-06|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Juliet in our apartment at the Randolph, on Capitol Hill, Seattle. This was shot with my Sinar P and Fujinon W 250mm f/6.3 on Ilford Delta 100, processed in my Jobo CPP2 in Portrait Pyro, 1:100, 9:00, 20C",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 6 November 2024, 16:04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/jay_defehr/54122085229/\">Flickr</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/50841206@N02\">Jay DeFehr</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "91955962": {
+        "pageid": 91955962,
+        "ns": 6,
+        "title": "File:Michigan barn - Flickr - Matt Callow.jpg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 215171,
+            "width": 700,
+            "height": 446,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Michigan_barn_-_Flickr_-_Matt_Callow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 816,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/1/19/Michigan_barn_-_Flickr_-_Matt_Callow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 816
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Michigan_barn_-_Flickr_-_Matt_Callow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Michigan_barn_-_Flickr_-_Matt_Callow.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/91955962",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2020-07-06 06:03:28",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Michigan barn - Flickr - Matt Callow",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Barns in Michigan|Photographs taken on 2006-08-17|Flickr images reviewed by FlickreviewR 2|Flickr files uploaded by Red panda bot|Photos in Flickr Explore|Photographs taken on expired film",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>First attempt at processing colour film (C41) at home, practising with an old roll of expired Kodak Gold 100 I've had kicking around, that I exposed in a now-forgotten camera a couple of winters ago. I used a Jobo press kit in my regular Patterson small tank.\n</p><p>Obviously the colours aren't \"correct\", but I don't really care about that. It's tricky to hit and then stay at the specified 102°F, not least because I have doubts about my thermometer. \n</p><p>Not having a print to work from, I scanned the negative with the scanner set to full automatic mode, letting the software do the colour and contrast correction, rather than adjusting it myself in Photoshop. \n</p>\nWorks for me.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 17 August 2006, 16:28",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/blackcustard/217913539/\">Michigan barn</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49503154622@N01\">Matt Callow</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "138307536": {
+        "pageid": 138307536,
+        "ns": 6,
+        "title": "File:Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070012.jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 7752698,
+            "width": 4544,
+            "height": 3013,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 530,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 530,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070012.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/138307536",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-30 12:31:52",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070012",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Minolta SR-T 101|Landscape, Architectural, and Urban Ensemble of Praça da República|Self-published work|Images from Wiki Loves Monuments 2023 in Brazil|Brazil photographs taken on 2023-09-07|Images from Wiki Loves Monuments 2023|Cultural heritage monuments in Brazil with known IDs|Files with coordinates missing SDC location of creation|Brazil images by Paul R. Burley|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments 2023 in Brazil - Pre-selection Round|Images from Wiki Loves Monuments 2023 in Brazil - Belém (Pará)|Images by Prburley in Wiki Loves Monuments 2023 in Brazil|Taken on Lomography Earl Grey 100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-1.452046",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-48.496186",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This image was uploaded as part of <a href=\"//commons.wikimedia.org/wiki/Commons:Wiki_Loves_Monuments_2023\" title=\"Commons:Wiki Loves Monuments 2023\">Wiki Loves Monuments 2023</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-09-07 07:20:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Prburley\" title=\"User:Prburley\">Paul R. Burley</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "138307538": {
+        "pageid": 138307538,
+        "ns": 6,
+        "title": "File:Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070017.jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 16287950,
+            "width": 6542,
+            "height": 4338,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 530,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 530,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070017.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/138307538",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-30 12:31:53",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070017",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Minolta SR-T 101|Landscape, Architectural, and Urban Ensemble of Praça da República|Self-published work|Images from Wiki Loves Monuments 2023 in Brazil|Brazil photographs taken on 2023-09-07|Images from Wiki Loves Monuments 2023|Cultural heritage monuments in Brazil with known IDs|Files with coordinates missing SDC location of creation|Brazil images by Paul R. Burley|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments 2023 in Brazil - Pre-selection Round|Images from Wiki Loves Monuments 2023 in Brazil - Belém (Pará)|Images by Prburley in Wiki Loves Monuments 2023 in Brazil|Taken on Lomography Earl Grey 100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-1.452046",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-48.496186",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This image was uploaded as part of <a href=\"//commons.wikimedia.org/wiki/Commons:Wiki_Loves_Monuments_2023\" title=\"Commons:Wiki Loves Monuments 2023\">Wiki Loves Monuments 2023</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-09-07 07:20:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Prburley\" title=\"User:Prburley\">Paul R. Burley</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "138307543": {
+        "pageid": 138307543,
+        "ns": 6,
+        "title": "File:Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070032.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 9155249,
+            "width": 5457,
+            "height": 3411,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 500,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg/960px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 500,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg/1920px-Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Desfile_Dia_da_Independ%C3%AAncia_Bel%C3%A9m_Par%C3%A1_MINOLTA_SRT-101_2023-000025070032.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/138307543",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2023-09-30 12:32:00",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Desfile Dia da Independência Belém Pará MINOLTA SRT-101 2023-000025070032",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Minolta SR-T 101|Landscape, Architectural, and Urban Ensemble of Praça da República|Self-published work|Images from Wiki Loves Monuments 2023 in Brazil|Brazil photographs taken on 2023-09-07|Images from Wiki Loves Monuments 2023|Cultural heritage monuments in Brazil with known IDs|Files with coordinates missing SDC location of creation|Brazil images by Paul R. Burley|Images from Wiki Loves Monuments missing SDC location of creation|Images from Wiki Loves Monuments 2023 in Brazil - Pre-selection Round|Images from Wiki Loves Monuments 2023 in Brazil - Belém (Pará)|Images by Prburley in Wiki Loves Monuments 2023 in Brazil|Taken on Lomography Earl Grey 100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "-1.452046",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-48.496186",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This image was uploaded as part of <a href=\"//commons.wikimedia.org/wiki/Commons:Wiki_Loves_Monuments_2023\" title=\"Commons:Wiki Loves Monuments 2023\">Wiki Loves Monuments 2023</a>.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2023-09-07 07:20:03",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Prburley\" title=\"User:Prburley\">Paul R. Burley</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "70066194": {
+        "pageid": 70066194,
+        "ns": 6,
+        "title": "File:Marking the Film.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1365842,
+            "width": 2304,
+            "height": 2304,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Marking_the_Film.jpg/960px-Marking_the_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 800,
+            "thumbheight": 800,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Marking_the_Film.jpg/1920px-Marking_the_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Marking_the_Film.jpg/960px-Marking_the_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 800,
+              "height": 800,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Marking_the_Film.jpg/1920px-Marking_the_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Marking_the_Film.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Marking_the_Film.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/70066194",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2018-06-19 16:59:42",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Marking the Film",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Film Swap|Self-published work|Unidentified cameras|Lomography Earl Grey 100",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Before loading film, the first film swapper marks the film, aligned to the frame. The second film swapper, by aligning the marks on the film, makes sure that he/she shoots on the same frame as the first swapper did.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2018-06-19",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Veera.sj\" title=\"User:Veera.sj\">Veera.sj</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

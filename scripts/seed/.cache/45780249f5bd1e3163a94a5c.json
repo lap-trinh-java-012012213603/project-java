@@ -1,0 +1,479 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 4,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "125342303": {
+        "pageid": 125342303,
+        "ns": 6,
+        "title": "File:Mt. Olympus in daytime from Cottonwood Heights, UT.tif",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 11124486,
+            "width": 4151,
+            "height": 3019,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif/lossy-page1-1280px-Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 931,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif/lossy-page1-3840px-Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif/lossy-page1-1280px-Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 931,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif/lossy-page1-3840px-Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Mt._Olympus_in_daytime_from_Cottonwood_Heights%2C_UT.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Mt._Olympus_in_daytime_from_Cottonwood_Heights,_UT.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/125342303",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2022-11-12 19:23:32",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Mt. Olympus in daytime from Cottonwood Heights, UT",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mount Olympus (Utah)|Lomography|110 film|Cottonwood Heights, Utah|Self-published work",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Mt. Olympus in daytime from Cottonwood Heights, UT shot on Lomography LomoChrome Purple XR",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2022-11-10",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bigbear213&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bigbear213 (page does not exist)\">Bigbear213</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/tiff"
+          }
+        ]
+      },
+      "152310416": {
+        "pageid": 152310416,
+        "ns": 6,
+        "title": "File:萬座毛 Okinawa, Japan Lomo LC-A+ (22018620434).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3187971,
+            "width": 3089,
+            "height": 2048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 849,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 849,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822018620434%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa,_Japan_Lomo_LC-A%2B_(22018620434).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152310416",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07 02:59:13",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "萬座毛 Okinawa, Japan Lomo LC-A+ (22018620434)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Manzamo|Flickr images missing SDC inception|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "26.505056",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "127.850217",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>2015/10/26 又再次前往日本，又再次前往沖繩，只是用不同的相機與底片拍攝。\n</p><p>Lomo LC-A+\nLomography LomoChrome Purple XR 100-400\n</p>\n2190-0040",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-11-01 00:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/toomore/22018620434/\">萬座毛 Okinawa, Japan / Lomo LC-A+</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92438116@N00\">Toomore Chiang</a> from Taipei, Taiwan",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "152310417": {
+        "pageid": 152310417,
+        "ns": 6,
+        "title": "File:萬座毛 Okinawa, Japan Lomo LC-A+ (22020233973).jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3549366,
+            "width": 3089,
+            "height": 2048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 849,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 849,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822020233973%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa,_Japan_Lomo_LC-A%2B_(22020233973).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152310417",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07 02:59:12",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "萬座毛 Okinawa, Japan Lomo LC-A+ (22020233973)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Manzamo|Flickr images missing SDC inception|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "26.505056",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "127.850217",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>2015/10/26 又再次前往日本，又再次前往沖繩，只是用不同的相機與底片拍攝。\n</p><p>Lomo LC-A+\nLomography LomoChrome Purple XR 100-400\n</p>\n2190-0041",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-11-01 00:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/toomore/22020233973/\">萬座毛 Okinawa, Japan / Lomo LC-A+</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92438116@N00\">Toomore Chiang</a> from Taipei, Taiwan",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "152310419": {
+        "pageid": 152310419,
+        "ns": 6,
+        "title": "File:萬座毛 Okinawa, Japan Lomo LC-A+ (22652611551).jpg",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 3959522,
+            "width": 3089,
+            "height": 2048,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 849,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg/1280px-%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 849,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa%2C_Japan_Lomo_LC-A%2B_%2822652611551%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%E8%90%AC%E5%BA%A7%E6%AF%9B_Okinawa,_Japan_Lomo_LC-A%2B_(22652611551).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/152310419",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2024-09-07 02:59:16",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "萬座毛 Okinawa, Japan Lomo LC-A+ (22652611551)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Manzamo|Flickr images missing SDC inception|Files with coordinates missing SDC location of creation|Flickr images reviewed by FlickreviewR 2|Flickr images missing SDC published in",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "26.505056",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "127.850217",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>2015/10/26 又再次前往日本，又再次前往沖繩，只是用不同的相機與底片拍攝。\n</p><p>Lomo LC-A+\nLomography LomoChrome Purple XR 100-400\n</p>\n2190-0039",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-11-01 00:06",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/toomore/22652611551/\">萬座毛 Okinawa, Japan / Lomo LC-A+</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/92438116@N00\">Toomore Chiang</a> from Taipei, Taiwan",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "batchcomplete": "",
+  "continue": {
+    "gsroffset": 5,
+    "continue": "gsroffset||"
+  },
+  "query": {
+    "pages": {
+      "11835571": {
+        "pageid": 11835571,
+        "ns": 6,
+        "title": "File:Kiev 88 and Arsat fisheye.jpeg",
+        "index": 5,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2301266,
+            "width": 3540,
+            "height": 2832,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kiev_88_and_Arsat_fisheye.jpeg/1280px-Kiev_88_and_Arsat_fisheye.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1024,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kiev_88_and_Arsat_fisheye.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Kiev_88_and_Arsat_fisheye.jpeg/1280px-Kiev_88_and_Arsat_fisheye.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1024,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kiev_88_and_Arsat_fisheye.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Kiev_88_and_Arsat_fisheye.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kiev_88_and_Arsat_fisheye.jpeg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/11835571",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2010-10-20 18:56:26",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kiev 88 and Arsat fisheye",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D700|Kiev 88|Self-published work|Arsat fisheye lenses",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Kiev 88 medium format camera with his MC Volna-3 standard lens and Arsat Fisheye",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-10-20",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "Andrea Blankenstijn",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "13952558": {
+        "pageid": 13952558,
+        "ns": 6,
+        "title": "File:Kiev 88 with 80mm lens.JPG",
+        "index": 2,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 1089089,
+            "width": 1738,
+            "height": 1576,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kiev_88_with_80mm_lens.JPG/1280px-Kiev_88_with_80mm_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1161,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kiev_88_with_80mm_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Kiev_88_with_80mm_lens.JPG/1280px-Kiev_88_with_80mm_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1161,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kiev_88_with_80mm_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Kiev_88_with_80mm_lens.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kiev_88_with_80mm_lens.JPG",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/13952558",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2011-02-26 12:59:18",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kiev 88 with 80mm lens",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D2H|Kiev 88|Attribution only license",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "A Kiev 88 with TTL metering prism and an Arsat 80mm f/2.8 lens.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Collard\" title=\"User:Collard\">Lewis Collard</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "Use freely for any purpose, but wherever it is possible please give a link to <a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://lewiscollard.com\" href=\"https://lewiscollard.com\">http://lewiscollard.com</a> or <a rel=\"nofollow\" class=\"external text\" data-mw-original-href=\"http://lewiscollard.com/cameras/kiev-88-ttl/\" href=\"https://lewiscollard.com/cameras/kiev-88-ttl/\">my page on the Kiev 88</a>. Thanks! :)",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Attribution",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Lewis Collard",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "20246441": {
+        "pageid": 20246441,
+        "ns": 6,
+        "title": "File:Kiev 88 with 80mm lens edited background.jpg",
+        "index": 4,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 393395,
+            "width": 1738,
+            "height": 1576,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kiev_88_with_80mm_lens_edited_background.jpg/1280px-Kiev_88_with_80mm_lens_edited_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 1161,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kiev_88_with_80mm_lens_edited_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kiev_88_with_80mm_lens_edited_background.jpg/1280px-Kiev_88_with_80mm_lens_edited_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 1161,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kiev_88_with_80mm_lens_edited_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Kiev_88_with_80mm_lens_edited_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Kiev_88_with_80mm_lens_edited_background.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/20246441",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-07-13 10:21:31",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Kiev 88 with 80mm lens edited background",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D2H|Kiev 88|Attribution only license",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "This photo taken by <a href=\"//commons.wikimedia.org/wiki/User:Collard\" title=\"User:Collard\">Lewis Collard</a>. Background edited by me.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-02-26",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Collard\" title=\"User:Collard\">Lewis Collard</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Collard\" title=\"User:Collard\">Lewis Collard</a>, <a href=\"//commons.wikimedia.org/wiki/User:Kirsim\" title=\"User:Kirsim\">Kirsim</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "Attribution",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "Lewis Collard",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "30315342": {
+        "pageid": 30315342,
+        "ns": 6,
+        "title": "File:Киев-88 (Kiev 88).jpg",
+        "index": 3,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 5739264,
+            "width": 4011,
+            "height": 2613,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg/1280px-%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1280,
+            "thumbheight": 834,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg/3840px-%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg/1280px-%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 834,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg/3840px-%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%D0%9A%D0%B8%D0%B5%D0%B2-88_%28Kiev_88%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%B5%D0%B2-88_(Kiev_88).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/30315342",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2013-12-24 13:56:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Киев-88 (Kiev 88)",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Nikon D1X|Kiev 88|Flickr images reviewed by FlickreviewR|Files uploaded from Flickr by Jacopo Werther",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<p>The Kiev 88 is the most well-known of the Kiev cameras. Produced by the Arsenal factory in Ukraine, the Kiev 88 was a slight revision of the Salyut which in turn was a copy of the Hasselblad 1600 F.\n</p><p>The Kiev 88 is best known as an inexpensive entry-level medium format SLR. Quality control is generally understood to be rather poor on these cameras.\n</p><p>There are, however, some very high-quality lenses available for Kiev-88 cameras at very low prices. The most well-known is the Arsat 30mm f/3.5 fisheye lens, available for around $200, whose nearest rival bears a price tag closer to $6000.\n</p>\nThe Kiev 88 originally used a screw thread but was later modified to take the Pentacon Six mount. This version is called the Kiev 88СМ.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2011-03-13 13:50",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/photos/idmsoul/8079556734/\">Kiev88</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/49297411@N06\">KlukovkinPhotography</a> from Zurich, Switzerland",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY 2.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution 2.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by/2.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-2.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      },
+      "32620783": {
+        "pageid": 32620783,
+        "ns": 6,
+        "title": "File:Киев 88 TTL.jpg",
+        "index": 1,
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 110369,
+            "width": 1280,
+            "height": 853,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D0%9A%D0%B8%D0%B5%D0%B2_88_TTL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1280,
+            "thumbheight": 853,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D0%9A%D0%B8%D0%B5%D0%B2_88_TTL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1280,
+              "height": 853
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D0%9A%D0%B8%D0%B5%D0%B2_88_TTL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B8%D0%B5%D0%B2_88_TTL.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32620783",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-05-06 15:16:04",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Киев 88 TTL",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Images with watermarks|Kiev 88|Self-published work|Volna lenses",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Фотокамера Киев-88 TTL",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2014-05-07 00:10:21",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:DARTVENOM\" title=\"User:DARTVENOM\">Виктор DARTVENOM Горелов</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            },
+            "mime": "image/jpeg"
+          }
+        ]
+      }
+    }
+  }
+}

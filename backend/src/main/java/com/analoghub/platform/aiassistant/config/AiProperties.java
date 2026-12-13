@@ -41,6 +41,10 @@ public class AiProperties {
         private String keepAlive = "30m";
         private int connectTimeoutSeconds = 5;
         private int readTimeoutSeconds = 120;
+        private int maxConcurrentRequests = 3;
+        private int bulkheadAcquireTimeoutSeconds = 15;
+        private long embeddingCacheTtlHours = 6;
+        private long ragCacheTtlMinutes = 30;
     }
 
     @Getter

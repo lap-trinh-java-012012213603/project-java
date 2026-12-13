@@ -38,9 +38,12 @@ import com.analoghub.platform.aiassistant.service.rag.RagRetrievalService.Scored
 import com.analoghub.platform.common.exception.BusinessException;
 import com.analoghub.platform.common.exception.ErrorCode;
 import com.analoghub.platform.common.exception.ResourceNotFoundException;
+import com.fasterxml.jackson.databind.ObjectMapper;
 import lombok.extern.slf4j.Slf4j;
+import org.jspecify.annotations.Nullable;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.io.ClassPathResource;
+import org.springframework.data.redis.core.StringRedisTemplate;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.util.StringUtils;
@@ -49,18 +52,23 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
+import java.security.MessageDigest;
+import java.time.Duration;
 import java.time.Instant;
 import java.util.ArrayList;
+import java.util.HexFormat;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.stream.Collectors;
 
 @Slf4j
 @Service
 public class RagChatService {
 
+    public static final String RAG_CACHE_KEY_PREFIX = "ai:cache:rag:";
     public static final String PROMPT_TEMPLATE_PATH = "prompts/rag/rag-system-prompt-v1.0.st";
     public static final String PROMPT_KEY_RAG_CHAT = "rag-system-prompt";
     public static final String PROMPT_VERSION = "rag-v1.0";
@@ -278,12 +286,13 @@ public class RagChatService {
     private final InputGuardrail inputGuardrail;
     private final OutputGuardrail outputGuardrail;
     private final CitationVerifier citationVerifier;
+    private final @Nullable StringRedisTemplate stringRedisTemplate;
+    private final ObjectMapper objectMapper;
     private final String systemPromptTemplate;
 
     private final Map<UUID, SessionMetadata> sessionMetadataCache = new ConcurrentHashMap<>();
     private final Map<UUID, MessageMetadata> messageMetadataCache = new ConcurrentHashMap<>();
 
-    @Autowired
     public RagChatService(
             AiChatSessionRepository sessionRepository,
             AiChatMessageRepository messageRepository,
@@ -295,6 +304,35 @@ public class RagChatService {
             OutputGuardrail outputGuardrail,
             CitationVerifier citationVerifier
     ) {
+        this(
+                sessionRepository,
+                messageRepository,
+                ragRetrievalService,
+                aiModelRouter,
+                aiProperties,
+                aiCostEstimator,
+                inputGuardrail,
+                outputGuardrail,
+                citationVerifier,
+                null,
+                null
+        );
+    }
+
+    @Autowired
+    public RagChatService(
+            AiChatSessionRepository sessionRepository,
+            AiChatMessageRepository messageRepository,
+            RagRetrievalService ragRetrievalService,
+            AiModelRouter aiModelRouter,
+            AiProperties aiProperties,
+            AiCostEstimator aiCostEstimator,
+            InputGuardrail inputGuardrail,
+            OutputGuardrail outputGuardrail,
+            CitationVerifier citationVerifier,
+            @Nullable StringRedisTemplate stringRedisTemplate,
+            @Nullable ObjectMapper objectMapper
+    ) {
         this.sessionRepository = sessionRepository;
         this.messageRepository = messageRepository;
         this.ragRetrievalService = ragRetrievalService;
@@ -304,6 +342,8 @@ public class RagChatService {
         this.inputGuardrail = inputGuardrail != null ? inputGuardrail : new InputGuardrail();
         this.outputGuardrail = outputGuardrail != null ? outputGuardrail : new OutputGuardrail();
         this.citationVerifier = citationVerifier != null ? citationVerifier : new CitationVerifier();
+        this.stringRedisTemplate = stringRedisTemplate;
+        this.objectMapper = objectMapper != null ? objectMapper : new ObjectMapper();
         this.systemPromptTemplate = loadSystemPromptTemplate();
     }
 
@@ -581,30 +621,49 @@ public class RagChatService {
 
         List<ScoredChunk> contextChunks = retrievalResult.selectedChunks();
         List<LlmMessage> recentHistory = buildRecentHistory(existingMessages);
-        String renderedSystemPrompt = renderSystemPrompt(contextChunks, recentHistory, sanitizedQuestion);
-
-        LlmPromptRequest llmRequest = LlmPromptRequest.builder()
-                .systemInstruction(renderedSystemPrompt)
-                .history(recentHistory)
-                .userPrompt(sanitizedQuestion)
-                .temperature(aiProperties.getOllama().getTemperature())
-                .maxOutputTokens(aiProperties.getOllama().getMaxOutputTokens())
-                .responseSchemaJson(STRUCTURED_RESPONSE_SCHEMA_JSON)
-                .promptKey(PROMPT_KEY_RAG_CHAT)
-                .promptVersion(PROMPT_VERSION)
-                .build();
-
-        StructuredLlmResponse<RagStructuredOutput> structuredResponse = aiModelRouter.generateStructured(
-                userId,
-                AiModelRouter.FEATURE_RAG_CHAT,
-                effectiveProvider,
-                llmRequest,
-                RagStructuredOutput.class
+        String renderedSystemPrompt = renderSystemPrompt(
+                contextChunks,
+                recentHistory,
+                sanitizedQuestion,
+                retrievalResult.knowledgeGraphContext()
         );
 
-        RagStructuredOutput llmData = structuredResponse != null ? structuredResponse.data() : null;
-        if (llmData == null || !StringUtils.hasText(llmData.answer())) {
-            llmData = synthesizeGroundedOutputFromChunks(sanitizedQuestion, contextChunks);
+        String ragCacheKey = recentHistory.isEmpty()
+                ? buildRagCacheKey(effectiveProvider, modelName, sanitizedQuestion, contextChunks)
+                : null;
+        RagStructuredOutput cachedLlmData = ragCacheKey != null ? readCachedRagOutput(ragCacheKey) : null;
+
+        StructuredLlmResponse<RagStructuredOutput> structuredResponse = null;
+        RagStructuredOutput llmData;
+        if (cachedLlmData != null && StringUtils.hasText(cachedLlmData.answer())) {
+            llmData = cachedLlmData;
+        } else {
+            LlmPromptRequest llmRequest = LlmPromptRequest.builder()
+                    .systemInstruction(renderedSystemPrompt)
+                    .history(recentHistory)
+                    .userPrompt(sanitizedQuestion)
+                    .temperature(aiProperties.getOllama().getTemperature())
+                    .maxOutputTokens(aiProperties.getOllama().getMaxOutputTokens())
+                    .responseSchemaJson(STRUCTURED_RESPONSE_SCHEMA_JSON)
+                    .promptKey(PROMPT_KEY_RAG_CHAT)
+                    .promptVersion(PROMPT_VERSION)
+                    .build();
+
+            structuredResponse = aiModelRouter.generateStructured(
+                    userId,
+                    AiModelRouter.FEATURE_RAG_CHAT,
+                    effectiveProvider,
+                    llmRequest,
+                    RagStructuredOutput.class
+            );
+
+            llmData = structuredResponse != null ? structuredResponse.data() : null;
+            if (llmData == null || !StringUtils.hasText(llmData.answer())) {
+                llmData = synthesizeGroundedOutputFromChunks(sanitizedQuestion, contextChunks);
+            }
+            if (ragCacheKey != null && StringUtils.hasText(llmData.answer())) {
+                writeCachedRagOutput(ragCacheKey, llmData);
+            }
         }
 
         // Section 7.3: Citation Post-Verification
@@ -667,7 +726,19 @@ public class RagChatService {
             List<LlmMessage> chatHistory,
             String userQuestion
     ) {
+        return renderSystemPrompt(contextChunks, chatHistory, userQuestion, null);
+    }
+
+    public String renderSystemPrompt(
+            List<ScoredChunk> contextChunks,
+            List<LlmMessage> chatHistory,
+            String userQuestion,
+            @Nullable String knowledgeGraphContext
+    ) {
         StringBuilder chunksBuilder = new StringBuilder();
+        if (StringUtils.hasText(knowledgeGraphContext)) {
+            chunksBuilder.append(knowledgeGraphContext.trim()).append("\n\n");
+        }
         if (contextChunks != null && !contextChunks.isEmpty()) {
             for (int i = 0; i < contextChunks.size(); i++) {
                 ScoredChunk c = contextChunks.get(i);
@@ -873,7 +944,7 @@ public class RagChatService {
                         .rerankedPassedCount(retrievalResult.rerankedPassedCount())
                         .topRerankScore(retrievalResult.topRerankScore())
                         .thresholdApplied(retrievalResult.thresholdApplied())
-                        .knowledgeGraphExpandedNodes(0)
+                        .knowledgeGraphExpandedNodes(retrievalResult.knowledgeGraphExpandedNodes())
                         .build())
                 .usage(UsageTelemetryDto.builder()
                         .promptTokens(tokenUsage.promptTokens())
@@ -901,6 +972,71 @@ public class RagChatService {
             );
         }
         return session;
+    }
+
+    private String buildRagCacheKey(
+            ModelProvider provider,
+            String modelName,
+            String sanitizedQuestion,
+            List<ScoredChunk> chunks
+    ) {
+        String normQ = sanitizedQuestion != null
+                ? sanitizedQuestion.trim().toLowerCase(Locale.ROOT).replaceAll("\\s+", " ")
+                : "";
+        String chunkIds = chunks != null
+                ? chunks.stream().map(c -> String.valueOf(c.chunkId())).collect(Collectors.joining(","))
+                : "";
+        return RAG_CACHE_KEY_PREFIX + provider.name() + ":" + modelName + ":" + sha256Hex(normQ + "|" + chunkIds);
+    }
+
+    private RagStructuredOutput readCachedRagOutput(String cacheKey) {
+        if (stringRedisTemplate == null) {
+            return null;
+        }
+        try {
+            var ops = stringRedisTemplate.opsForValue();
+            if (ops == null) {
+                return null;
+            }
+            String json = ops.get(cacheKey);
+            if (!StringUtils.hasText(json)) {
+                return null;
+            }
+            return objectMapper.readValue(json, RagStructuredOutput.class);
+        } catch (Exception ex) {
+            log.debug("[RagCache] Cache miss/error for key={}: {}", cacheKey, ex.getMessage());
+            return null;
+        }
+    }
+
+    private void writeCachedRagOutput(String cacheKey, RagStructuredOutput output) {
+        if (stringRedisTemplate == null || output == null) {
+            return;
+        }
+        long ttlMinutes = aiProperties != null && aiProperties.getOllama() != null
+                ? aiProperties.getOllama().getRagCacheTtlMinutes()
+                : 30L;
+        if (ttlMinutes <= 0) {
+            return;
+        }
+        try {
+            var ops = stringRedisTemplate.opsForValue();
+            if (ops == null) {
+                return;
+            }
+            ops.set(cacheKey, objectMapper.writeValueAsString(output), Duration.ofMinutes(ttlMinutes));
+        } catch (Exception ex) {
+            log.debug("[RagCache] Could not write RAG cache for key={}: {}", cacheKey, ex.getMessage());
+        }
+    }
+
+    private static String sha256Hex(String value) {
+        try {
+            MessageDigest digest = MessageDigest.getInstance("SHA-256");
+            return HexFormat.of().formatHex(digest.digest(value.getBytes(StandardCharsets.UTF_8)));
+        } catch (Exception ex) {
+            return Integer.toHexString(value.hashCode());
+        }
     }
 
     private List<LlmMessage> buildRecentHistory(List<AiChatMessage> existingMessages) {

@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
-import { Bell, CheckCheck } from "lucide-react";
-import { useNavigate } from "react-router";
+import { Bell, CheckCheck, Settings } from "lucide-react";
+import { Link, useNavigate } from "react-router";
 import { queryKeys } from "@/shared/api/queryKeys";
 import { useStompTopic } from "@/shared/hooks/useStompTopic";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
@@ -142,6 +142,17 @@ export const NotificationBellPopover: React.FC = () => {
                 </button>
               ))
             )}
+          </div>
+
+          <div className="px-4 py-2.5 border-t border-border bg-surface flex items-center justify-end">
+            <Link
+              to="/profile"
+              onClick={() => setIsOpen(false)}
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-ink-secondary hover:text-terracotta-cta transition-colors"
+            >
+              <Settings className="w-3.5 h-3.5" />
+              <span>Xem cài đặt thông báo</span>
+            </Link>
           </div>
         </div>
       )}

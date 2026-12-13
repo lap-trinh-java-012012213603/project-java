@@ -8,6 +8,7 @@ import { filmlabApi } from "@/features/filmlab/api/filmlabApi";
 import { LabCard } from "@/features/filmlab/components/LabCard";
 import type { LabSearchHitDto } from "@/features/filmlab/types";
 import { iamApi } from "@/features/iam/api/iamApi";
+import { ordersWalletApi } from "@/features/payment/api/ordersWalletApi";
 import BookingWizardPage from "@/routes/customer/booking-wizard";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
 import { useBookingDraftStore } from "@/shared/stores/useBookingDraftStore";
@@ -131,6 +132,14 @@ describe("Part 3 Film Lab Discovery & 3-Step Booking Wizard", () => {
         isDefault: true,
       },
     ]);
+    vi.spyOn(ordersWalletApi, "getMyWallet").mockResolvedValue({
+      walletId: "w-01",
+      availableBalanceVnd: 500000,
+      lockedBalanceVnd: 0,
+      totalBalanceVnd: 500000,
+      pendingEscrowReceivableVnd: 0,
+      currency: "VND",
+    });
 
     const createOrderSpy = vi.spyOn(bookingApi, "createOrder").mockResolvedValue({
       id: "ord-uuid-999",
@@ -166,10 +175,14 @@ describe("Part 3 Film Lab Discovery & 3-Step Booking Wizard", () => {
     expect(screen.getAllByText("170.000 ₫").length).toBeGreaterThanOrEqual(1);
     fireEvent.click(screen.getByRole("button", { name: /Tiếp theo: Chọn cách giao nhận/i }));
 
-    // Bước 2: chọn Tài xế đến lấy tận nơi (+30.000 ₫)
+    // Bước 2: chọn Tài xế đến lấy tận nơi (+30.000 ₫) và chờ sổ địa chỉ nạp xong
     fireEvent.click(screen.getByText("Tài xế đến lấy tận nơi"));
     await waitFor(() => {
       expect(screen.getAllByText("200.000 ₫").length).toBeGreaterThanOrEqual(1);
+      expect(
+        (screen.getByRole("button", { name: /Tiếp theo: Xác nhận & Thanh toán/i }) as HTMLButtonElement)
+          .disabled
+      ).toBe(false);
     });
     fireEvent.click(screen.getByRole("button", { name: /Tiếp theo: Xác nhận & Thanh toán/i }));
 

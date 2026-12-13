@@ -21,5 +21,9 @@ public interface LabRepository extends JpaRepository<Lab, UUID> {
 
     Optional<Lab> findFirstByOwnerUserIdOrderByCreatedAtDesc(UUID ownerUserId);
 
+    List<Lab> findByOwnerUserIdAndDeletedAtIsNull(UUID ownerUserId);
+
     List<Lab> findByStatusAndDeletedAtIsNullOrderByCreatedAtDesc(String status);
+
+    Optional<Lab> findFirstByOwnerUserId(UUID ownerUserId);
 }

@@ -4,6 +4,7 @@ import {
   ArrowUp,
   BookOpen,
   Camera,
+  Check,
   Film,
   Image as ImageIcon,
   Loader2,
@@ -36,6 +37,7 @@ import { parseApiError } from "@/shared/api/handleApiError";
 import { queryKeys } from "@/shared/api/queryKeys";
 import { AnalogMark } from "@/shared/components/ui/AnalogLogo";
 import { Badge } from "@/shared/components/ui/Badge";
+import { MarkdownContent } from "@/shared/components/ui/MarkdownContent";
 import { Select } from "@/shared/components/ui/Select";
 import { useAuthStore } from "@/shared/stores/useAuthStore";
 import { notifyError } from "@/shared/stores/useToastStore";
@@ -209,6 +211,36 @@ export default function AiAssistantPage() {
       // Bỏ qua giới hạn dung lượng localStorage
     }
   }, [threads]);
+
+  // Đồng bộ lịch sử hội thoại AI từ Backend nếu sẵn sàng (fallback an toàn về ssrSafeLocalStorage)
+  const serverSessionsQuery = useQuery({
+    queryKey: queryKeys.ai.chatSessions(),
+    queryFn: () => aiAssistantApi.listChatSessions(),
+    enabled: isAuthenticated,
+    staleTime: 60_000,
+    retry: false,
+  });
+
+  useEffect(() => {
+    const remoteSessions = serverSessionsQuery.data?.items;
+    if (!remoteSessions || remoteSessions.length === 0) return;
+    setThreads((prev) => {
+      const existingBackendIds = new Set(
+        prev.map((t) => t.backendSessionId).filter((x): x is string => Boolean(x))
+      );
+      const additions: AiSessionThread[] = remoteSessions
+        .filter((s) => s.sessionId && !existingBackendIds.has(s.sessionId))
+        .map((s) => ({
+          id: `srv-${s.sessionId}`,
+          backendSessionId: s.sessionId,
+          title: s.title?.trim() || "Cuộc trò chuyện trước đó",
+          mode: "HYBRID_QA",
+          updatedAt: s.updatedAt || s.createdAt || new Date().toISOString(),
+          turns: [],
+        }));
+      return additions.length > 0 ? [...prev, ...additions] : prev;
+    });
+  }, [serverSessionsQuery.data]);
 
   // Archive data for Mode 2 (Scan Critique)
   const archiveRollsQuery = useQuery({
@@ -618,9 +650,7 @@ export default function AiAssistantPage() {
                       </div>
 
                       <div className="flex-1 min-w-0 space-y-4">
-                        <p className="font-serif text-base sm:text-lg text-ink leading-relaxed whitespace-pre-line">
-                          {turn.text}
-                        </p>
+                        <MarkdownContent content={turn.text} />
 
                         {turn.ragMeta?.safetyWarningAttached && (
                           <div className="rounded-xl bg-terracotta-subtle/60 border border-terracotta/30 p-3.5 text-xs space-y-1">
@@ -960,31 +990,76 @@ export default function AiAssistantPage() {
               )}
 
               {mode === "SCAN_CRITIQUE" && (
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                  <Select
-                    aria-label="Chọn cuộn phim trong Kho ảnh số"
-                    options={availableRolls.map((r) => ({
-                      value: r.id,
-                      label: r.rollTitle,
-                    }))}
-                    value={selectedRollId}
-                    onChange={(e) => setSelectedRollId(e.target.value)}
-                    className="h-8 text-xs"
-                  />
-                  <Select
-                    aria-label="Chọn khung hình"
-                    options={
-                      rollFrames.length > 0
-                        ? rollFrames.map((f) => ({
-                            value: f.id,
-                            label: `Khung ${formatFrameNumber(f.frameNumber)}`,
-                          }))
-                        : [{ value: "", label: "Đang tải khung hình..." }]
-                    }
-                    value={selectedFrameId}
-                    onChange={(e) => setSelectedFrameId(e.target.value)}
-                    className="h-8 text-xs"
-                  />
+                <div className="space-y-2.5">
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div className="sm:w-64">
+                      <Select
+                        aria-label="Chọn cuộn phim trong Kho ảnh số"
+                        options={availableRolls.map((r) => ({
+                          value: r.id,
+                          label: r.rollTitle,
+                        }))}
+                        value={selectedRollId}
+                        onChange={(e) => setSelectedRollId(e.target.value)}
+                        className="h-8 text-xs"
+                      />
+                    </div>
+                    <span className="text-[11px] text-ink-muted">
+                      Bấm chọn trực tiếp khung hình bạn muốn Trợ lý AI nhận xét ({rollFrames.length}{" "}
+                      khung)
+                    </span>
+                  </div>
+
+                  {rollFrames.length > 0 ? (
+                    <div
+                      role="listbox"
+                      aria-label="Lưới chọn khung hình nhận xét AI"
+                      className="grid grid-cols-4 sm:grid-cols-6 gap-2 max-h-36 overflow-y-auto pr-1"
+                    >
+                      {rollFrames.map((frame) => {
+                        const isPicked = frame.id === selectedFrameId;
+                        const label = formatFrameNumber(frame.frameNumber);
+                        const thumb = frame.thumbUrl || frame.webUrl;
+                        return (
+                          <button
+                            key={frame.id}
+                            type="button"
+                            role="option"
+                            aria-selected={isPicked}
+                            aria-label={`Chọn khung ${label}`}
+                            onClick={() => setSelectedFrameId(frame.id)}
+                            className={cn(
+                              "relative aspect-[3/2] rounded-lg overflow-hidden border bg-[#1F1D1B] flex items-center justify-center transition-all cursor-pointer",
+                              isPicked
+                                ? "border-terracotta ring-2 ring-terracotta/40"
+                                : "border-border opacity-80 hover:opacity-100 hover:border-border-strong"
+                            )}
+                          >
+                            {thumb ? (
+                              <img
+                                src={thumb}
+                                alt={`Khung ${label}`}
+                                loading="lazy"
+                                className="w-full h-full object-contain"
+                              />
+                            ) : (
+                              <Film className="w-4 h-4 text-white/40" />
+                            )}
+                            <span className="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-black/70 text-[10px] font-mono text-white leading-none">
+                              {label}
+                            </span>
+                            {isPicked && (
+                              <span className="absolute top-1 right-1 w-4 h-4 rounded-full bg-terracotta-cta text-white flex items-center justify-center">
+                                <Check className="w-2.5 h-2.5" />
+                              </span>
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <p className="text-xs text-ink-muted">Đang tải khung hình của cuộn phim...</p>
+                  )}
                 </div>
               )}
 

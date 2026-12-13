@@ -384,6 +384,118 @@ public class MarketplaceListingService {
         ));
     }
 
+    @Transactional(readOnly = true)
+    public PageResponse<MarketplaceListingDto> searchListingsForAdmin(
+            String keyword,
+            String status,
+            UUID sellerUserId,
+            int page,
+            int size
+    ) {
+        if (page < 0 || size < 1 || size > 100) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Tham số phân trang tin đăng không hợp lệ");
+        }
+        ListingStatus statusFilter = null;
+        if (status != null && !status.isBlank()) {
+            try {
+                statusFilter = ListingStatus.valueOf(status.trim().toUpperCase(Locale.ROOT));
+            } catch (IllegalArgumentException ex) {
+                throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Trạng thái tin đăng không hợp lệ: " + status);
+            }
+        }
+
+        final ListingStatus effectiveStatus = statusFilter;
+        String q = keyword != null ? keyword.trim().toLowerCase(Locale.ROOT) : "";
+
+        List<MarketplaceListingDto> matched = listingRepository.findAll().stream()
+                .filter(l -> l.getDeletedAt() == null)
+                .filter(l -> effectiveStatus == null || l.getStatus() == effectiveStatus)
+                .filter(l -> sellerUserId == null || sellerUserId.equals(l.getSellerUserId()))
+                .filter(l -> q.isEmpty()
+                        || (l.getTitle() != null && l.getTitle().toLowerCase(Locale.ROOT).contains(q))
+                        || (l.getBrand() != null && l.getBrand().toLowerCase(Locale.ROOT).contains(q))
+                        || (l.getModelName() != null && l.getModelName().toLowerCase(Locale.ROOT).contains(q)))
+                .sorted(java.util.Comparator.comparing(
+                        (MarketplaceListing l) -> l.getCreatedAt() != null ? l.getCreatedAt() : Instant.EPOCH
+                ).reversed())
+                .map(this::toListingDto)
+                .toList();
+
+        int totalElements = matched.size();
+        int totalPages = totalElements == 0 ? 0 : (int) Math.ceil((double) totalElements / size);
+        int fromIdx = Math.min(page * size, totalElements);
+        int toIdx = Math.min(fromIdx + size, totalElements);
+
+        return PageResponse.from(matched.subList(fromIdx, toIdx), page, size, totalElements, totalPages);
+    }
+
+    @Transactional
+    public MarketplaceListingDto updateListingStatusByAdmin(UUID listingId, String targetStatus, String reason) {
+        if (targetStatus == null || targetStatus.isBlank()) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Trạng thái tin đăng mục tiêu không được để trống");
+        }
+        ListingStatus parsedStatus;
+        try {
+            parsedStatus = ListingStatus.valueOf(targetStatus.trim().toUpperCase(Locale.ROOT));
+        } catch (IllegalArgumentException ex) {
+            throw new BusinessException(ErrorCode.VALIDATION_ERROR, "Trạng thái tin đăng không hợp lệ: " + targetStatus);
+        }
+
+        if (parsedStatus != ListingStatus.HIDDEN_BY_ADMIN
+                && parsedStatus != ListingStatus.PUBLISHED
+                && parsedStatus != ListingStatus.EXPIRED) {
+            throw new BusinessException(
+                    ErrorCode.VALIDATION_ERROR,
+                    "Quản trị viên chỉ được chuyển tin đăng sang HIDDEN_BY_ADMIN, PUBLISHED hoặc EXPIRED"
+            );
+        }
+
+        MarketplaceListing listing = listingRepository.findByIdAndDeletedAtIsNull(listingId)
+                .orElseThrow(() -> new BusinessException(ErrorCode.LISTING_NOT_FOUND, "Không tìm thấy tin đăng"));
+
+        if (listing.getStatus() == ListingStatus.RESERVED || listing.getStatus() == ListingStatus.SOLD) {
+            throw new BusinessException(
+                    ErrorCode.LISTING_NOT_AVAILABLE,
+                    "Không thể thay đổi trạng thái tin đăng đang giữ chỗ giao dịch (RESERVED) hoặc đã bán (SOLD)"
+            );
+        }
+
+        if (parsedStatus == ListingStatus.HIDDEN_BY_ADMIN) {
+            hideListingByAdmin(listingId, reason);
+            MarketplaceListing updated = listingRepository.findByIdAndDeletedAtIsNull(listingId).orElse(listing);
+            return toListingDto(updated);
+        }
+
+        listing.setStatus(parsedStatus);
+        if (parsedStatus == ListingStatus.PUBLISHED) {
+            int ttlDays = platformConfigFacade.getIntOrDefault("marketplace.listing.ttl_days", 30);
+            Instant now = Instant.now();
+            if (listing.getExpiresAt() == null || listing.getExpiresAt().isBefore(now)) {
+                listing.setExpiresAt(now.plus(ttlDays, ChronoUnit.DAYS));
+            }
+        }
+        MarketplaceListing saved = listingRepository.save(listing);
+
+        if (parsedStatus == ListingStatus.PUBLISHED) {
+            eventPublisher.publishEvent(new ListingUpdatedEvent(
+                    saved.getId(),
+                    saved.getSellerUserId(),
+                    saved.getTitle(),
+                    saved.getCategory().name(),
+                    saved.getPriceVnd(),
+                    saved.getStatus().name()
+            ));
+        } else {
+            eventPublisher.publishEvent(new ListingArchivedEvent(
+                    saved.getId(),
+                    saved.getSellerUserId(),
+                    saved.getStatus().name()
+            ));
+        }
+
+        return toListingDto(saved);
+    }
+
     private ListingDetailResponse buildListingDetailResponse(
             MarketplaceListing listing,
             List<MarketplaceListingImage> images,

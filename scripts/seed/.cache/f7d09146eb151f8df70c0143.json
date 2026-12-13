@@ -1,0 +1,275 @@
+{
+  "result_count": 3,
+  "page_count": 1,
+  "page_size": 8,
+  "page": 1,
+  "results": [
+    {
+      "id": "6dea7153-95c9-4ced-8fc9-f19775ec0e8e",
+      "title": "Sekonic Leader Deluxe exposure meter 1956",
+      "indexed_on": "2020-04-22T01:28:30.631645Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/80682954@N00/4773455603",
+      "url": "https://live.staticflickr.com/4075/4773455603_3b50269238_b.jpg",
+      "creator": "Nesster",
+      "creator_url": "https://www.flickr.com/photos/80682954@N00",
+      "license": "by",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "1956",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "50s",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "ad",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advert",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "advertisement",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "camera",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "deluxe",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "exposure",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "leader",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "light",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "magazine",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "meter",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photo",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "photography",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "print",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sekonic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "vintage",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "information",
+          "accuracy": 0.94276,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "label",
+          "accuracy": 0.9456,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "layout",
+          "accuracy": 0.9095,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "page",
+          "accuracy": 0.92548,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "template",
+          "accuracy": 0.96751,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "vectors",
+          "accuracy": 0.93226,
+          "unstable__provider": "clarifai"
+        },
+        {
+          "name": "World Wide Web",
+          "accuracy": 0.95834,
+          "unstable__provider": "clarifai"
+        }
+      ],
+      "attribution": "\"Sekonic Leader Deluxe exposure meter 1956\" by Nesster is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 1024,
+      "width": 720,
+      "thumbnail": "https://api.openverse.org/v1/images/6dea7153-95c9-4ced-8fc9-f19775ec0e8e/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/6dea7153-95c9-4ced-8fc9-f19775ec0e8e/",
+      "related_url": "https://api.openverse.org/v1/images/6dea7153-95c9-4ced-8fc9-f19775ec0e8e/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "23d7b07d-2564-4231-9f54-6fc8d26e170f",
+      "title": "Meters",
+      "indexed_on": "2023-03-11T05:12:38.948352Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/154752783@N05/51857192978",
+      "url": "https://live.staticflickr.com/65535/51857192978_433789126d_b.jpg",
+      "creator": "tjmills1520",
+      "creator_url": "https://www.flickr.com/photos/154752783@N05",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": "photograph",
+      "filesize": null,
+      "filetype": "jpg",
+      "tags": [
+        {
+          "name": "canonae1program",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "fomapan100",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "odc",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Meters\" by tjmills1520 is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "description"
+      ],
+      "mature": false,
+      "height": 633,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/23d7b07d-2564-4231-9f54-6fc8d26e170f/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/23d7b07d-2564-4231-9f54-6fc8d26e170f/",
+      "related_url": "https://api.openverse.org/v1/images/23d7b07d-2564-4231-9f54-6fc8d26e170f/related/",
+      "unstable__sensitivity": []
+    },
+    {
+      "id": "54b9cb25-dc4d-4130-9182-7118cd0cbb1b",
+      "title": "Hylton Photography-017",
+      "indexed_on": "2019-01-09T17:20:33.007245Z",
+      "foreign_landing_url": "https://www.flickr.com/photos/36788597@N03/4512893732",
+      "url": "https://live.staticflickr.com/2128/4512893732_de3cc553f9_b.jpg",
+      "creator": "Hylton Photography",
+      "creator_url": "https://www.flickr.com/photos/36788597@N03",
+      "license": "by-sa",
+      "license_version": "2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "provider": "flickr",
+      "source": "flickr",
+      "category": null,
+      "filesize": null,
+      "filetype": null,
+      "tags": [
+        {
+          "name": "2009",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "crompton",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "hot",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "november",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "professional",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "pw",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "sekonic",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        },
+        {
+          "name": "wedding",
+          "accuracy": null,
+          "unstable__provider": "flickr"
+        }
+      ],
+      "attribution": "\"Hylton Photography-017\" by Hylton Photography is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/.",
+      "fields_matched": [
+        "title",
+        "tags.name"
+      ],
+      "mature": false,
+      "height": 683,
+      "width": 1024,
+      "thumbnail": "https://api.openverse.org/v1/images/54b9cb25-dc4d-4130-9182-7118cd0cbb1b/thumb/",
+      "detail_url": "https://api.openverse.org/v1/images/54b9cb25-dc4d-4130-9182-7118cd0cbb1b/",
+      "related_url": "https://api.openverse.org/v1/images/54b9cb25-dc4d-4130-9182-7118cd0cbb1b/related/",
+      "unstable__sensitivity": []
+    }
+  ]
+}

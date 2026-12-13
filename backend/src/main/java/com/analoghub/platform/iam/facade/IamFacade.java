@@ -1,5 +1,6 @@
 package com.analoghub.platform.iam.facade;
 
+import com.analoghub.platform.common.dto.PageResponse;
 import com.analoghub.platform.iam.dto.AccountStatus;
 import com.analoghub.platform.iam.dto.RoleApplicationDto;
 import com.analoghub.platform.iam.dto.RoleApplicationStatus;
@@ -14,16 +15,7 @@ import java.util.Optional;
 import java.util.Set;
 import java.util.UUID;
 
-/**
- * Public cross-module contract for {@code iam} (Tier 1).
- * Exposes user identity lookups, address snapshots, role verification, and synchronous
- * role-application/account-moderation operations invoked downward by {@code admin} (Tier 5).
- */
 public interface IamFacade {
-
-    // =========================================================================
-    // 1. User Profile, Identity & Style Preferences Lookup
-    // =========================================================================
 
     Optional<UserSummaryDto> findUserById(UUID userId);
 
@@ -39,19 +31,11 @@ public interface IamFacade {
 
     Map<String, Object> getUserStylePreferences(UUID userId);
 
-    // =========================================================================
-    // 2. User Address Lookup (for Booking / Delivery / Marketplace)
-    // =========================================================================
-
     Optional<UserAddressDto> findAddressById(UUID userId, UUID addressId);
 
     UserAddressDto getRequiredAddress(UUID userId, UUID addressId);
 
     Optional<UserAddressDto> findDefaultAddress(UUID userId);
-
-    // =========================================================================
-    // 3. Role Assignment & Role Application Review (called by Admin - Tier 5)
-    // =========================================================================
 
     void grantRole(UUID userId, RoleCode roleCode);
 
@@ -65,9 +49,28 @@ public interface IamFacade {
 
     RoleApplicationDto rejectRoleApplication(UUID applicationId, UUID adminUserId, String reviewNote);
 
-    // =========================================================================
-    // 4. User Account Moderation (called by Admin - Tier 5)
-    // =========================================================================
-
     void updateAccountStatus(UUID userId, AccountStatus newStatus, UUID adminUserId, String reason);
+
+    default PageResponse<UserSummaryDto> searchUsersForAdmin(
+            String keyword,
+            RoleCode roleFilter,
+            AccountStatus statusFilter,
+            int page,
+            int size
+    ) {
+        return PageResponse.from(List.of(), page, size, 0, 0);
+    }
+
+    default UserSummaryDto replaceUserRoles(
+            UUID userId,
+            Set<RoleCode> targetRoles,
+            UUID adminUserId,
+            String reason
+    ) {
+        throw new UnsupportedOperationException("replaceUserRoles not implemented");
+    }
+
+    default List<UUID> findActiveUserIdsByRole(RoleCode roleCode) {
+        return List.of();
+    }
 }
