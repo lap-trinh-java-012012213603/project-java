@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -308,6 +307,9 @@ class ChatRoomController extends Notifier<ChatRoomState> {
     _unsubscribeStomp = null;
 
     final stomp = ref.watch(stompClientManagerProvider);
+    final inboxNotifier = ref.read(
+      conversationsInboxControllerProvider.notifier,
+    );
     _unsubscribeStomp = stomp.subscribe(
       StompTopics.userQueueMessages,
       _handleRoomStompFrame,
@@ -317,17 +319,19 @@ class ChatRoomController extends Notifier<ChatRoomState> {
       _unsubscribeStomp?.call();
       _unsubscribeStomp = null;
       Future.microtask(() {
-        ref
-            .read(conversationsInboxControllerProvider.notifier)
-            .setActiveRoom(null);
+        try {
+          inboxNotifier.setActiveRoom(null);
+        } catch (_) {
+          // Bỏ qua nếu inbox controller cũng đã bị giải phóng.
+        }
       });
     });
 
     Future.microtask(() async {
-      ref
-          .read(conversationsInboxControllerProvider.notifier)
-          .setActiveRoom(conversationId);
+      if (!ref.mounted) return;
+      inboxNotifier.setActiveRoom(conversationId);
       await stomp.connect();
+      if (!ref.mounted) return;
       await loadInitial();
     });
 
